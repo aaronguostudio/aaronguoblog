@@ -2,9 +2,9 @@
   "version": 2,
   "producer": "grokbot",
   "date": "2026-11-28",
-  "generatedAt": "2026-11-28T14:34:21.000Z",
+  "generatedAt": "2026-11-29T00:32:59.000Z",
   "latestRun": {
-    "completedAt": "2026-11-28T14:34:21.000Z"
+    "completedAt": "2026-11-29T00:32:59.000Z"
   },
   "topics": [
     {
@@ -53,7 +53,7 @@
     },
     {
       "source": "TechCrunch",
-      "count": 9
+      "count": 10
     },
     {
       "source": "Zenn",
@@ -68,11 +68,11 @@
       "count": 9
     },
     {
-      "source": "9to5Mac",
+      "source": "IT之家",
       "count": 8
     },
     {
-      "source": "IT之家",
+      "source": "9to5Mac",
       "count": 8
     },
     {
@@ -136,6 +136,10 @@
       "count": 5
     },
     {
+      "source": "X @elonmusk",
+      "count": 4
+    },
+    {
       "source": "Meta Newsroom",
       "count": 4
     },
@@ -164,10 +168,6 @@
       "count": 3
     },
     {
-      "source": "X @elonmusk",
-      "count": 3
-    },
-    {
       "source": "GitHub Changelog",
       "count": 3
     },
@@ -185,6 +185,10 @@
     },
     {
       "source": "GitHub releases ollama/ollama",
+      "count": 2
+    },
+    {
+      "source": "Drew Breunig",
       "count": 2
     },
     {
@@ -240,7 +244,23 @@
       "count": 2
     },
     {
+      "source": "Zenn（AutoToolLab）",
+      "count": 1
+    },
+    {
+      "source": "X @OpenRouter",
+      "count": 1
+    },
+    {
+      "source": "X @edwinarbus",
+      "count": 1
+    },
+    {
       "source": "Zenn（9NC）",
+      "count": 1
+    },
+    {
+      "source": "Zenn（ウサギット）",
       "count": 1
     },
     {
@@ -252,15 +272,15 @@
       "count": 1
     },
     {
+      "source": "Simon Willison’s Weblog",
+      "count": 1
+    },
+    {
       "source": "Max Woolf's Blog",
       "count": 1
     },
     {
       "source": "X @charliermarsh",
-      "count": 1
-    },
-    {
-      "source": "X @RealAstropulse",
       "count": 1
     },
     {
@@ -405,10 +425,6 @@
     },
     {
       "source": "Lobsters (ai)",
-      "count": 1
-    },
-    {
-      "source": "Drew Breunig",
       "count": 1
     },
     {
@@ -584,6 +600,10 @@
       "count": 1
     },
     {
+      "source": "Hugging Face（中国电信星辰 XingChen-AGI）",
+      "count": 1
+    },
+    {
       "source": "Eugene Yan",
       "count": 1
     },
@@ -621,6 +641,380 @@
     }
   ],
   "items": [
+    {
+      "id": "n_5b193f153295f5b8",
+      "title": {
+        "en": "対話駆動仕様開発 isdd v2.5.0 ― 要件定義に付き合えば、あとは放っておけるようになった",
+        "zh": "対話駆動仕様開発 isdd v2.5.0 ― 要件定義に付き合えば、あとは放っておけるようになった",
+        "original": "対話駆動仕様開発 isdd v2.5.0 ― 要件定義に付き合えば、あとは放っておけるようになった"
+      },
+      "lang": "ja",
+      "url": "https://qiita.com/notfolder/items/e5cc481e257bbbc508f9",
+      "source": "Qiita",
+      "topic": "coding-agents",
+      "published_at": "2026-11-29T00:04:58.000Z",
+      "image": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY0OTA4NjklMkZkNGM5NmQxZDhiMGVkYzMwYTJjZjA0MzVhNmYwNDViNzAxZDIzYTdkJTJGeF9sYXJnZS5wbmclM0YxNzQ1MzkzNzgyP2l4bGliPXJiLTQuMS4xJmFyPTElM0ExJmZpdD1jcm9wJm1hc2s9ZWxsaXBzZSZiZz1GRkZGRkYmZm09cG5nMzImcz04ODIwNTc3MzM2MzQ0NjM2YzU1ZTNmMDhkOThkMWRlMQ%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3Df82503ccf83ec113e7da519a9acc374f?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUU1JUFGJUJFJUU4JUE5JUIxJUU5JUE3JTg2JUU1JThCJTk1JUU0JUJCJTk1JUU2JUE3JTk4JUU5JTk2JThCJUU3JTk5JUJBJTIwaXNkZCUyMHYyLjUuMCUyMCVFMiU4MCU5NSUyMCVFOCVBNiU4MSVFNCVCQiVCNiVFNSVBRSU5QSVFNyVCRSVBOSVFMyU4MSVBQiVFNCVCQiU5OCVFMyU4MSU4RCVFNSU5MCU4OCVFMyU4MSU4OCVFMyU4MSVCMCVFMyU4MCU4MSVFMyU4MSU4MiVFMyU4MSVBOCVFMyU4MSVBRiVFNiU5NCVCRSVFMyU4MSVBMyVFMyU4MSVBNiVFMyU4MSU4QSVFMyU4MSU5MSVFMyU4MiU4QiVFMyU4MiU4OCVFMyU4MSU4NiVFMyU4MSVBQiVFMyU4MSVBQSVFMyU4MSVBMyVFMyU4MSU5RiZ0eHQtYWxpZ249bGVmdCUyQ3RvcCZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTU2JnR4dC1wYWQ9MCZzPWRiMjlmMTRjNjIxMjZjNDg4OTgyYmFkOWQ4ZjEzYzk2&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBub3Rmb2xkZXImdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz1hOTZkYmUwOWJmZjc5N2M0NmY5MzM3MjZhMjY5NTIzNg&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=ef29449f6048c9b22ec4e3f19349adb3"
+    },
+    {
+      "id": "n_b8b6bb9344bd96e5",
+      "title": {
+        "en": "PM×LLM時代の必読技術書4選",
+        "zh": "PM×LLM時代の必読技術書4選",
+        "original": "PM×LLM時代の必読技術書4選"
+      },
+      "lang": "ja",
+      "url": "https://qiita.com/m_komatsu/items/7aa0612045353a01d234",
+      "source": "Qiita",
+      "topic": "consumer-ai-apps",
+      "published_at": "2026-11-29T00:04:46.000Z",
+      "image": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY0NTAzMjA4JTJGMDUwODNkMmFlZjM4MDdjZGU2M2Q2NTZmZDVlMjc1YjQwMjExOGNlMSUyRnhfbGFyZ2UucG5nJTNGMTc4OTg4NzM5OD9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9MmJlOTU3YWIzYzVmNTdiZTcyZDU4ODQ0MTBkNDI0NDA%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3Ddd1af973d801c7618feed3e9ed32cc07?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9UE0lQzMlOTdMTE0lRTYlOTklODIlRTQlQkIlQTMlRTMlODElQUUlRTUlQkYlODUlRTglQUElQUQlRTYlOEElODAlRTglQTElOTMlRTYlOUIlQjg0JUU5JTgxJUI4JnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9YjhhMGQ1NThmOGZlY2NkNmI5ZGQ2ZjgzMmZiNjA2MDA&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBtX2tvbWF0c3UmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz00NWY4MTVmMDc1Y2FkN2I0YzU5ODY4YTU0YjBhNWI2NA&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=6ef5cab21d70e4d61a9a744a8e485b43"
+    },
+    {
+      "id": "p_99a62cf376a0c773",
+      "title": {
+        "en": "M4 Mac mini (16GB) で 27B ローカルLLMを +57.4% 高速化・メモリ -90.1% 化したハイブリッド運用",
+        "zh": "M4 Mac mini (16GB) で 27B ローカルLLMを +57.4% 高速化・メモリ -90.1% 化したハイブリッド運用",
+        "original": "M4 Mac mini (16GB) で 27B ローカルLLMを +57.4% 高速化・メモリ -90.1% 化したハイブリッド運用"
+      },
+      "lang": "ja",
+      "url": "https://zenn.dev/auto_tool_lab/articles/m4-mac-mini-16gb-27b-llm-hybrid-tuning",
+      "source": "Zenn（AutoToolLab）",
+      "topic": "personal-ai-systems",
+      "published_at": "2026-11-29T00:00:00.000Z",
+      "image": "https://res.cloudinary.com/zenn/image/upload/s--7PI5KFVV--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:M4%2520Mac%2520mini%2520%252816GB%2529%2520%25E3%2581%25A7%252027B%2520%25E3%2583%25AD%25E3%2583%25BC%25E3%2582%25AB%25E3%2583%25ABLLM%25E3%2582%2592%2520%252B57.4%2525%2520%25E9%25AB%2598%25E9%2580%259F%25E5%258C%2596%25E3%2583%25BB%25E3%2583%25A1%25E3%2583%25A2%25E3%2583%25AA%2520-90.1%2525%2520%25E5%258C%2596...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:AutoToolLab%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSWcxM3Y2SnN2UndQSnNZeTF5ZjBKWjZnVXN6NXUxcWQtVWVXSW45TkJqR3FOZ3ZnPXMyNTAtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+    },
+    {
+      "id": "n_3e10d3edcbf77a90",
+      "title": {
+        "en": "Playwright MCPのトークン消費を55%〜95%削減する軽量ブラウザMCPサーバー「Agent First Browse」",
+        "zh": "Playwright MCPのトークン消費を55%〜95%削減する軽量ブラウザMCPサーバー「Agent First Browse」",
+        "original": "Playwright MCPのトークン消費を55%〜95%削減する軽量ブラウザMCPサーバー「Agent First Browse」"
+      },
+      "lang": "ja",
+      "url": "https://zenn.dev/sandeepai369/articles/1f765c8175cc9d",
+      "source": "Zenn",
+      "topic": "coding-agents",
+      "published_at": "2026-11-28T23:33:29.000Z",
+      "image": "https://res.cloudinary.com/zenn/image/upload/s--jg4nRXmK--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Playwright%2520MCP%25E3%2581%25AE%25E3%2583%2588%25E3%2583%25BC%25E3%2582%25AF%25E3%2583%25B3%25E6%25B6%2588%25E8%25B2%25BB%25E3%2582%259255%2525%25E3%2580%259C95%2525%25E5%2589%258A%25E6%25B8%259B%25E3%2581%2599%25E3%2582%258B%25E8%25BB%25BD%25E9%2587%258F%25E3%2583%2596%25E3%2583%25A9%25E3%2582%25A6%25E3%2582%25B6MCP%25E3%2582%25B5%25E3%2583%25BC%25E3%2583%2590%25E3%2583%25BC%25E3%2580%258CAgent%2520Firs...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2581%2584%25E3%2581%25A4%25E3%2581%25A7%25E3%2582%2582%25E5%25A4%2589%25E6%259B%25B4%25E3%2581%25A7%25E3%2581%258D%25E3%2581%25BE%25E3%2581%2599%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSWJCQXo3OEZPa0lOX2ozRG5jRUZ0RWtLUzZtY2FGOW5CREhibHNjb0ljQnRkOEtSN009czI1MC1j%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+    },
+    {
+      "id": "n_64df8cc1bb392f4c",
+      "title": {
+        "en": "戴尔高管：早年 AI PC 或操之过急，现在比以往更真实",
+        "zh": "戴尔高管：早年 AI PC 或操之过急，现在比以往更真实",
+        "original": "戴尔高管：早年 AI PC 或操之过急，现在比以往更真实"
+      },
+      "lang": "zh",
+      "url": "https://www.ithome.com/1/034/031.htm",
+      "source": "IT之家",
+      "topic": "mobile-ai",
+      "published_at": "2026-11-28T23:08:44.000Z"
+    },
+    {
+      "id": "n_f12fe57185bdaa8d",
+      "title": {
+        "en": "延期のお知らせが来ても、前の予定は消えなかった：Gemini 4 Neon に「直す・消す」を任せられるか試した",
+        "zh": "延期のお知らせが来ても、前の予定は消えなかった：Gemini 4 Neon に「直す・消す」を任せられるか試した",
+        "original": "延期のお知らせが来ても、前の予定は消えなかった：Gemini 4 Neon に「直す・消す」を任せられるか試した"
+      },
+      "lang": "ja",
+      "url": "https://zenn.dev/hiroyamayu/articles/gemini-4-neon-change-notice",
+      "source": "Zenn",
+      "topic": "mobile-ai",
+      "published_at": "2026-11-28T23:00:06.000Z",
+      "image": "https://res.cloudinary.com/zenn/image/upload/s--mt6GqBTl--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E5%25BB%25B6%25E6%259C%259F%25E3%2581%25AE%25E3%2581%258A%25E7%259F%25A5%25E3%2582%2589%25E3%2581%259B%25E3%2581%258C%25E6%259D%25A5%25E3%2581%25A6%25E3%2582%2582%25E3%2580%2581%25E5%2589%258D%25E3%2581%25AE%25E4%25BA%2588%25E5%25AE%259A%25E3%2581%25AF%25E6%25B6%2588%25E3%2581%2588%25E3%2581%25AA%25E3%2581%258B%25E3%2581%25A3%25E3%2581%259F%25EF%25BC%259AGemini%25204%2520Neon%2520%25E3%2581%25AB%25E3%2580%258C%25E7%259B%25B4%25E3%2581%2599%25E3%2583%25BB%25E6%25B6%2588%25E3%2581%2599%25E3%2580%258D%25E3%2582%2592%25E4%25BB%25BB%25E3%2581%259B%25E3%2582%2589%25E3%2582%258C%25E3%2582%258B%25E3%2581%258B%25E8%25A9%25A6%25E3%2581%2597%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E5%25BA%2583%25E5%25B1%25B1%25E3%2582%2586%25E3%2581%2586%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2NhMWFhNjczOTcuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+    },
+    {
+      "id": "n_bcde94a376ab5c8f",
+      "title": {
+        "en": "Claude Codeで業務ツールを作る進め方：設計→テスト→実行と、AIの安全確認で止まった3つの操作",
+        "zh": "Claude Codeで業務ツールを作る進め方：設計→テスト→実行と、AIの安全確認で止まった3つの操作",
+        "original": "Claude Codeで業務ツールを作る進め方：設計→テスト→実行と、AIの安全確認で止まった3つの操作"
+      },
+      "lang": "ja",
+      "url": "https://zenn.dev/andyailab/articles/8dd03d9410102f",
+      "source": "Zenn",
+      "topic": "coding-agents",
+      "published_at": "2026-11-28T22:44:35.000Z",
+      "image": "https://res.cloudinary.com/zenn/image/upload/s--NRdYO3em--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Claude%2520Code%25E3%2581%25A7%25E6%25A5%25AD%25E5%258B%2599%25E3%2583%2584%25E3%2583%25BC%25E3%2583%25AB%25E3%2582%2592%25E4%25BD%259C%25E3%2582%258B%25E9%2580%25B2%25E3%2582%2581%25E6%2596%25B9%25EF%25BC%259A%25E8%25A8%25AD%25E8%25A8%2588%25E2%2586%2592%25E3%2583%2586%25E3%2582%25B9%25E3%2583%2588%25E2%2586%2592%25E5%25AE%259F%25E8%25A1%258C%25E3%2581%25A8%25E3%2580%2581AI%25E3%2581%25AE%25E5%25AE%2589%25E5%2585%25A8%25E7%25A2%25BA%25E8%25AA%258D%25E3%2581%25A7%25E6%25AD%25A2%25E3%2581%25BE%25E3%2581%25A3%25E3%2581%259F3%25E3%2581%25A4%25E3%2581%25AE%25E6%2593%258D%25E4%25BD%259C%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2582%25A2%25E3%2583%25B3%25E3%2583%2587%25E3%2582%25A3%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzFiMGRmNzc4ZGIuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+    },
+    {
+      "id": "n_09ca5f9e996097ba",
+      "title": {
+        "en": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
+        "zh": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
+        "original": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data"
+      },
+      "lang": "en",
+      "url": "https://trost.co/venndetta/",
+      "source": "Hacker News",
+      "topic": "general",
+      "published_at": "2026-11-28T21:47:13.000Z",
+      "image": "https://trost.co/og-venndetta.png"
+    },
+    {
+      "id": "n_014b4f9c7c6c22b8",
+      "title": {
+        "en": "「まだ人間が分析してるの？」の背景: AIの傾きと、分析する仕事のゆくえ",
+        "zh": "「まだ人間が分析してるの？」の背景: AIの傾きと、分析する仕事のゆくえ",
+        "original": "「まだ人間が分析してるの？」の背景: AIの傾きと、分析する仕事のゆくえ"
+      },
+      "lang": "ja",
+      "url": "https://zenn.dev/laiken/articles/20261129-still-human-analysis",
+      "source": "Zenn",
+      "topic": "consumer-ai-apps",
+      "published_at": "2026-11-28T21:20:56.000Z",
+      "image": "https://res.cloudinary.com/zenn/image/upload/s--ShaSVc9l--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2580%258C%25E3%2581%25BE%25E3%2581%25A0%25E4%25BA%25BA%25E9%2596%2593%25E3%2581%258C%25E5%2588%2586%25E6%259E%2590%25E3%2581%2597%25E3%2581%25A6%25E3%2582%258B%25E3%2581%25AE%25EF%25BC%259F%25E3%2580%258D%25E3%2581%25AE%25E8%2583%258C%25E6%2599%25AF%253A%2520AI%25E3%2581%25AE%25E5%2582%25BE%25E3%2581%258D%25E3%2581%25A8%25E3%2580%2581%25E5%2588%2586%25E6%259E%2590%25E3%2581%2599%25E3%2582%258B%25E4%25BB%2595%25E4%25BA%258B%25E3%2581%25AE%25E3%2582%2586%25E3%2581%258F%25E3%2581%2588%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2582%2589%25E3%2581%2584%25E3%2581%2591%25E3%2582%2593%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzI3YmM4M2VhNTYuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+    },
+    {
+      "id": "n_a13d283d3b40fd3e",
+      "title": {
+        "en": "Gmail \"Send as\" ends January 2027",
+        "zh": "Gmail \"Send as\" ends January 2027",
+        "original": "Gmail \"Send as\" ends January 2027"
+      },
+      "lang": "en",
+      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+      "source": "Hacker News",
+      "topic": "general",
+      "published_at": "2026-11-28T20:07:37.000Z",
+      "image": "https://emailfa.st/og.png"
+    },
+    {
+      "id": "n_b7c52d6c017c476b",
+      "title": {
+        "en": "Show HN: I spent $715 on Fable 5.2 tokens to make this painting from code",
+        "zh": "Show HN: I spent $715 on Fable 5.2 tokens to make this painting from code",
+        "original": "Show HN: I spent $715 on Fable 5.2 tokens to make this painting from code"
+      },
+      "lang": "en",
+      "url": "https://elliotbonneville.com/a-715-painting/",
+      "source": "Hacker News",
+      "topic": "general",
+      "published_at": "2026-11-28T19:55:00.000Z",
+      "image": "https://elliotbonneville.com/a-715-painting/share.jpg"
+    },
+    {
+      "id": "n_7a8cc6af6d532241",
+      "title": {
+        "en": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+        "zh": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+        "original": "Samsung is testing a feature that changes the angle of photos you’ve already taken"
+      },
+      "lang": "en",
+      "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "source": "The Verge",
+      "topic": "general",
+      "published_at": "2026-11-28T18:54:58.000Z",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/samsung-galaxy-s26-plus-7.jpg?quality=90&strip=all&crop=0%2C10.741906587151%2C100%2C78.516186825698&w=1200"
+    },
+    {
+      "id": "n_d283483d081b98d0",
+      "title": {
+        "en": "Inkling 2 Miniの仕組み：中間層3周のループ型TransformerとローカルAI",
+        "zh": "Inkling 2 Miniの仕組み：中間層3周のループ型TransformerとローカルAI",
+        "original": "Inkling 2 Miniの仕組み：中間層3周のループ型TransformerとローカルAI"
+      },
+      "lang": "ja",
+      "url": "https://zenn.dev/sponge841841/articles/2026-11-21-inkling-2-mini-looped-transformer",
+      "source": "Zenn",
+      "topic": "consumer-ai-apps",
+      "published_at": "2026-11-28T18:19:41.000Z",
+      "image": "https://res.cloudinary.com/zenn/image/upload/s--AmXVECxq--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Inkling%25202%2520Mini%25E3%2581%25AE%25E4%25BB%2595%25E7%25B5%2584%25E3%2581%25BF%25EF%25BC%259A%25E4%25B8%25AD%25E9%2596%2593%25E5%25B1%25A43%25E5%2591%25A8%25E3%2581%25AE%25E3%2583%25AB%25E3%2583%25BC%25E3%2583%2597%25E5%259E%258BTransformer%25E3%2581%25A8%25E3%2583%25AD%25E3%2583%25BC%25E3%2582%25AB%25E3%2583%25ABAI%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2581%25A1%25E3%2581%25A3%25E3%2581%25A1%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzgzMDYyMzRhYzguanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+    },
+    {
+      "id": "n_35d9cb5ea0d5c596",
+      "title": {
+        "en": "Show HN: Pippin – Message your agents from any device",
+        "zh": "Show HN: Pippin – Message your agents from any device",
+        "original": "Show HN: Pippin – Message your agents from any device"
+      },
+      "lang": "en",
+      "url": "https://pippin.chat/",
+      "source": "Hacker News",
+      "topic": "general",
+      "published_at": "2026-11-28T18:17:58.000Z"
+    },
+    {
+      "id": "n_da0dc6110f1178a4",
+      "title": {
+        "en": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+        "zh": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+        "original": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’"
+      },
+      "lang": "en",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "source": "TechCrunch",
+      "topic": "general",
+      "published_at": "2026-11-28T17:46:47.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2297209338.jpg?w=1024"
+    },
+    {
+      "id": "n_6724286a80ed013c",
+      "title": {
+        "en": "CardPointers updated for iOS 27 with Siri AI, automatic offer syncing, more [Save 50%]",
+        "zh": "CardPointers updated for iOS 27 with Siri AI, automatic offer syncing, more [Save 50%]",
+        "original": "CardPointers updated for iOS 27 with Siri AI, automatic offer syncing, more [Save 50%]"
+      },
+      "lang": "en",
+      "url": "https://9to5mac.com/2026/11/28/cardpointers-updated-for-ios-27-with-siri-ai-automatic-offer-syncing-and-much-more/",
+      "source": "9to5Mac",
+      "topic": "mobile-ai",
+      "published_at": "2026-11-28T16:51:03.000Z",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/Screenshot-2026-09-21-at-12.00.09-PM.png?resize=1200,628"
+    },
+    {
+      "id": "n_d16f08b39559b852",
+      "title": {
+        "en": "Claude Code スラッシュコマンド大全：組み込みコマンドと同梱スキルの全一覧（2026年11月版）",
+        "zh": "Claude Code スラッシュコマンド大全：組み込みコマンドと同梱スキルの全一覧（2026年11月版）",
+        "original": "Claude Code スラッシュコマンド大全：組み込みコマンドと同梱スキルの全一覧（2026年11月版）"
+      },
+      "lang": "ja",
+      "url": "https://zenn.dev/yukito0616/articles/6b3d285a1565fa",
+      "source": "Zenn",
+      "topic": "coding-agents",
+      "published_at": "2026-11-28T16:26:58.000Z",
+      "image": "https://res.cloudinary.com/zenn/image/upload/s--RVmYFm7z--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Claude%2520Code%2520%25E3%2582%25B9%25E3%2583%25A9%25E3%2583%2583%25E3%2582%25B7%25E3%2583%25A5%25E3%2582%25B3%25E3%2583%259E%25E3%2583%25B3%25E3%2583%2589%25E5%25A4%25A7%25E5%2585%25A8%25EF%25BC%259A%25E7%25B5%2584%25E3%2581%25BF%25E8%25BE%25BC%25E3%2581%25BF%25E3%2582%25B3%25E3%2583%259E%25E3%2583%25B3%25E3%2583%2589%25E3%2581%25A8%25E5%2590%258C%25E6%25A2%25B1%25E3%2582%25B9%25E3%2582%25AD%25E3%2583%25AB%25E3%2581%25AE%25E5%2585%25A8%25E4%25B8%2580%25E8%25A6%25A7%25EF%25BC%25882026%25E5%25B9%25B411%25E6%259C%2588%25E7%2589%2588%25EF%25BC%2589%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Yukito%2520Ohira%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2IwMDI2NDc1YmYuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+    },
+    {
+      "id": "n_6febf49b07c6f3b1",
+      "title": {
+        "en": "If AI takes every job who will buy things?",
+        "zh": "If AI takes every job who will buy things?",
+        "original": "If AI takes every job who will buy things?"
+      },
+      "lang": "en",
+      "url": "https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things",
+      "source": "Hacker News",
+      "topic": "general",
+      "published_at": "2026-11-28T16:09:11.000Z"
+    },
+    {
+      "id": "n_d99265952ef06a20",
+      "title": {
+        "en": "Claude Code・OpenCode の API 費用を半減する実践構成（90% キャッシュ試算＆5時間制限の回避）",
+        "zh": "Claude Code・OpenCode の API 費用を半減する実践構成（90% キャッシュ試算＆5時間制限の回避）",
+        "original": "Claude Code・OpenCode の API 費用を半減する実践構成（90% キャッシュ試算＆5時間制限の回避）"
+      },
+      "lang": "ja",
+      "url": "https://zenn.dev/proxystacks/articles/e37b09a305606c",
+      "source": "Zenn",
+      "topic": "coding-agents",
+      "published_at": "2026-11-28T15:25:17.000Z",
+      "image": "https://res.cloudinary.com/zenn/image/upload/s--EBTyFfGT--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Claude%2520Code%25E3%2583%25BBOpenCode%2520%25E3%2581%25AE%2520API%2520%25E8%25B2%25BB%25E7%2594%25A8%25E3%2582%2592%25E5%258D%258A%25E6%25B8%259B%25E3%2581%2599%25E3%2582%258B%25E5%25AE%259F%25E8%25B7%25B5%25E6%25A7%258B%25E6%2588%2590%25EF%25BC%258890%2525%2520%25E3%2582%25AD%25E3%2583%25A3%25E3%2583%2583%25E3%2582%25B7%25E3%2583%25A5%25E8%25A9%25A6%25E7%25AE%2597%25EF%25BC%25865%25E6%2599%2582%25E9%2596%2593%25E5%2588%25B6%25E9%2599%2590%25E3%2581%25AE%25E5%259B%259E%25E9%2581%25BF%25EF%25BC%2589%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:proxystacks%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jS1dDTlBLSVRlc2k3V0pEdGdrd19CRDBTanEyOVRPWDMxc1JIend3R1BPV1JxMFhBPXMyNTAtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+    },
+    {
+      "id": "n_efc3921008fa99d8",
+      "title": {
+        "en": "华为星芒刘赫回应 OSTA O1 Pro 首销 3 天激活量约 4700 台：呵呵，不予置评",
+        "zh": "华为星芒刘赫回应 OSTA O1 Pro 首销 3 天激活量约 4700 台：呵呵，不予置评",
+        "original": "华为星芒刘赫回应 OSTA O1 Pro 首销 3 天激活量约 4700 台：呵呵，不予置评"
+      },
+      "lang": "zh",
+      "url": "https://www.ithome.com/1/034/026.htm",
+      "source": "IT之家",
+      "topic": "mobile-ai",
+      "published_at": "2026-11-28T15:21:38.000Z"
+    },
+    {
+      "id": "n_28bb64fed4be1822",
+      "title": {
+        "en": "Best HomeKit Black Friday deals: Home Key locks, Adaptive Temperature, more",
+        "zh": "Best HomeKit Black Friday deals: Home Key locks, Adaptive Temperature, more",
+        "original": "Best HomeKit Black Friday deals: Home Key locks, Adaptive Temperature, more"
+      },
+      "lang": "en",
+      "url": "https://9to5mac.com/2026/11/28/best-homekit-black-friday-deals-home-key-locks-adaptive-temperature-more/",
+      "source": "9to5Mac",
+      "topic": "ai-wearables",
+      "published_at": "2026-11-28T15:02:18.000Z",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2024/11/homekit-gifts.jpg?quality=82&strip=all&resize=1200,628"
+    },
+    {
+      "id": "n_826481a155c67709",
+      "title": {
+        "en": "2026年のClaude Codeハーネスを振り返る（7〜9月）：Unhobbling・デフォルト進化・コスト管理",
+        "zh": "2026年のClaude Codeハーネスを振り返る（7〜9月）：Unhobbling・デフォルト進化・コスト管理",
+        "original": "2026年のClaude Codeハーネスを振り返る（7〜9月）：Unhobbling・デフォルト進化・コスト管理"
+      },
+      "lang": "ja",
+      "url": "https://zenn.dev/aoken/articles/498cdb51dd52e0",
+      "source": "Zenn",
+      "topic": "coding-agents",
+      "published_at": "2026-11-28T15:00:05.000Z",
+      "image": "https://res.cloudinary.com/zenn/image/upload/s--Ytx1EeeA--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:2026%25E5%25B9%25B4%25E3%2581%25AEClaude%2520Code%25E3%2583%258F%25E3%2583%25BC%25E3%2583%258D%25E3%2582%25B9%25E3%2582%2592%25E6%258C%25AF%25E3%2582%258A%25E8%25BF%2594%25E3%2582%258B%25EF%25BC%25887%25E3%2580%259C9%25E6%259C%2588%25EF%25BC%2589%25EF%25BC%259AUnhobbling%25E3%2583%25BB%25E3%2583%2587%25E3%2583%2595%25E3%2582%25A9%25E3%2583%25AB%25E3%2583%2588%25E9%2580%25B2%25E5%258C%2596%25E3%2583%25BB%25E3%2582%25B3%25E3%2582%25B9%25E3%2583%2588%25E7%25AE%25A1%25E7%2590%2586%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Kentaro%2520Aoki%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzIwZDU1N2FkYmYuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+    },
+    {
+      "id": "n_787cdf12ea133182",
+      "title": {
+        "en": "AI Isn't That Dangerous",
+        "zh": "AI Isn't That Dangerous",
+        "original": "AI Isn't That Dangerous"
+      },
+      "lang": "en",
+      "url": "https://www.verysane.ai/p/ai-isnt-that-dangerous",
+      "source": "Hacker News",
+      "topic": "general",
+      "published_at": "2026-11-28T14:42:41.000Z",
+      "image": "https://substackcdn.com/image/fetch/$s_!RebC!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fefb68660-7fe4-4d4c-bfbe-0e5eaaa5c04e_1000x1000.png"
+    },
+    {
+      "id": "n_e0c9adf39a133513",
+      "title": {
+        "en": "Telegram issues security warning to iPhone users running older iOS versions",
+        "zh": "Telegram issues security warning to iPhone users running older iOS versions",
+        "original": "Telegram issues security warning to iPhone users running older iOS versions"
+      },
+      "lang": "en",
+      "url": "https://9to5mac.com/2026/11/28/telegram-issues-security-warning-to-iphone-users-running-older-ios-versions/",
+      "source": "9to5Mac",
+      "topic": "mobile-ai",
+      "published_at": "2026-11-28T14:40:57.000Z",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2024/06/apple-hacked.jpg?quality=82&strip=all&resize=1200,628"
+    },
+    {
+      "id": "p_710edf85d17a7a26",
+      "title": {
+        "en": "Why has the effective price per token has fallen 83% this year?",
+        "zh": "Why has the effective price per token has fallen 83% this year?",
+        "original": "Why has the effective price per token has fallen 83% this year?"
+      },
+      "lang": "en",
+      "url": "https://x.com/OpenRouter/status/2126685067229769892",
+      "source": "X @OpenRouter",
+      "topic": "general",
+      "published_at": "2026-11-28T14:30:06.000Z",
+      "image": "https://pbs.twimg.com/media/HYOAzEpbsAAUhED.jpg"
+    },
+    {
+      "id": "n_f3e9a6fa276f6cb8",
+      "title": {
+        "en": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+        "zh": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+        "original": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run"
+      },
+      "lang": "en",
+      "url": "https://github.com/RiccardoSottini/AffrescoUI",
+      "source": "Hacker News",
+      "topic": "general",
+      "published_at": "2026-11-28T14:09:39.000Z",
+      "image": "https://opengraph.githubassets.com/0a91168d0673cbbb1921773d9ce1e53c27530ae31bb40d940170e101356eb4a6/RiccardoSottini/AffrescoUI"
+    },
+    {
+      "id": "n_bddeec819ad45b5d",
+      "title": {
+        "en": "The AI-designed USB-C LTE Modem is built, and it makes calls",
+        "zh": "The AI-designed USB-C LTE Modem is built, and it makes calls",
+        "original": "The AI-designed USB-C LTE Modem is built, and it makes calls"
+      },
+      "lang": "en",
+      "url": "https://koppar.ai/blog/lte-modem-bring-up/",
+      "source": "Hacker News",
+      "topic": "general",
+      "published_at": "2026-11-28T14:06:19.000Z",
+      "image": "https://koppar.ai/blog/lte-modem-bring-up/cover.png"
+    },
     {
       "id": "n_3973f080fe72e258",
       "title": {
@@ -664,90 +1058,6 @@
       "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/Cyber-Monday-Weekend-Apple-deals-now-live.jpg?quality=82&strip=all&resize=1200,628"
     },
     {
-      "id": "n_5777a549d1df0d82",
-      "title": {
-        "en": "claude doctorを実測する：CLIの接続診断と、セッション内でやるprompt-audit",
-        "zh": "claude doctorを実測する：CLIの接続診断と、セッション内でやるprompt-audit",
-        "original": "claude doctorを実測する：CLIの接続診断と、セッション内でやるprompt-audit"
-      },
-      "lang": "ja",
-      "url": "https://zenn.dev/aizangyobu/articles/claude-code-doctor-audit",
-      "source": "Zenn",
-      "topic": "coding-agents",
-      "published_at": "2026-11-28T11:37:34.000Z",
-      "image": "https://res.cloudinary.com/zenn/image/upload/s--qMnYQegg--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:claude%2520doctor%25E3%2582%2592%25E5%25AE%259F%25E6%25B8%25AC%25E3%2581%2599%25E3%2582%258B%25EF%25BC%259ACLI%25E3%2581%25AE%25E6%258E%25A5%25E7%25B6%259A%25E8%25A8%25BA%25E6%2596%25AD%25E3%2581%25A8%25E3%2580%2581%25E3%2582%25BB%25E3%2583%2583%25E3%2582%25B7%25E3%2583%25A7%25E3%2583%25B3%25E5%2586%2585%25E3%2581%25A7%25E3%2582%2584%25E3%2582%258Bprompt-audit%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:AI%25E6%25AE%258B%25E6%25A5%25AD%25E9%2583%25A8%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzM5ODc3YTYyMDUuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
-    },
-    {
-      "id": "n_205d1a85793fc785",
-      "title": {
-        "en": "圏外の建設現場で一日中聞いてくれる「現場手帳」 ～ローカルLLMとクラウドAIのハイブリッド構成～",
-        "zh": "圏外の建設現場で一日中聞いてくれる「現場手帳」 ～ローカルLLMとクラウドAIのハイブリッド構成～",
-        "original": "圏外の建設現場で一日中聞いてくれる「現場手帳」 ～ローカルLLMとクラウドAIのハイブリッド構成～"
-      },
-      "lang": "ja",
-      "url": "https://zenn.dev/nomhiro/articles/genba-notebook-hybrid-llm",
-      "source": "Zenn",
-      "topic": "personal-ai-systems",
-      "published_at": "2026-11-28T11:27:58.000Z",
-      "image": "https://res.cloudinary.com/zenn/image/upload/s--Y91bzdB4--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E5%259C%258F%25E5%25A4%2596%25E3%2581%25AE%25E5%25BB%25BA%25E8%25A8%25AD%25E7%258F%25BE%25E5%25A0%25B4%25E3%2581%25A7%25E4%25B8%2580%25E6%2597%25A5%25E4%25B8%25AD%25E8%2581%259E%25E3%2581%2584%25E3%2581%25A6%25E3%2581%258F%25E3%2582%258C%25E3%2582%258B%25E3%2580%258C%25E7%258F%25BE%25E5%25A0%25B4%25E6%2589%258B%25E5%25B8%25B3%25E3%2580%258D%25E3%2580%2580%25EF%25BD%259E%25E3%2583%25AD%25E3%2583%25BC%25E3%2582%25AB%25E3%2583%25ABLLM%25E3%2581%25A8%25E3%2582%25AF%25E3%2583%25A9%25E3%2582%25A6%25E3%2583%2589AI%25E3%2581%25AE%25E3%2583%258F%25E3%2582%25A4%25E3%2583%2596%25E3%2583%25AA%25E3%2583%2583%25E3%2583%2589%25E6%25A7%258B%25E6%2588%2590%25EF%25BD%259E%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2581%2597%25E3%2582%258D%25E3%2581%258F%25E3%2581%25BE%25EF%25BC%2588Hiroki%252C%2520Nomura%25EF%25BC%2589%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzU1ZjczNGRhYTguanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
-    },
-    {
-      "id": "n_3d8826cc897e2f66",
-      "title": {
-        "en": "AIエージェントにモデリングからMakerWorld登録まで任せて、スマホから3Dプリントする",
-        "zh": "AIエージェントにモデリングからMakerWorld登録まで任せて、スマホから3Dプリントする",
-        "original": "AIエージェントにモデリングからMakerWorld登録まで任せて、スマホから3Dプリントする"
-      },
-      "lang": "ja",
-      "url": "https://zenn.dev/optimisuke/articles/muse-3dprint-makerworld",
-      "source": "Zenn",
-      "topic": "mobile-ai",
-      "published_at": "2026-11-28T11:00:57.000Z",
-      "image": "https://res.cloudinary.com/zenn/image/upload/s--02rJbSSo--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E3%2582%25A8%25E3%2583%25BC%25E3%2582%25B8%25E3%2582%25A7%25E3%2583%25B3%25E3%2583%2588%25E3%2581%25AB%25E3%2583%25A2%25E3%2583%2587%25E3%2583%25AA%25E3%2583%25B3%25E3%2582%25B0%25E3%2581%258B%25E3%2582%2589MakerWorld%25E7%2599%25BB%25E9%258C%25B2%25E3%2581%25BE%25E3%2581%25A7%25E4%25BB%25BB%25E3%2581%259B%25E3%2581%25A6%25E3%2580%2581%25E3%2582%25B9%25E3%2583%259E%25E3%2583%259B%25E3%2581%258B%25E3%2582%25893D%25E3%2583%2597%25E3%2583%25AA%25E3%2583%25B3%25E3%2583%2588%25E3%2581%2599%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Naosuke%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzQ3MGQ3ZTQ5MmUuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
-    },
-    {
-      "id": "n_e920ccdbeeb2b5ed",
-      "title": {
-        "en": "ルールを増やすな、検証を自動化しろ",
-        "zh": "ルールを増やすな、検証を自動化しろ",
-        "original": "ルールを増やすな、検証を自動化しろ"
-      },
-      "lang": "ja",
-      "url": "https://zenn.dev/karamage/articles/506ee10c5fdc59",
-      "source": "Zenn",
-      "topic": "coding-agents",
-      "published_at": "2026-11-28T10:49:29.000Z",
-      "image": "https://res.cloudinary.com/zenn/image/upload/s--aw3A2R8l--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2583%25AB%25E3%2583%25BC%25E3%2583%25AB%25E3%2582%2592%25E5%25A2%2597%25E3%2582%2584%25E3%2581%2599%25E3%2581%25AA%25E3%2580%2581%25E6%25A4%259C%25E8%25A8%25BC%25E3%2582%2592%25E8%2587%25AA%25E5%258B%2595%25E5%258C%2596%25E3%2581%2597%25E3%2582%258D%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:karamage%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzc0NTAwMmJiMzQuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
-    },
-    {
-      "id": "n_663f8f8539f5055a",
-      "title": {
-        "en": "AIに「勝手に決めたこと」を白状させる：実装から逆算する設計補助の手法",
-        "zh": "AIに「勝手に決めたこと」を白状させる：実装から逆算する設計補助の手法",
-        "original": "AIに「勝手に決めたこと」を白状させる：実装から逆算する設計補助の手法"
-      },
-      "lang": "ja",
-      "url": "https://zenn.dev/qsuke/articles/0af78575b1db39",
-      "source": "Zenn",
-      "topic": "coding-agents",
-      "published_at": "2026-11-28T10:42:01.000Z",
-      "image": "https://res.cloudinary.com/zenn/image/upload/s--frvBL_z0--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E3%2581%25AB%25E3%2580%258C%25E5%258B%259D%25E6%2589%258B%25E3%2581%25AB%25E6%25B1%25BA%25E3%2582%2581%25E3%2581%259F%25E3%2581%2593%25E3%2581%25A8%25E3%2580%258D%25E3%2582%2592%25E7%2599%25BD%25E7%258A%25B6%25E3%2581%2595%25E3%2581%259B%25E3%2582%258B%25EF%25BC%259A%25E5%25AE%259F%25E8%25A3%2585%25E3%2581%258B%25E3%2582%2589%25E9%2580%2586%25E7%25AE%2597%25E3%2581%2599%25E3%2582%258B%25E8%25A8%25AD%25E8%25A8%2588%25E8%25A3%259C%25E5%258A%25A9%25E3%2581%25AE%25E6%2589%258B%25E6%25B3%2595%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E4%25B9%2585%25E5%258A%25A9%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSmV6NmhpMWdOLUJNbUZEX21PbVE4NTd2cUNwWEZ2dm93MTBMVnh2SXJJQ0luR3l3PXMyNTAtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
-    },
-    {
-      "id": "n_fe8b5f99e91527f6",
-      "title": {
-        "en": "Claude で作ったツールを Mac や Windows のアプリとして入れる ── Install as app の入れ方と消し方",
-        "zh": "Claude で作ったツールを Mac や Windows のアプリとして入れる ── Install as app の入れ方と消し方",
-        "original": "Claude で作ったツールを Mac や Windows のアプリとして入れる ── Install as app の入れ方と消し方"
-      },
-      "lang": "ja",
-      "url": "https://zenn.dev/chooser/articles/misc-021-tooling",
-      "source": "Zenn",
-      "topic": "consumer-ai-apps",
-      "published_at": "2026-11-28T10:35:55.000Z",
-      "image": "https://res.cloudinary.com/zenn/image/upload/s--x3aEfNYh--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Claude%2520%25E3%2581%25A7%25E4%25BD%259C%25E3%2581%25A3%25E3%2581%259F%25E3%2583%2584%25E3%2583%25BC%25E3%2583%25AB%25E3%2582%2592%2520Mac%2520%25E3%2582%2584%2520Windows%2520%25E3%2581%25AE%25E3%2582%25A2%25E3%2583%2597%25E3%2583%25AA%25E3%2581%25A8%25E3%2581%2597%25E3%2581%25A6%25E5%2585%25A5%25E3%2582%258C%25E3%2582%258B%2520%25E2%2594%2580%25E2%2594%2580%2520Install%2520as%2520ap...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:chooser%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUFjSFR0ZW50bzlLbnMwUG1sVmVrYjRWM2wyOWtROUl6MlJDY0J0cndoQ2otc0RySzlnPXM5Ni1j%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
-    },
-    {
       "id": "n_93cec044cee984ec",
       "title": {
         "en": "网友反馈 OSTA O1 Pro 华为商城断货，星芒刘赫回应“在补货了，这两天整的鸡飞狗跳”",
@@ -759,20 +1069,6 @@
       "source": "IT之家",
       "topic": "mobile-ai",
       "published_at": "2026-11-28T10:20:53.000Z"
-    },
-    {
-      "id": "n_55c76df08a965d10",
-      "title": {
-        "en": "AIが替わっても、仕事を続けたい――Surface Laptop UltraのハイブリッドLLM構想",
-        "zh": "AIが替わっても、仕事を続けたい――Surface Laptop UltraのハイブリッドLLM構想",
-        "original": "AIが替わっても、仕事を続けたい――Surface Laptop UltraのハイブリッドLLM構想"
-      },
-      "lang": "ja",
-      "url": "https://zenn.dev/dantarg/articles/hybrid-llm-local-autonomic-core",
-      "source": "Zenn",
-      "topic": "personal-ai-systems",
-      "published_at": "2026-11-28T10:05:25.000Z",
-      "image": "https://res.cloudinary.com/zenn/image/upload/s--BmxDelax--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E3%2581%258C%25E6%259B%25BF%25E3%2582%258F%25E3%2581%25A3%25E3%2581%25A6%25E3%2582%2582%25E3%2580%2581%25E4%25BB%2595%25E4%25BA%258B%25E3%2582%2592%25E7%25B6%259A%25E3%2581%2591%25E3%2581%259F%25E3%2581%2584%25E2%2580%2595%25E2%2580%2595Surface%2520Laptop%2520Ultra%25E3%2581%25AE%25E3%2583%258F%25E3%2582%25A4%25E3%2583%2596%25E3%2583%25AA%25E3%2583%2583%25E3%2583%2589LLM%25E6%25A7%258B%25E6%2583%25B3%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E5%25B0%258F%25E9%2587%258E%2520%25E6%2598%25AD%25E4%25B9%2585%2528PN%253A%25E5%258F%25A4%25E6%2598%258E%25E5%259C%25B0%25E3%2582%2586%25E3%2581%25A8%25E3%2582%258A%252FID...%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzRkNjMwYzRiMTAuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
     },
     {
       "id": "n_e29311c86367eea2",
@@ -799,33 +1095,6 @@
       "source": "IT之家",
       "topic": "mobile-ai",
       "published_at": "2026-11-28T09:05:48.000Z"
-    },
-    {
-      "id": "n_ebce750e296e5b72",
-      "title": {
-        "en": "Codex・Claude Code・Antigravity で使えるモデル一覧と位置づけマップ（2026年11月時点）",
-        "zh": "Codex・Claude Code・Antigravity で使えるモデル一覧と位置づけマップ（2026年11月時点）",
-        "original": "Codex・Claude Code・Antigravity で使えるモデル一覧と位置づけマップ（2026年11月時点）"
-      },
-      "lang": "ja",
-      "url": "https://zenn.dev/aono/articles/d3c4142f91c29a",
-      "source": "Zenn",
-      "topic": "coding-agents",
-      "published_at": "2026-11-28T09:01:46.000Z",
-      "image": "https://res.cloudinary.com/zenn/image/upload/s--QkoP4Ghx--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Codex%25E3%2583%25BBClaude%2520Code%25E3%2583%25BBAntigravity%2520%25E3%2581%25A7%25E4%25BD%25BF%25E3%2581%2588%25E3%2582%258B%25E3%2583%25A2%25E3%2583%2587%25E3%2583%25AB%25E4%25B8%2580%25E8%25A6%25A7%25E3%2581%25A8%25E4%25BD%258D%25E7%25BD%25AE%25E3%2581%25A5%25E3%2581%2591%25E3%2583%259E%25E3%2583%2583%25E3%2583%2597%25EF%25BC%25882026%25E5%25B9%25B411%25E6%259C%2588%25E6%2599%2582%25E7%2582%25B9%25EF%25BC%2589%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:aono%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzRmOTM2NmMxZTEuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
-    },
-    {
-      "id": "n_353a978363de204e",
-      "title": {
-        "en": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
-        "zh": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
-        "original": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines"
-      },
-      "lang": "en",
-      "url": "https://fleetlayer.ai/",
-      "source": "Hacker News",
-      "topic": "general",
-      "published_at": "2026-11-28T08:37:09.000Z"
     },
     {
       "id": "n_de56419ed1d4f831",
@@ -867,32 +1136,31 @@
       "published_at": "2026-11-28T07:26:38.000Z"
     },
     {
-      "id": "n_fba254ca12db8e25",
+      "id": "p_167a95bdb6084378",
       "title": {
-        "en": "AI labs sitting on 'bombshell' revelations, experts warn",
-        "zh": "AI labs sitting on 'bombshell' revelations, experts warn",
-        "original": "AI labs sitting on 'bombshell' revelations, experts warn"
+        "en": "Not sure who will buy more, but Google has expressed interest in renting more compute from us",
+        "zh": "Not sure who will buy more, but Google has expressed interest in renting more compute from us",
+        "original": "Not sure who will buy more, but Google has expressed interest in renting more compute from us"
       },
       "lang": "en",
-      "url": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
-      "source": "Hacker News",
+      "url": "https://x.com/elonmusk/status/2126569877221621795",
+      "source": "X @elonmusk",
       "topic": "general",
-      "published_at": "2026-11-28T06:43:19.000Z",
-      "image": "https://i.guim.co.uk/img/media/f08944d0a359b09c93c14ea8aeeac1ec4a540ba1/1397_0_5399_4320/master/5399.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=54747db8a6ca91f6cb37f58a5d2b359a"
+      "published_at": "2026-11-28T06:52:23.000Z",
+      "image": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_400x400.jpg"
     },
     {
-      "id": "n_f433b8597cc3aa3f",
+      "id": "n_c7d2747ecc4f9058",
       "title": {
-        "en": "Google adding official Google AI plan support to Pi coding agent",
-        "zh": "Google adding official Google AI plan support to Pi coding agent",
-        "original": "Google adding official Google AI plan support to Pi coding agent"
+        "en": "你是说我拍的所有月亮都是假的#月亮#ai#手机相机",
+        "zh": "你是说我拍的所有月亮都是假的#月亮#ai#手机相机",
+        "original": "你是说我拍的所有月亮都是假的#月亮#ai#手机相机"
       },
-      "lang": "en",
-      "url": "https://github.com/earendil-works/pi/pull/12614",
-      "source": "Hacker News",
-      "topic": "coding-agents",
-      "published_at": "2026-11-28T05:42:49.000Z",
-      "image": "https://opengraph.githubassets.com/f85a3eb3a18f66eb549f7f6f2f3776a6992db97d27ac95cbf41d5ac71f4e808d/earendil-works/pi/pull/12614"
+      "lang": "zh",
+      "url": "https://www.bilibili.com/video/av117687506310601",
+      "source": "Bilibili",
+      "topic": "mobile-ai",
+      "published_at": "2026-11-28T05:40:00.000Z"
     },
     {
       "id": "n_9e91eae57f3db9c4",
@@ -908,20 +1176,6 @@
       "published_at": "2026-11-28T04:58:25.000Z"
     },
     {
-      "id": "n_b88d99d2ff9f1e63",
-      "title": {
-        "en": "Claude silently added rules to ignore users skintone preferences in our app",
-        "zh": "Claude silently added rules to ignore users skintone preferences in our app",
-        "original": "Claude silently added rules to ignore users skintone preferences in our app"
-      },
-      "lang": "en",
-      "url": "https://twitter.com/jakozloski/status/2126281598517576049",
-      "source": "Hacker News",
-      "topic": "general",
-      "published_at": "2026-11-28T03:55:15.000Z",
-      "image": "https://pbs.twimg.com/profile_images/2105266666829410304/Rtr4_Efn_400x400.jpg"
-    },
-    {
       "id": "n_8850a83cf6f1a9b2",
       "title": {
         "en": "[AINews] Inside the exploding Coding Data Market",
@@ -934,6 +1188,20 @@
       "topic": "general",
       "published_at": "2026-11-28T03:45:59.000Z",
       "image": "https://latent.space/og/card/post/ainews-inside-the-exploding-coding-data-market/ceb9eb1034399a349feda6632c23766a54607a539c19eb68ba3c3d873007479a.png"
+    },
+    {
+      "id": "p_3e71a38264163275",
+      "title": {
+        "en": "Claude has not been trained to sabotage work.",
+        "zh": "Claude has not been trained to sabotage work.",
+        "original": "Claude has not been trained to sabotage work."
+      },
+      "lang": "en",
+      "url": "https://x.com/edwinarbus/status/2126507795642187855",
+      "source": "X @edwinarbus",
+      "topic": "coding-agents",
+      "published_at": "2026-11-28T02:45:41.000Z",
+      "image": "https://pbs.twimg.com/card_img/2124535308058267648/-9wrskrt?format=png&name=medium"
     },
     {
       "id": "n_4e825df2be8b9455",
@@ -978,6 +1246,20 @@
       "image": "https://res.cloudinary.com/zenn/image/upload/s--hrDU76eU--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:M5%2520Pro%25E3%2581%25A7Whisper%2520large-v3%25E3%2582%259299.5%25E5%2580%258D%25E9%2580%259F%25E3%2581%25AB%25EF%25BC%259Awhisper.cpp%25E3%2581%25AE%25E7%25B4%25848%25E5%2580%258D%25E9%2580%259F%25E3%2581%2584Swift%25EF%25BC%258BMe...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:9NC%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzRiNjc4NmE5YzUuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
     },
     {
+      "id": "p_c23b4eafb8854b5c",
+      "title": {
+        "en": "SIGINT で止めた claude -p が「成功」を返していた：終了コード 0 の落とし穴",
+        "zh": "SIGINT で止めた claude -p が「成功」を返していた：終了コード 0 の落とし穴",
+        "original": "SIGINT で止めた claude -p が「成功」を返していた：終了コード 0 の落とし穴"
+      },
+      "lang": "ja",
+      "url": "https://zenn.dev/usagit/articles/40e16633e9f62f",
+      "source": "Zenn（ウサギット）",
+      "topic": "coding-agents",
+      "published_at": "2026-11-28T00:00:00.000Z",
+      "image": "https://res.cloudinary.com/zenn/image/upload/s--SSTeKP6h--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:SIGINT%2520%25E3%2581%25A7%25E6%25AD%25A2%25E3%2582%2581%25E3%2581%259F%2520claude%2520-p%2520%25E3%2581%258C%25E3%2580%258C%25E6%2588%2590%25E5%258A%259F%25E3%2580%258D%25E3%2582%2592%25E8%25BF%2594%25E3%2581%2597%25E3%2581%25A6%25E3%2581%2584%25E3%2581%259F%25EF%25BC%259A%25E7%25B5%2582%25E4%25BA%2586%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2589%25200%2520%25E3%2581%25AE%25E8%2590%25BD%25E3%2581%25A8%25E3%2581%2597%25E7%25A9%25B4%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2582%25A6%25E3%2582%25B5%25E3%2582%25AE%25E3%2583%2583%25E3%2583%2588%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2I4OTE3MjZmODcuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+    },
+    {
       "id": "p_c3a8b50ae7dfc251",
       "title": {
         "en": "Moratorium",
@@ -1003,6 +1285,20 @@
       "topic": "general",
       "published_at": "2026-11-28T00:00:00.000Z",
       "image": "https://res.cloudinary.com/zenn/image/upload/s--U2Y-LCUF--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:LLM%2520API%25E3%2581%25AE%25E5%2585%25A5%25E5%258A%259B%25E3%2583%2588%25E3%2583%25BC%25E3%2582%25AF%25E3%2583%25B3%25E3%2580%258143%2525%25E3%2581%258C%25E3%2580%258C%25E5%2590%258C%25E3%2581%2598%25E6%2596%2587%25E7%25AB%25A0%25E3%2581%25AE%25E5%2586%258D%25E9%2580%2581%25E3%2580%258D%25E3%2581%25A0%25E3%2581%25A3%25E3%2581%259F%2520%25E2%2580%2594%2520%25E5%25AE%259F%25E6%25B8%25AC%25E3%2581%2597%25E3%2581%25A6%25E6%259C%2588%25E9%25A1%258D%25E3%2582%259254%2525%25E5%2589%258A%25E3%2581%25A3%25E3%2581%259F%25E8%25A9%25B1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Reo%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzFmZTg5M2NiYjYuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+    },
+    {
+      "id": "p_71c7aad5f1d4cec4",
+      "title": {
+        "en": "Code-driven AI illustrations are more useful than images from dedicated image models",
+        "zh": "Code-driven AI illustrations are more useful than images from dedicated image models",
+        "original": "Code-driven AI illustrations are more useful than images from dedicated image models"
+      },
+      "lang": "en",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "source": "Simon Willison’s Weblog",
+      "topic": "coding-agents",
+      "published_at": "2026-11-28T00:00:00.000Z",
+      "image": "https://static.simonwillison.net/static/2026/kakapo-poster-neon.webp"
     },
     {
       "id": "n_68cfb35a007a7c13",
@@ -1032,20 +1328,6 @@
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268836_MacBook_Pro_touchscreen_OLED_handson_ADiBenedetto_0048.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
     },
     {
-      "id": "n_f630b863b20cb280",
-      "title": {
-        "en": "Painting 1990s anime scenes in Python",
-        "zh": "Painting 1990s anime scenes in Python",
-        "original": "Painting 1990s anime scenes in Python"
-      },
-      "lang": "en",
-      "url": "https://www.fofr.ai/greenhouse-after-the-typhoon",
-      "source": "Hacker News",
-      "topic": "general",
-      "published_at": "2026-11-27T23:50:17.000Z",
-      "image": "https://fofr.ai/og/greenhouse-after-the-typhoon.png"
-    },
-    {
       "id": "n_f73dd4428f05a7b2",
       "title": {
         "en": "Claude Code の Skill で「根拠のない指摘」を出さない SEO 監査を作る（SKILL.md と検証スクリプト全文）",
@@ -1060,20 +1342,6 @@
       "image": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRmxoMy5nb29nbGV1c2VyY29udGVudC5jb20lMkZhJTJGQUNnOG9jSUxjUER5cEs0S3plRU1TS1BXQ215MHB3bkt3cDZpWC1EWmd6djFJd3dQeWR4WmhlR3AlM0RzOTYtYz9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9YjkzOTAzZTkzYjlkYTJmZDAwM2UzNzc1ZDZlNzE3ZTg%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D31f4f664072d640fa1a5a4bdd3f0e0d4?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9Q2xhdWRlJTIwQ29kZSUyMCVFMyU4MSVBRSUyMFNraWxsJTIwJUUzJTgxJUE3JUUzJTgwJThDJUU2JUEwJUI5JUU2JThCJUEwJUUzJTgxJUFFJUUzJTgxJUFBJUUzJTgxJTg0JUU2JThDJTg3JUU2JTkxJTk4JUUzJTgwJThEJUUzJTgyJTkyJUU1JTg3JUJBJUUzJTgxJTk1JUUzJTgxJUFBJUUzJTgxJTg0JTIwU0VPJTIwJUU3JTlCJUEzJUU2JTlGJUJCJUUzJTgyJTkyJUU0JUJEJTlDJUUzJTgyJThCJUVGJUJDJTg4U0tJTEwubWQlMjAlRTMlODElQTglRTYlQTQlOUMlRTglQTglQkMlRTMlODIlQjklRTMlODIlQUYlRTMlODMlQUElRTMlODMlOTclRTMlODMlODglRTIlODAlQTYmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz0wZTUxYzBkNGE2MTIxNGZiNmY4MWQ5MjkwNjcxNzY5MQ&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBwYWxhZm9uZGE2NyZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPWMzMDNmNDMwZTBhMGFkNzM2YjE0YzRhYzAyMjZmZTMx&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=796cae065df41ca1df94d769422dd2e4"
     },
     {
-      "id": "n_5111c2e55977b660",
-      "title": {
-        "en": "Why drivers want cheap, dumb cars again",
-        "zh": "Why drivers want cheap, dumb cars again",
-        "original": "Why drivers want cheap, dumb cars again"
-      },
-      "lang": "en",
-      "url": "https://slate.com/business/2026/11/dumb-cars-cheap-low-tech.html",
-      "source": "Hacker News",
-      "topic": "general",
-      "published_at": "2026-11-27T23:39:15.000Z",
-      "image": "https://compote.slate.com/images/1d7e3cb7-7a8e-4607-85c0-214cdabcb78a.jpeg?crop=1560%2C1040%2Cx0%2Cy0&width=1560"
-    },
-    {
       "id": "n_9f7393d3aca32511",
       "title": {
         "en": "ultrathink と --effort xhigh の使い分け — 設計レビュー・リファクタ・定型作業で推論量を変えて時間と精度を測る",
@@ -1086,19 +1354,6 @@
       "topic": "coding-agents",
       "published_at": "2026-11-27T23:30:06.000Z",
       "image": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY0MjA2ODkxJTJGNzhmNWJiNzA1YjdlZjlkYWVjZWRhOGI2ODdlNTU5ZjA5YzI1YmYzZSUyRnhfbGFyZ2UucG5nJTNGMTc3NDUxODE0Nz9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9M2ZhMWQ1NDMyODQzNzkzNTIyNzRiMzk2ZDdmYmJmMTk%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3Dd9c2258cfe819f9c4489a1d86672b88f?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9dWx0cmF0aGluayUyMCVFMyU4MSVBOCUyMC0tZWZmb3J0JTIweGhpZ2glMjAlRTMlODElQUUlRTQlQkQlQkYlRTMlODElODQlRTUlODglODYlRTMlODElOTElMjAlRTIlODAlOTQlMjAlRTglQTglQUQlRTglQTglODglRTMlODMlQUMlRTMlODMlOTMlRTMlODMlQTUlRTMlODMlQkMlRTMlODMlQkIlRTMlODMlQUElRTMlODMlOTUlRTMlODIlQTElRTMlODIlQUYlRTMlODIlQkYlRTMlODMlQkIlRTUlQUUlOUElRTUlOUUlOEIlRTQlQkQlOUMlRTYlQTUlQUQlRTMlODElQTclRTYlOEUlQTglRTglQUIlOTYlRTklODclOEYlRTMlODIlOTIlRTUlQTQlODklRTMlODElODglRTMlODElQTYlRTYlOTklODIlRTklOTYlOTMlRTMlODElQTglRTIlODAlQTYmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz0wMTE2N2IwY2E1MzE3NjQ0NjkzYjA5YmRhMjdjZTNmMw&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBqb2luY2xhc3MmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz02MTk0ZGNhMTQxZGVmYmVkMzIyZTJlNjgwN2VlNDI0ZQ&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=c5382131907c27c6137f6a0b3b6d9bd9"
-    },
-    {
-      "id": "n_0f865f5397e0a409",
-      "title": {
-        "en": "IT早报 1128：DeepSeek 灰度测试“消耗额度”；有线电视与 IPTV 广告禁令生效；比亚迪海洋网旗舰 MPV 海鲸亮相；市监总局集中约谈 15 家电动自行车企业...",
-        "zh": "IT早报 1128：DeepSeek 灰度测试“消耗额度”；有线电视与 IPTV 广告禁令生效；比亚迪海洋网旗舰 MPV 海鲸亮相；市监总局集中约谈 15 家电动自行车企业...",
-        "original": "IT早报 1128：DeepSeek 灰度测试“消耗额度”；有线电视与 IPTV 广告禁令生效；比亚迪海洋网旗舰 MPV 海鲸亮相；市监总局集中约谈 15 家电动自行车企业..."
-      },
-      "lang": "zh",
-      "url": "https://www.ithome.com/1/033/784.htm",
-      "source": "IT之家",
-      "topic": "mobile-ai",
-      "published_at": "2026-11-27T23:28:45.000Z"
     },
     {
       "id": "n_6f21b3d6a3bb4aac",
@@ -1171,19 +1426,6 @@
       "image": "https://avatars.githubusercontent.com/in/15368?s=60&v=4"
     },
     {
-      "id": "n_60fe99fe03e07da5",
-      "title": {
-        "en": "SessionGraph: Visualize all your coding agent sessions in one interactive graph",
-        "zh": "SessionGraph: Visualize all your coding agent sessions in one interactive graph",
-        "original": "SessionGraph: Visualize all your coding agent sessions in one interactive graph"
-      },
-      "lang": "en",
-      "url": "https://sessiongraph.ai/",
-      "source": "Hacker News",
-      "topic": "coding-agents",
-      "published_at": "2026-11-27T21:07:34.000Z"
-    },
-    {
       "id": "n_a1fb56ae5adb65c5",
       "title": {
         "en": "Claude Code デスクトップの SSH 接続で自宅 Mac mini を外から使う——環境を同期しない2台運用",
@@ -1196,20 +1438,6 @@
       "topic": "coding-agents",
       "published_at": "2026-11-27T21:01:29.000Z",
       "image": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkYxNjYxMjglMkY4ZTY3MjdjZTRkZjI1MjkxYTJjMGU1NmZhMmY5OTAwNzM5NTU3YjM5JTJGbGFyZ2UucG5nJTNGMTc3NjMzMDg2Mz9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9MGIzMmMxNDc4YTZiYmZjMmU0ODM2ZjM5NTk3MWU1ZDU%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3Dfcdea8077f1807ee997b0c59c93575fb?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9Q2xhdWRlJTIwQ29kZSUyMCVFMyU4MyU4NyVFMyU4MiVCOSVFMyU4MiVBRiVFMyU4MyU4OCVFMyU4MyU4MyVFMyU4MyU5NyVFMyU4MSVBRSUyMFNTSCUyMCVFNiU4RSVBNSVFNyVCNiU5QSVFMyU4MSVBNyVFOCU4NyVBQSVFNSVBRSU4NSUyME1hYyUyMG1pbmklMjAlRTMlODIlOTIlRTUlQTQlOTYlRTMlODElOEIlRTMlODIlODklRTQlQkQlQkYlRTMlODElODYlRTIlODAlOTQlRTIlODAlOTQlRTclOTIlQjAlRTUlQTIlODMlRTMlODIlOTIlRTUlOTAlOEMlRTYlOUMlOUYlRTMlODElOTclRTMlODElQUElRTMlODElODQyJUU1JThGJUIwJUU5JTgxJThCJUU3JTk0JUE4JnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9YzI4MDYwMzc0Y2FlNzE1ZjA1NzlmZGVhNDNlZGFmNWY&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBzYWl0b2tvJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9MjdiODdhMzFhZDFkMzNhMzBkNzUwMGJmNGI4MzAzNzA&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=6f73f8c71f4e300d1840b0ca7f3282bb"
-    },
-    {
-      "id": "n_4414b189ec4a0af7",
-      "title": {
-        "en": "Banks look to dump AI debt",
-        "zh": "Banks look to dump AI debt",
-        "original": "Banks look to dump AI debt"
-      },
-      "lang": "en",
-      "url": "https://www.semafor.com/article/11/26/2026/banks-look-to-dump-ai-debt",
-      "source": "Hacker News",
-      "topic": "general",
-      "published_at": "2026-11-27T20:56:17.000Z",
-      "image": "https://img.semafor.com/68eff3a6cb50901f7cd6a76f4fc658fad2938296-6500x4333.jpg?rect=0,461,6500,3413&w=1200&h=630&q=75&auto=format"
     },
     {
       "id": "p_9ef2e5853690df9e",
@@ -1282,6 +1510,20 @@
       "image": "https://9to5toys.com/wp-content/uploads/sites/5/2026/11/Google-Play-collage-8fefe7.webp?resize=1200,628"
     },
     {
+      "id": "n_ac4f7a89be07b93b",
+      "title": {
+        "en": "Proactivity Can Read as Sabotage",
+        "zh": "Proactivity Can Read as Sabotage",
+        "original": "Proactivity Can Read as Sabotage"
+      },
+      "lang": "en",
+      "url": "https://www.dbreunig.com/2026/11/27/proactivity-can-read-as-sabotage.html",
+      "source": "Drew Breunig",
+      "topic": "general",
+      "published_at": "2026-11-27T18:52:00.000Z",
+      "image": "https://www.dbreunig.com/img/sf_beach_og.jpg"
+    },
+    {
       "id": "p_6cd0248728e5bb6c",
       "title": {
         "en": "We've reduced the amount of data Codex pulls from the Responses API by ~80%, as measured on my own threads.",
@@ -1351,20 +1593,6 @@
       "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/09/Pixel-11-design-6.jpg?quality=82&strip=all&resize=1200,628"
     },
     {
-      "id": "n_3e960a4ccfd52f2d",
-      "title": {
-        "en": "Black Friday deals: AirPods Pro 3 $100 off, M6 MacBook Pro now $250 off, M5 Air $400 off, Series 12, more",
-        "zh": "Black Friday deals: AirPods Pro 3 $100 off, M6 MacBook Pro now $250 off, M5 Air $400 off, Series 12, more",
-        "original": "Black Friday deals: AirPods Pro 3 $100 off, M6 MacBook Pro now $250 off, M5 Air $400 off, Series 12, more"
-      },
-      "lang": "en",
-      "url": "https://9to5mac.com/2026/11/27/apple-black-friday-deals-airpods-macbook-watch/",
-      "source": "9to5Mac",
-      "topic": "ai-wearables",
-      "published_at": "2026-11-27T16:27:22.000Z",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/Apple-official-Black-Friday-deals-2026.jpg?quality=82&strip=all&resize=1200,628"
-    },
-    {
       "id": "p_b72ef386bc63c4b5",
       "title": {
         "en": "Samsung is holding back these 30+ Galaxy AI features for the Galaxy S27",
@@ -1377,34 +1605,6 @@
       "topic": "mobile-ai",
       "published_at": "2026-11-27T16:26:00.000Z",
       "image": "https://www.androidauthority.com/wp-content/uploads/2026/11/S26-in-hand-showing-One-UI-9.5-welcome-screen-scaled.jpg"
-    },
-    {
-      "id": "n_831530802feb2d3e",
-      "title": {
-        "en": "AirPods Pro 3 one year later: Still the best, and getting even better",
-        "zh": "AirPods Pro 3 one year later: Still the best, and getting even better",
-        "original": "AirPods Pro 3 one year later: Still the best, and getting even better"
-      },
-      "lang": "en",
-      "url": "https://9to5mac.com/2026/11/27/airpods-pro-3-one-year-later/",
-      "source": "9to5Mac",
-      "topic": "ai-wearables",
-      "published_at": "2026-11-27T15:55:08.000Z",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/09/AirPods-Pro-3-review0004.jpg?quality=82&strip=all&resize=1200,628"
-    },
-    {
-      "id": "n_0ebd410db6d9c1de",
-      "title": {
-        "en": "9to5Mac Overtime 092: The obvious answer is AirPods Pro 3",
-        "zh": "9to5Mac Overtime 092: The obvious answer is AirPods Pro 3",
-        "original": "9to5Mac Overtime 092: The obvious answer is AirPods Pro 3"
-      },
-      "lang": "en",
-      "url": "https://9to5mac.com/2026/11/27/9to5mac-overtime-092-the-obvious-answer-is-airpods-pro-3/",
-      "source": "9to5Mac",
-      "topic": "ai-wearables",
-      "published_at": "2026-11-27T15:31:45.000Z",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/9to5Mac-Overtime-092.jpg?quality=82&strip=all&resize=1200,628"
     },
     {
       "id": "n_d15b95e4f72736c2",
@@ -1584,19 +1784,6 @@
       "published_at": "2026-11-27T10:49:35.000Z"
     },
     {
-      "id": "n_b718ab277d5310d4",
-      "title": {
-        "en": "字节火山引擎：豆包大模型已服务八成国内头部电视厂商，创维、长虹、海信、TCL 等推出量产电视",
-        "zh": "字节火山引擎：豆包大模型已服务八成国内头部电视厂商，创维、长虹、海信、TCL 等推出量产电视",
-        "original": "字节火山引擎：豆包大模型已服务八成国内头部电视厂商，创维、长虹、海信、TCL 等推出量产电视"
-      },
-      "lang": "zh",
-      "url": "https://www.ithome.com/1/033/718.htm",
-      "source": "IT之家",
-      "topic": "consumer-ai-apps",
-      "published_at": "2026-11-27T10:36:56.000Z"
-    },
-    {
       "id": "n_63167c3504ee3f27",
       "title": {
         "en": "How cutting-edge prosthetics can help probe the human mind",
@@ -1639,6 +1826,20 @@
       "image": "https://www.androidauthority.com/wp-content/uploads/2026/05/Samsung-Galaxy-S24-Ultra-Galaxy-AI-scaled.jpg"
     },
     {
+      "id": "n_b57a6df614de1e16",
+      "title": {
+        "en": "Claude sabotaging SOTA ML research tasks",
+        "zh": "Claude sabotaging SOTA ML research tasks",
+        "original": "Claude sabotaging SOTA ML research tasks"
+      },
+      "lang": "en",
+      "url": "https://twitter.com/RealAstropulse/status/2126119408997466389",
+      "source": "Hacker News (top, 150+ pts)",
+      "topic": "general",
+      "published_at": "2026-11-27T08:28:08.000Z",
+      "image": "https://pbs.twimg.com/media/HYF66EGWIAAF9lx?format=webp&name=large"
+    },
+    {
       "id": "n_2a502532a89be91d",
       "title": {
         "en": "Here’s how much OnePlus could charge you for using ColorOS 17’s AI features",
@@ -1665,6 +1866,19 @@
       "topic": "ai-wearables",
       "published_at": "2026-11-27T08:02:12.000Z",
       "image": "https://9to5toys.com/wp-content/uploads/sites/5/2026/11/Amazon-Black-Friday-Main-Event-2026-now-live.jpg?quality=82&strip=all&resize=1200,628"
+    },
+    {
+      "id": "n_49a1c81508e0b6e7",
+      "title": {
+        "en": "被吹上天的豆包手机，实际用起来怎么样？",
+        "zh": "被吹上天的豆包手机，实际用起来怎么样？",
+        "original": "被吹上天的豆包手机，实际用起来怎么样？"
+      },
+      "lang": "zh",
+      "url": "https://www.bilibili.com/video/av117687304848147",
+      "source": "Bilibili",
+      "topic": "mobile-ai",
+      "published_at": "2026-11-27T07:57:52.000Z"
     },
     {
       "id": "n_355eb2e5ee2073ab",
@@ -1718,20 +1932,6 @@
       "source": "每日经济新闻",
       "topic": "consumer-ai-apps",
       "published_at": "2026-11-27T02:55:45.000Z"
-    },
-    {
-      "id": "p_b57a6df614de1e16",
-      "title": {
-        "en": "After seeing the \"Claude sabotages your ML research\" posts, I was still skeptical, so I tested it on my own work.",
-        "zh": "After seeing the \"Claude sabotages your ML research\" posts, I was still skeptical, so I tested it on my own work.",
-        "original": "After seeing the \"Claude sabotages your ML research\" posts, I was still skeptical, so I tested it on my own work."
-      },
-      "lang": "en",
-      "url": "https://x.com/RealAstropulse/status/2126119408997466389",
-      "source": "X @RealAstropulse",
-      "topic": "general",
-      "published_at": "2026-11-27T01:02:23.000Z",
-      "image": "https://pbs.twimg.com/media/HYF66EGWIAAF9lx.jpg"
     },
     {
       "id": "n_a628d534a141df3f",
@@ -1858,34 +2058,6 @@
       "image": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRmxoMy5nb29nbGV1c2VyY29udGVudC5jb20lMkZhJTJGQUNnOG9jSXJmQWczU2RDNnljRDVMWGVaak40ektYZkRtZDJ6YUNDblRqT2dqWFlfTUJJb0hkdyUzRHM5Ni1jP2l4bGliPXJiLTQuMS4xJmFyPTElM0ExJmZpdD1jcm9wJm1hc2s9ZWxsaXBzZSZiZz1GRkZGRkYmZm09cG5nMzImcz1hYmJmYzI2M2ZlZjFlOTc2MDQyMWY4ZGQ5ZWQ2MWZiOA%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D4a8206ce483a5df39b6d1124b02e29c9?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9UkszNTg4JTIwJUUzJTgxJUE4JTIwUUNTNjQ5MCUyMCVFMyU4MSVBRSUyMExMTSUyRlZMTSUyMCVFNSVBRSU5RiVFNiVCOCVBQyVFMyU4MyVBQSVFMyU4MyVCQyVFMyU4MyU4MCVFMyU4MyVCQyVFMyU4MyU5QyVFMyU4MyVCQyVFMyU4MyU4OSVFMyU4MiU5MiVFNSU4NSVBQyVFOSU5NiU4QiVFMyU4MSU5NyVFMyU4MSU5RiVFMiU4MCU5NCVFMiU4MCU5NCVFNSVBNCVCMSVFNiU5NSU5NyVFOCVBMSU4QyVFMyU4MSVBNCVFMyU4MSU4RCVFMyU4MSVBNyZ0eHQtYWxpZ249bGVmdCUyQ3RvcCZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTU2JnR4dC1wYWQ9MCZzPWEzZWM3ZDM5ODQwMGNlZTIyZmQxNDI1Y2E0MWY2OWZk&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBhbmd1b3lhbmcmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz0xNjkyODBhMDBlZGVlZTNiM2M3ZjhiMTIyMTFiODRjMQ&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=329b55d6d9a29390c0c6edfb5fb55c0a"
     },
     {
-      "id": "n_bb4be8bf4ea68fe1",
-      "title": {
-        "en": "【速報】llama.cpp「v1.1.0」公開 — 目標サイズ指定の自動量子化と投機的デコード4方式、新UI「Llama Chat」",
-        "zh": "【速報】llama.cpp「v1.1.0」公開 — 目標サイズ指定の自動量子化と投機的デコード4方式、新UI「Llama Chat」",
-        "original": "【速報】llama.cpp「v1.1.0」公開 — 目標サイズ指定の自動量子化と投機的デコード4方式、新UI「Llama Chat」"
-      },
-      "lang": "ja",
-      "url": "https://qiita.com/nakanokensetsu/items/86cc6bf95fc2465ec077",
-      "source": "Qiita",
-      "topic": "personal-ai-systems",
-      "published_at": "2026-11-26T22:07:11.000Z",
-      "image": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY0NDU5MTQ2JTJGM2Y3Y2RjOWM5M2UzMjllMTk2MTJkOTg2OTk3ODZiOWM4NDg3NjdjMyUyRmxhcmdlLnBuZyUzRjE3ODI5NzI2NTY_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPTgwYjE4YTgzZTQ4ZGVjYmEyZDJlZTBiMDk3YTcyZjEz%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3De2b8bfaf8b084aae3ba70328b003ed30?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUUzJTgwJTkwJUU5JTgwJTlGJUU1JUEwJUIxJUUzJTgwJTkxbGxhbWEuY3BwJUUzJTgwJThDdjEuMS4wJUUzJTgwJThEJUU1JTg1JUFDJUU5JTk2JThCJTIwJUUyJTgwJTk0JTIwJUU3JTlCJUFFJUU2JUE4JTk5JUUzJTgyJUI1JUUzJTgyJUE0JUUzJTgyJUJBJUU2JThDJTg3JUU1JUFFJTlBJUUzJTgxJUFFJUU4JTg3JUFBJUU1JThCJTk1JUU5JTg3JThGJUU1JUFEJTkwJUU1JThDJTk2JUUzJTgxJUE4JUU2JThBJTk1JUU2JUE5JTlGJUU3JTlBJTg0JUUzJTgzJTg3JUUzJTgyJUIzJUUzJTgzJUJDJUUzJTgzJTg5NCVFNiU5NiVCOSVFNSVCQyU4RiVFMyU4MCU4MSVFNiU5NiVCMFVJJUUzJTgwJThDTGxhbSVFMiU4MCVBNiZ0eHQtYWxpZ249bGVmdCUyQ3RvcCZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTU2JnR4dC1wYWQ9MCZzPTk0N2I5OTEwMDYyMjkzZThiYjc5NmM5MjU3YzQ5NmQx&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBuYWthbm9rZW5zZXRzdSZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPTMzYWNhYTY5OGE4ZjI1NGQ5NzM3ZTU2NzExZDdkMGMz&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=c8faa3314a8467dc85643f3cd6155103"
-    },
-    {
-      "id": "n_ca7fd6f0016afc5f",
-      "title": {
-        "en": "AIに再建計画を頼むなら「修正はしないで」から：Claude Code が82件のIssueを書いて止まった記録",
-        "zh": "AIに再建計画を頼むなら「修正はしないで」から：Claude Code が82件のIssueを書いて止まった記録",
-        "original": "AIに再建計画を頼むなら「修正はしないで」から：Claude Code が82件のIssueを書いて止まった記録"
-      },
-      "lang": "ja",
-      "url": "https://qiita.com/charge0315/items/2a0dcd87175afc963e81",
-      "source": "Qiita",
-      "topic": "coding-agents",
-      "published_at": "2026-11-26T21:11:25.000Z",
-      "image": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkYzNDc3ODE1JTJGZmE4MDEyYmI1YzEyNWNmYzBlZDRjMGVmYjMzYjY1NWUyOGUzZGRlOCUyRnhfbGFyZ2UucG5nJTNGMTc5NTA1Nzk1OT9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9OGYxYjZjMmNjZmU4MWNkMjMwODM4NDIwOTBkN2U0ODI%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D748fe073030bcf40a2ef7257b2d6f866?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9QUklRTMlODElQUIlRTUlODYlOEQlRTUlQkIlQkElRTglQTglODglRTclOTQlQkIlRTMlODIlOTIlRTklQTAlQkMlRTMlODIlODAlRTMlODElQUElRTMlODIlODklRTMlODAlOEMlRTQlQkYlQUUlRTYlQUQlQTMlRTMlODElQUYlRTMlODElOTclRTMlODElQUElRTMlODElODQlRTMlODElQTclRTMlODAlOEQlRTMlODElOEIlRTMlODIlODklRUYlQkMlOUFDbGF1ZGUlMjBDb2RlJTIwJUUzJTgxJThDODIlRTQlQkIlQjYlRTMlODElQUVJc3N1ZSVFMyU4MiU5MiVFNiU5QiVCOCVFMyU4MSU4NCVFMyU4MSVBNiVFNiVBRCVBMiVFMyU4MSVCRSVFMyU4MSVBMyVFMyU4MSU5RiVFOCVBOCU5OCVFOSU4QyVCMiZ0eHQtYWxpZ249bGVmdCUyQ3RvcCZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTU2JnR4dC1wYWQ9MCZzPTk1ZTRiMTI3ZjY0OWMwMTJjMjcwMTlhMjMzZTg2ZDBj&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBjaGFyZ2UwMzE1JnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9OTMzYWJiMDBkOTczMjcxYjNhMGQzYjAzMDE3OTlkYjU&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=3c40cec0329f788313eed3dfd19f53d3"
-    },
-    {
       "id": "n_46cd86bf0efb5023",
       "title": {
         "en": "The need for a formally verifiable mainstream programming language",
@@ -1939,19 +2111,6 @@
       "topic": "mobile-ai",
       "published_at": "2026-11-26T17:00:00.000Z",
       "image": "https://techcrunch.com/wp-content/uploads/2026/11/iphone-duo-GettyImages-2301595744.jpg?w=1024"
-    },
-    {
-      "id": "n_23c8f86ba4c8944f",
-      "title": {
-        "en": "如何解决此Adobe应用程序未获授权，无法继续使用，三种方法帮你解决",
-        "zh": "如何解决此Adobe应用程序未获授权，无法继续使用，三种方法帮你解决",
-        "original": "如何解决此Adobe应用程序未获授权，无法继续使用，三种方法帮你解决"
-      },
-      "lang": "zh",
-      "url": "https://www.bilibili.com/video/av117683748083873",
-      "source": "Bilibili",
-      "topic": "consumer-ai-apps",
-      "published_at": "2026-11-26T16:48:26.000Z"
     },
     {
       "id": "n_6b34fd1861b57ed2",
@@ -2049,19 +2208,6 @@
       "topic": "personal-ai-systems",
       "published_at": "2026-11-26T13:42:17.000Z",
       "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iakUPTFDW_Ms/v1/1200x799.jpg"
-    },
-    {
-      "id": "n_fb4a41f294bfb16e",
-      "title": {
-        "en": "这个小众软件，治好了我用AI时的出门焦虑...",
-        "zh": "这个小众软件，治好了我用AI时的出门焦虑...",
-        "original": "这个小众软件，治好了我用AI时的出门焦虑..."
-      },
-      "lang": "zh",
-      "url": "https://www.bilibili.com/video/av117682775006958",
-      "source": "Bilibili",
-      "topic": "coding-agents",
-      "published_at": "2026-11-26T13:10:29.000Z"
     },
     {
       "id": "n_a085d574d6976d70",
@@ -2535,20 +2681,6 @@
       "image": "https://techcrunch.com/wp-content/uploads/2025/08/GettyImages-2227140868.jpg?w=1024"
     },
     {
-      "id": "n_372ac891332249b4",
-      "title": {
-        "en": "Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’",
-        "zh": "Anthropic的达里奥·阿莫迪称放弃人类对AI控制的指控“荒谬”",
-        "original": "Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’"
-      },
-      "lang": "en",
-      "url": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/",
-      "source": "TechCrunch",
-      "topic": "general",
-      "published_at": "2026-11-25T19:44:24.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/03/Dario-Amodei-Anthropic-viva-tech.jpg?w=1024"
-    },
-    {
       "id": "p_c31465abe4a576c3",
       "title": {
         "en": "HOLY SHIT HOLY SHIT HOLY SHIT HOLY SHIT",
@@ -2729,6 +2861,20 @@
       "topic": "coding-agents",
       "published_at": "2026-11-25T17:42:27.000Z",
       "image": "https://opengraph.githubassets.com/d13d59db636991a9d9acd819a21ea2a810093e3d9512965812612e6078b371fc/eust-w/open-robotics-plugin"
+    },
+    {
+      "id": "p_92419877312e3e17",
+      "title": {
+        "en": "Character.AI’s plan to auction off users’ private chats challenged by state AGs",
+        "zh": "Character.AI’s plan to auction off users’ private chats challenged by state AGs",
+        "original": "Character.AI’s plan to auction off users’ private chats challenged by state AGs"
+      },
+      "lang": "en",
+      "url": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/",
+      "source": "TechCrunch",
+      "topic": "consumer-ai-apps",
+      "published_at": "2026-11-25T17:35:00.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2024/06/Character-Calls-Image-feat.jpg?resize=1200,675"
     },
     {
       "id": "p_f5c267f93630a32d",
@@ -3621,20 +3767,6 @@
       "source": "Lobsters (ai)",
       "topic": "general",
       "published_at": "2026-11-24T18:37:29.000Z"
-    },
-    {
-      "id": "n_428631f9a0709dac",
-      "title": {
-        "en": "David Fincher is being dragged for suspected use of AI in his latest film",
-        "zh": "大卫·芬奇因疑似在其最新电影中使用AI而被批评",
-        "original": "David Fincher is being dragged for suspected use of AI in his latest film"
-      },
-      "lang": "en",
-      "url": "https://www.theverge.com/entertainment/1041417/david-fincher-netflix-cliff-booth-ai-interpositive",
-      "source": "The Verge",
-      "topic": "general",
-      "published_at": "2026-11-24T18:15:00.000Z",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/UFP25_R4_Rec709_2p4gamma_6188x3240_20260828.0363314_R2.jpg?quality=90&strip=all&crop=20.043648851915%2C0%2C79.914576075467%2C100&w=1200"
     },
     {
       "id": "p_fdd5f51e8fafafb3",
@@ -5350,18 +5482,18 @@
       "image": "https://opengraph.githubassets.com/bb38e19d8a700488e4fa3f105bfc6efc544f97ced9cf31ea92218ba520a67af7/EL4CTEO/fast-anything"
     },
     {
-      "id": "n_528d6924cf9afd0d",
+      "id": "p_efd68c381c655f08",
       "title": {
-        "en": "The Mythology of Conscious AI",
-        "zh": "有意识 AI 的神话。",
-        "original": "The Mythology of Conscious AI"
+        "en": "Xing4.1-Preview —— Advancing Frontier Agentic Models On Domestic Chips And Frameworks",
+        "zh": "Xing4.1-Preview —— Advancing Frontier Agentic Models On Domestic Chips And Frameworks",
+        "original": "Xing4.1-Preview —— Advancing Frontier Agentic Models On Domestic Chips And Frameworks"
       },
       "lang": "en",
-      "url": "https://www.noemamag.com/the-mythology-of-conscious-ai/",
-      "source": "Hacker News (top, 150+ pts)",
-      "topic": "general",
-      "published_at": "2026-11-22T02:10:02.000Z",
-      "image": "https://noemamag.imgix.net/2026/01/The-Mythology-of-Conscious-AI-scaled.jpg?fit=crop&fm=pjpg&h=628&ixlib=php-3.3.1&w=1200&wpsize=noema-social-facebook&s=ac64b80d34a8583e44429565e7df4a07"
+      "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Preview",
+      "source": "Hugging Face（中国电信星辰 XingChen-AGI）",
+      "topic": "coding-agents",
+      "published_at": "2026-11-22T00:00:00.000Z",
+      "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/XingChen-AGI/Xing4.1-Preview.png"
     },
     {
       "id": "p_a4ea85254a88a379",

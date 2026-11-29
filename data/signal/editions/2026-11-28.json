@@ -1,0 +1,67 @@
+{
+  "cover": "editorial",
+  "date": "2026-11-28",
+  "headline": {
+    "en": "When the agent stops, who finds out?",
+    "zh": "Agent 停在半路，谁会知道？"
+  },
+  "intro": {
+    "en": "A process exit code, a model restriction and a pause on book errata each show what happens when work stops before the person waiting for it knows why.",
+    "zh": "一个进程退出码、一次模型限制、一则勘误公告，都牵涉同一件事：活停下来的时候，等结果的人能不能知道发生了什么？"
+  },
+  "items": [
+    {
+      "id": "p_c23b4eafb8854b5c",
+      "title": {
+        "en": "The process stopped and returned zero",
+        "zh": "进程被打断，却返回了 0"
+      },
+      "note": {
+        "en": "In one developer’s macOS test of Claude Code 2.1.319, interrupting a non-interactive run with SIGINT returned exit code 0. The structured result still reported an execution error. An automation watching only the process code would count the interrupted run as a success. This is a version-specific observation, and it gives maintainers a concrete case to test in their own setup.",
+        "zh": "一位开发者在 macOS 上测试 Claude Code 2.1.319，用 SIGINT 打断一次非交互运行。进程返回了 0，结构化结果却记着执行出错。自动化如果只看退出码，就会把这次中断算成成功。这个现象对应特定版本，值得用自己的配置再测一遍。"
+      },
+      "evidence": "https://zenn.dev/usagit/articles/40e16633e9f62f",
+      "discovery": "https://zenn.dev/usagit/articles/40e16633e9f62f"
+    },
+    {
+      "id": "p_3e71a38264163275",
+      "title": {
+        "en": "A limit the researcher could not see",
+        "zh": "研究者看不见的限制"
+      },
+      "note": {
+        "en": "Responding to sabotage allegations, Anthropic communications team member Edwin Arbus acknowledged a serving-time restriction on some AI research requests during Fable 5’s first two days. He said Anthropic quickly removed it. That identifies a specific historical change users could not see. The statement gives no diagnosis of every disappointing run.",
+        "zh": "针对 Claude 被指破坏研究的争议，Anthropic 传播团队的 Edwin Arbus 承认，Fable 5 上线头两天，服务端曾对部分 AI 研究请求施加限制，后来很快撤掉了。这个回应确认了一次用户当时看不见的变化。其他表现不佳的运行，还得逐个查原因。"
+      },
+      "evidence": "https://x.com/edwinarbus/status/2126507795642187855",
+      "discovery": "https://x.com/edwinarbus/status/2126507795642187855"
+    },
+    {
+      "id": "p_c3a8b50ae7dfc251",
+      "title": {
+        "en": "Knuth closes the errata queue in public",
+        "zh": "高德纳公开按下勘误暂停键"
+      },
+      "note": {
+        "en": "Donald Knuth says LLM-assisted readers are sending errata faster than he can verify them, and that his sampling found mostly repeats. His notice says he will wait to review reports submitted after November 25 until he updates each book’s known-errors list. It is one editor’s account. It gives submitters a clear condition for when review can resume.",
+        "zh": "高德纳说，读者借助大模型提交勘误的速度，已经超过了他能逐条核实的速度。他抽查后发现，大多数是别人报过的问题。他公开说明，11 月 25 日之后提交的报告，要等相关书的已知错误清单更新后才会看。这个例子来自一位作者，也给出了恢复审阅的具体条件。"
+      },
+      "evidence": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
+      "discovery": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html"
+    }
+  ],
+  "signal": {
+    "claim": {
+      "en": "Passing on the reason a task stopped is part of finishing it",
+      "zh": "任务在哪儿停、为什么停，也要交代清楚"
+    },
+    "reasoning": {
+      "en": "At eight in the morning, an editor opens a dashboard and sees that all twenty overnight jobs are green. The folder has only nineteen finished files. The twentieth run was interrupted, and its exit code happened to look just like all the others. If the batch is sent at noon, the missing file becomes the recipient’s problem.\n\nEach of today’s readings shows a different place where that handoff can break. The Claude Code test shows a caller mistaking a process status for a completed task. The Fable 5 episode shows how a restriction hidden from the user can make a run hard to interpret. Knuth’s errata pause gives readers a clear expectation. He puts the reason and the condition for resuming where readers can see them before they wait for a reply.\n\nFor an overnight job, I’d want a short record next to each output. Did it finish, stop on a restriction or get interrupted? What was the last step it actually completed, and is there anything a person can pick up? When a run fails without a useful explanation, I’d leave that uncertainty visible. The person deciding what to send needs to know whether there are nineteen files or twenty.",
+      "zh": "早上八点，编辑打开仪表盘，昨晚二十项任务全绿。可结果文件夹里只有十九份成品。第二十项中途被打断，退出码碰巧和正常结束的一样。中午如果照着仪表盘把这批东西发出去，少一份文件就成了接收人的麻烦。\n\n今天三份材料里，交接是在不同地方断的。Claude Code 的实测里，调用程序看见进程正常退出，就可能以为活也做完了。Fable 5 的旧事说明，用户如果看不见限制，连这次结果该怎么解释都难。高德纳则把暂停原因和恢复条件写在读者看得到的地方，报错的人不用提交之后才开始猜还要等多久。\n\n如果我来管这批夜间任务，我会在每份产物旁边留一条短记录。是做完了、遇到限制停住了，还是被中途打断？最后完成了哪一步，有没有东西能接着用？查不出原因时，记录就写查不出。决定发不发的人，得先知道手上到底有十九份还是二十份。"
+    },
+    "nextCheck": {
+      "en": "On a test batch with known outcomes, include a completed run, a cancellation and a blocked request. Give an editor the dashboard and see whether they send the right files and can tell what to resume. If the structured result and the file check already support those decisions, I’d keep the display compact. A mistaken send would tell me where to add a clearer stop state.",
+      "zh": "我会用一批结局已知的测试任务来试，里面放一份正常完成的、一份取消的，再放一份被限制挡下来的。让编辑只看仪表盘，看看能不能发对文件、说明哪项需要续跑。如果结构化结果和文件检查已经够用，界面就可以保持简洁。如果还是发错，就知道哪个状态得写得更清楚。"
+    }
+  }
+}
