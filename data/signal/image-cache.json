@@ -39,6 +39,11 @@
     "image": "https://cdn-uploads.huggingface.co/production/uploads/67289c93ff90038d9a6e5675/tbIvyMSISXCm64WYP3atl.png",
     "checked_at": 1795726953055
   },
+  "n_045130688435b825": {
+    "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
+    "image": null,
+    "checked_at": 1795962935265
+  },
   "n_04a9805dfa556873": {
     "url": "https://simonwillison.net/2026/Nov/25/scott-aaronson/",
     "image": null,
@@ -139,10 +144,20 @@
     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/fairphone-6-plus-4.jpg?quality=90&strip=all&crop=0%2C10.741906587151%2C100%2C78.516186825698&w=1200",
     "checked_at": 1795726953055
   },
+  "n_14bc62cb736012ee": {
+    "url": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
+    "image": null,
+    "checked_at": 1795962935265
+  },
   "n_14f321c495182c59": {
     "url": "https://github.com/cathrynlavery/diagram-design",
     "image": "https://opengraph.githubassets.com/00b5277fb00f84b1734cdf31b6b8f772bd57e42e7519e085cf8c8058c021fb2a/cathrynlavery/diagram-design",
     "checked_at": 1795726953055
+  },
+  "n_15a3988c2e4a6544": {
+    "url": "https://qiita.com/FURUYAN1234/items/83fdb716cb692f9d3f30",
+    "image": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRmF2YXRhcnMuZ2l0aHVidXNlcmNvbnRlbnQuY29tJTJGdSUyRjIyMjY2NDA4MSUzRnYlM0Q0P2l4bGliPXJiLTQuMS4xJmFyPTElM0ExJmZpdD1jcm9wJm1hc2s9ZWxsaXBzZSZiZz1GRkZGRkYmZm09cG5nMzImcz1hMTRiNGRhYTVhMzEyZjFhN2U1Yzc2NmQ4ZDFkNWM1NA%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3Dbda33d6e08094fd636c981aa22a226b4?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9U3VwZXIlMjBGVVJVJTIwQUklMjA0LWtvbWElMjBTeXN0ZW0lMjAlRTUlODUlQTglRTYlQTklOUYlRTglODMlQkQlRTMlODIlQUMlRTMlODIlQTQlRTMlODMlODklRUYlQkQlOUNBUEklRTglQTglQUQlRTUlQUUlOUElRTMlODElOEIlRTMlODIlODkxJUUzJTgzJTlBJUUzJTgzJUJDJUUzJTgyJUI4JUUzJTgzJUJCJUU5JTk1JUI3JUU3JUI3JUE4JUU2JUJDJUFCJUU3JTk0JUJCJUUzJTgxJUFFJUU1JTg4JUI2JUU0JUJEJTlDJUUzJTgwJTgxTUNQJUU5JTgwJUEzJUU2JTkwJUJBJUUzJTgxJUJFJUUzJTgxJUE3JnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9MGZjYzgxN2Q3NjRiYjE0NTBjYWQ1NjRkYmUzMWE3ZGU&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBGVVJVWUFOMTIzNCZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPTgzZTZjNzljMTlmYzVhZWYyNGY4MGE5ZWQzZmM2Mzlj&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=ddee47d78574a9632dbd6e68fb4bb0fc",
+    "checked_at": 1795962935265
   },
   "n_167261d2bd8dd54d": {
     "url": "https://qiita.com/hisashi-ito/items/24a48fc7aee1bbaeabb6",
@@ -168,6 +183,11 @@
     "url": "https://janlukas.blog/posts/ai-self-hosting",
     "image": null,
     "checked_at": 1795746637148
+  },
+  "n_19e17e19713e81e2": {
+    "url": "https://www.ithome.com/1/034/228.htm",
+    "image": null,
+    "checked_at": 1795962935265
   },
   "n_1ba4d31258de505f": {
     "url": "https://www.gpupartner.com/blog/beginners-guide-local-ai-inkling-qwen-unsloth",
@@ -304,10 +324,20 @@
     "image": "https://opengraph.githubassets.com/6ff117db48a9cb63c5c96f97d13379b2417fb400a121c90376888fb4d295cf83/wshobson/agents",
     "checked_at": 1795726953055
   },
+  "n_3168a8b0e795a1c5": {
+    "url": "https://news.ycombinator.com/item?id=50685061",
+    "image": null,
+    "checked_at": 1795962935265
+  },
   "n_321139afcf97784e": {
     "url": "https://9to5google.com/2026/11/24/black-friday-deals-pixel-11-watch-5-galaxy-buds-4-pro/",
     "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/11/9to5Google-Nov-24.webp?resize=1200,628",
     "checked_at": 1795726953055
+  },
+  "n_32ee1e947af27d0a": {
+    "url": "https://danilafe.com/blog/verifiable_language/",
+    "image": "https://danilafe.com/banner.png",
+    "checked_at": 1795962935265
   },
   "n_335348c4a4316d73": {
     "url": "https://arxiv.org/abs/2611.34457",
@@ -323,6 +353,11 @@
     "url": "https://www.ithome.com/1/033/618.htm",
     "image": null,
     "checked_at": 1795790013139
+  },
+  "n_353831dec1f82c2d": {
+    "url": "https://www.bilibili.com/video/av117693613081407",
+    "image": null,
+    "checked_at": 1795962935265
   },
   "n_353a978363de204e": {
     "url": "https://fleetlayer.ai/",
@@ -423,6 +458,16 @@
     "url": "https://www.bilibili.com/video/av117680610871877",
     "image": null,
     "checked_at": 1795726953055
+  },
+  "n_405e3a51ac25edec": {
+    "url": "https://www.bilibili.com/video/av117693864746775",
+    "image": null,
+    "checked_at": 1795962935265
+  },
+  "n_407b7ee416333d0f": {
+    "url": "https://github.com/webbrain-one/webbrain",
+    "image": "https://repository-images.githubusercontent.com/1202954853/1f13bc3e-c6ee-4e8c-8ef3-cd7721f0b646",
+    "checked_at": 1795962935265
   },
   "n_42792ea1ec910a69": {
     "url": "https://github.com/skeeto/prospero",
@@ -569,6 +614,11 @@
     "image": null,
     "checked_at": 1795790013139
   },
+  "n_593bac60630582b2": {
+    "url": "https://www.bilibili.com/video/av117694418394865",
+    "image": null,
+    "checked_at": 1795962935265
+  },
   "n_5b193f153295f5b8": {
     "url": "https://qiita.com/notfolder/items/e5cc481e257bbbc508f9",
     "image": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY0OTA4NjklMkZkNGM5NmQxZDhiMGVkYzMwYTJjZjA0MzVhNmYwNDViNzAxZDIzYTdkJTJGeF9sYXJnZS5wbmclM0YxNzQ1MzkzNzgyP2l4bGliPXJiLTQuMS4xJmFyPTElM0ExJmZpdD1jcm9wJm1hc2s9ZWxsaXBzZSZiZz1GRkZGRkYmZm09cG5nMzImcz04ODIwNTc3MzM2MzQ0NjM2YzU1ZTNmMDhkOThkMWRlMQ%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3Df82503ccf83ec113e7da519a9acc374f?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUU1JUFGJUJFJUU4JUE5JUIxJUU5JUE3JTg2JUU1JThCJTk1JUU0JUJCJTk1JUU2JUE3JTk4JUU5JTk2JThCJUU3JTk5JUJBJTIwaXNkZCUyMHYyLjUuMCUyMCVFMiU4MCU5NSUyMCVFOCVBNiU4MSVFNCVCQiVCNiVFNSVBRSU5QSVFNyVCRSVBOSVFMyU4MSVBQiVFNCVCQiU5OCVFMyU4MSU4RCVFNSU5MCU4OCVFMyU4MSU4OCVFMyU4MSVCMCVFMyU4MCU4MSVFMyU4MSU4MiVFMyU4MSVBOCVFMyU4MSVBRiVFNiU5NCVCRSVFMyU4MSVBMyVFMyU4MSVBNiVFMyU4MSU4QSVFMyU4MSU5MSVFMyU4MiU4QiVFMyU4MiU4OCVFMyU4MSU4NiVFMyU4MSVBQiVFMyU4MSVBQSVFMyU4MSVBMyVFMyU4MSU5RiZ0eHQtYWxpZ249bGVmdCUyQ3RvcCZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTU2JnR4dC1wYWQ9MCZzPWRiMjlmMTRjNjIxMjZjNDg4OTgyYmFkOWQ4ZjEzYzk2&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBub3Rmb2xkZXImdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz1hOTZkYmUwOWJmZjc5N2M0NmY5MzM3MjZhMjY5NTIzNg&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=ef29449f6048c9b22ec4e3f19349adb3",
@@ -583,6 +633,11 @@
     "url": "https://9to5mac.com/2026/11/26/sketchy-suggestion-of-ceramic-iphone-20-pro/",
     "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/05/iphone-20th-anniversary-FI.jpg?quality=82&strip=all&resize=1200,628",
     "checked_at": 1795726953055
+  },
+  "n_5e7e3c1bfbd386c7": {
+    "url": "https://qiita.com/masatomoto-cmyk/items/695ee9c2a249498d3f8e",
+    "image": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRmF2YXRhcnMuZ2l0aHVidXNlcmNvbnRlbnQuY29tJTJGdSUyRjI5OTU5MTM4OCUzRnYlM0Q0P2l4bGliPXJiLTQuMS4xJmFyPTElM0ExJmZpdD1jcm9wJm1hc2s9ZWxsaXBzZSZiZz1GRkZGRkYmZm09cG5nMzImcz1iZjgzMTVlNTEyNTFkZTg2MzNkOTQ3Yjg3YzIzNDBlNA%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3Dbf6117cd5872b4284fe7690c2b79f0cf?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9QUklRTMlODElQjglRTMlODElQUUlRTYlOEMlODclRTclQTQlQkElRTMlODMlOTUlRTMlODIlQTElRTMlODIlQTQlRTMlODMlQUIlRTMlODElOEMlRTUlQTQlQUElRTMlODElQTMlRTMlODElQTYlRTYlQUYlOEUlRTUlOUIlOUUlRTMlODElQUUlRTglQUElQUQlRTMlODElQkYlRTglQkUlQkMlRTMlODElQkYlRTMlODElOEMlRTklODclOEQlRTMlODElOEYlRTMlODElQUElRTMlODElQTMlRTMlODElOUYlRTMlODAlODIlRTMlODMlOTclRTMlODMlQTklRTMlODIlQjAlRTMlODIlQTQlRTMlODMlQjMlRTMlODIlOTIlRTYlQUQlQTIlRTMlODIlODElRTMlODElQTYlRTMlODAlODElRTMlODMlODYlRTMlODMlQkMlRTMlODMlOUUlRTUlODglQTUlRTMlODElQUIlRTUlODglODYlRTMlODElOTElRTMlODElOUYmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz03NDJmOGI0YTgzYzE1YzVjMzM4YzA0NTk0MGQ5YjBhMg&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBtYXNhdG9tb3RvLWNteWsmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz1kN2U5ODBjMGE2ZGUyNWI4OGI4MjM5ZTc1ZThkYTExZA&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=6420ec3519b5feaa4fb8762a7cb3923b",
+    "checked_at": 1795962935265
   },
   "n_5f305d13d7da18a5": {
     "url": "https://www.comentr.com/technology/01M88DWQ0R4NCMYR17AFEWRG1F",
@@ -704,6 +759,11 @@
     "image": "https://rssfile.sspai.com/2026/11/25/article/48a4e38f-00f4-b1e5-9581-c02a5d115f51.png?imageMogr2/auto-orient/format/webp/ignore-error/1",
     "checked_at": 1795726953055
   },
+  "n_7441c59b5063247a": {
+    "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/09/GettyImages-2294192768.jpg?resize=1200,798",
+    "checked_at": 1795962935265
+  },
   "n_75d919a963d0d6b3": {
     "url": "https://9to5mac.com/2026/11/27/three-new-iphones-will-launch-early-next-year-heres-whats-coming/",
     "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/11/iphone-air-2-camera-concept-yellow.jpg?quality=82&strip=all&resize=1200,628",
@@ -724,6 +784,11 @@
     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/samsung-galaxy-s26-plus-7.jpg?quality=90&strip=all&crop=0%2C10.741906587151%2C100%2C78.516186825698&w=1200",
     "checked_at": 1795919299945
   },
+  "n_7aeec96caaa81c49": {
+    "url": "https://www.bilibili.com/video/av117693680191094",
+    "image": null,
+    "checked_at": 1795962935265
+  },
   "n_7bb959aaf52e6002": {
     "url": "https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent",
     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Screenshot-2026-11-25-at-11.34.07-AM.png?quality=90&strip=all&crop=2.859375%2C11.97652241473%2C93.788122558594%2C75.148782257541&w=1200",
@@ -733,6 +798,11 @@
     "url": "https://arxiv.org/abs/2611.34584v1",
     "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
     "checked_at": 1795726953055
+  },
+  "n_7d92f63c88b31cbd": {
+    "url": "https://www.ithome.com/1/034/128.htm",
+    "image": null,
+    "checked_at": 1795962935265
   },
   "n_8026bb468ca935c1": {
     "url": "https://github.com/GGarces36/ai-coding-agent-tool",
@@ -884,6 +954,11 @@
     "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
     "checked_at": 1795726953055
   },
+  "n_9959195aed4160bf": {
+    "url": "https://twitter.com/nixonist/status/2126542374914650114",
+    "image": "https://pbs.twimg.com/media/HYL5-2eaMAAly6p?format=webp&name=large",
+    "checked_at": 1795962935265
+  },
   "n_99b93f3e10984935": {
     "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
     "image": "https://images.ctfassets.net/kftzwdyauwt9/24rUSNlLR8iXQysKA6dq12/38954f25812d30bf772691824f747b84/clay-seo-1920.png?w=1600&h=900&fit=fill",
@@ -988,6 +1063,11 @@
     "url": "https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform",
     "image": "https://www.oag.state.va.us/images/OAG-Tile-Image-Jones_20260121.jpg?20220117",
     "checked_at": 1795833323886
+  },
+  "n_aa5692e3e0c0ffad": {
+    "url": "https://telecom.csail.mit.edu/judy-sammel.html",
+    "image": null,
+    "checked_at": 1795962935265
   },
   "n_ab625f6493db360a": {
     "url": "https://9to5toys.com/2026/11/24/today-google-play-deals-grand-theft-auto/",
@@ -1129,6 +1209,11 @@
     "image": "https://www.philschmid.de/_og/adb76b9639b8-og.jpg",
     "checked_at": 1795726953055
   },
+  "n_c42ae781d050f156": {
+    "url": "https://github.com/lumtekvn/lumreels",
+    "image": "https://repository-images.githubusercontent.com/1474728969/e0bd9076-a7df-4f40-bcae-1acfe24f36ba",
+    "checked_at": 1795962935265
+  },
   "n_c51be909c03db26f": {
     "url": "https://qiita.com/d_yan/items/e5fc8ebee3bba4df6123",
     "image": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY2OTYzNjQlMkY5MmI0YzgxZmJhZDEwZGNkZjFiZmRjY2NmMWJkNmZlYWIyMjZjOGE1JTJGbGFyZ2UucG5nJTNGMTU5ODEyMjY4MD9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9MGZmMDM0MDIyZmRjMTYyNzQ4OTA1MTE5M2U4MmE3OGI%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D83a27ac13cef4881ac254e19eacaf6e1?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9TXVzZSVFMyU4MSVBRSVFOSU4MCVCMSVFOSU5NiU5MyVFMyU4MyU4OCVFMyU4MyVCQyVFMyU4MiVBRiVFMyU4MyVCMyVFNCVCRCVCRiVFNyU5NCVBOCVFNyU4RSU4NyVFMyU4MiU5MiVFNSU4RiVBRiVFOCVBNiU5NiVFNSU4QyU5NiVFMyU4MSU5OSVFMyU4MiU4QiVFMyU4MCU4Q011c2UlRTUlODglQTklRTclOTQlQTglRTclOEElQjYlRTYlQjMlODElRTMlODAlOEQlRTMlODIlQjklRTMlODMlOUElRTMlODMlQkMlRTMlODIlQjklRTMlODIlOTIlRTQlQkQlOUMlRTMlODIlOEIlRTMlODMlOTclRTMlODMlQUQlRTMlODMlQjMlRTMlODMlOTclRTMlODMlODgmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz01ZDBlNzY4MTBmMmYyNWE5OGExYzM2MTk3NTBmYjhlZQ&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBkX3lhbiZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPWU5NDgyMDRhNmEzZWJiMjE0ZjhiMDUzMjI4Y2U5OWM2&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=3c3fe6e51eeb8020983e6b3ee98075c2",
@@ -1214,6 +1299,11 @@
     "image": "https://cdn-uploads.huggingface.co/production/uploads/6365c3f398da81987e2753f2/zArpuP9uLsLz9luMW0K2g.png",
     "checked_at": 1795726953055
   },
+  "n_d5323d923b2e9c1c": {
+    "url": "https://qiita.com/fukukei23/items/b5e11792e2bd0ef6256e",
+    "image": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnNlY3VyZS5ncmF2YXRhci5jb20lMkZhdmF0YXIlMkY1ZjQ2OWNhMDE5NjIyOTU4MTY0NzA3ODg2MjU3ODg1ZD9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9MDBlNTBjZjg2NzA0YWYzOTU4YzUyZWE0NDAyYjVkZDg%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3Db0fb7b518cbe6fd4515b7a3f5b82a516?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9MTUlRTUlODAlOEJNQ1AlRTMlODIlQjUlRTMlODMlQkMlRTMlODMlOTAlRTMlODMlQkMlRTMlODIlOTIlRTklODElOEIlRTclOTQlQTglRTMlODElOTclRTMlODElQTYlRTUlODglODYlRTMlODElOEIlRTMlODElQTMlRTMlODElOUYlRTQlQjglOEQlRTglQTYlODElRTMlODElQUElRTMlODIlODIlRTMlODElQUUlRTMlODElQTglRTUlQkYlODUlRTglQTYlODElRTMlODElQUElRTMlODIlODIlRTMlODElQUUmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz1kZjE3Yzk2ODUyYTQ3NWJjYjc5NzJjODliYzk0ZDJmOQ&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBmdWt1a2VpMjMmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz1mZjI4OTNiOTM5OTRjYzYzYjBhYWQzNmU1ZGJhOGVlNQ&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=3a1731a135115cf2b8520cf811d5a331",
+    "checked_at": 1795962935265
+  },
   "n_d53b4cd2d75ac1a8": {
     "url": "https://9to5mac.com/2026/11/26/judge-orders-apple-to-produce-3200-documents-in-epic-games-dispute/",
     "image": "https://9to5mac.com/wp-content/uploads/sites/6/2024/03/epic-app-store.jpg?quality=82&strip=all&resize=1200,628",
@@ -1243,6 +1333,11 @@
     "url": "https://arxiv.org/abs/2611.30013",
     "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
     "checked_at": 1795726953055
+  },
+  "n_dc487e4d6f5f524c": {
+    "url": "https://www.bilibili.com/video/av117692505786108",
+    "image": null,
+    "checked_at": 1795962935265
   },
   "n_dcda5578eaa6d204": {
     "url": "https://qiita.com/fukukei23/items/268483aea15655819236",
@@ -1289,6 +1384,11 @@
     "image": null,
     "checked_at": 1795879576215
   },
+  "n_e32c8892af81b0b5": {
+    "url": "https://pequalnp.com/pnp",
+    "image": "https://pequalnp.com/assets/13742bc314bd/img/share-home.png",
+    "checked_at": 1795962935265
+  },
   "n_e4537b7514180792": {
     "url": "https://9to5toys.com/2026/11/27/amazon-official-black-friday-sale-live-2026/",
     "image": "https://9to5toys.com/wp-content/uploads/sites/5/2026/11/Amazon-Black-Friday-Main-Event-2026-now-live.jpg?quality=82&strip=all&resize=1200,628",
@@ -1314,6 +1414,11 @@
     "image": null,
     "checked_at": 1795726953055
   },
+  "n_ec0a6310f031c3af": {
+    "url": "https://9to5google.com/2026/11/29/amazon-alexa-tablet-black-friday-2026-deals/",
+    "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/11/alexa-tablet-12-pro-07.jpg?quality=82&strip=all&resize=1200,628",
+    "checked_at": 1795962935265
+  },
   "n_ec18c15544985141": {
     "url": "https://sspai.com/post/116773",
     "image": "https://rssfile.sspai.com/2026/11/18/a8d2242a84eddf050e8ec568cb0a5475.jpeg?imageMogr2/auto-orient/ignore-error/1",
@@ -1323,6 +1428,11 @@
     "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
     "image": "https://techcrunch.com/wp-content/uploads/2026/11/Jason_and_Lucia_17.117_b11r13mg5.jpg?resize=1200,675",
     "checked_at": 1795726953055
+  },
+  "n_ed9d2133ab5834a9": {
+    "url": "https://twitter.com/complex_maths/status/2126864616538165581",
+    "image": "https://pbs.twimg.com/profile_images/1892532525815431168/fjddQPf__400x400.jpg",
+    "checked_at": 1795962935265
   },
   "n_ee8f67bc80eea706": {
     "url": "https://github.com/memoryoffish/film-director-skill-plugin",
@@ -1419,6 +1529,11 @@
     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268836_MacBook_Pro_touchscreen_OLED_handson_ADiBenedetto_0048.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
     "checked_at": 1795833323886
   },
+  "n_f99410ae0820b2e8": {
+    "url": "https://qiita.com/koheip/items/fcfd14a1ddc22370f438",
+    "image": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRmF2YXRhcnMuZ2l0aHVidXNlcmNvbnRlbnQuY29tJTJGdSUyRjIxMDA1OTY1NSUzRnYlM0Q0P2l4bGliPXJiLTQuMS4xJmFyPTElM0ExJmZpdD1jcm9wJm1hc2s9ZWxsaXBzZSZiZz1GRkZGRkYmZm09cG5nMzImcz1hMTNjZjBiY2I1OTgyMjY2ODU2MmI5YTI2ODFjYWRiNA%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D329b8fe4f632e23f4a4e993cf677ebde?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9Q29sYWIlMjAlRTMlODElQTglMjBWYXN0LmFpJTIwJUUzJTgxJUE3JUUzJTgzJUFEJUUzJTgzJUJDJUUzJTgyJUFCJUUzJTgzJUFCTExNJUUzJTgyJTkyJUU1JThCJTk1JUUzJTgxJThCJUUzJTgxJTk5JUUzJTgyJUEyJUUzJTgzJTk3JUUzJTgzJUFBJUUzJTgyJTkyJUU0JUI4JTgwJUU2JTk5JUE5JUUzJTgxJUE3JUU0JUJEJTlDJUUzJTgxJUEzJUUzJTgxJTlGJnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9OWY3OGQ2OGNlM2RlMzE4NTZiNTVmMDhlNjFlZTNjZjk&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBrb2hlaXAmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz0yZmVjMDE4OGY3ZTFmODYwZWY4NzEyYjViOWQzOTJiNg&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=59ec4416a635045ccdd2fdba6569cd98",
+    "checked_at": 1795962935265
+  },
   "n_fb4a41f294bfb16e": {
     "url": "https://www.bilibili.com/video/av117682775006958",
     "image": null,
@@ -1443,6 +1558,11 @@
     "url": "https://www.reddit.com/r/ClaudeCode/comments/1y4qm5o/heads_up_if_you_wire_notions_official_mcp_into/",
     "image": null,
     "checked_at": 1795726953055
+  },
+  "n_fe1d913fc156558d": {
+    "url": "https://www.bilibili.com/video/av117697555727181",
+    "image": null,
+    "checked_at": 1795962935265
   },
   "n_fec44873dc650343": {
     "url": "https://www.theverge.com/gadgets/1042162/nothing-ear-note-ai-earbuds-reveal",
@@ -1614,6 +1734,11 @@
     "image": "https://opengraph.githubassets.com/a82fc98ae04a6ce022e1c74dd01b41161a826802944c152ec427e703f6f91a51/gulivan/worker755",
     "checked_at": 1795726953055
   },
+  "p_3cdeed40f1fdec05": {
+    "url": "https://x.com/AravSrinivas/status/2126731322123227495",
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2126731211011989505/img/ydkrIiyn-pXAImMG?format=webp&name=large",
+    "checked_at": 1795962935265
+  },
   "p_3dbb157812fae9fa": {
     "url": "https://x.com/dhh/status/2124860839572488538",
     "image": "https://pbs.twimg.com/profile_images/2093715898204884992/goERjC9G_400x400.jpg",
@@ -1658,6 +1783,11 @@
     "url": "https://community.oneplus.com/thread/2265099339292475398",
     "image": "https://community.oneplus.com/oneplus.png",
     "checked_at": 1795746637148
+  },
+  "p_4de53d6b48d81af7": {
+    "url": "https://mlq.ai/news/deepminds-kavukcuoglu-credits-self-improving-ai-for-googles-gemini-run/",
+    "image": "https://mlq.ai/media/news_images/deepminds-kavukcuoglu-credits-self-improving-ai-for-googles-gemini-run.jpg",
+    "checked_at": 1795962935265
   },
   "p_4e4e9c4435f9ccd7": {
     "url": "https://x.com/OpenAI/status/2123856316187975756",
@@ -1744,6 +1874,11 @@
     "image": "https://pbs.twimg.com/card_img/2123861635983171584/ZI5ZQCaQ?format=jpg&name=medium",
     "checked_at": 1795726953055
   },
+  "p_7769da56c84019ad": {
+    "url": "https://www.air.security/blog-posts/trojanpony",
+    "image": "https://cdn.prod.website-files.com/6a282d66e4248a84e0259ed9/6b086a8c7bdbfe3ea2367ea6_hero_trojan_horse.webp",
+    "checked_at": 1795962935265
+  },
   "p_789659cb493e1fea": {
     "url": "https://x.com/kevin_t_ngo/status/2124213815697158160",
     "image": "https://pbs.twimg.com/amplify_video_thumb/2124213361152053248/img/_1ZpcxdvZ01YP8xm?format=webp&name=large",
@@ -1753,6 +1888,11 @@
     "url": "https://workspace.google.com/blog/product-announcements/built-for-trust-and-control-new-ai-agent-protections-and-developer-tools-in-google-workspace",
     "image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/GettyImages-2231487616.max-2600x2600.jpg",
     "checked_at": 1795726953055
+  },
+  "p_7b38e3b816694288": {
+    "url": "https://www.cmswire.com/digital-experience/who-won-black-friday-conversions-ai-in-a-landslide/",
+    "image": "https://www.cmswire.com/-/media/8045765d653e45a99c96c0992fa2eae3.ashx?mw=1200",
+    "checked_at": 1795962935265
   },
   "p_7cfbecfe814dccbf": {
     "url": "https://strandsagents.com/blog/introducing-strands-decider-v2/",
