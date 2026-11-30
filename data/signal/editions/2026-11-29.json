@@ -1,0 +1,67 @@
+{
+  "cover": "editorial",
+  "date": "2026-11-29",
+  "headline": {
+    "en": "What happens outside the test suite?",
+    "zh": "出了测试套件，结果还对吗？"
+  },
+  "intro": {
+    "en": "A legacy migration, a redaction trial and a broken-link check show where internal tests can miss what people actually get.",
+    "zh": "一次遗留系统迁移、一场脱敏实测、一次断链检查，指向内部测试容易漏掉的一件事：别人实际拿到了什么。"
+  },
+  "items": [
+    {
+      "id": "p_128bc111966116b1",
+      "title": {
+        "en": "Test against the system people already use",
+        "zh": "用用户正在用的系统做对照"
+      },
+      "note": {
+        "en": "In Kakaku.com’s trial on one internal admin system, an AI-assisted workflow passed 514 of its 520 internal checks. It passed 32 of 65 checks run from outside the workflow. Those checks included requests with values the workflow hadn’t seen and the data submitted by forms. This was one migration trial. The two scores answer different questions, so the gap is a reason to examine test coverage before drawing conclusions about the model.",
+        "zh": "Kakaku.com 用一个内部管理系统做迁移试验。一套 AI 辅助流程通过了 520 项内部检查中的 514 项，却只通过了 65 项外部检查中的 32 项。外部检查包括流程没见过的请求参数，以及表单实际提交的字段值。两组数字测的是不同的东西，也是同一个系统上的单次试验。看到这个落差，我会先查测试覆盖了哪些行为，再评价模型。"
+      },
+      "evidence": "https://speakerdeck.com/tkyowa/kakaku-com-ai-driven-system-renewal-202611",
+      "discovery": "https://speakerdeck.com/tkyowa/kakaku-com-ai-driven-system-renewal-202611"
+    },
+    {
+      "id": "p_b7b598b0a5716c47",
+      "title": {
+        "en": "Inspect the document that would leave the machine",
+        "zh": "检查真正要发出去的那份文档"
+      },
+      "note": {
+        "en": "A developer tested a local redaction step on six synthetic Japanese documents. On the three held back while the rules were written, a local gpt-oss:20b model left 15 of 36 personal details visible. A stronger regular expression baseline left 17. Names in headings and signatures were among the misses. The sample is too small for a general error rate, but it gives a concrete reason to inspect what the cloud service would receive.",
+        "zh": "一位开发者用六份虚构的日文文档测试本地脱敏。拿三份编写规则时没看过的文档来测，本地 gpt-oss:20b 漏掉了 36 处个人信息中的 15 处，强化的正则规则漏掉 17 处。标题和邮件签名里的人名都可能漏掉。样本太小，算不出通用漏检率。它给了一个具体的检查点：云端实际会收到什么。"
+      },
+      "evidence": "https://zenn.dev/evofauna/articles/z03b-hybrid-llm-contest",
+      "discovery": "https://zenn.dev/evofauna/articles/z03b-hybrid-llm-contest"
+    },
+    {
+      "id": "p_c8c11838c1f7b3e9",
+      "title": {
+        "en": "Follow a known failure all the way to the reader",
+        "zh": "造一个已知故障，追到接收方"
+      },
+      "note": {
+        "en": "In a developer’s account of their own Claude Code setup, a broken-link check found nine issues and exited with code 1. The visible output was an unrelated OK. A follow-up audit also found that some fixes hadn’t been checked through the real delivery path. This is one person’s configuration. The useful test is repeatable: introduce a known failure and check what the actual recipient sees.",
+        "zh": "在一位开发者自己的 Claude Code 配置里，断链检查找到了九个问题，退出码是 1，实际界面却显示了一条无关的 OK。后续审查还发现，有些修补没有沿着真实的传递路径验过。这是一个人的配置，但检验方法可以复用：故意放进一个已知故障，看真正接收结果的人或程序能不能看到它。"
+      },
+      "evidence": "https://zenn.dev/maura/articles/ccfd2b6cbc1c83",
+      "discovery": "https://zenn.dev/maura/articles/ccfd2b6cbc1c83"
+    }
+  ],
+  "signal": {
+    "claim": {
+      "en": "Check the result where someone else will use it",
+      "zh": "到别人真正使用结果的地方去验"
+    },
+    "reasoning": {
+      "en": "Suppose an agent rewrites a settings page. The internal test clicks Save and sees a success message. A second test reads the request the browser sent and discovers that it dropped a field the old page always included. Both tests ran correctly. Only one answered the question I’d ask before shipping.\n\nThe Kakaku.com team checked the replacement using inputs and expected behaviour held outside the workflow. The redaction experiment checked the text about to leave the machine, including names outside the fields the rules expected. The hooks write-up checked the message that made it through to the receiver. I’d use those three views when reviewing an agent workflow: how the result behaves, what it sends, and what the recipient sees.\n\nI’d keep the producer’s tests for fast feedback and add a small check at the handoff that can block a costly mistake. For a migration that might be comparing a saved record through the old and new interfaces. For a document it might be a person inspecting the exact outgoing text. For a scheduled check it might be sending one planted failure through the real alert path. Start where a missed error would cost someone else time or expose data.",
+      "zh": "假设 Agent 重写了一个设置页。内部测试点下「保存」，看到成功提示。另一项测试读了浏览器真正发出的请求，发现旧页面总会提交的一个字段丢了。两项测试都正常运行。发版前，我关心的是第二项回答的问题。\n\nKakaku.com 把部分请求和预期行为交给流程外的评估方。脱敏实测看的是即将发到云端的那份文本，连规则预料之外位置里的人名也算。Hooks 复盘追的是消息走完整条链路之后，接收方到底看到了什么。我会从这三个地方去验一个 Agent 工作流：结果怎么表现、它发出了什么、对方收到了什么。\n\n内部测试可以继续给开发者快速反馈。我会在可能付出较大代价的交接处，加一项能拦住错误的检查。迁移时，可以用新旧界面各读一次同一条保存后的记录。发文档时，可以由人检查即将发出去的原文。定时任务可以放进一个已知的故障，让它走一遍真实的告警路径。先从漏报会耽误别人工作或暴露数据的地方做起。"
+    },
+    "nextCheck": {
+      "en": "Take a week of real workflows and plant one known error in each category. Compare what the existing tests flag with what a separate check catches at the point of use. Track extra catches, false alarms and time spent. If the existing tests catch the same failures across new cases, I’d keep the simpler setup. If a serious error reaches a recipient, keep the outside check and improve the test that missed it.",
+      "zh": "挑一周的真实流程，在每类交接里各放一个已知错误。对照现有测试的告警，以及接收方再验一次多查出了什么。记下多抓到的错误、误报和耗时。如果换一些新场景，现有测试还是能抓到同样的问题，我会保留更简单的做法。如果严重错误到了接收方，就留下这道外部检查，再回头补漏掉它的测试。"
+    }
+  }
+}
