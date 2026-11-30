@@ -5,6 +5,11 @@ export type SignalEdition = {
   headline: Copy
   intro: Copy
   signal?: { claim: Copy; reasoning: Copy; nextCheck: Copy }
+  brief?: {
+    youtubeId: string
+    durationSeconds: number
+    chapters: { start: number; sources: string[] }[]
+  }
   items: { id: string; title: Copy; note: Copy; evidence: string; discovery: string }[]
 }
 

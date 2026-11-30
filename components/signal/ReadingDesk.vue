@@ -8,6 +8,21 @@ const { locale, t } = useI18n()
 const language = computed(() => (locale.value === 'zh' ? 'zh' : 'en'))
 const selectedIndex = ref(0)
 const current = computed(() => props.edition.items[selectedIndex.value])
+const chapter = computed(() =>
+  props.edition.brief?.chapters.find(({ sources }) =>
+    sources.includes(current.value.evidence) || sources.includes(current.value.discovery),
+  ),
+)
+
+function timeLabel(seconds: number) {
+  return Math.floor(seconds / 60) + ':' + String(seconds % 60).padStart(2, '0')
+}
+
+function briefUrl(videoId: string, start?: number) {
+  const query = new URLSearchParams({ v: videoId })
+  if (start !== undefined) query.set('t', start + 's')
+  return 'https://www.youtube.com/watch?' + query.toString()
+}
 
 const domain = (url: string) => new URL(url).hostname.replace(/^www\./, '')
 
@@ -40,6 +55,12 @@ function sourceLabel(url: string) {
             </NuxtLink>
             <h1 id="edition-heading">{{ edition.headline[language] }}</h1>
             <p class="issue-intro">{{ edition.intro[language] }}</p>
+            <div v-if="edition.brief" class="reading-actions">
+              <a :href="briefUrl(edition.brief.youtubeId)" target="_blank" rel="noopener noreferrer">
+                {{ t('signal.watchBrief') }} · {{ timeLabel(edition.brief.durationSeconds) }}
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
           </div>
           <img
             class="feature-cover"
@@ -72,6 +93,14 @@ function sourceLabel(url: string) {
             <div class="reading-actions">
               <a :href="current.evidence" target="_blank" rel="noopener noreferrer"
                 >{{ t('signal.openOriginal') }} <span aria-hidden="true">↗</span></a
+              >
+              <a
+                v-if="edition.brief && chapter"
+                :href="briefUrl(edition.brief.youtubeId, chapter.start)"
+                target="_blank"
+                rel="noopener noreferrer"
+                >{{ t('signal.watchBriefChapter') }} · {{ timeLabel(chapter.start) }}
+                <span aria-hidden="true">↗</span></a
               >
               <a
                 v-if="current.discovery !== current.evidence"

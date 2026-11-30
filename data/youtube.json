@@ -9,7 +9,7 @@
         "thumbnail": "https://yt3.ggpht.com/SWdh-WpG7y2zncoqDb4WKIyph24NRRz8ep6XxJdAdU08zGSegMMfPuLvEo1zCVpGvVlsqVIgmw=s800-c-k-c0x00ffffff-no-rj",
         "subscriberCount": 218,
         "videoCount": 126,
-        "viewCount": 100273,
+        "viewCount": 100276,
         "bannerUrl": null
       },
       "videos": [
@@ -91,7 +91,7 @@
           "duration": "PT33S",
           "durationSeconds": 33,
           "isShort": true,
-          "viewCount": 1166,
+          "viewCount": 1167,
           "likeCount": 17,
           "commentCount": 1
         },
@@ -331,7 +331,7 @@
           "duration": "PT41S",
           "durationSeconds": 41,
           "isShort": true,
-          "viewCount": 1172,
+          "viewCount": 1173,
           "likeCount": 33,
           "commentCount": 0
         },
@@ -395,7 +395,7 @@
           "duration": "PT33S",
           "durationSeconds": 33,
           "isShort": true,
-          "viewCount": 749,
+          "viewCount": 750,
           "likeCount": 15,
           "commentCount": 4
         },
@@ -587,7 +587,7 @@
           "duration": "PT41S",
           "durationSeconds": 41,
           "isShort": true,
-          "viewCount": 1062,
+          "viewCount": 1063,
           "likeCount": 32,
           "commentCount": 3
         },
@@ -829,12 +829,44 @@
         "description": "AI-native builder. Human-first thinker. Product thinking, AI-native systems, and lessons from the trenches. Real notes from a builder who ships daily.\n\nWebsite: aaronguo.com\n",
         "customUrl": "@ai-native-builder",
         "thumbnail": "https://yt3.ggpht.com/-Ysz0GWR4v56xMiXznz2_2buYJnkeTdXUGM643yrBm8xi2Ix9EC2J3S-LTr_HAHoMjrGTkLj=s800-c-k-c0x00ffffff-no-rj",
-        "subscriberCount": 198,
-        "videoCount": 31,
-        "viewCount": 17160,
+        "subscriberCount": 200,
+        "videoCount": 33,
+        "viewCount": 17306,
         "bannerUrl": null
       },
       "videos": [
+        {
+          "id": "9MMUN1-mn-4",
+          "title": "Knuth Pauses Errata and a 25 KB OS Boots into a Chatbot | The AI Brief, Nov 28",
+          "description": "Donald Knuth temporarily pauses new errata reports as submissions pile up. Also today: a 25 KB assembly-language system that boots straight into a chatbot, ten minutes of audio transcribed in 6.4 seconds, the argument over Claude and AI research, booby-trapped model files on Hugging Face, and more.\n\nThe AI Brief | November 28, 2026\n\nChapters\n0:00 Knuth pauses new error reports\n0:42 What Knuth's policy changes\n0:59 A 25 KB operating system that boots into a chatbot\n1:40 Character.AI's chat histories up for sale\n2:07 Ten minutes of audio transcribed in 6.4 seconds\n2:49 The Claude research dispute, and Anthropic's answer\n4:05 China Telecom's Xing 4.1 Preview\n4:36 Booby-trapped model files on Hugging Face\n5:20 OpenRouter: price down, spend up\n5:49 Doubao edits video by chat\n6:20 Codex downloads less data\n6:50 Around the world: Korea, China, India\n7:25 An editable AI poster\n\nSources\nKnuth pauses new error reports\n- https://www-cs-faculty.stanford.edu/~knuth/moratorium.html\nA 25 KB operating system that boots into a chatbot\n- https://github.com/alesha-pro/llm.asm\n- https://x.com/superalesha/status/2125682626056839259\nCharacter.AI's chat histories up for sale\n- https://oag.ca.gov/news/press-releases/attorney-general-bonta-opposes-asset-sale-characterai-amid-child-safety-concerns\nTen minutes of audio transcribed in 6.4 seconds\n- https://zenn.dev/9nc/articles/b652aec5fc4d52\n- https://github.com/kekke-9NC/MetalWhisperM5\nThe Claude research dispute, and Anthropic's answer\n- https://x.com/edwinarbus/status/2126507795642187855\n- https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/\n- https://x.com/TimSweeneyEpic/status/2126682647862862063\n- https://xinyadu.github.io/blog/claude-code-sabotage.html\n- https://www.anthropic.com/news/claude-fable-and-mythos-5-2\n- https://x.com/RealAstropulse/status/2126119408997466389\nChina Telecom's Xing 4.1 Preview\n- https://huggingface.co/XingChen-AGI/Xing4.1-Preview\n- https://arxiv.org/abs/2611.22115\nBooby-trapped model files on Hugging Face\n- Security research by Malspark.\n- https://github.com/Root0ne/gguf-radar\nOpenRouter: price down, spend up\n- https://openrouter.ai/data/october-2026\nDoubao edits video by chat\n- https://www.nbd.com.cn/articles/2026-11-27/4660727.html\n- https://finance.sina.com.cn/tech/digi/2026-11-27/doc-inkacvhk7862621.shtml\nCodex downloads less data\n- https://x.com/charliermarsh/status/2126381983945400542\nAround the world: Korea, China, India\n- https://www.yna.co.kr/view/AKR20261128018700091\n- https://finance.sina.com.cn/roll/2026-11-28/doc-inkaftxr2807507.shtml\n- https://analyticsindiamag.com/ai-features/adivaani-builds-ai-for-tribal-languages-from-community-written-data\nAn editable AI poster\n- https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/\n\nllm.asm recording by its author Alexey Fateev (@superalesha), excerpted with attribution. Knuth portrait: Jacob Appelbaum, CC BY-SA 2.5. Kakapo photo: Josie Beruldsen / New Zealand Department of Conservation, CC BY 2.0.\n\naaronguo.com",
+          "thumbnail": "https://i.ytimg.com/vi/9MMUN1-mn-4/maxresdefault.jpg",
+          "thumbnailWidth": 1280,
+          "thumbnailHeight": 720,
+          "thumbnailQuality": "maxres",
+          "publishedAt": "2026-11-30T04:19:39Z",
+          "duration": "PT8M1S",
+          "durationSeconds": 481,
+          "isShort": false,
+          "viewCount": 1,
+          "likeCount": 1,
+          "commentCount": 0
+        },
+        {
+          "id": "bI1SnfeRnIk",
+          "title": "His AI Ships 100 Features a Day. His Players Asked Him to Slow Down.",
+          "description": "Steve Yegge runs about 50 AI agents on a game he has built for thirty years. Some days they ship a hundred new features. His players asked him to slow down.\n\nI was in the room when he told that story at AI Engineer CODE in November 2026, and it changed how I plan my own work. AI made building cheap. It did not change how fast a person can read something, try it, and decide to trust it.\n\nIn this video: the software factory and the game it builds, 221,900 AI short dramas and the one in 210 that broke through, the five steps a user still takes after a feature ships, a studio that cut its output right after its biggest hit, and the three things I'm changing about my roadmap, my code and my team.\n\nRead the full essay:\nhttps://www.aaronguo.com/blogs/making-got-cheap-attention-did-not?utm_source=youtube&utm_medium=video&utm_campaign=making-got-cheap-attention-did-not&utm_content=description\n\nChapters\n0:00 A hundred features a day\n0:26 The software factory\n1:19 What didn't get cheaper\n1:35 One in 210\n2:14 Five steps that didn't shrink\n3:06 The studio that cut its output\n4:37 Where the saved time goes\n5:32 Back to the players\n\nSources\n- Steve Yegge, \"Software Factories: Escape from Trash Mountain\", AI Engineer CODE, 11 Nov 2026. Talk page and transcript: https://ai.engineer/code/2026/talks/steve-yegge (figures are his own account)\n- China Securities Journal, 10 Nov 2026, citing DataEye (AI-native dramas and animated series on Douyin, TikTok's sister app in China, first half of 2026): https://www.cs.com.cn/ssgs/cj2020/2026/11/10/detail_2026111010050997.html\n- Guancha interview with the show's makers (poster, episode frames and team photograph): https://news.qq.com/rain/a/20261110A0DDP800\n- Wyvern official site and Steam listing (trailer excerpt, patch notes): https://www.ghosttrack.com/ · https://store.steampowered.com/app/1541710/Wyvern/\n\nNotes\n- The 12 billion view count is as reported by the producers.\n- The build-versus-adoption figure is a schematic, not measured data.\n- Illustrations are generated and labelled on screen. Narration uses my own cloned voice.",
+          "thumbnail": "https://i.ytimg.com/vi/bI1SnfeRnIk/maxresdefault.jpg",
+          "thumbnailWidth": 1280,
+          "thumbnailHeight": 720,
+          "thumbnailQuality": "maxres",
+          "publishedAt": "2026-11-29T19:51:58Z",
+          "duration": "PT5M59S",
+          "durationSeconds": 359,
+          "isShort": false,
+          "viewCount": 32,
+          "likeCount": 7,
+          "commentCount": 0
+        },
         {
           "id": "Hw84mmEu5FU",
           "title": "Claude Maps America; OpenAI Plans Shared Limits | The AI Brief, Nov 26",
@@ -847,7 +879,7 @@
           "duration": "PT7M23S",
           "durationSeconds": 443,
           "isShort": false,
-          "viewCount": 115,
+          "viewCount": 204,
           "likeCount": 5,
           "commentCount": 0
         },
@@ -863,7 +895,7 @@
           "duration": "PT7M36S",
           "durationSeconds": 456,
           "isShort": false,
-          "viewCount": 153,
+          "viewCount": 154,
           "likeCount": 4,
           "commentCount": 0
         },
@@ -879,8 +911,8 @@
           "duration": "PT6M32S",
           "durationSeconds": 392,
           "isShort": false,
-          "viewCount": 710,
-          "likeCount": 4,
+          "viewCount": 713,
+          "likeCount": 5,
           "commentCount": 0
         },
         {
@@ -895,7 +927,7 @@
           "duration": "PT5M59S",
           "durationSeconds": 359,
           "isShort": false,
-          "viewCount": 285,
+          "viewCount": 289,
           "likeCount": 4,
           "commentCount": 0
         },
@@ -911,7 +943,7 @@
           "duration": "PT7M35S",
           "durationSeconds": 455,
           "isShort": false,
-          "viewCount": 486,
+          "viewCount": 492,
           "likeCount": 8,
           "commentCount": 2
         },
@@ -975,7 +1007,7 @@
           "duration": "PT9M2S",
           "durationSeconds": 542,
           "isShort": false,
-          "viewCount": 216,
+          "viewCount": 218,
           "likeCount": 6,
           "commentCount": 0
         },
@@ -991,7 +1023,7 @@
           "duration": "PT7M8S",
           "durationSeconds": 428,
           "isShort": false,
-          "viewCount": 97,
+          "viewCount": 98,
           "likeCount": 5,
           "commentCount": 0
         },
@@ -1007,7 +1039,7 @@
           "duration": "PT8M33S",
           "durationSeconds": 513,
           "isShort": false,
-          "viewCount": 482,
+          "viewCount": 483,
           "likeCount": 10,
           "commentCount": 0
         },
@@ -1071,7 +1103,7 @@
           "duration": "PT10M7S",
           "durationSeconds": 607,
           "isShort": false,
-          "viewCount": 11681,
+          "viewCount": 11685,
           "likeCount": 226,
           "commentCount": 15
         },
@@ -1087,7 +1119,7 @@
           "duration": "PT9M48S",
           "durationSeconds": 588,
           "isShort": false,
-          "viewCount": 153,
+          "viewCount": 155,
           "likeCount": 8,
           "commentCount": 1
         },
@@ -1103,7 +1135,7 @@
           "duration": "PT7M36S",
           "durationSeconds": 456,
           "isShort": false,
-          "viewCount": 101,
+          "viewCount": 102,
           "likeCount": 6,
           "commentCount": 0
         },
@@ -1335,8 +1367,8 @@
         }
       ],
       "stats": {
-        "totalVideos": 31,
-        "regularVideosCount": 26,
+        "totalVideos": 33,
+        "regularVideosCount": 28,
         "shortsCount": 5
       }
     },
@@ -1347,12 +1379,28 @@
         "description": "Curiosity made visible.\n\nOriginal films about surprising ideas, imagined worlds and the strange things around us — from scientific what-ifs and visual experiments to cinematic stories.\n\nAnd when you want to stay a while: original music and immersive worlds for focus, reading and quiet work.\n\nVisual And Sound is a place to discover something unexpected. Subscribe for new films, Shorts and original music.",
         "customUrl": "@visual-and-sound",
         "thumbnail": "https://yt3.ggpht.com/v8UM-QMMgWUGiVzdg3H4fw6TJcqcPdX11HaU1UkpnJIrfJgTsxCmGVQNBSYeCsCS43W_DZJepg=s800-c-k-c0x00ffffff-no-rj",
-        "subscriberCount": 57,
-        "videoCount": 103,
-        "viewCount": 25898,
+        "subscriberCount": 56,
+        "videoCount": 104,
+        "viewCount": 26101,
         "bannerUrl": null
       },
       "videos": [
+        {
+          "id": "UgeV_QRvKvc",
+          "title": "Both Hands / 双手 — The Robot That Raised Her Grew Old | Short Film",
+          "description": "A household robot carried her on its shoulders when she was six, ran behind her bicycle, danced with her, and brought her a cup of tea every morning, held out in both hands. Now she is eighty-two, and the light in its eyes is going out. So one winter morning she gets up and puts the kettle on herself.\n\nA short film without dialogue. Watch its eyes.\n\nCHAPTERS\n0:00 The photographs\n0:16 A day together\n0:51 Autumn\n1:10 Winter\n1:24 Her turn\n1:44 The last night\n1:57 Both hands\n\nStory, script, edit and sound design: original work for Visual And Sound.\nVISUALS: AI-generated images and motion, created with models running locally. The people and places are invented; no real person or place is depicted.\nMUSIC: Original instrumental music created for Visual And Sound. All sound effects are synthesized for this film.\n\nSubscribe for surprising ideas, imagined worlds, original stories and music:\nhttps://www.youtube.com/@visual-and-sound?sub_confirmation=1\n\n#ShortFilm #AIFilm #BothHands",
+          "thumbnail": "https://i.ytimg.com/vi/UgeV_QRvKvc/maxresdefault.jpg",
+          "thumbnailWidth": 1280,
+          "thumbnailHeight": 720,
+          "thumbnailQuality": "maxres",
+          "publishedAt": "2026-11-29T19:03:04Z",
+          "duration": "PT2M24S",
+          "durationSeconds": 144,
+          "isShort": false,
+          "viewCount": 17,
+          "likeCount": 5,
+          "commentCount": 1
+        },
         {
           "id": "L_BgDRzctM4",
           "title": "Still Here / 我在 — Three Flashes Meant Goodnight | Short Film",
@@ -1365,8 +1413,8 @@
           "duration": "PT2M46S",
           "durationSeconds": 166,
           "isShort": false,
-          "viewCount": 11,
-          "likeCount": 4,
+          "viewCount": 40,
+          "likeCount": 5,
           "commentCount": 1
         },
         {
@@ -1381,7 +1429,7 @@
           "duration": "PT1M2S",
           "durationSeconds": 62,
           "isShort": false,
-          "viewCount": 3,
+          "viewCount": 5,
           "likeCount": 3,
           "commentCount": 0
         },
@@ -1397,7 +1445,7 @@
           "duration": "PT2M57S",
           "durationSeconds": 177,
           "isShort": false,
-          "viewCount": 101,
+          "viewCount": 166,
           "likeCount": 7,
           "commentCount": 0
         },
@@ -1413,7 +1461,7 @@
           "duration": "PT1M15S",
           "durationSeconds": 75,
           "isShort": false,
-          "viewCount": 23,
+          "viewCount": 26,
           "likeCount": 1,
           "commentCount": 0
         },
@@ -1541,7 +1589,7 @@
           "duration": "PT10M1S",
           "durationSeconds": 601,
           "isShort": false,
-          "viewCount": 147,
+          "viewCount": 150,
           "likeCount": 3,
           "commentCount": 0
         },
@@ -1557,7 +1605,7 @@
           "duration": "PT1H1S",
           "durationSeconds": 3601,
           "isShort": false,
-          "viewCount": 130,
+          "viewCount": 131,
           "likeCount": 5,
           "commentCount": 0
         },
@@ -1589,7 +1637,7 @@
           "duration": "PT1H1S",
           "durationSeconds": 3601,
           "isShort": false,
-          "viewCount": 9,
+          "viewCount": 10,
           "likeCount": 3,
           "commentCount": 0
         },
@@ -1605,7 +1653,7 @@
           "duration": "PT1H1S",
           "durationSeconds": 3601,
           "isShort": false,
-          "viewCount": 59,
+          "viewCount": 60,
           "likeCount": 5,
           "commentCount": 0
         },
@@ -1621,24 +1669,8 @@
           "duration": "PT10M1S",
           "durationSeconds": 601,
           "isShort": false,
-          "viewCount": 125,
+          "viewCount": 126,
           "likeCount": 2,
-          "commentCount": 0
-        },
-        {
-          "id": "QphOu8sURNo",
-          "title": "Snowlight Library — 1 Hour of Deep Focus Music for Study & Work",
-          "description": "Snowlight Library — 1 Hour of Deep Focus Music for Study & Work\n\nAn old reading room on a winter day, snow drifting past tall windows while brass lamps glow over empty tables. One quiet hour of original felt-piano music for reading, studying and deep work.\n\nCHAPTERS\n0:00 Snowlight in the reading room\n20:00 A lamp by the window, blue hour\n40:00 Late night by the fire\n\nNew Deep Focus Sessions every Monday and Friday, and a Phenomena film every other Wednesday.\nSubscribe: https://www.youtube.com/@visual-and-sound?sub_confirmation=1\n\nVISUALS\nOriginal generated cinematic loops.\n\nMUSIC\nOriginal instrumental music created for Visual And Sound.",
-          "thumbnail": "https://i.ytimg.com/vi/QphOu8sURNo/maxresdefault.jpg",
-          "thumbnailWidth": 1280,
-          "thumbnailHeight": 720,
-          "thumbnailQuality": "maxres",
-          "publishedAt": "2026-10-05T15:00:14Z",
-          "duration": "PT1H1S",
-          "durationSeconds": 3601,
-          "isShort": false,
-          "viewCount": 111,
-          "likeCount": 3,
           "commentCount": 0
         }
       ],
@@ -1655,7 +1687,7 @@
           "duration": "PT33S",
           "durationSeconds": 33,
           "isShort": true,
-          "viewCount": 20,
+          "viewCount": 21,
           "likeCount": 1,
           "commentCount": 0
         },
@@ -1687,8 +1719,8 @@
           "duration": "PT32S",
           "durationSeconds": 32,
           "isShort": true,
-          "viewCount": 14,
-          "likeCount": 1,
+          "viewCount": 16,
+          "likeCount": 2,
           "commentCount": 0
         },
         {
@@ -2164,6 +2196,6 @@
     }
   },
   "metadata": {
-    "fetchedAt": "2026-11-29T08:29:47.033Z"
+    "fetchedAt": "2026-11-30T04:20:48.309Z"
   }
 }
