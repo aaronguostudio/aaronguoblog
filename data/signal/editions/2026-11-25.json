@@ -9,6 +9,20 @@
     "en": "The person wearing the camera, the team making the API call and the owner of a searchable website each control a different part of a note’s life.",
     "zh": "戴眼镜的人、调用模型的团队、管理网站的人，各自能决定一份笔记的不同去向。"
   },
+  "brief": {
+    "youtubeId": "Gd_4Odknrew",
+    "durationSeconds": 456,
+    "chapters": [
+      {
+        "start": 199,
+        "sources": ["https://www.vzbv.de/pressemitteilungen/smart-glasses-verbraucherzentrale-verklagt-meta-und-ray-ban"]
+      },
+      {
+        "start": 256,
+        "sources": ["https://blog.cloudflare.com/search-for-agents/"]
+      }
+    ]
+  },
   "items": [
     {
       "id": "p_b3f07d9d24d29310",

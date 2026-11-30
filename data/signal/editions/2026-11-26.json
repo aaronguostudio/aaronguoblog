@@ -9,6 +9,20 @@
     "en": "A shared usage allowance, an Illustrator edit and two small computers make it possible to count three very different parts of the same bill.",
     "zh": "共享额度记下模型用量，Illustrator 实测记下工具调用，边缘芯片测试也把没跑通的项目记了下来。把三份账放在一起，才看得见一单活做到交付要花什么。"
   },
+  "brief": {
+    "youtubeId": "Hw84mmEu5FU",
+    "durationSeconds": 443,
+    "chapters": [
+      {
+        "start": 91,
+        "sources": ["https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits"]
+      },
+      {
+        "start": 235,
+        "sources": ["https://zenn.dev/pepe_3_go/articles/illustrator-three-routes-cost-measured"]
+      }
+    ]
+  },
   "items": [
     {
       "id": "p_85c82f0a957177ca",
