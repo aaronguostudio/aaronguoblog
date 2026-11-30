@@ -97,7 +97,7 @@ describe('static Signal contract', () => {
   it('renders Signal as a wider research desk product surface', () => {
     expect(existsSync(SIGNAL_FINDING_COMPONENT)).toBe(true)
     expect(existsSync(SIGNAL_PULSE_COMPONENT)).toBe(true)
-    expect(SIGNAL_PAGE).toContain('<SignalEditionFinding :edition="signalEditions[0]"')
+    expect(SIGNAL_PAGE).toContain('<SignalEditionFinding :edition="featuredEdition"')
     expect(SIGNAL_PAGE).toContain('<SignalPulse')
     expect(SIGNAL_PAGE).not.toContain('focusedThread')
     expect(SIGNAL_PAGE).toContain('signal.radarReadout')

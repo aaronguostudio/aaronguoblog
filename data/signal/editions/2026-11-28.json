@@ -83,4 +83,169 @@
       }
     ]
   }
+,
+  "collection": [
+    {
+      "title": {
+        "en": "Running a 27B model on a 16 GB Mac mini",
+        "zh": "在 16 GB Mac mini 上跑 27B 模型"
+      },
+      "url": "https://zenn.dev/auto_tool_lab/articles/m4-mac-mini-16gb-27b-llm-hybrid-tuning",
+      "source": "Zenn · AutoToolLab",
+      "topic": "personal-ai-systems"
+    },
+    {
+      "title": {
+        "en": "A Claude Code interruption returned exit code zero",
+        "zh": "Claude Code 被中断却返回退出码 0"
+      },
+      "url": "https://zenn.dev/usagit/articles/40e16633e9f62f",
+      "source": "Zenn · ウサギット",
+      "topic": "coding-agents"
+    },
+    {
+      "title": {
+        "en": "Reporting on Starlink use in Iranian military operations",
+        "zh": "媒体报道伊朗军用 Starlink 的说法"
+      },
+      "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+      "source": "TechCrunch",
+      "topic": "general"
+    },
+    {
+      "title": {
+        "en": "Simon Willison tries editable illustrations made with code",
+        "zh": "Simon Willison 试用代码生成可编辑插图"
+      },
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "source": "Simon Willison",
+      "topic": "coding-agents"
+    },
+    {
+      "title": {
+        "en": "OpenRouter breaks down its reported drop in token costs",
+        "zh": "OpenRouter 拆解实际 token 成本下降的原因"
+      },
+      "url": "https://x.com/OpenRouter/status/2126685067229769892",
+      "source": "OpenRouter",
+      "topic": "general"
+    },
+    {
+      "title": {
+        "en": "China Telecom publishes the Xing 4.1 Preview model",
+        "zh": "中国电信发布 Xing 4.1 Preview"
+      },
+      "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Preview",
+      "source": "Hugging Face · XingChen-AGI",
+      "topic": "coding-agents"
+    },
+    {
+      "title": {
+        "en": "Anthropic responds to concerns about Claude in AI research",
+        "zh": "Anthropic 回应 Claude 限制 AI 研究请求的争议"
+      },
+      "url": "https://x.com/edwinarbus/status/2126507795642187855",
+      "source": "Edwin Arbus · X",
+      "topic": "coding-agents"
+    },
+    {
+      "title": {
+        "en": "State attorneys general oppose a proposed Character.AI data sale",
+        "zh": "多州检察长反对 Character.AI 数据出售计划"
+      },
+      "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-opposes-asset-sale-characterai-amid-child-safety-concerns",
+      "source": "California DOJ",
+      "topic": "consumer-ai-apps"
+    },
+    {
+      "title": {
+        "en": "Musk describes demand for large AI compute clusters",
+        "zh": "马斯克谈大型 AI 算力集群的租赁需求"
+      },
+      "url": "https://x.com/elonmusk/status/2126569877221621795",
+      "source": "Elon Musk · X",
+      "topic": "general"
+    },
+    {
+      "title": {
+        "en": "SemiAnalysis compares accelerator price and performance in InferenceX",
+        "zh": "SemiAnalysis 对比 InferenceX 中芯片的成本与性能"
+      },
+      "url": "https://x.com/SemiAnalysis_/status/2126443877871517788",
+      "source": "SemiAnalysis · X",
+      "topic": "general"
+    },
+    {
+      "title": {
+        "en": "A developer benchmarks a Metal-based Whisper engine",
+        "zh": "开发者实测 Metal 版 Whisper 转录性能"
+      },
+      "url": "https://zenn.dev/9nc/articles/b652aec5fc4d52",
+      "source": "Zenn · 9NC",
+      "topic": "general"
+    },
+    {
+      "title": {
+        "en": "Doubao adds a chat interface for editing video in Jianying",
+        "zh": "豆包接入剪映，支持用对话剪视频"
+      },
+      "url": "https://www.nbd.com.cn/articles/2026-11-27/4660727.html",
+      "source": "每日经济新闻",
+      "topic": "consumer-ai-apps"
+    },
+    {
+      "title": {
+        "en": "Donald Knuth pauses new errata reviews",
+        "zh": "高德纳暂停处理新提交的勘误"
+      },
+      "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
+      "source": "Donald Knuth · Stanford",
+      "topic": "general"
+    },
+    {
+      "title": {
+        "en": "A news pipeline cuts repeated tokens by batching calls",
+        "zh": "个人新闻流水线用批处理减少重复 token"
+      },
+      "url": "https://zenn.dev/nonstopleo7/articles/zenn-llm-cost-batching",
+      "source": "Zenn · Reo",
+      "topic": "general"
+    },
+    {
+      "title": {
+        "en": "A Codex engineer reports lower data transfer from the Responses API",
+        "zh": "Codex 工程师记录 Responses API 数据传输量下降"
+      },
+      "url": "https://x.com/charliermarsh/status/2126381983945400542",
+      "source": "Charlie Marsh · X",
+      "topic": "coding-agents"
+    },
+    {
+      "title": {
+        "en": "A defensive tool checks GGUF files for suspicious metadata",
+        "zh": "用防御性工具检查 GGUF 文件的可疑元数据"
+      },
+      "url": "https://github.com/Root0ne/gguf-radar",
+      "source": "GGUF Radar · GitHub",
+      "topic": "coding-agents"
+    },
+    {
+      "title": {
+        "en": "Kimi’s ranking differs across two coding benchmarks",
+        "zh": "Kimi 在两套编程评测中的排名不同"
+      },
+      "url": "https://x.com/SemiAnalysis_/status/2126488849090060483",
+      "source": "SemiAnalysis · X",
+      "topic": "general"
+    },
+    {
+      "title": {
+        "en": "A small assembly-language OS boots into a chatbot",
+        "zh": "一个汇编语言操作系统开机就进入聊天界面"
+      },
+      "url": "https://x.com/superalesha/status/2125682626056839259",
+      "source": "Alexey Fateev · X",
+      "topic": "personal-ai-systems"
+    }
+  ]
 }

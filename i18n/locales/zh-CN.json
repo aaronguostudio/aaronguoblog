@@ -446,6 +446,18 @@
     "otherReadings": "本期其他阅读",
     "openOriginal": "阅读原文",
     "watchBrief": "观看本期 The AI Brief",
+    "openEdition": "打开当期：{title}",
+    "playBrief": "在此播放 The AI Brief",
+    "dailyCollection": "当天采集",
+    "dailyCollectionCount": "{count} 条公开消息",
+    "expandCollection": "展开全部 {count} 条",
+    "collapseCollection": "收起列表",
+    "collectionTopics": {
+      "general": "综合",
+      "coding-agents": "编程 Agent",
+      "consumer-ai-apps": "消费级 AI",
+      "personal-ai-systems": "个人 AI"
+    },
     "watchBriefChapter": "看视频里的这一段",
     "backToMap": "返回星图",
     "mapLabel": "点选星图上的文章",

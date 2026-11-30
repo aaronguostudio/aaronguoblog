@@ -458,6 +458,18 @@
     "otherReadings": "Also in this issue",
     "openOriginal": "Read the source",
     "watchBrief": "Watch this episode of The AI Brief",
+    "openEdition": "Open edition: {title}",
+    "playBrief": "Play The AI Brief here",
+    "dailyCollection": "Collected that day",
+    "dailyCollectionCount": "{count} public sources",
+    "expandCollection": "Show all {count} sources",
+    "collapseCollection": "Show fewer sources",
+    "collectionTopics": {
+      "general": "General",
+      "coding-agents": "Coding agents",
+      "consumer-ai-apps": "Consumer AI",
+      "personal-ai-systems": "Personal AI"
+    },
     "watchBriefChapter": "Watch this chapter",
     "backToMap": "Back to the stars",
     "mapLabel": "Choose a reading on the star map",

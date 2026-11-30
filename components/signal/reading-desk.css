@@ -203,7 +203,8 @@
   font-weight: 600;
 }
 
-.reading-actions a {
+.reading-actions a,
+.reading-actions button {
   color: var(--signal-editorial-accent);
   text-underline-offset: 0.22em;
   text-decoration: underline;
@@ -328,4 +329,56 @@
   .mast-title span {
     display: none;
   }
+}
+
+.cover-entry {
+  display: block;
+  width: fit-content;
+  max-width: 100%;
+  border-radius: 0.35rem;
+}
+
+.cover-entry:hover .feature-cover,
+.cover-entry:focus-visible .feature-cover {
+  box-shadow: 0 0 0 2px var(--signal-editorial-accent);
+}
+
+.cover-entry:focus-visible,
+.reading-actions button:focus-visible {
+  outline: 2px solid var(--signal-editorial-accent);
+  outline-offset: 3px;
+}
+
+.edition-video-panel {
+  max-width: 44rem;
+  margin-block: 1.15rem 1.5rem;
+  margin-inline: auto;
+  scroll-margin-top: 5rem;
+}
+
+.edition-video-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.4rem 0.85rem;
+  margin-bottom: 0.6rem;
+}
+
+.edition-video-heading h2 {
+  font-family: Georgia, serif;
+  font-size: clamp(1.35rem, 2.5vw, 1.85rem);
+  font-weight: 600;
+}
+
+.edition-video-heading span {
+  color: var(--muted-foreground);
+  font-size: 0.85rem;
+}
+
+.edition-video-heading a {
+  margin-left: auto;
+  color: var(--signal-editorial-accent);
+  font-size: 0.85rem;
+  text-underline-offset: 0.2em;
+  text-decoration: underline;
 }

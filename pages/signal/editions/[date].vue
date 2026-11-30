@@ -21,9 +21,10 @@ useSeo({
 
 <template>
   <main class="signal-page">
-    <SignalReadingDesk :edition="edition" />
+    <SignalReadingDesk :edition="edition" inline-video />
     <div class="mx-auto max-w-[90rem] px-5 sm:px-8 lg:px-12 xl:px-16">
       <SignalEditionFinding :edition="edition" />
+      <SignalEditionCollection v-if="edition.collection?.length" :items="edition.collection" />
     </div>
   </main>
 </template>

@@ -1,4 +1,11 @@
 type Copy = { en: string; zh: string }
+export type SignalCollectionItem = {
+  title: Copy
+  url: string
+  source: string
+  topic: 'general' | 'coding-agents' | 'consumer-ai-apps' | 'personal-ai-systems'
+}
+
 export type SignalEdition = {
   date: string
   cover: 'editorial' | 'atlas' | 'aurora' | 'eclipse' | 'fieldnotes'
@@ -11,6 +18,7 @@ export type SignalEdition = {
     chapters: { start: number; sources: string[] }[]
   }
   items: { id: string; title: Copy; note: Copy; evidence: string; discovery: string }[]
+  collection?: SignalCollectionItem[]
 }
 
 const snapshots = import.meta.glob<SignalEdition>('./editions/????-??-??.json', {

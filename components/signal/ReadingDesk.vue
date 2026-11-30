@@ -2,11 +2,25 @@
 import { useI18n } from 'vue-i18n'
 import { coverImage, type SignalEdition } from '~/data/signal/editions'
 
-const props = defineProps<{ edition: SignalEdition; previousEditions?: SignalEdition[] }>()
+const props = defineProps<{
+  edition: SignalEdition
+  previousEditions?: SignalEdition[]
+  linkCover?: boolean
+  inlineVideo?: boolean
+}>()
 const localePath = useLocalePath()
 const { locale, t } = useI18n()
 const language = computed(() => (locale.value === 'zh' ? 'zh' : 'en'))
+const editionPath = computed(() => localePath('/signal/editions/' + props.edition.date))
+const videoPanel = ref<HTMLElement>()
+const playback = shallowRef<{ start: number; key: number }>()
 const selectedIndex = ref(0)
+
+function playBrief(start: number) {
+  playback.value = { start, key: (playback.value?.key ?? 0) + 1 }
+  videoPanel.value?.focus({ preventScroll: true })
+  videoPanel.value?.scrollIntoView({ block: 'start' })
+}
 const current = computed(() => props.edition.items[selectedIndex.value])
 const chapter = computed(() =>
   props.edition.brief?.chapters.find(({ sources }) =>
@@ -50,19 +64,33 @@ function sourceLabel(url: string) {
       <div class="issue-body">
         <div class="feature">
           <div class="feature-copy">
-            <NuxtLink :to="localePath('/signal/editions/' + edition.date)" class="issue-date">
+            <NuxtLink :to="editionPath" class="issue-date">
               <time :datetime="edition.date">{{ edition.date.replaceAll('-', '.') }}</time>
             </NuxtLink>
             <h1 id="edition-heading">{{ edition.headline[language] }}</h1>
             <p class="issue-intro">{{ edition.intro[language] }}</p>
             <div v-if="edition.brief" class="reading-actions">
-              <a :href="briefUrl(edition.brief.youtubeId)" target="_blank" rel="noopener noreferrer">
+              <button v-if="inlineVideo" type="button" aria-controls="edition-video" @click="playBrief(0)">
+                {{ t('signal.watchBrief') }} · {{ timeLabel(edition.brief.durationSeconds) }}
+              </button>
+              <a v-else :href="briefUrl(edition.brief.youtubeId)" target="_blank" rel="noopener noreferrer">
                 {{ t('signal.watchBrief') }} · {{ timeLabel(edition.brief.durationSeconds) }}
                 <span aria-hidden="true">↗</span>
               </a>
             </div>
           </div>
+          <NuxtLink v-if="linkCover" :to="editionPath" class="cover-entry" :aria-label="t('signal.openEdition', { title: edition.headline[language] })">
+            <img
+              class="feature-cover"
+              :src="coverImage(edition)"
+              alt=""
+              width="1200"
+              height="800"
+              fetchpriority="high"
+            />
+          </NuxtLink>
           <img
+            v-else
             class="feature-cover"
             :src="coverImage(edition)"
             alt=""
@@ -94,14 +122,19 @@ function sourceLabel(url: string) {
               <a :href="current.evidence" target="_blank" rel="noopener noreferrer"
                 >{{ t('signal.openOriginal') }} <span aria-hidden="true">↗</span></a
               >
-              <a
-                v-if="edition.brief && chapter"
-                :href="briefUrl(edition.brief.youtubeId, chapter.start)"
-                target="_blank"
-                rel="noopener noreferrer"
-                >{{ t('signal.watchBriefChapter') }} · {{ timeLabel(chapter.start) }}
-                <span aria-hidden="true">↗</span></a
-              >
+              <template v-if="edition.brief && chapter">
+                <button v-if="inlineVideo" type="button" aria-controls="edition-video" @click="playBrief(chapter.start)">
+                  {{ t('signal.watchBriefChapter') }} · {{ timeLabel(chapter.start) }}
+                </button>
+                <a
+                  v-else
+                  :href="briefUrl(edition.brief.youtubeId, chapter.start)"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >{{ t('signal.watchBriefChapter') }} · {{ timeLabel(chapter.start) }}
+                  <span aria-hidden="true">↗</span></a
+                >
+              </template>
               <a
                 v-if="current.discovery !== current.evidence"
                 class="discovery-link"
@@ -120,6 +153,28 @@ function sourceLabel(url: string) {
           </article>
         </div>
       </div>
+
+      <section
+        v-if="inlineVideo && edition.brief"
+        id="edition-video"
+        ref="videoPanel"
+        class="edition-video-panel"
+        aria-labelledby="edition-video-title"
+        tabindex="-1"
+      >
+        <div class="edition-video-heading">
+          <h2 id="edition-video-title">The AI Brief</h2>
+          <span>{{ timeLabel(edition.brief.durationSeconds) }}</span>
+          <a :href="briefUrl(edition.brief.youtubeId)" target="_blank" rel="noopener noreferrer">
+            {{ t('home.watchBrief') }} <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+        <SignalEditionVideo
+          :video-id="edition.brief.youtubeId"
+          :playback="playback"
+          @play="playBrief(0)"
+        />
+      </section>
 
       <nav
         v-if="previousEditions?.length"
