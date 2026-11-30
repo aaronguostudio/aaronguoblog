@@ -3,7 +3,7 @@
   "date": "2026-11-29",
   "headline": {
     "en": "What happens outside the test suite?",
-    "zh": "出了测试套件，结果还对吗？"
+    "zh": "测试通过了，结果就对吗？"
   },
   "intro": {
     "en": "A legacy migration, a redaction trial and a broken-link check show where internal tests can miss what people actually get.",
