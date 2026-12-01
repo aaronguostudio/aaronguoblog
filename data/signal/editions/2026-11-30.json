@@ -1,0 +1,67 @@
+{
+  "cover": "editorial",
+  "date": "2026-11-30",
+  "headline": {
+    "en": "What got better when your agent improved?",
+    "zh": "Agent 变好用，到底是哪儿变了？"
+  },
+  "intro": {
+    "en": "A cheaper search pipeline, four open-source agent harnesses and a solo app developer’s handoff file make a case for changing one part of an AI workflow at a time.",
+    "zh": "DoorDash 换了搜索方式，一篇源码拆解对比了四种 Agent 框架，一位独立开发者把踩过的坑写进了交接文件。三份材料都指向同一个问题：Agent 变好用之后，怎么知道是哪一处改动起了作用？"
+  },
+  "items": [
+    {
+      "id": "p_88174a0783cc8954",
+      "title": {
+        "en": "Keep the model and change how it searches",
+        "zh": "模型照用，换一种方式搜"
+      },
+      "note": {
+        "en": "DoorDash’s engineers kept Gemini Flash as the reasoning model and compared its built-in search with their own gateway. On 7,988 retail queries, accuracy went from 93.40% to 93.90% and search charges fell from $7.90 to $0.11 per thousand queries. Those figures exclude model inference. Built-in search did better on FreshQA across all five tested models, so the choice depends on how fresh the answer needs to be.",
+        "zh": "DoorDash 继续用 Gemini Flash 推理，把模型自带搜索和自建网关放在一起比较。在 7,988 条零售查询上，准确率从 93.40% 到 93.90%，每千次搜索收费从 7.90 美元降到 0.11 美元，数字未计模型推理成本。但在强调信息时效的 FreshQA 上，五个受测模型搭配自带搜索都表现更好。省钱的办法要按查询类型选。"
+      },
+      "evidence": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
+      "discovery": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/"
+    },
+    {
+      "id": "p_1ce9d49b2793cc51",
+      "title": {
+        "en": "Read what happens around the model",
+        "zh": "看看模型之外的代码做了什么"
+      },
+      "note": {
+        "en": "Maarten Grootendorst pinned versions of Pi, OpenCode, Hermes and OpenClaw and read their source. Pi writes sessions to local files and can branch a conversation. OpenCode coordinates clients through a shared server. Those differences affect what a system can carry between runs. The guide compares implementations at a point in time. It does not measure which one completes your job more reliably.",
+        "zh": "Maarten Grootendorst 固定了 Pi、OpenCode、Hermes 和 OpenClaw 的版本，再去读源码。Pi 把会话写到本地文件，可以从旧消息分出新会话。OpenCode 用共享服务协调不同客户端。想知道任务中断后能从哪里接着做，这些设计比产品名称更能提供线索。这篇拆解给的是特定版本的实现，没测哪个框架更能做好你的任务。"
+      },
+      "evidence": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+      "discovery": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses"
+    },
+    {
+      "id": "p_33d1b546cde751f0",
+      "title": {
+        "en": "Write down the correction before the next session",
+        "zh": "把这次纠正留给下次会话"
+      },
+      "note": {
+        "en": "The solo developer of Sofvo, a volleyball tournament app, describes turning repeated corrections into repository instructions for Claude Code. Their handoff file reached 910 lines, and they report making around 1,500 changes over nine months. They also describe repeat test builds for device-only bugs. This is one developer’s account, with no comparison that isolates the effect of the file or its length.",
+        "zh": "排球赛事应用 Sofvo 的独立开发者把反复纠正的问题写进 Claude Code 的仓库指令里。这份交接文件后来有 910 行，开发者自述九个月做了约 1,500 项改动，也提到只有真机上才出现的问题仍要反复打测试包。这是一位开发者的复盘，无法从改动数量算出这份文件的作用，更看不出写多长最合适。"
+      },
+      "evidence": "https://zenn.dev/sofvo/articles/claude-code-non-engineer-1500-prs",
+      "discovery": "https://zenn.dev/sofvo/articles/claude-code-non-engineer-1500-prs"
+    }
+  ],
+  "signal": {
+    "claim": {
+      "en": "Measure one change in the workflow before buying a better model.",
+      "zh": "先测清楚流程里哪一处改动有效，再决定要不要换模型。"
+    },
+    "reasoning": {
+      "en": "Imagine an agent keeps suggesting a product that has gone out of stock. A newer model might help. So might giving it a live inventory lookup instead of a cached page. If both change in the same release, the next time it fails you’ll still be guessing where to look.\n\nDoorDash got a read on one of those choices by keeping its reasoning model fixed and measuring retrieval separately. The harness teardown shows other choices you can name and test, like where a session is stored and what a second client can recover. Sofvo shows the practical reason to save a correction outside the chat. The next session has a chance to use it, and you can check whether the same mistake comes back.\n\nFor a workflow I run every week, I’d start with the last few failures. Keep the model and tasks fixed, then try one change at the point where the failure started. Measure the finished work, the time or money it took and any mistakes the change introduced. That gives me a concrete answer about what to keep when the next model arrives.",
+      "zh": "假设一个 Agent 老推荐已经断货的商品。换新模型也许有用，给它查实时库存的工具也许就够了。要是同一次更新两件事一起改，下次又推荐错了，还是得猜从哪儿查起。\n\nDoorDash 固定推理模型，单独比较搜索方式，所以能看出在它的业务里，哪些查询可以省钱，哪些更吃时效。框架的源码拆解又给了两个可以单独测的问题：会话存在哪，换个客户端之后还能接回什么。Sofvo 的复盘说的是另一种常见情形：今天纠正过的事如果只留在聊天里，换个会话就可能再犯。把规则写进仓库，再去查同一个错误有没有复发。\n\n如果是我每周都要跑的流程，我会先翻最近几次失败记录。保留原模型和同一批任务，只改失败发生的那一环。看交到手里的结果、记录耗时和费用，也看有没有引进新的错误。下次有新模型出来，才有依据决定哪些设置值得保留。"
+    },
+    "nextCheck": {
+      "en": "Run the same recent tasks twice with fresh sessions. Compare the old and new search or handoff setup with the model held fixed, and include cases where freshness or recovery matters. Then try the newer model on the unchanged setup. If the model swap consistently fixes more failures at a cost you can justify, I’d upgrade the model first.",
+      "zh": "挑一批最近做过的任务，用全新会话重跑，放进几条需要最新信息或中断后恢复的任务。先固定模型，对照搜索或交接规则改动前后的结果，再用原来那套流程单独换新模型。如果后者稳定修掉更多错误，成本也划算，我会优先换模型。"
+    }
+  }
+}
