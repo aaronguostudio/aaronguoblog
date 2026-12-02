@@ -1,0 +1,67 @@
+{
+  "cover": "editorial",
+  "date": "2026-12-01",
+  "headline": {
+    "en": "When an agent’s defaults change, what keeps working?",
+    "zh": "Agent 跑到一半，默认条件变了怎么办？"
+  },
+  "intro": {
+    "en": "A routing service measured what an eight-minute pause can cost. A small team lost access to its primary model. AWS showed how it plans to check tool calls before they run.",
+    "zh": "一次八分钟的暂停可能让缓存重写，一次停用可能让主模型突然掉线。还有些变化来自 Agent 自己，比如换条路径做出超出权限的动作。三份材料各自给了一个值得提前演练的故障。"
+  },
+  "items": [
+    {
+      "id": "p_61444d911f5b1f96",
+      "title": {
+        "en": "Measure the cost of coming back after a pause",
+        "zh": "停一下再接着做，费用会变多少？"
+      },
+      "note": {
+        "en": "Requesty examined 30 days of coding-agent traffic on its routing service. In that sample, rebuilding expired cached prompts made up 23.1% of Claude charges and 9.3% of GPT charges. In one eight-minute Opus 5.5 example, a $0.04 cache read became a $1.05 write at list prices. The bill shares describe this provider’s traffic mix. Use the pause lengths and routes in your own logs to find out what carries over.",
+        "zh": "Requesty 分析了自家路由服务 30 天的编程 Agent 流量。这个样本里，重建过期提示缓存的支出占 Claude 账单的 23.1%，占 GPT 账单的 9.3%。他们举了一个 Opus 5.5 的例子，停八分钟后，按牌价原本 0.04 美元的缓存读取变成了 1.05 美元的写入。账单占比取决于这家路由商的流量。要估自己的支出，得回看真实的暂停时长和请求走的线路。"
+      },
+      "evidence": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+      "discovery": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache"
+    },
+    {
+      "id": "p_d8c1c57edd927f6a",
+      "title": {
+        "en": "Try the fallback while the primary model still works",
+        "zh": "主模型还好好的时候，就试一次备用线路"
+      },
+      "note": {
+        "en": "Weli builds a customer support agent for online stores. The team says it lost access to Opus 5.5 through its inference provider and that existing requests automatically moved to GPT models. They report that merchants did not notice the switch. The account gives a concrete example of a fallback in action. It has no independent account of the suspension or comparison of answer quality across the two routes.",
+        "zh": "Weli 为网店做客服 Agent。团队在复盘里说，他们通过推理供应商使用 Opus 5.5 的权限被停，现有请求自动切到了 GPT 模型，商户据他们观察没有察觉。这个案例能说明备用路径确实用上了。停用的原因目前只有团队一方的说法，文章也没有比较切换前后的回答质量。"
+      },
+      "evidence": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
+      "discovery": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/"
+    },
+    {
+      "id": "p_0684a7885687a1ae",
+      "title": {
+        "en": "Check the action outside the agent",
+        "zh": "在 Agent 外面检查它要执行的动作"
+      },
+      "note": {
+        "en": "AWS’s Greenlight preview proposes rules from procedures and agent traces for people to review. AWS says the approved rules are then checked outside the agent before actions run. The refund example shows what that design is meant to protect. The announcement describes a preview and offers no evidence about the rules your workflow would miss or how often a valid action would be blocked.",
+        "zh": "AWS 在 Greenlight 预览版里提出，让系统根据流程文档和 Agent 的运行记录起草规则，由人审核。AWS 称，审核后的规则在 Agent 外部执行，每个动作开始前都要检查。公告用退款举例说明它想拦住什么。这仍是预览版。放到自己的流程里，还要测哪些规则会漏、哪些正常动作会被误拦。"
+      },
+      "evidence": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview/",
+      "discovery": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview/"
+    }
+  ],
+  "signal": {
+    "claim": {
+      "en": "Test cost, recovery and permissions before trusting an agent with customer work.",
+      "zh": "把活交给 Agent 之前，先测停顿的成本、切换后的结果和动作权限。"
+    },
+    "reasoning": {
+      "en": "Picture an agent working through a refund. It waits eight minutes for someone to look at an order. By the time they come back, the next request may cost more because the cache expired. If the primary model also stops answering, the fallback still has to find the right order and follow the same refund rules.\n\nEach source gives me a different place to check that workflow. Requesty’s logs tell me what to measure when a person pauses. Weli’s outage gives me a reason to try losing the primary route on purpose. Greenlight’s design raises a question I’d ask of any route: does the same permission check apply before it can send the refund?\n\nFor an agent that touches customer data or money, I’d replay a handful of the jobs people already rely on. I want the bill for the resumed turn, the answer from the backup, and a record of the decision at the refund step. Those are three different pieces of evidence. A green status light tells me very little about any of them.",
+      "zh": "想象一个 Agent 正在处理退款。它等了八分钟，让同事核对订单。等同事回来，缓存可能已经过期，下一轮请求的价格变了。如果此时主模型也无法访问，备用模型还得找对订单，按同一套规则办退款。\n\n三份材料给了我三个可以动手验证的地方。Requesty 的记录提醒我把人工停顿后的费用算进去。Weli 的事件值得拿来设计一次演练，主动关掉主线路，看工作能不能接上。Greenlight 的做法则提醒我再追问一步，切了模型之后，真正发起退款前还能不能走同一道权限检查？\n\n如果 Agent 会接触客户数据或资金，我会挑几条真实任务做回放，记录续跑那一轮花了多少钱、备用模型答得怎样，以及到了退款这一步系统是放行还是拦截。页面上一个绿色的运行状态，说明不了这些。"
+    },
+    "nextCheck": {
+      "en": "Take several redacted cases from a normal week. Replay them after a short pause and with the primary route disabled. Include a refund request outside the approved policy and check the result at the action boundary. If ordinary retries already preserve service, keep costs predictable and enforce the same rules on both routes, I’d keep the simpler setup.",
+      "zh": "从平常一周的任务里取几条脱敏案例。先停几分钟再接着跑，再关掉主线路重跑。加一条超出已批准规则的退款请求，去动作执行处看它有没有被拦住。如果现有重试既能把服务接上、费用也可预期，两条线路还能执行同一套规则，我会保留简单的做法。"
+    }
+  }
+}
