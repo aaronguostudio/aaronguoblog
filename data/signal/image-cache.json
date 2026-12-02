@@ -29,6 +29,11 @@
     "image": null,
     "checked_at": 1795726953055
   },
+  "n_01182928d9f981a8": {
+    "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/ora-co-founders.jpg?resize=1200,800",
+    "checked_at": 1796221866467
+  },
   "n_012a59ac52869d1b": {
     "url": "https://www.theverge.com/ai-artificial-intelligence/1040652/jensen-huang-nvidia-trump-reinstated",
     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gettyimages-2297774940.jpg?quality=90&strip=all&crop=0%2C12.22929670334%2C100%2C75.541406593319&w=1200",
@@ -63,6 +68,11 @@
     "url": "https://arxiv.org/abs/2611.37952v1",
     "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
     "checked_at": 1796135710477
+  },
+  "n_03df1e7f7e4eedab": {
+    "url": "https://arxiv.org/abs/2612.02431",
+    "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "checked_at": 1796221866467
   },
   "n_042396d3a254b18e": {
     "url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
@@ -114,6 +124,11 @@
     "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
     "checked_at": 1795726953055
   },
+  "n_091fc1e127ab71ce": {
+    "url": "https://qiita.com/AIHubMix/items/343314195a76648ff4b8",
+    "image": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY0NDU5NDIwJTJGN2ZmMDc4MDRlZWMzMDNhYTk0OWNlZjUwZjg3YTRhNzFlMWFiOTI3MSUyRnhfbGFyZ2UucG5nJTNGMTc5MzYzMTY2ND9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9ODI4OThkNTVlYjc3YmRkMWM2YmU1ZDQ5M2U0MTMyYjM%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D16ee3a49defe4bb53f389dcba4f98a2b?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9VDMlMjBDb2RlJTIwJUUzJTgxJUE4JTIwT3JjYSUyMCVFMyU4MSVBOSVFMyU4MSVBMSVFMyU4MiU4OSVFMyU4MiU5MiVFOSU4MSVCOCVFMyU4MSVCNiVFMyU4MSU4QiVFRiVCQyU5QSVFOCVBNCU4NyVFNiU5NSVCMCVFMyU4MSVBRSVFMyU4MiVCMyVFMyU4MyVCQyVFMyU4MyU4NyVFMyU4MiVBMyVFMyU4MyVCMyVFMyU4MiVCMCVFMyU4MiVBOCVFMyU4MyVCQyVFMyU4MiVCOCVFMyU4MiVBNyVFMyU4MyVCMyVFMyU4MyU4OCVFMyU4MiU5MiVFNCVCOCVBNiVFOCVBMSU4QyVFMyU4MSVBNyVFNSU4QiU5NSVFMyU4MSU4QiVFMyU4MSU5OSVFNyVBRSVBMSVFNyU5MCU4NiVFMyU4MiVBMiVFMyU4MyU5NyVFMyU4MyVBQSVFMyU4MSVBRSVFNyVBOCVBRSVFOSVBMSU5RSVFMyU4MSVBOCVFNiU4RSVBNSVFMiU4MCVBNiZ0eHQtYWxpZ249bGVmdCUyQ3RvcCZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTU2JnR4dC1wYWQ9MCZzPTI0ZGM2MzcwYmExYmU4MjAzMTY0NTJmN2M4ZTNmYThj&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBBSUh1Yk1peCZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPTBjOTQyZWY4ZTU2MGFjNTMzOTVlODJhNmJkMzRiYjZl&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=f9ba7187009c2255f5dbe64299859d1f",
+    "checked_at": 1796221866467
+  },
   "n_09ca5f9e996097ba": {
     "url": "https://trost.co/venndetta/",
     "image": "https://trost.co/og-venndetta.png",
@@ -133,6 +148,11 @@
     "url": "https://www.ithome.com/1/034/715.htm",
     "image": null,
     "checked_at": 1796049098470
+  },
+  "n_0c0a8ddb8d0e76f8": {
+    "url": "https://www.bilibili.com/video/av117715373137294",
+    "image": null,
+    "checked_at": 1796221866467
   },
   "n_0c75608143bfd37e": {
     "url": "https://9to5mac.com/2026/11/30/apple-watch-cyber-monday-deals-150-off-ultra-4-100-off-series-12-more/",
@@ -219,6 +239,11 @@
     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/fairphone-6-plus-4.jpg?quality=90&strip=all&crop=0%2C10.741906587151%2C100%2C78.516186825698&w=1200",
     "checked_at": 1795726953055
   },
+  "n_13dd22e63416b2cc": {
+    "url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/motional-las-vegas.jpg?resize=1200,800",
+    "checked_at": 1796221866467
+  },
   "n_14a0c2cdece9a3dd": {
     "url": "https://arxiv.org/abs/2611.37700v1",
     "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
@@ -243,6 +268,11 @@
     "url": "https://qiita.com/FURUYAN1234/items/83fdb716cb692f9d3f30",
     "image": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRmF2YXRhcnMuZ2l0aHVidXNlcmNvbnRlbnQuY29tJTJGdSUyRjIyMjY2NDA4MSUzRnYlM0Q0P2l4bGliPXJiLTQuMS4xJmFyPTElM0ExJmZpdD1jcm9wJm1hc2s9ZWxsaXBzZSZiZz1GRkZGRkYmZm09cG5nMzImcz1hMTRiNGRhYTVhMzEyZjFhN2U1Yzc2NmQ4ZDFkNWM1NA%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3Dbda33d6e08094fd636c981aa22a226b4?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9U3VwZXIlMjBGVVJVJTIwQUklMjA0LWtvbWElMjBTeXN0ZW0lMjAlRTUlODUlQTglRTYlQTklOUYlRTglODMlQkQlRTMlODIlQUMlRTMlODIlQTQlRTMlODMlODklRUYlQkQlOUNBUEklRTglQTglQUQlRTUlQUUlOUElRTMlODElOEIlRTMlODIlODkxJUUzJTgzJTlBJUUzJTgzJUJDJUUzJTgyJUI4JUUzJTgzJUJCJUU5JTk1JUI3JUU3JUI3JUE4JUU2JUJDJUFCJUU3JTk0JUJCJUUzJTgxJUFFJUU1JTg4JUI2JUU0JUJEJTlDJUUzJTgwJTgxTUNQJUU5JTgwJUEzJUU2JTkwJUJBJUUzJTgxJUJFJUUzJTgxJUE3JnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9MGZjYzgxN2Q3NjRiYjE0NTBjYWQ1NjRkYmUzMWE3ZGU&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBGVVJVWUFOMTIzNCZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPTgzZTZjNzljMTlmYzVhZWYyNGY4MGE5ZWQzZmM2Mzlj&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=ddee47d78574a9632dbd6e68fb4bb0fc",
     "checked_at": 1795962935265
+  },
+  "n_15bdad2e162849af": {
+    "url": "https://deepmind.google/models/gemma/cellgemma/",
+    "image": "https://lh3.googleusercontent.com/dQ9tFQfbpIo-FZLbCcBjJ7xllFjnY5JFTTBGJTEO1nJMIN0jR23KxCndD5f81bqZw3SY7BWN1XqlclC_tisaqrWFueleAYS8XtrGdDAOQsf2CFX0=w1200-h630-n-nu-rw",
+    "checked_at": 1796221866467
   },
   "n_167261d2bd8dd54d": {
     "url": "https://qiita.com/hisashi-ito/items/24a48fc7aee1bbaeabb6",
@@ -339,6 +369,11 @@
     "image": "https://images.ctfassets.net/kftzwdyauwt9/5K7gFDr3r8vgjdIcsW6RVY/aba5325ce7902e5d1499b907f8e78f0b/shirudo-partner-logos-landscape-2x.png?w=1600&h=900&fit=fill",
     "checked_at": 1796049098470
   },
+  "n_1d3770483ffc5eda": {
+    "url": "https://www.ithome.com/1/035/914.htm",
+    "image": null,
+    "checked_at": 1796221866467
+  },
   "n_1d45997e4997625f": {
     "url": "https://devnull.land/amd-specific-llama-cpp",
     "image": null,
@@ -393,6 +428,11 @@
     "url": "https://9to5mac.com/2026/11/27/mac-black-friday-deals-roundup/",
     "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/macbook-pro-proled-xdr-top-down.jpg?quality=82&strip=all&resize=1200,628",
     "checked_at": 1795790013139
+  },
+  "n_218225b68161fb21": {
+    "url": "https://arxiv.org/abs/2612.02356",
+    "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "checked_at": 1796221866467
   },
   "n_23c8f86ba4c8944f": {
     "url": "https://www.bilibili.com/video/av117683748083873",
@@ -639,6 +679,11 @@
     "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/Crowdstrike-Social-Card-cover.png?resize=1200,600",
     "checked_at": 1796135710477
   },
+  "n_3763e6e29a36b5b5": {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307195070.jpg?quality=90&strip=all&crop=0%2C10.749469186438%2C100%2C78.501061627125&w=1200",
+    "checked_at": 1796221866467
+  },
   "n_37b5c9ba93266751": {
     "url": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
     "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/F32BgZC_rj0kg99apJlto.png",
@@ -648,6 +693,11 @@
     "url": "https://www.bilibili.com/video/av117688026275125",
     "image": null,
     "checked_at": 1795790013139
+  },
+  "n_3850b202bdb88064": {
+    "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/accenture-ceo-julie-sweet-jio-platforms-md-akash-ambani.jpg?resize=1200,800",
+    "checked_at": 1796221866467
   },
   "n_38c61351fe0dc3e7": {
     "url": "https://betterdatacenterproject.com/2026/11/16/how-ai-is-powered-a-breakdown-of-byop-and-grid-power/",
@@ -668,6 +718,11 @@
     "url": "https://huggingface.co/blog/nvidia/autofa",
     "image": "https://cdn-uploads.huggingface.co/production/uploads/69aab74c580c07b8490490b2/dWTfDZquH-ILNmu-ysmu3.png",
     "checked_at": 1796049098470
+  },
+  "n_39c9873c92565d96": {
+    "url": "https://arxiv.org/abs/2612.02452",
+    "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "checked_at": 1796221866467
   },
   "n_39fab10158b05a01": {
     "url": "https://arxiv.org/abs/2611.41506",
@@ -804,6 +859,11 @@
     "image": "https://latent.space/og/card/post/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/6518cdd9e86822d3836695b898e1352e0feadb4f3a51039868270a0c2a1bd684.png",
     "checked_at": 1796178635324
   },
+  "n_4387ab13e58fd10d": {
+    "url": "https://arxiv.org/abs/2611.41901v1",
+    "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "checked_at": 1796221866467
+  },
   "n_4414b189ec4a0af7": {
     "url": "https://www.semafor.com/article/11/26/2026/banks-look-to-dump-ai-debt",
     "image": "https://img.semafor.com/68eff3a6cb50901f7cd6a76f4fc658fad2938296-6500x4333.jpg?rect=0,461,6500,3413&w=1200&h=630&q=75&auto=format",
@@ -833,6 +893,11 @@
     "url": "https://github.com/andrewngcanton-gif/MCP-SuperAssistant-G",
     "image": "https://opengraph.githubassets.com/c9385fea8e581206a18bb6cc8fbd27703edafb36358b3780eb7afebe777f460f/andrewngcanton-gif/MCP-SuperAssistant-G",
     "checked_at": 1796049098470
+  },
+  "n_45d6deaac10e25d6": {
+    "url": "https://qiita.com/Munise/items/d8ed8ea8cd51d21bcc60",
+    "image": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRmF2YXRhcnMuZ2l0aHVidXNlcmNvbnRlbnQuY29tJTJGdSUyRjE0NjgxOTA5MSUzRnYlM0Q0P2l4bGliPXJiLTQuMS4xJmFyPTElM0ExJmZpdD1jcm9wJm1hc2s9ZWxsaXBzZSZiZz1GRkZGRkYmZm09cG5nMzImcz1iMWE5ZDFmNTk2YWY5ZjZkOGNiZDI0MzRkN2JkYjUzZg%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3Dea7212717fc61bd825efbab0365c06ca?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9RmFibGUlRTUlODUlODglRTclOTQlOUYlRTMlODElQUYlRTMlODAlOEMlRTMlODElOTQlRTYlODQlOEYlRTglQTYlOEIlRTclOTUlQUElRTMlODAlOEQlRTMlODElQTclRTMlODElODQlRTMlODElODQlRTMlODAlODIlRTQlQkQlOUMlRTYlQTUlQUQlRTMlODElQUZPcHVzJUUzJTgxJUFCJUU0JUJCJUJCJUUzJTgxJTlCJUUzJTgyJThCJTIwJTJGYWR2aXNvciUyMCVFNSU4NSVBNSVFOSU5NiU4MCZ0eHQtYWxpZ249bGVmdCUyQ3RvcCZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTU2JnR4dC1wYWQ9MCZzPTgyZjI2ZDI3YWY0NmI3ZTRmMmE0YzczZmViNjhiOWJi&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBNdW5pc2UmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz03NWYyZDczMzExMDhjNjVjNzhhOTViZjM0ZGNjNTRmMw&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=7bf3856a05c30ff35699177551ba7f81",
+    "checked_at": 1796221866467
   },
   "n_464122cfff58b6df": {
     "url": "https://www.ithome.com/1/031/899.htm",
@@ -873,6 +938,11 @@
     "url": "https://arxiv.org/abs/2611.32996v1",
     "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
     "checked_at": 1796135710477
+  },
+  "n_488644cd2609e754": {
+    "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
+    "image": "https://zmievsa.org/static/social-card.png?v=a51d6c5a9c0070f0",
+    "checked_at": 1796221866467
   },
   "n_48b0d8d3f8cacbd3": {
     "url": "https://construct22.com/",
@@ -1114,6 +1184,11 @@
     "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2305721727.jpg?w=1024",
     "checked_at": 1796092178910
   },
+  "n_5ec669379166e557": {
+    "url": "https://www.machinesociety.ai/p/how-to-dehumanize-ai-chatbots",
+    "image": "https://substackcdn.com/image/fetch/$s_!5MsM!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff40242d2-9a23-4c51-9e82-50e3c0534e49_6601x4401.jpeg",
+    "checked_at": 1796221866467
+  },
   "n_5f048030b85f3562": {
     "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
     "image": "https://iprsoftwaremedia.com/219/files/201910/5dc092aa2cfac24ba40e9c30_NVIDIA-Endeavor-building-logo/NVIDIA-Endeavor-building-logo_7d2f8234-cc86-4279-9cf8-80a6b485b660-prv.jpg?v=7d2f8234-cc86-4279-9cf8-80a6b485b660",
@@ -1234,6 +1309,11 @@
     "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/11/airpods-pro3-holiday.jpg?quality=82&strip=all&resize=1200,628",
     "checked_at": 1795833323886
   },
+  "n_695d81b8a072c582": {
+    "url": "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/",
+    "image": null,
+    "checked_at": 1796221866467
+  },
   "n_69cefadb1eda2b12": {
     "url": "https://qiita.com/joinclass/items/620e48c0faf92173c39a",
     "image": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY0MjA2ODkxJTJGNzhmNWJiNzA1YjdlZjlkYWVjZWRhOGI2ODdlNTU5ZjA5YzI1YmYzZSUyRnhfbGFyZ2UucG5nJTNGMTc3NDUxODE0Nz9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9M2ZhMWQ1NDMyODQzNzkzNTIyNzRiMzk2ZDdmYmJmMTk%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3Dd9c2258cfe819f9c4489a1d86672b88f?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9Q2xhdWRlJTIwQ29kZSVFMyU4MSVBRUF1dG8tbWVtb3J5JUUzJTgxJThDJUU4JUE2JTlBJUUzJTgxJTg4JUUzJTgxJTlGJUUzJTgxJTkzJUUzJTgxJUE4JUUzJTgyJTkyJUU2JUE0JTlDJUU4JUE4JUJDJUUzJTgxJTk5JUUzJTgyJThCJTIwJUUyJTgwJTk0JTIwJUU1JThGJUE0JUUzJTgxJTg0JUU4JUE4JTk4JUU2JTg2JUI2JUUzJTgzJUJCJUU3JTlGJTlCJUU3JTlCJUJFJUUzJTgzJUJCJUU4JUE2JTlBJUUzJTgxJTg4JUUzJTgxJUFBJUUzJTgxJThGJUUzJTgxJUE2JUUzJTgxJTg0JUUzJTgxJTg0JUUzJTgxJTkzJUUzJTgxJUE4JUUzJTgxJUFFJUU4JUE2JThCJUUzJTgxJUE0JUUzJTgxJTkxJUU2JTk2JUI5JnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9ODQ1NjNmNDAwN2MyZGNkYTJmMTYyNzBlMTYwZGZmNmU&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBqb2luY2xhc3MmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz02MTk0ZGNhMTQxZGVmYmVkMzIyZTJlNjgwN2VlNDI0ZQ&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=3d783b0b5d9e534e794fbb39ab74e565",
@@ -1288,6 +1368,11 @@
     "url": "https://www.bilibili.com/video/av117694888150502",
     "image": null,
     "checked_at": 1796049098470
+  },
+  "n_6ecf1993855daed3": {
+    "url": "https://www.bilibili.com/video/av117711984140241",
+    "image": null,
+    "checked_at": 1796221866467
   },
   "n_6f21b3d6a3bb4aac": {
     "url": "https://qiita.com/kk01298/items/32db0b8c2f36980f590a",
@@ -1353,6 +1438,11 @@
     "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
     "image": "https://techcrunch.com/wp-content/uploads/2026/09/GettyImages-2294192768.jpg?resize=1200,798",
     "checked_at": 1795962935265
+  },
+  "n_754cdafa33bc7aa8": {
+    "url": "https://www.bilibili.com/video/av117683295099410",
+    "image": null,
+    "checked_at": 1796221866467
   },
   "n_7558890f92dd990d": {
     "url": "https://arxiv.org/abs/2611.41797v1",
@@ -1589,6 +1679,11 @@
     "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/11/Best-Cyber-Monday-deals-Android-Google-Samsung-2026.jpg?quality=82&strip=all&resize=1200,628",
     "checked_at": 1796049098470
   },
+  "n_8bc07deb0c8ad96d": {
+    "url": "https://newsletter.pragmaticengineer.com/p/how-anthropic-builds-software-in",
+    "image": "https://substackcdn.com/image/fetch/$s_!MUG0!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff7f42984-2bb8-4041-bee8-3c81b2fa48ab_1280x720.png",
+    "checked_at": 1796221866467
+  },
   "n_8be953f8ef187fc7": {
     "url": "https://9to5mac.com/2026/12/01/leaker-claims-iphone-18e-will-have-a-dynamic-island-but-reports-differ/",
     "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/iphone-17-purple-hand.jpg?quality=82&strip=all&resize=1200,628",
@@ -1643,6 +1738,11 @@
     "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
     "image": "https://techcrunch.com/wp-content/uploads/2026/06/elon-nasdaq-spacex-ipo.jpg?resize=1200,801",
     "checked_at": 1796178635324
+  },
+  "n_92dfef54d32e5f48": {
+    "url": "https://arxiv.org/abs/2612.02403",
+    "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "checked_at": 1796221866467
   },
   "n_9305a99875aeab7a": {
     "url": "https://bencane.com/posts/2026-11-25-failover-often/",
@@ -1794,6 +1894,11 @@
     "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
     "checked_at": 1795726953055
   },
+  "n_a18f28aab77c6654": {
+    "url": "https://arxiv.org/abs/2612.02077",
+    "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "checked_at": 1796221866467
+  },
   "n_a1954c7a4413f404": {
     "url": "https://www.technologyreview.com/2026/11/24/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
     "image": null,
@@ -1849,6 +1954,11 @@
     "image": null,
     "checked_at": 1795833323886
   },
+  "n_a6f0225d25bd6295": {
+    "url": "https://www.ithome.com/1/035/971.htm",
+    "image": null,
+    "checked_at": 1796221866467
+  },
   "n_a732dcd9634337a4": {
     "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
     "image": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2295579000.jpg?resize=1200,800",
@@ -1858,6 +1968,11 @@
     "url": "https://arxiv.org/abs/2611.32554",
     "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
     "checked_at": 1795726953055
+  },
+  "n_a8eba4f532a671c0": {
+    "url": "https://www.ithome.com/1/035/929.htm",
+    "image": null,
+    "checked_at": 1796221866467
   },
   "n_a91ecd9bee15f283": {
     "url": "https://www.bilibili.com/video/av117703595532049",
@@ -1903,6 +2018,16 @@
     "url": "https://www.ithome.com/1/034/763.htm",
     "image": null,
     "checked_at": 1796092178910
+  },
+  "n_ad4a2532d7bdceb5": {
+    "url": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Google-Search-Favorites.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+    "checked_at": 1796221866467
+  },
+  "n_af2306a147fba56a": {
+    "url": "https://github.com/Vinay-Umrethe/heretic",
+    "image": "https://opengraph.githubassets.com/06f366b09be2c7b6efbcf789ad80e8a8ac87da5b0e3310f997bd35e27e308223/Vinay-Umrethe/heretic",
+    "checked_at": 1796221866467
   },
   "n_b0ac2249d7132055": {
     "url": "https://arxiv.org/abs/2611.32183",
@@ -2084,6 +2209,11 @@
     "image": null,
     "checked_at": 1795726953055
   },
+  "n_bf304a9e9306fc0b": {
+    "url": "https://www.macobserver.com/news/ios-27-3-cuts-siri-ai-daily-usage-limits-by-up-to-94-even-with-icloud/",
+    "image": "https://www.macobserver.com/wp-content/uploads/2026/06/How-to-Use-Siri-AI-in-iOS-27.png",
+    "checked_at": 1796221866467
+  },
   "n_bfcb99626570f6f9": {
     "url": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/",
     "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/GettyImages-2279230718.jpg?resize=1200,600",
@@ -2094,15 +2224,30 @@
     "image": "https://huggingface.co/blog/assets/training-swarms/thumbnail.png",
     "checked_at": 1795726953055
   },
+  "n_c02fbcdd44777f8c": {
+    "url": "https://www.bilibili.com/video/av117714064511380",
+    "image": null,
+    "checked_at": 1796221866467
+  },
   "n_c03e2bf59033e868": {
     "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
     "image": "https://techcrunch.com/wp-content/uploads/2026/09/meta-muse-charm.png?resize=1200,667",
     "checked_at": 1796178635324
   },
+  "n_c0b7a61ac5cdaa3d": {
+    "url": "https://www.bilibili.com/video/av117710709261385",
+    "image": null,
+    "checked_at": 1796221866467
+  },
   "n_c0d40e212e2d5948": {
     "url": "https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization",
     "image": "https://github.blog/wp-content/themes/github-2021-child/dist/img/social-v3-improvements.jpg",
     "checked_at": 1795726953055
+  },
+  "n_c0dc3294b0c83133": {
+    "url": "https://www.bilibili.com/video/av117710742624947",
+    "image": null,
+    "checked_at": 1796221866467
   },
   "n_c1c847998ca54958": {
     "url": "https://arxiv.org/abs/2611.28732",
@@ -2213,6 +2358,11 @@
     "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
     "image": "https://techcrunch.com/wp-content/uploads/2026/11/Taiwan-Nvidia.jpg?w=1024",
     "checked_at": 1795726953055
+  },
+  "n_c8bc5a978653d65e": {
+    "url": "https://jobs.dover.com/autostep/6464a6d6-7483-4496-83c3-4e373e7b9244",
+    "image": null,
+    "checked_at": 1796221866467
   },
   "n_c8cabeee555b2f5a": {
     "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
@@ -2434,6 +2584,11 @@
     "image": null,
     "checked_at": 1795879576215
   },
+  "n_e2b1513a2dca64e4": {
+    "url": "https://qiita.com/fukukei23/items/a8b17f30a510a7c7165c",
+    "image": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnNlY3VyZS5ncmF2YXRhci5jb20lMkZhdmF0YXIlMkY1ZjQ2OWNhMDE5NjIyOTU4MTY0NzA3ODg2MjU3ODg1ZD9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9MDBlNTBjZjg2NzA0YWYzOTU4YzUyZWE0NDAyYjVkZDg%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3Db0fb7b518cbe6fd4515b7a3f5b82a516?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUUzJTgyJUIzJUUzJTgzJUJDJUUzJTgzJTg5JUUzJTgyJTkyJUU2JTlCJUI4JUUzJTgxJThCJUUzJTgxJTlBJUUzJTgxJUFCMjAlRTUlODAlOEIlRTMlODElQUUlRTMlODMlOTclRTMlODMlQUQlRTMlODIlQjglRTMlODIlQTclRTMlODIlQUYlRTMlODMlODglRTMlODIlOTIlRTQlQkQlOUMlRTMlODElQTMlRTMlODElOUYlRTglQTklQjElRUYlQkMlODhWaWJlJTIwQ29kaW5nJTIwMSVFNSVCOSVCNCVFMyU4MSVBRSVFOCVBOCU5OCVFOSU4QyVCMiVFRiVCQyU4OSZ0eHQtYWxpZ249bGVmdCUyQ3RvcCZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTU2JnR4dC1wYWQ9MCZzPTkzZjU3N2EyMGYwMzk5MWRkMzFlZTgxNWRiZjVlYmY2&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBmdWt1a2VpMjMmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz1mZjI4OTNiOTM5OTRjYzYzYjBhYWQzNmU1ZGJhOGVlNQ&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=ba8f332256168f220971fdea118b20aa",
+    "checked_at": 1796221866467
+  },
   "n_e32c8892af81b0b5": {
     "url": "https://pequalnp.com/pnp",
     "image": "https://pequalnp.com/assets/13742bc314bd/img/share-home.png",
@@ -2509,6 +2664,11 @@
     "image": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkYwJTJGNjgwOTA1JTJGcHJvZmlsZS1pbWFnZXMlMkYxNzMxOTc4NjIyP2l4bGliPXJiLTQuMS4xJmFyPTElM0ExJmZpdD1jcm9wJm1hc2s9ZWxsaXBzZSZiZz1GRkZGRkYmZm09cG5nMzImcz0zNTA0MzIyNzQ2MWY0YzlkZmMyMThkY2ZjNjE4MTQ0NQ%26blend-x%3D120%26blend-y%3D462%26blend-w%3D90%26blend-h%3D90%26blend-mode%3Dnormal%26mark64%3DaHR0cHM6Ly9xaWl0YS1vcmdhbml6YXRpb24taW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1vcmdhbml6YXRpb24taW1hZ2UlMkZlNjNhOWY1YTk0YWZlNWZkYmVhNTRlZWRmNWVhODA5YzA3MGRiNTVhJTJGb3JpZ2luYWwuanBnJTNGMTUwNTI4MDA4ND9peGxpYj1yYi00LjEuMSZ3PTQ0Jmg9NDQmZml0PWNyb3AmbWFzaz1jb3JuZXJzJmNvcm5lci1yYWRpdXM9OCZiZz1GRkZGRkYmYm9yZGVyPTIlMkNGRkZGRkYmZm09cG5nMzImcz1lMWYxNDA5MjA0NWE5NTBlN2ExOWU4OTIzNjRmZWUwYQ%26mark-x%3D186%26mark-y%3D515%26mark-w%3D40%26mark-h%3D40%26s%3Dd7890f3276ef27688b9a81652172cb60?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUU1JTg4JUE0JUU2JTk2JUFEJUUzJTgxJUEwJUUzJTgxJTkxJUUzJTgyJTkyJUU4JUJGJTk0JUUzJTgxJTk5JTIwQUklRTMlODAlOENKZXYlRTMlODAlOEQlRTMlODElQUUlRTQlQkQlQkYlRTMlODElODQlRTMlODElQTklRTMlODElOTMlRTMlODIlOEQlRTMlODIlOTIlRTglQTklQTYlRTglQTElOEMlRTklOEMlQUYlRTglQUElQTQlRTMlODElOTclRTMlODElOUYmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz1iZjk3MTAxODlhNmVjYzBlMjg0MWQwN2E0MGVhNzNhNg&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDB0X21ha2kmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz05YTJiY2FkODY1MjdjODU5MjNiN2FiMTAwNzYyNzY3Mw&blend-x=242&blend-y=454&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&txt64=5qCq5byP5Lya56S-5pel5pys44K344K544OG44Og5oqA56CU&txt-x=242&txt-y=539&txt-width=838&txt-clip=end%2Cellipsis&txt-color=%231E2121&txt-font=Hiragino%20Sans%20W6&txt-size=28&s=c91752234d5d367336a8653c295747eb",
     "checked_at": 1796049098470
   },
+  "n_ebc711ec638ff93e": {
+    "url": "https://arxiv.org/abs/2612.02428",
+    "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "checked_at": 1796221866467
+  },
   "n_ec0a6310f031c3af": {
     "url": "https://9to5google.com/2026/11/29/amazon-alexa-tablet-black-friday-2026-deals/",
     "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/11/alexa-tablet-12-pro-07.jpg?quality=82&strip=all&resize=1200,628",
@@ -2518,6 +2678,11 @@
     "url": "https://sspai.com/post/116773",
     "image": "https://rssfile.sspai.com/2026/11/18/a8d2242a84eddf050e8ec568cb0a5475.jpeg?imageMogr2/auto-orient/ignore-error/1",
     "checked_at": 1795726953055
+  },
+  "n_ec61d04495462809": {
+    "url": "https://www.ithome.com/1/035/818.htm",
+    "image": null,
+    "checked_at": 1796221866467
   },
   "n_ec74e9ba21876128": {
     "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
@@ -2558,6 +2723,11 @@
     "url": "https://9to5mac.com/2026/11/26/best-apple-black-friday-thanksgiving-deals/",
     "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/Best-Black-Friday-Apple-deals-2026.jpg?quality=82&strip=all&resize=1200,628",
     "checked_at": 1795726953055
+  },
+  "n_f1864fe97659da81": {
+    "url": "https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
+    "image": "https://wp.technologyreview.com/wp-content/uploads/2024/01/MIT-TR-Roundtables_12.7-Thumbnail-With-border-2.png?resize=1200,600",
+    "checked_at": 1796221866467
   },
   "n_f21d90605390562e": {
     "url": "https://thesoapbox.email/archive/3",
@@ -3004,6 +3174,11 @@
     "image": "https://pbs.twimg.com/profile_images/1985344651583234049/-wzq2e0u_400x400.jpg",
     "checked_at": 1795726953055
   },
+  "p_574d73863e278ecf": {
+    "url": "https://openai.com/index/openai-aws-reinvent-2026/",
+    "image": "https://images.ctfassets.net/kftzwdyauwt9/3LqS85T7rW62goNRkfPevN/f46756085ee4c5f743e775af131f55de/openai-and-aws-expand-partnership-at-re-invent-social.png?w=1600&h=900&fit=fill",
+    "checked_at": 1796221866467
+  },
   "p_5b13e00e0c5e57f1": {
     "url": "https://x.com/SemiAnalysis_/status/2126488849090060483",
     "image": "https://pbs.twimg.com/ext_tw_video_thumb/2126488834258894849/pu/img/7F5TwbjD-Amn3ctw?format=webp&name=large",
@@ -3063,6 +3238,11 @@
     "url": "https://x.com/charliermarsh/status/2126381983945400542",
     "image": "https://pbs.twimg.com/media/HYJn6t5WIAAy2MB?format=webp&name=large",
     "checked_at": 1795879576215
+  },
+  "p_6dedd99da6751a23": {
+    "url": "https://www.businessinsider.com/microsoft-ai-ceo-says-anthropics-claude-welfare-plan-is-dangerous-2026-12",
+    "image": "https://i.insider.com/6b0e28c1d6c5d341c9b4eb78?width=1200&format=jpeg",
+    "checked_at": 1796221866467
   },
   "p_6ff348e652c905f1": {
     "url": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
@@ -3203,6 +3383,11 @@
     "url": "https://www.androidauthority.com/google-messages-gemini-tasks-3739189/",
     "image": "https://www.androidauthority.com/wp-content/uploads/2026/09/google-messages-app-icon-logo-pixel-11-pro-scaled.jpg",
     "checked_at": 1795726953055
+  },
+  "p_a4e36b23cff6e135": {
+    "url": "https://arxiv.org/abs/2612.02442",
+    "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "checked_at": 1796221866467
   },
   "p_a4ea85254a88a379": {
     "url": "https://eugeneyan.com/writing/public-evals",
@@ -3428,6 +3613,11 @@
     "url": "https://blog.platypush.tech/article/Rewriting-my-voice-assistant-pipeline",
     "image": "https://s3.platypush.tech/static/images/voice-assistant-pipeline.png",
     "checked_at": 1795726953055
+  },
+  "p_f5844f54aabc2965": {
+    "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html",
+    "image": "https://image.cnbcfm.com/api/v1/image/108561444-1796132763325-108561444-1796132600591-gettyimages-2307680307-kbd15747_s41hkdxi.jpg?v=1796134471&w=1920&h=1080",
+    "checked_at": 1796221866467
   },
   "p_f63f4cad14680799": {
     "url": "https://github.com/lsernau/grh-lean",
