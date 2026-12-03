@@ -2,9 +2,9 @@
   "version": 2,
   "producer": "grokbot",
   "date": "2026-12-02",
-  "generatedAt": "2026-12-02T14:20:40.000Z",
+  "generatedAt": "2026-12-03T00:17:30.000Z",
   "latestRun": {
-    "completedAt": "2026-12-02T14:20:40.000Z"
+    "completedAt": "2026-12-03T00:17:30.000Z"
   },
   "topics": [
     {
@@ -40,19 +40,19 @@
   ],
   "stats": [
     {
-      "source": "TechCrunch",
-      "count": 11
-    },
-    {
-      "source": "The Verge",
-      "count": 11
-    },
-    {
       "source": "Zenn",
       "count": 11
     },
     {
+      "source": "TechCrunch",
+      "count": 11
+    },
+    {
       "source": "Android Authority",
+      "count": 11
+    },
+    {
+      "source": "The Verge",
       "count": 11
     },
     {
@@ -72,35 +72,11 @@
       "count": 9
     },
     {
-      "source": "IT之家",
-      "count": 8
-    },
-    {
-      "source": "Hacker News",
-      "count": 8
-    },
-    {
       "source": "Wired",
       "count": 8
     },
     {
-      "source": "MIT Technology Review",
-      "count": 8
-    },
-    {
-      "source": "Bilibili",
-      "count": 8
-    },
-    {
-      "source": "NVIDIA Newsroom",
-      "count": 8
-    },
-    {
-      "source": "Latent Space",
-      "count": 8
-    },
-    {
-      "source": "GitHub Changelog",
+      "source": "IT之家",
       "count": 8
     },
     {
@@ -108,7 +84,27 @@
       "count": 8
     },
     {
+      "source": "NVIDIA Newsroom",
+      "count": 8
+    },
+    {
+      "source": "Hacker News",
+      "count": 8
+    },
+    {
+      "source": "OpenAI",
+      "count": 8
+    },
+    {
+      "source": "GitHub Changelog",
+      "count": 8
+    },
+    {
       "source": "9to5Google",
+      "count": 8
+    },
+    {
+      "source": "Hacker News (top, 150+ pts)",
       "count": 8
     },
     {
@@ -116,23 +112,27 @@
       "count": 8
     },
     {
+      "source": "Bilibili",
+      "count": 8
+    },
+    {
+      "source": "MIT Technology Review",
+      "count": 8
+    },
+    {
+      "source": "Latent Space",
+      "count": 8
+    },
+    {
       "source": "Hugging Face Daily Papers",
       "count": 8
     },
     {
-      "source": "Hacker News (top, 150+ pts)",
+      "source": "YouTube · OpenAI",
       "count": 7
     },
     {
-      "source": "arXiv cs.AI",
-      "count": 6
-    },
-    {
-      "source": "OpenAI",
-      "count": 5
-    },
-    {
-      "source": "YouTube · OpenAI",
+      "source": "Hacker News (Show HN)",
       "count": 4
     },
     {
@@ -140,11 +140,15 @@
       "count": 4
     },
     {
-      "source": "Ars Technica",
+      "source": "Meta Newsroom",
       "count": 3
     },
     {
-      "source": "Hacker News (Show HN)",
+      "source": "Mistral AI",
+      "count": 3
+    },
+    {
+      "source": "Ars Technica",
       "count": 3
     },
     {
@@ -152,19 +156,39 @@
       "count": 3
     },
     {
-      "source": "arXiv cs.CL",
-      "count": 3
-    },
-    {
       "source": "Bloomberg",
       "count": 3
     },
     {
-      "source": "GitHub releases ollama/ollama",
+      "source": "X @build",
+      "count": 2
+    },
+    {
+      "source": "CNBC",
+      "count": 2
+    },
+    {
+      "source": "Interconnects (Nathan Lambert)",
+      "count": 2
+    },
+    {
+      "source": "GitHub releases sst/opencode",
+      "count": 2
+    },
+    {
+      "source": "Google",
       "count": 2
     },
     {
       "source": "The Pragmatic Engineer",
+      "count": 2
+    },
+    {
+      "source": "404 Media",
+      "count": 2
+    },
+    {
+      "source": "GitHub releases ollama/ollama",
       "count": 2
     },
     {
@@ -180,15 +204,15 @@
       "count": 2
     },
     {
-      "source": "Google Research",
+      "source": "arXiv cs.AI",
+      "count": 2
+    },
+    {
+      "source": "arXiv cs.CL",
       "count": 2
     },
     {
       "source": "Apple Newsroom",
-      "count": 2
-    },
-    {
-      "source": "Meta Newsroom",
       "count": 2
     },
     {
@@ -208,15 +232,23 @@
       "count": 2
     },
     {
+      "source": "Grafana Labs",
+      "count": 1
+    },
+    {
+      "source": "Dwarkesh Podcast",
+      "count": 1
+    },
+    {
+      "source": "X @perplexity_ai",
+      "count": 1
+    },
+    {
+      "source": "X @JeffDean",
+      "count": 1
+    },
+    {
       "source": "Cloudflare blog",
-      "count": 1
-    },
-    {
-      "source": "404 Media",
-      "count": 1
-    },
-    {
-      "source": "CNBC",
       "count": 1
     },
     {
@@ -233,10 +265,6 @@
     },
     {
       "source": "Anthropic（Claude 帮助中心）",
-      "count": 1
-    },
-    {
-      "source": "Google",
       "count": 1
     },
     {
@@ -280,7 +308,7 @@
       "count": 1
     },
     {
-      "source": "X @build",
+      "source": "Google Research",
       "count": 1
     },
     {
@@ -296,19 +324,11 @@
       "count": 1
     },
     {
-      "source": "Interconnects (Nathan Lambert)",
-      "count": 1
-    },
-    {
       "source": "X @btaylor",
       "count": 1
     },
     {
       "source": "Dario Amodei（darioamodei.com）",
-      "count": 1
-    },
-    {
-      "source": "Mistral AI",
       "count": 1
     },
     {
@@ -329,6 +349,10 @@
     },
     {
       "source": "Maarten Grootendorst Newsletter",
+      "count": 1
+    },
+    {
+      "source": "Apple Machine Learning Research",
       "count": 1
     },
     {
@@ -460,10 +484,6 @@
       "count": 1
     },
     {
-      "source": "GitHub releases sst/opencode",
-      "count": 1
-    },
-    {
       "source": "philschmid.de",
       "count": 1
     },
@@ -533,6 +553,970 @@
     }
   ],
   "items": [
+    {
+      "id": "n_0744f5605080816d",
+      "title": {
+        "en": "New Human Rights Complaint Targets OpenAI’s Emissions",
+        "zh": "New Human Rights Complaint Targets OpenAI’s Emissions",
+        "original": "New Human Rights Complaint Targets OpenAI’s Emissions"
+      },
+      "lang": "en",
+      "url": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
+      "source": "Wired",
+      "topic": "general",
+      "published_at": "2026-12-03T00:00:00.000Z",
+      "image": "https://media.wired.com/photos/6b10607c8eb2493e59e273b7/master/pass/OpenAI-Faces-Major-Complaint-UN-Business-2305723022.jpg"
+    },
+    {
+      "id": "p_72754406bf701466",
+      "title": {
+        "en": "OpenAI models will now be available in Grok Build, including the entire GPT 6 family of models (Astra, Sol 6.2).",
+        "zh": "OpenAI models will now be available in Grok Build, including the entire GPT 6 family of models (Astra, Sol 6.2).",
+        "original": "OpenAI models will now be available in Grok Build, including the entire GPT 6 family of models (Astra, Sol 6.2)."
+      },
+      "lang": "en",
+      "url": "https://x.com/build/status/2128274521883054094",
+      "source": "X @build",
+      "topic": "coding-agents",
+      "published_at": "2026-12-02T23:46:02.000Z",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2128272879649538048/img/UGU-jcs8bPlHpItv?format=webp&name=large"
+    },
+    {
+      "id": "n_57f9f432dc034639",
+      "title": {
+        "en": "谷歌酝酿重塑搜索业务：定位升级“个人知识 AI 管家”，越用越懂你、还能替你办事",
+        "zh": "谷歌酝酿重塑搜索业务：定位升级“个人知识 AI 管家”，越用越懂你、还能替你办事",
+        "original": "谷歌酝酿重塑搜索业务：定位升级“个人知识 AI 管家”，越用越懂你、还能替你办事"
+      },
+      "lang": "zh",
+      "url": "https://www.ithome.com/1/036/070.htm",
+      "source": "IT之家",
+      "topic": "personal-ai-systems",
+      "published_at": "2026-12-02T23:39:26.000Z"
+    },
+    {
+      "id": "n_e7b6963b9856bbeb",
+      "title": {
+        "en": "Claude Code の「API換算コスト」を自分のログから出す | セッションJSONLの集計スクリプトを30行で書く",
+        "zh": "Claude Code の「API換算コスト」を自分のログから出す | セッションJSONLの集計スクリプトを30行で書く",
+        "original": "Claude Code の「API換算コスト」を自分のログから出す | セッションJSONLの集計スクリプトを30行で書く"
+      },
+      "lang": "ja",
+      "url": "https://zenn.dev/yunisuta/articles/claude-code-api-jsonl-30-claudecode-6qjeyj",
+      "source": "Zenn",
+      "topic": "coding-agents",
+      "published_at": "2026-12-02T23:06:48.000Z",
+      "image": "https://res.cloudinary.com/zenn/image/upload/s--YoF1krYj--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Claude%2520Code%2520%25E3%2581%25AE%25E3%2580%258CAPI%25E6%258F%259B%25E7%25AE%2597%25E3%2582%25B3%25E3%2582%25B9%25E3%2583%2588%25E3%2580%258D%25E3%2582%2592%25E8%2587%25AA%25E5%2588%2586%25E3%2581%25AE%25E3%2583%25AD%25E3%2582%25B0%25E3%2581%258B%25E3%2582%2589%25E5%2587%25BA%25E3%2581%2599%2520%257C%2520%25E3%2582%25BB%25E3%2583%2583%25E3%2582%25B7%25E3%2583%25A7%25E3%2583%25B3JSONL%25E3%2581%25AE%25E9%259B%2586%25E8%25A8%2588%25E3%2582%25B9%25E3%2582%25AF%25E3%2583%25AA%25E3%2583%2597%25E3%2583%2588%25E3%2582%259230...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Yukito%2520%252F%2520%25E9%2583%25B7%25E7%2594%25B1%25E7%25A8%2580%25E6%2596%2597%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2QzYjhiYTg3ZjAuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+    },
+    {
+      "id": "n_27aefb6d431785fd",
+      "title": {
+        "en": "AI slop批判は気にしない。技術記事を「LLMに読まれる前提」で書く5つのMarkdown設計",
+        "zh": "AI slop批判は気にしない。技術記事を「LLMに読まれる前提」で書く5つのMarkdown設計",
+        "original": "AI slop批判は気にしない。技術記事を「LLMに読まれる前提」で書く5つのMarkdown設計"
+      },
+      "lang": "ja",
+      "url": "https://zenn.dev/megrou/articles/4f391a4335f01c",
+      "source": "Zenn",
+      "topic": "coding-agents",
+      "published_at": "2026-12-02T23:00:05.000Z",
+      "image": "https://res.cloudinary.com/zenn/image/upload/s--DHwWhiWh--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%2520slop%25E6%2589%25B9%25E5%2588%25A4%25E3%2581%25AF%25E6%25B0%2597%25E3%2581%25AB%25E3%2581%2597%25E3%2581%25AA%25E3%2581%2584%25E3%2580%2582%25E6%258A%2580%25E8%25A1%2593%25E8%25A8%2598%25E4%25BA%258B%25E3%2582%2592%25E3%2580%258CLLM%25E3%2581%25AB%25E8%25AA%25AD%25E3%2581%25BE%25E3%2582%258C%25E3%2582%258B%25E5%2589%258D%25E6%258F%2590%25E3%2580%258D%25E3%2581%25A7%25E6%259B%25B8%25E3%2581%258F5%25E3%2581%25A4%25E3%2581%25AEMarkdown%25E8%25A8%25AD%25E8%25A8%2588%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2582%2581%25E3%2581%2590%25E3%2582%258D%25E3%2581%2586%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSWRTQjJ3UFQxWng0bDExWnQ5S1NpeExyaVlaTlY4S21lRl93SXNob1hhRElxQmVYTT1zMjUwLWM=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+    },
+    {
+      "id": "n_8c019bee41739acc",
+      "title": {
+        "en": "ChatGPT・Claude Code・Muse に専用のクラウドPCを持たせてみた（PCを閉じても動き続ける）",
+        "zh": "ChatGPT・Claude Code・Muse に専用のクラウドPCを持たせてみた（PCを閉じても動き続ける）",
+        "original": "ChatGPT・Claude Code・Muse に専用のクラウドPCを持たせてみた（PCを閉じても動き続ける）"
+      },
+      "lang": "ja",
+      "url": "https://qiita.com/benlaier/items/a1a432b52943b1a4a535",
+      "source": "Qiita",
+      "topic": "coding-agents",
+      "published_at": "2026-12-02T22:56:53.000Z",
+      "image": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRmxoMy5nb29nbGV1c2VyY29udGVudC5jb20lMkZhJTJGQUNnOG9jTFNrOU9QejU0MnZvOHVpUUlHT205U2duZTNKYndrVElyYTRlUUxNUjROWllNVUNBJTNEczk2LWM_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPTg3MzQ0N2E4ODg5ZTk2NzI3MTk4ODYzNDM5MmQyOTQy%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3Dc66650bccab133744c58fa15c7b7939c?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9Q2hhdEdQVCVFMyU4MyVCQkNsYXVkZSUyMENvZGUlRTMlODMlQkJNdXNlJTIwJUUzJTgxJUFCJUU1JUIwJTgyJUU3JTk0JUE4JUUzJTgxJUFFJUUzJTgyJUFGJUUzJTgzJUE5JUUzJTgyJUE2JUUzJTgzJTg5UEMlRTMlODIlOTIlRTYlOEMlODElRTMlODElOUYlRTMlODElOUIlRTMlODElQTYlRTMlODElQkYlRTMlODElOUYlRUYlQkMlODhQQyVFMyU4MiU5MiVFOSU5NiU4OSVFMyU4MSU5OCVFMyU4MSVBNiVFMyU4MiU4MiVFNSU4QiU5NSVFMyU4MSU4RCVFNyVCNiU5QSVFMyU4MSU5MSVFMyU4MiU4QiVFRiVCQyU4OSZ0eHQtYWxpZ249bGVmdCUyQ3RvcCZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTU2JnR4dC1wYWQ9MCZzPWI0MTBkNmZkOGVlYWJhYzBkYWYzZThkY2FmZWM4MTdm&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBiZW5sYWllciZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPTA3MDYwMzhjZmY3NjI4ZDllNjljODdkNTRiZmUwMmZj&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=9d39269cd9a64a5ae6df949142bf6539"
+    },
+    {
+      "id": "n_547a8734261adc1d",
+      "title": {
+        "en": "Android 17 扩展 Auracast 支持，新增实时语音广播功能",
+        "zh": "Android 17 扩展 Auracast 支持，新增实时语音广播功能",
+        "original": "Android 17 扩展 Auracast 支持，新增实时语音广播功能"
+      },
+      "lang": "zh",
+      "url": "https://www.ithome.com/1/036/058.htm",
+      "source": "IT之家",
+      "topic": "mobile-ai",
+      "published_at": "2026-12-02T22:54:36.000Z"
+    },
+    {
+      "id": "n_4279843f7ecf266b",
+      "title": {
+        "en": "AIにDBを触らせる前に作った3つの安全装置 ― 危険度判定・影響行数・実行前バックアップ",
+        "zh": "AIにDBを触らせる前に作った3つの安全装置 ― 危険度判定・影響行数・実行前バックアップ",
+        "original": "AIにDBを触らせる前に作った3つの安全装置 ― 危険度判定・影響行数・実行前バックアップ"
+      },
+      "lang": "ja",
+      "url": "https://zenn.dev/hapick8350/articles/4d3959b4dba9b2",
+      "source": "Zenn",
+      "topic": "consumer-ai-apps",
+      "published_at": "2026-12-02T22:45:21.000Z",
+      "image": "https://res.cloudinary.com/zenn/image/upload/s--PDx57VQp--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E3%2581%25ABDB%25E3%2582%2592%25E8%25A7%25A6%25E3%2582%2589%25E3%2581%259B%25E3%2582%258B%25E5%2589%258D%25E3%2581%25AB%25E4%25BD%259C%25E3%2581%25A3%25E3%2581%259F3%25E3%2581%25A4%25E3%2581%25AE%25E5%25AE%2589%25E5%2585%25A8%25E8%25A3%2585%25E7%25BD%25AE%2520%25E2%2580%2595%2520%25E5%258D%25B1%25E9%2599%25BA%25E5%25BA%25A6%25E5%2588%25A4%25E5%25AE%259A%25E3%2583%25BB%25E5%25BD%25B1%25E9%259F%25BF%25E8%25A1%258C%25E6%2595%25B0%25E3%2583%25BB%25E5%25AE%259F%25E8%25A1%258C%25E5%2589%258D%25E3%2583%2590%25E3%2583%2583%25E3%2582%25AF%25E3%2582%25A2%25E3%2583%2583%25E3%2583%2597%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Jongmin%2520Lee%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzNjNjc2MTRkNjAuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+    },
+    {
+      "id": "n_b92c3db8b78faf82",
+      "title": {
+        "en": "Perplexity 成功抵御 AI 驱动的网络攻击，还摸清了攻击者全套运作细节",
+        "zh": "Perplexity 成功抵御 AI 驱动的网络攻击，还摸清了攻击者全套运作细节",
+        "original": "Perplexity 成功抵御 AI 驱动的网络攻击，还摸清了攻击者全套运作细节"
+      },
+      "lang": "zh",
+      "url": "https://www.ithome.com/1/036/056.htm",
+      "source": "IT之家",
+      "topic": "consumer-ai-apps",
+      "published_at": "2026-12-02T22:44:38.000Z"
+    },
+    {
+      "id": "n_e11523de4eae9f02",
+      "title": {
+        "en": "You can now build apps with AI coding agents in FileMaker Pro",
+        "zh": "You can now build apps with AI coding agents in FileMaker Pro",
+        "original": "You can now build apps with AI coding agents in FileMaker Pro"
+      },
+      "lang": "en",
+      "url": "https://9to5mac.com/2026/12/02/you-can-now-build-apps-with-ai-coding-agents-in-filemaker-pro/",
+      "source": "9to5Mac",
+      "topic": "coding-agents",
+      "published_at": "2026-12-02T22:27:34.000Z",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/filemaker-ai.jpg?quality=82&strip=all&resize=1200,628"
+    },
+    {
+      "id": "n_4920ee8df313a5f7",
+      "title": {
+        "en": "SKILL.mdの常駐コストを数える方法 — 40個のSkillsで説明文は全体の約6%だった",
+        "zh": "SKILL.mdの常駐コストを数える方法 — 40個のSkillsで説明文は全体の約6%だった",
+        "original": "SKILL.mdの常駐コストを数える方法 — 40個のSkillsで説明文は全体の約6%だった"
+      },
+      "lang": "ja",
+      "url": "https://zenn.dev/joinclass/articles/skill-md-progressive-disclosure-measure",
+      "source": "Zenn",
+      "topic": "coding-agents",
+      "published_at": "2026-12-02T22:27:18.000Z",
+      "image": "https://res.cloudinary.com/zenn/image/upload/s--wISLiBqI--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:SKILL.md%25E3%2581%25AE%25E5%25B8%25B8%25E9%25A7%2590%25E3%2582%25B3%25E3%2582%25B9%25E3%2583%2588%25E3%2582%2592%25E6%2595%25B0%25E3%2581%2588%25E3%2582%258B%25E6%2596%25B9%25E6%25B3%2595%2520%25E2%2580%2594%252040%25E5%2580%258B%25E3%2581%25AESkills%25E3%2581%25A7%25E8%25AA%25AC%25E6%2598%258E%25E6%2596%2587%25E3%2581%25AF%25E5%2585%25A8%25E4%25BD%2593%25E3%2581%25AE%25E7%25B4%25846%2525%25E3%2581%25A0%25E3%2581%25A3%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:JOINCLASS%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2NhOWUwY2FiYmYuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+    },
+    {
+      "id": "n_5e713222c7a02053",
+      "title": {
+        "en": "Claude Codeのサブエージェント: コンテキストとトークン数",
+        "zh": "Claude Codeのサブエージェント: コンテキストとトークン数",
+        "original": "Claude Codeのサブエージェント: コンテキストとトークン数"
+      },
+      "lang": "ja",
+      "url": "https://zenn.dev/systemdesignsim/articles/claude-code-subagents-explained",
+      "source": "Zenn",
+      "topic": "coding-agents",
+      "published_at": "2026-12-02T22:24:23.000Z",
+      "image": "https://res.cloudinary.com/zenn/image/upload/s--TflAUd7m--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Claude%2520Code%25E3%2581%25AE%25E3%2582%25B5%25E3%2583%2596%25E3%2582%25A8%25E3%2583%25BC%25E3%2582%25B8%25E3%2582%25A7%25E3%2583%25B3%25E3%2583%2588%253A%2520%25E3%2582%25B3%25E3%2583%25B3%25E3%2583%2586%25E3%2582%25AD%25E3%2582%25B9%25E3%2583%2588%25E3%2581%25A8%25E3%2583%2588%25E3%2583%25BC%25E3%2582%25AF%25E3%2583%25B3%25E6%2595%25B0%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:System%2520Design%2520Simple%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzY4YzUyNWE2MDkuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+    },
+    {
+      "id": "p_b27fa77e11e267c4",
+      "title": {
+        "en": "agento11y: open source safety and observability for local coding agents, by Grafana Labs",
+        "zh": "agento11y: open source safety and observability for local coding agents, by Grafana Labs",
+        "original": "agento11y: open source safety and observability for local coding agents, by Grafana Labs"
+      },
+      "lang": "en",
+      "url": "https://grafana.com/blog/agento11y-open-source-safety-and-observability-for-local-coding-agents-by-grafana-labs/",
+      "source": "Grafana Labs",
+      "topic": "coding-agents",
+      "published_at": "2026-12-02T22:00:14.000Z",
+      "image": "https://a-us.storyblok.com/f/1022730/1280x720/e20d2da8d2/agent011y-oss-meta.png/m/1200x630/filters:format(jpeg):quality(80)/"
+    },
+    {
+      "id": "n_2683cf9da62aff12",
+      "title": {
+        "en": "危険なコマンドを文字列で止めるガードは、どこまで抜けるか",
+        "zh": "危険なコマンドを文字列で止めるガードは、どこまで抜けるか",
+        "original": "危険なコマンドを文字列で止めるガードは、どこまで抜けるか"
+      },
+      "lang": "ja",
+      "url": "https://zenn.dev/liatris/articles/20261203-command-guard-bypass",
+      "source": "Zenn",
+      "topic": "coding-agents",
+      "published_at": "2026-12-02T22:00:05.000Z",
+      "image": "https://res.cloudinary.com/zenn/image/upload/s--OzOQC0QL--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E5%258D%25B1%25E9%2599%25BA%25E3%2581%25AA%25E3%2582%25B3%25E3%2583%259E%25E3%2583%25B3%25E3%2583%2589%25E3%2582%2592%25E6%2596%2587%25E5%25AD%2597%25E5%2588%2597%25E3%2581%25A7%25E6%25AD%25A2%25E3%2582%2581%25E3%2582%258B%25E3%2582%25AC%25E3%2583%25BC%25E3%2583%2589%25E3%2581%25AF%25E3%2580%2581%25E3%2581%25A9%25E3%2581%2593%25E3%2581%25BE%25E3%2581%25A7%25E6%258A%259C%25E3%2581%2591%25E3%2582%258B%25E3%2581%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E5%25B9%25B3%25E9%2587%258E%25E7%25BF%2594%25E6%2596%2597%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzg1MDM1OWVlY2MuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+    },
+    {
+      "id": "n_33966744854236be",
+      "title": {
+        "en": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
+        "zh": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
+        "original": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year"
+      },
+      "lang": "en",
+      "url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
+      "source": "NVIDIA Newsroom",
+      "topic": "general",
+      "published_at": "2026-12-02T21:58:18.000Z",
+      "image": "https://iprsoftwaremedia.com/219/files/202612/953649655639f280fd2daa7abfeb10d6/6b10949d3d6332444187f903_GilBuck_featured_16x9_wide.jpg-842x450/GilBuck_featured_16x9_wide.jpg-842x450_thmb.jpg?v=a02187bd-30f7-4ebc-bed3-92aa6d4c704b"
+    },
+    {
+      "id": "n_dccf9f75d599be1c",
+      "title": {
+        "en": "エンジニアが「越境」してきた半年を、PdMの目線で振り返る",
+        "zh": "エンジニアが「越境」してきた半年を、PdMの目線で振り返る",
+        "original": "エンジニアが「越境」してきた半年を、PdMの目線で振り返る"
+      },
+      "lang": "ja",
+      "url": "https://zenn.dev/hacobu/articles/f2ba7be7b080b1",
+      "source": "Zenn",
+      "topic": "consumer-ai-apps",
+      "published_at": "2026-12-02T21:55:05.000Z",
+      "image": "https://res.cloudinary.com/zenn/image/upload/s--iZgUnfGe--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2582%25A8%25E3%2583%25B3%25E3%2582%25B8%25E3%2583%258B%25E3%2582%25A2%25E3%2581%258C%25E3%2580%258C%25E8%25B6%258A%25E5%25A2%2583%25E3%2580%258D%25E3%2581%2597%25E3%2581%25A6%25E3%2581%258D%25E3%2581%259F%25E5%258D%258A%25E5%25B9%25B4%25E3%2582%2592%25E3%2580%2581PdM%25E3%2581%25AE%25E7%259B%25AE%25E7%25B7%259A%25E3%2581%25A7%25E6%258C%25AF%25E3%2582%258A%25E8%25BF%2594%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:AkioHmnk%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2RiMzRmYzhkYzcuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/g_south_west%2Ch_34%2Cl_default:og-publication-pro-mark-xcosax%2Cw_34%2Cx_217%2Cy_158/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:Hacobu%25E3%2583%2586%25E3%2583%2583%25E3%2582%25AF%25E3%2583%2596%25E3%2583%25AD%25E3%2582%25B0%2Cx_255%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzQ0YjE4MGY5NjEuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+    },
+    {
+      "id": "n_c2d6323bcc30b994",
+      "title": {
+        "en": "No new AirPods Pro this year, but this feature makes mine sound brand new",
+        "zh": "No new AirPods Pro this year, but this feature makes mine sound brand new",
+        "original": "No new AirPods Pro this year, but this feature makes mine sound brand new"
+      },
+      "lang": "en",
+      "url": "https://9to5mac.com/2026/12/02/no-new-airpods-pro-this-year-but-this-feature-makes-mine-sound-brand-new/",
+      "source": "9to5Mac",
+      "topic": "ai-wearables",
+      "published_at": "2026-12-02T21:52:42.000Z",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/airpods-pro-3-sound-vibrations.jpg?quality=82&strip=all&resize=1200,628"
+    },
+    {
+      "id": "n_902bface952075fd",
+      "title": {
+        "en": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+        "zh": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+        "original": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth"
+      },
+      "lang": "en",
+      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "source": "Hacker News",
+      "topic": "general",
+      "published_at": "2026-12-02T21:26:00.000Z"
+    },
+    {
+      "id": "n_019e29d65016fb8d",
+      "title": {
+        "en": "iOS 27.2 adds new age verification feature using selfie",
+        "zh": "iOS 27.2 adds new age verification feature using selfie",
+        "original": "iOS 27.2 adds new age verification feature using selfie"
+      },
+      "lang": "en",
+      "url": "https://9to5mac.com/2026/12/02/ios-27-2-introduces-new-age-verification-feature-using-selfie/",
+      "source": "9to5Mac",
+      "topic": "mobile-ai",
+      "published_at": "2026-12-02T21:03:38.000Z",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/07/camera-app-icon-fi-highres.jpg?quality=82&strip=all&resize=1200,628"
+    },
+    {
+      "id": "n_5f2d4c92d9ef91f3",
+      "title": {
+        "en": "The Rights Monster Legal, Ethical, and Scientific Problems with AI Personhood",
+        "zh": "The Rights Monster Legal, Ethical, and Scientific Problems with AI Personhood",
+        "original": "The Rights Monster Legal, Ethical, and Scientific Problems with AI Personhood"
+      },
+      "lang": "en",
+      "url": "https://therightsmonster.org/",
+      "source": "Hacker News",
+      "topic": "general",
+      "published_at": "2026-12-02T20:55:39.000Z",
+      "image": "https://therightsmonster.org/og-image?v=01M8A3P50RMFW6GG2SF73FRT29.01M8A3P5XVQTCF0W8MWQ2F5VAK.png"
+    },
+    {
+      "id": "n_de332f513811920a",
+      "title": {
+        "en": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+        "zh": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+        "original": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’"
+      },
+      "lang": "en",
+      "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+      "source": "TechCrunch",
+      "topic": "general",
+      "published_at": "2026-12-02T20:46:53.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2304067595.jpg?resize=1200,800"
+    },
+    {
+      "id": "n_1a9ae767045efdfa",
+      "title": {
+        "en": "Apple pulls 19 fake Meta Ads Manager apps from the App Store following security investigation",
+        "zh": "Apple pulls 19 fake Meta Ads Manager apps from the App Store following security investigation",
+        "original": "Apple pulls 19 fake Meta Ads Manager apps from the App Store following security investigation"
+      },
+      "lang": "en",
+      "url": "https://9to5mac.com/2026/12/02/apple-pulls-19-fake-meta-ads-manager-apps-from-the-app-store-following-security-investigation/",
+      "source": "9to5Mac",
+      "topic": "consumer-ai-apps",
+      "published_at": "2026-12-02T20:46:25.000Z",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/05/app-store.webp?resize=1200,628"
+    },
+    {
+      "id": "n_01d956080c1ac268",
+      "title": {
+        "en": "Unleash your creativity with Codex",
+        "zh": "Unleash your creativity with Codex",
+        "original": "Unleash your creativity with Codex"
+      },
+      "lang": "en",
+      "url": "https://www.youtube.com/watch?v=NXDwvNO4_HI",
+      "source": "YouTube · OpenAI",
+      "topic": "coding-agents",
+      "published_at": "2026-12-02T20:42:54.000Z"
+    },
+    {
+      "id": "p_7ddced5d36545e20",
+      "title": {
+        "en": "NSA urges faster encryption upgrades as AI discovery raises security risks",
+        "zh": "NSA urges faster encryption upgrades as AI discovery raises security risks",
+        "original": "NSA urges faster encryption upgrades as AI discovery raises security risks"
+      },
+      "lang": "en",
+      "url": "https://cnbc.com/2026/12/02/nsa-post-quantum-cryptography-ai-risk.html",
+      "source": "CNBC",
+      "topic": "general",
+      "published_at": "2026-12-02T20:37:00.000Z",
+      "image": "https://image.cnbcfm.com/api/v1/image/108553257-1795011104926-108553257-1794934447351-gettyimages-2271847749-boivin-notitle260421_npQYY.jpg?v=1795011114&w=1920&h=1080"
+    },
+    {
+      "id": "n_25eeb71b00723a98",
+      "title": {
+        "en": "Meet your dot in ChatGPT | Will",
+        "zh": "Meet your dot in ChatGPT | Will",
+        "original": "Meet your dot in ChatGPT | Will"
+      },
+      "lang": "en",
+      "url": "https://www.youtube.com/watch?v=psqFjxfPap0",
+      "source": "YouTube · OpenAI",
+      "topic": "consumer-ai-apps",
+      "published_at": "2026-12-02T20:17:07.000Z"
+    },
+    {
+      "id": "p_076a2847d4367315",
+      "title": {
+        "en": "Anthropic & OpenAI should release their secret internal models",
+        "zh": "Anthropic & OpenAI should release their secret internal models",
+        "original": "Anthropic & OpenAI should release their secret internal models"
+      },
+      "lang": "en",
+      "url": "https://dwarkesh.com/p/no-internal-external-gap",
+      "source": "Dwarkesh Podcast",
+      "topic": "general",
+      "published_at": "2026-12-02T20:05:36.000Z",
+      "image": "https://substackcdn.com/image/fetch/$s_!QObo!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F73eed74a-d142-4e76-aba6-a043d1a7f37d_3072x2007.avif"
+    },
+    {
+      "id": "n_f2921a4160401be4",
+      "title": {
+        "en": "The demand for frontier intelligence",
+        "zh": "The demand for frontier intelligence",
+        "original": "The demand for frontier intelligence"
+      },
+      "lang": "en",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "source": "OpenAI",
+      "topic": "general",
+      "published_at": "2026-12-02T20:00:00.000Z",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/6OmckQSE6VeSswlbPSOkbg/755013556a6364910570cbdf1f3ea5fd/the-demand-for-frontier-intelligence-cover.png?w=1600&h=900&fit=fill"
+    },
+    {
+      "id": "n_4e728518634b6dad",
+      "title": {
+        "en": "Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions",
+        "zh": "Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions",
+        "original": "Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions"
+      },
+      "lang": "en",
+      "url": "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model",
+      "source": "Interconnects (Nathan Lambert)",
+      "topic": "general",
+      "published_at": "2026-12-02T19:56:47.000Z",
+      "image": "https://substackcdn.com/image/fetch/$s_!AYi-!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-video.s3.amazonaws.com%2Fvideo_upload%2Fpost%2F227568972%2F069f754f-e7c2-4717-8a01-5a98ec5cd8ff%2Ftranscoded-1796240537.png"
+    },
+    {
+      "id": "n_7ba92904b7cddd66",
+      "title": {
+        "en": "sst/opencode vscode-v1.0.1: fix(tui): reload textarea keybindings live (#66127)",
+        "zh": "sst/opencode vscode-v1.0.1: fix(tui): reload textarea keybindings live (#66127)",
+        "original": "sst/opencode vscode-v1.0.1: fix(tui): reload textarea keybindings live (#66127)"
+      },
+      "lang": "en",
+      "url": "https://github.com/anomalyco/opencode/releases/tag/vscode-v1.0.1",
+      "source": "GitHub releases sst/opencode",
+      "topic": "coding-agents",
+      "published_at": "2026-12-02T19:56:20.000Z",
+      "image": "https://avatars.githubusercontent.com/u/107570612?s=60&v=4"
+    },
+    {
+      "id": "n_7a703ade3a81e849",
+      "title": {
+        "en": "NVIDIA DGX Spark で Cloudflare Clairic Flash 環境を構築する",
+        "zh": "NVIDIA DGX Spark で Cloudflare Clairic Flash 環境を構築する",
+        "original": "NVIDIA DGX Spark で Cloudflare Clairic Flash 環境を構築する"
+      },
+      "lang": "ja",
+      "url": "https://zenn.dev/st_little/articles/dgx-spark-clairic-flash-setup",
+      "source": "Zenn",
+      "topic": "personal-ai-systems",
+      "published_at": "2026-12-02T19:55:23.000Z",
+      "image": "https://res.cloudinary.com/zenn/image/upload/s--BgGFNriE--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:NVIDIA%2520DGX%2520Spark%2520%25E3%2581%25A7%2520Cloudflare%2520Clairic%2520Flash%2520%25E7%2592%25B0%25E5%25A2%2583%25E3%2582%2592%25E6%25A7%258B%25E7%25AF%2589%25E3%2581%2599%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:little%2520method%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUxtNXd1MzFRX0lpMkZWUVdwclRKOUluaXJPN092TlI2WkV6c1A3WGRRMTU9czk2LWM=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+    },
+    {
+      "id": "n_9f6df71e81b60d9f",
+      "title": {
+        "en": "Jensen Huang Joins Agent Safety Panel at GTC Washington, DC",
+        "zh": "Jensen Huang Joins Agent Safety Panel at GTC Washington, DC",
+        "original": "Jensen Huang Joins Agent Safety Panel at GTC Washington, DC"
+      },
+      "lang": "en",
+      "url": "https://blogs.nvidia.com/blog/jensen-huang-agent-safety-panel-gtc-dc/",
+      "source": "NVIDIA Newsroom",
+      "topic": "general",
+      "published_at": "2026-12-02T19:50:00.000Z",
+      "image": "https://iprsoftwaremedia.com/219/files/202612/3bbf4ab47ec749ff5a24ede22dc85c2f/6b10769a3d6332b22af64548_DAN16090-842x450/DAN16090-842x450_thmb.jpg?v=2e69fc26-b6fa-4f91-bba0-08b3b878be3a"
+    },
+    {
+      "id": "n_deac1f5f54df6620",
+      "title": {
+        "en": "Don’t Panic: AI Is Still Too Lazy to Improve Itself (For Now)",
+        "zh": "Don’t Panic: AI Is Still Too Lazy to Improve Itself (For Now)",
+        "original": "Don’t Panic: AI Is Still Too Lazy to Improve Itself (For Now)"
+      },
+      "lang": "en",
+      "url": "https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/",
+      "source": "Wired",
+      "topic": "general",
+      "published_at": "2026-12-02T19:38:13.000Z",
+      "image": "https://media.wired.com/photos/6b0f408a3c014997828470dd/master/pass/AI-Lab-Recursive-Self-Improvement-AI-Business.jpg"
+    },
+    {
+      "id": "n_e88f8bc765b36c4d",
+      "title": {
+        "en": "Grok Bot joins ChatGPT and Claude in targeting small business owners",
+        "zh": "Grok Bot joins ChatGPT and Claude in targeting small business owners",
+        "original": "Grok Bot joins ChatGPT and Claude in targeting small business owners"
+      },
+      "lang": "en",
+      "url": "https://9to5mac.com/2026/12/02/grok-bot-joins-chatgpt-and-claude-in-targeting-small-business-owners/",
+      "source": "9to5Mac",
+      "topic": "consumer-ai-apps",
+      "published_at": "2026-12-02T19:28:11.000Z",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/grokbot.webp?resize=1200,628"
+    },
+    {
+      "id": "n_33e52bb03d440e5f",
+      "title": {
+        "en": "Ask HN: Should kids today learn programming or jump to directing agents",
+        "zh": "Ask HN: Should kids today learn programming or jump to directing agents",
+        "original": "Ask HN: Should kids today learn programming or jump to directing agents"
+      },
+      "lang": "en",
+      "url": "https://news.ycombinator.com/item?id=50734479",
+      "source": "Hacker News",
+      "topic": "general",
+      "published_at": "2026-12-02T19:26:07.000Z"
+    },
+    {
+      "id": "n_94169fce282b3270",
+      "title": {
+        "en": "iOS 27 gives Apple Mail a convenient upgrade with this new setting",
+        "zh": "iOS 27 gives Apple Mail a convenient upgrade with this new setting",
+        "original": "iOS 27 gives Apple Mail a convenient upgrade with this new setting"
+      },
+      "lang": "en",
+      "url": "https://9to5mac.com/2026/12/02/ios-27-gives-apple-mail-a-convenient-upgrade-with-this-new-setting/",
+      "source": "9to5Mac",
+      "topic": "mobile-ai",
+      "published_at": "2026-12-02T19:19:03.000Z",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/apple-mail-app-icon-ios-27.jpg?quality=82&strip=all&resize=1200,628"
+    },
+    {
+      "id": "p_9d1826efdcea488d",
+      "title": {
+        "en": "Computer caught an autonomous AI agent trying to steal cloud credentials from Perplexity.",
+        "zh": "Computer caught an autonomous AI agent trying to steal cloud credentials from Perplexity.",
+        "original": "Computer caught an autonomous AI agent trying to steal cloud credentials from Perplexity."
+      },
+      "lang": "en",
+      "url": "https://x.com/perplexity_ai/status/2128207233553186972",
+      "source": "X @perplexity_ai",
+      "topic": "general",
+      "published_at": "2026-12-02T19:18:39.000Z",
+      "image": "https://pbs.twimg.com/media/HYjpMv_aAAA83j7.jpg"
+    },
+    {
+      "id": "n_40947bc2c04fe90e",
+      "title": {
+        "en": "An underrated way to use ChatGPT: From ideas to slides",
+        "zh": "An underrated way to use ChatGPT: From ideas to slides",
+        "original": "An underrated way to use ChatGPT: From ideas to slides"
+      },
+      "lang": "en",
+      "url": "https://www.youtube.com/shorts/sRJADuPyIC0",
+      "source": "YouTube · OpenAI",
+      "topic": "consumer-ai-apps",
+      "published_at": "2026-12-02T19:04:01.000Z"
+    },
+    {
+      "id": "n_c61757fa957f2ece",
+      "title": {
+        "en": "Artists are quitting Instagram and Facebook over fears AI will steal their work",
+        "zh": "Artists are quitting Instagram and Facebook over fears AI will steal their work",
+        "original": "Artists are quitting Instagram and Facebook over fears AI will steal their work"
+      },
+      "lang": "en",
+      "url": "https://www.cnn.com/2026/11/26/tech/artists-meta-ai-slop-instagram-facebook",
+      "source": "Hacker News",
+      "topic": "general",
+      "published_at": "2026-12-02T18:33:38.000Z"
+    },
+    {
+      "id": "n_8aac28745f51770f",
+      "title": {
+        "en": "AI adoption is an org design problem",
+        "zh": "AI adoption is an org design problem",
+        "original": "AI adoption is an org design problem"
+      },
+      "lang": "en",
+      "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+      "source": "Hacker News",
+      "topic": "general",
+      "published_at": "2026-12-02T18:22:32.000Z",
+      "image": "https://substackcdn.com/image/fetch/$s_!9y-S!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.5:0.5227!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9d861d1e-d7d0-4e73-aafa-2cb0278034ca_1456x816.png"
+    },
+    {
+      "id": "n_761d7910b1072625",
+      "title": {
+        "en": "Per-model token breakdown in the AI usage REST API",
+        "zh": "Per-model token breakdown in the AI usage REST API",
+        "original": "Per-model token breakdown in the AI usage REST API"
+      },
+      "lang": "en",
+      "url": "https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api/",
+      "source": "GitHub Changelog",
+      "topic": "general",
+      "published_at": "2026-12-02T18:22:05.000Z",
+      "image": "https://blog.github.com/changelog-social/improvements.jpg"
+    },
+    {
+      "id": "n_d3e3adf9d6b6db63",
+      "title": {
+        "en": "Google announces Gemini 4 Live to power Gemini Live, Android XR, & more",
+        "zh": "Google announces Gemini 4 Live to power Gemini Live, Android XR, & more",
+        "original": "Google announces Gemini 4 Live to power Gemini Live, Android XR, & more"
+      },
+      "lang": "en",
+      "url": "https://9to5google.com/2026/12/02/gemini-4-live/",
+      "source": "9to5Google",
+      "topic": "ai-wearables",
+      "published_at": "2026-12-02T18:15:14.000Z",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-4-Live-cover.webp?resize=1200,628"
+    },
+    {
+      "id": "n_f318764c76fd287e",
+      "title": {
+        "en": "How Clay helps sales teams win with Codex and ChatGPT",
+        "zh": "How Clay helps sales teams win with Codex and ChatGPT",
+        "original": "How Clay helps sales teams win with Codex and ChatGPT"
+      },
+      "lang": "en",
+      "url": "https://www.youtube.com/watch?v=gNIYsfPpNNA",
+      "source": "YouTube · OpenAI",
+      "topic": "coding-agents",
+      "published_at": "2026-12-02T18:10:30.000Z"
+    },
+    {
+      "id": "n_95e5d349704e7d6b",
+      "title": {
+        "en": "Build Your Facebook Dating Profile With Instagram",
+        "zh": "Build Your Facebook Dating Profile With Instagram",
+        "original": "Build Your Facebook Dating Profile With Instagram"
+      },
+      "lang": "en",
+      "url": "https://about.fb.com/news/2026/12/build-your-facebook-dating-profile-with-instagram/",
+      "source": "Meta Newsroom",
+      "topic": "general",
+      "published_at": "2026-12-02T18:00:51.000Z",
+      "image": "https://about.fb.com/wp-content/uploads/2026/12/Build-Your-Facebook-Dating-Profile-with-Instagram_Header.jpg?fit=1920%2C1080"
+    },
+    {
+      "id": "n_c7afec98a8bc63c4",
+      "title": {
+        "en": "Fortnite is now available on Linux through Proton",
+        "zh": "Fortnite is now available on Linux through Proton",
+        "original": "Fortnite is now available on Linux through Proton"
+      },
+      "lang": "en",
+      "url": "https://twitter.com/FortniteStatus/status/2128130519758234032",
+      "source": "Hacker News (top, 150+ pts)",
+      "topic": "general",
+      "published_at": "2026-12-02T17:42:25.000Z",
+      "image": "https://pbs.twimg.com/card_img/2128130754039238656/o3rDzmL4?format=jpg&name=medium"
+    },
+    {
+      "id": "n_5dc67fe13d67e617",
+      "title": {
+        "en": "谷歌发布 Gemini 4 Live / Translate 模型：延迟大降，新增 2000+ 预设语音",
+        "zh": "谷歌发布 Gemini 4 Live / Translate 模型：延迟大降，新增 2000+ 预设语音",
+        "original": "谷歌发布 Gemini 4 Live / Translate 模型：延迟大降，新增 2000+ 预设语音"
+      },
+      "lang": "zh",
+      "url": "https://www.ithome.com/1/036/051.htm",
+      "source": "IT之家",
+      "topic": "consumer-ai-apps",
+      "published_at": "2026-12-02T17:16:49.000Z"
+    },
+    {
+      "id": "p_bef04c4cd1bf5227",
+      "title": {
+        "en": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
+        "zh": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
+        "original": "Introducing Gemini 4 Live and Gemini 4 Live Translate"
+      },
+      "lang": "en",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate",
+      "source": "Google",
+      "topic": "mobile-ai",
+      "published_at": "2026-12-02T17:13:01.000Z",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A__S2ST_Bundle__blog_header__light__static_.width-1300.png"
+    },
+    {
+      "id": "n_cfb99c3d5848f1a4",
+      "title": {
+        "en": "Mercedes-Benz is turning Meta’s smart glasses into a private in-car audio channel",
+        "zh": "Mercedes-Benz is turning Meta’s smart glasses into a private in-car audio channel",
+        "original": "Mercedes-Benz is turning Meta’s smart glasses into a private in-car audio channel"
+      },
+      "lang": "en",
+      "url": "https://www.androidauthority.com/meta-smart-glasses-mercedes-benz-integration-3742226/",
+      "source": "Android Authority",
+      "topic": "ai-wearables",
+      "published_at": "2026-12-02T17:11:12.000Z",
+      "image": "https://www.androidauthority.com/wp-content/uploads/2024/06/Screenshot-2024-06-24-at-10.11.57%E2%80%AFAM-1.jpg"
+    },
+    {
+      "id": "n_046a8de9f5593b0c",
+      "title": {
+        "en": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+        "zh": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+        "original": "AI software factories still need human help, says Sonar CEO Tariq Shaukat"
+      },
+      "lang": "en",
+      "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+      "source": "TechCrunch",
+      "topic": "coding-agents",
+      "published_at": "2026-12-02T17:02:00.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/tariq.webp?resize=1200,801"
+    },
+    {
+      "id": "n_408e34ea7e7f5a65",
+      "title": {
+        "en": "How Ramp builds with AI",
+        "zh": "How Ramp builds with AI",
+        "original": "How Ramp builds with AI"
+      },
+      "lang": "en",
+      "url": "https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai",
+      "source": "The Pragmatic Engineer",
+      "topic": "coding-agents",
+      "published_at": "2026-12-02T16:56:36.000Z",
+      "image": "https://substackcdn.com/image/youtube/w_728,c_limit/wFj0jbgSJmU"
+    },
+    {
+      "id": "n_33f7c9fe6263cc43",
+      "title": {
+        "en": "Popular Deepfake ‘Nudify’ Apps Are Still Available in Europe Despite Ban",
+        "zh": "Popular Deepfake ‘Nudify’ Apps Are Still Available in Europe Despite Ban",
+        "original": "Popular Deepfake ‘Nudify’ Apps Are Still Available in Europe Despite Ban"
+      },
+      "lang": "en",
+      "url": "https://www.wired.com/story/deepfake-nude-ban-in-europe-not-working/",
+      "source": "Wired",
+      "topic": "general",
+      "published_at": "2026-12-02T16:53:30.000Z",
+      "image": "https://media.wired.com/photos/6b103afb386974474b215cab/master/pass/120226-EU%20Deepfake%20Porn.jpg"
+    },
+    {
+      "id": "n_3836fcb0770c978d",
+      "title": {
+        "en": "OpenAI brings its always-on Dots AI agents to ChatGPT Plus users worldwide",
+        "zh": "OpenAI brings its always-on Dots AI agents to ChatGPT Plus users worldwide",
+        "original": "OpenAI brings its always-on Dots AI agents to ChatGPT Plus users worldwide"
+      },
+      "lang": "en",
+      "url": "https://www.androidauthority.com/chatgpt-plus-dots-rollout-3742219/",
+      "source": "Android Authority",
+      "topic": "consumer-ai-apps",
+      "published_at": "2026-12-02T16:36:15.000Z",
+      "image": "https://www.androidauthority.com/wp-content/uploads/2025/09/chatgpt-plus-stock-photo-111-scaled.jpg"
+    },
+    {
+      "id": "n_709d3af12349db06",
+      "title": {
+        "en": "B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP",
+        "zh": "B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP",
+        "original": "B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP"
+      },
+      "lang": "en",
+      "url": "https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396",
+      "source": "Hacker News",
+      "topic": "general",
+      "published_at": "2026-12-02T16:35:22.000Z",
+      "image": "https://i.cbc.ca/ais/5fd0a8b5-b8c4-4ef8-8269-d4819dea5c44,1795800316913/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3BResize%3D620"
+    },
+    {
+      "id": "n_dcc77072f0e8b8bd",
+      "title": {
+        "en": "Deals: M5 MacBook Air $400 off, M6 Mac mini $150 off, OLED iPad mini $100 off live again, Mac Studio, more",
+        "zh": "Deals: M5 MacBook Air $400 off, M6 Mac mini $150 off, OLED iPad mini $100 off live again, Mac Studio, more",
+        "original": "Deals: M5 MacBook Air $400 off, M6 Mac mini $150 off, OLED iPad mini $100 off live again, Mac Studio, more"
+      },
+      "lang": "en",
+      "url": "https://9to5mac.com/2026/12/02/deals-m5-macbook-air-m6-mac-mini-oled-ipad-mini/",
+      "source": "9to5Mac",
+      "topic": "ai-wearables",
+      "published_at": "2026-12-02T16:29:46.000Z",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Apple-deals-MacBook-Air-OLED-iPad-Mac-mini.jpg?quality=82&strip=all&resize=1200,628"
+    },
+    {
+      "id": "n_2318694c78f89a72",
+      "title": {
+        "en": "Overwhelmed cyber firms turn away hack victims as AI-powered attacks surge",
+        "zh": "Overwhelmed cyber firms turn away hack victims as AI-powered attacks surge",
+        "original": "Overwhelmed cyber firms turn away hack victims as AI-powered attacks surge"
+      },
+      "lang": "en",
+      "url": "https://www.msn.com/en-us/news/other/ar-AA2ixkub",
+      "source": "Hacker News",
+      "topic": "general",
+      "published_at": "2026-12-02T16:23:29.000Z"
+    },
+    {
+      "id": "n_78563b746a68aca5",
+      "title": {
+        "en": "SubQSavant: 4M Context Window LLM",
+        "zh": "SubQSavant: 4M Context Window LLM",
+        "original": "SubQSavant: 4M Context Window LLM"
+      },
+      "lang": "en",
+      "url": "https://subq.ai/",
+      "source": "Hacker News",
+      "topic": "general",
+      "published_at": "2026-12-02T16:21:27.000Z",
+      "image": "https://subq.ai/images/introducing-subq.png"
+    },
+    {
+      "id": "n_24a476355ea52052",
+      "title": {
+        "en": "Usage reports now include a user ID column",
+        "zh": "Usage reports now include a user ID column",
+        "original": "Usage reports now include a user ID column"
+      },
+      "lang": "en",
+      "url": "https://blog.github.com/changelog/2026-12-02-usage-reports-now-include-a-user-id-column/",
+      "source": "GitHub Changelog",
+      "topic": "general",
+      "published_at": "2026-12-02T16:07:21.000Z",
+      "image": "https://blog.github.com/changelog-social/improvements.jpg"
+    },
+    {
+      "id": "n_2cd8be92f4935bc8",
+      "title": {
+        "en": "Siri AI vs Classic Siri on HomePod mini 2: It’s not even close [Video]",
+        "zh": "Siri AI vs Classic Siri on HomePod mini 2: It’s not even close [Video]",
+        "original": "Siri AI vs Classic Siri on HomePod mini 2: It’s not even close [Video]"
+      },
+      "lang": "en",
+      "url": "https://9to5mac.com/2026/12/02/siri-ai-vs-classic-siri-homepod-mini-2-review-example-follow-up-questions-personal-context-broad-world-knowledge-ios-27-3-beta-3/",
+      "source": "9to5Mac",
+      "topic": "mobile-ai",
+      "published_at": "2026-12-02T16:03:29.000Z",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/HomePod-mini-2-Siri-AI-review.jpg?quality=82&strip=all&resize=1200,628"
+    },
+    {
+      "id": "n_5601e9efd432eaf3",
+      "title": {
+        "en": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+        "zh": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+        "original": "Instagram bans ‘unlabeled realistic AI content’ from recommendations"
+      },
+      "lang": "en",
+      "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+      "source": "The Verge",
+      "topic": "general",
+      "published_at": "2026-12-02T16:00:00.000Z",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Instagram-AI-content-recommendations.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+    },
+    {
+      "id": "n_36a210309c4fd0a3",
+      "title": {
+        "en": "Instagram cracks down on undisclosed realistic AI-generated content",
+        "zh": "Instagram cracks down on undisclosed realistic AI-generated content",
+        "original": "Instagram cracks down on undisclosed realistic AI-generated content"
+      },
+      "lang": "en",
+      "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+      "source": "TechCrunch",
+      "topic": "general",
+      "published_at": "2026-12-02T16:00:00.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/05/instagram-header.jpg?resize=1200,800"
+    },
+    {
+      "id": "n_622a06fa28d80911",
+      "title": {
+        "en": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+        "zh": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+        "original": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning"
+      },
+      "lang": "en",
+      "url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "source": "Hugging Face Blog",
+      "topic": "general",
+      "published_at": "2026-12-02T15:59:23.000Z",
+      "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/Tb7Gm0zs0ibw3PsL9fTyU.png"
+    },
+    {
+      "id": "n_9f2e340ec1ee7ed9",
+      "title": {
+        "en": "Show HN: Warpspec – TLA+ model checking on a GPU, 4,600× faster than TLC",
+        "zh": "Show HN: Warpspec – TLA+ model checking on a GPU, 4,600× faster than TLC",
+        "original": "Show HN: Warpspec – TLA+ model checking on a GPU, 4,600× faster than TLC"
+      },
+      "lang": "en",
+      "url": "https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu/",
+      "source": "Hacker News (Show HN)",
+      "topic": "general",
+      "published_at": "2026-12-02T15:51:19.000Z",
+      "image": "https://praveenperera.com/images/posts/warpspec-4600x-og.png"
+    },
+    {
+      "id": "n_d2712df8c5ba69da",
+      "title": {
+        "en": "OpenAI expands ChatGPT Dots to Europe as new capabilities arrive",
+        "zh": "OpenAI expands ChatGPT Dots to Europe as new capabilities arrive",
+        "original": "OpenAI expands ChatGPT Dots to Europe as new capabilities arrive"
+      },
+      "lang": "en",
+      "url": "https://9to5google.com/2026/12/02/openai-expands-chatgpt-dots-to-europe-as-new-capabilities-arrive/",
+      "source": "9to5Google",
+      "topic": "consumer-ai-apps",
+      "published_at": "2026-12-02T15:50:00.000Z",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/openai-chatgpt-dots-progress.webp?resize=1200,628"
+    },
+    {
+      "id": "n_6a9bbdbb8d546514",
+      "title": {
+        "en": "My Apple Watch Recorded Other Peoples’ Conversations",
+        "zh": "My Apple Watch Recorded Other Peoples’ Conversations",
+        "original": "My Apple Watch Recorded Other Peoples’ Conversations"
+      },
+      "lang": "en",
+      "url": "https://www.404media.co/my-apple-watch-recorded-other-peoples-conversations/",
+      "source": "404 Media",
+      "topic": "ai-wearables",
+      "published_at": "2026-12-02T15:47:13.000Z",
+      "image": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/04.jpg"
+    },
+    {
+      "id": "p_e27a29226a021d7f",
+      "title": {
+        "en": "I'm delighted to announce that @DiscoLoopAI has raised our seed round of $1.2B to help us towards our mission of accelerating science and…",
+        "zh": "I'm delighted to announce that @DiscoLoopAI has raised our seed round of $1.2B to help us towards our mission of accelerating science and…",
+        "original": "I'm delighted to announce that @DiscoLoopAI has raised our seed round of $1.2B to help us towards our mission of accelerating science and…"
+      },
+      "lang": "en",
+      "url": "https://x.com/JeffDean/status/2128148742809497633",
+      "source": "X @JeffDean",
+      "topic": "general",
+      "published_at": "2026-12-02T15:26:14.000Z",
+      "image": "https://pbs.twimg.com/card_img/2128144900386631680/gNsWk6_L?format=jpg&name=medium"
+    },
+    {
+      "id": "n_fb0e9705d50d0cd2",
+      "title": {
+        "en": "OpenAI 宣布 ChatGPT 支持查找电影、演唱会等线下活动，还可绕过经销商直接购买礼品卡",
+        "zh": "OpenAI 宣布 ChatGPT 支持查找电影、演唱会等线下活动，还可绕过经销商直接购买礼品卡",
+        "original": "OpenAI 宣布 ChatGPT 支持查找电影、演唱会等线下活动，还可绕过经销商直接购买礼品卡"
+      },
+      "lang": "zh",
+      "url": "https://www.ithome.com/1/036/042.htm",
+      "source": "IT之家",
+      "topic": "consumer-ai-apps",
+      "published_at": "2026-12-02T15:18:21.000Z"
+    },
+    {
+      "id": "n_ad4c088610f3d257",
+      "title": {
+        "en": "OpenAI 向更多 ChatGPT 用户开放 Dots 智能体，ChatGPT 移动端将新增专属入口",
+        "zh": "OpenAI 向更多 ChatGPT 用户开放 Dots 智能体，ChatGPT 移动端将新增专属入口",
+        "original": "OpenAI 向更多 ChatGPT 用户开放 Dots 智能体，ChatGPT 移动端将新增专属入口"
+      },
+      "lang": "zh",
+      "url": "https://www.ithome.com/1/036/035.htm",
+      "source": "IT之家",
+      "topic": "consumer-ai-apps",
+      "published_at": "2026-12-02T14:59:52.000Z"
+    },
+    {
+      "id": "n_9bd92295aaed8909",
+      "title": {
+        "en": "国补后 5499 元起 + 12 期免息：华为 Pura X View 阔直板手机京东再开预售",
+        "zh": "国补后 5499 元起 + 12 期免息：华为 Pura X View 阔直板手机京东再开预售",
+        "original": "国补后 5499 元起 + 12 期免息：华为 Pura X View 阔直板手机京东再开预售"
+      },
+      "lang": "zh",
+      "url": "https://www.ithome.com/1/036/017.htm",
+      "source": "IT之家",
+      "topic": "mobile-ai",
+      "published_at": "2026-12-02T14:52:48.000Z"
+    },
+    {
+      "id": "p_472e764eb88a464d",
+      "title": {
+        "en": "Bringing dots to more people in ChatGPT",
+        "zh": "Bringing dots to more people in ChatGPT",
+        "original": "Bringing dots to more people in ChatGPT"
+      },
+      "lang": "en",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+      "source": "OpenAI",
+      "topic": "consumer-ai-apps",
+      "published_at": "2026-12-02T14:35:00.000Z",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/5Nf5FAzYqmj5rzIShrUEd0/2f12133e0414e412e9894da98bc095bb/SEO_card.png?w=1600&h=900&fit=fill"
+    },
+    {
+      "id": "n_13a779a92103e3e6",
+      "title": {
+        "en": "Objections to \"AI\"",
+        "zh": "Objections to \"AI\"",
+        "original": "Objections to \"AI\""
+      },
+      "lang": "en",
+      "url": "https://eugenrochko.com/robots",
+      "source": "Hacker News (top, 150+ pts)",
+      "topic": "general",
+      "published_at": "2026-12-02T14:34:39.000Z",
+      "image": "https://eugenrochko.com/opengraph-image.jpeg?opengraph-image.07v9rr12zowjj.jpeg"
+    },
+    {
+      "id": "n_6603f81bcf04aab1",
+      "title": {
+        "en": "移除摄像头，奢侈品制造商 Lischyna 推出 Stealth 特别版 iPhone 18 Pro 系列、iPhone Duo",
+        "zh": "移除摄像头，奢侈品制造商 Lischyna 推出 Stealth 特别版 iPhone 18 Pro 系列、iPhone Duo",
+        "original": "移除摄像头，奢侈品制造商 Lischyna 推出 Stealth 特别版 iPhone 18 Pro 系列、iPhone Duo"
+      },
+      "lang": "zh",
+      "url": "https://www.ithome.com/1/036/004.htm",
+      "source": "IT之家",
+      "topic": "mobile-ai",
+      "published_at": "2026-12-02T14:06:04.000Z"
+    },
     {
       "id": "n_e23951d3f9719960",
       "title": {
@@ -646,32 +1630,6 @@
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Google-Search-Favorites.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
     },
     {
-      "id": "n_a6f0225d25bd6295",
-      "title": {
-        "en": "One As All, All As One：华为海外发布鸿蒙 HarmonyOS 系统宣传片",
-        "zh": "One As All, All As One：华为海外发布鸿蒙 HarmonyOS 系统宣传片",
-        "original": "One As All, All As One：华为海外发布鸿蒙 HarmonyOS 系统宣传片"
-      },
-      "lang": "zh",
-      "url": "https://www.ithome.com/1/035/971.htm",
-      "source": "IT之家",
-      "topic": "mobile-ai",
-      "published_at": "2026-12-02T12:05:13.000Z"
-    },
-    {
-      "id": "n_c8bc5a978653d65e",
-      "title": {
-        "en": "Autostep (YC P26) Is Hiring – AI/Software Engineering Contractor",
-        "zh": "Autostep (YC P26) Is Hiring – AI/Software Engineering Contractor",
-        "original": "Autostep (YC P26) Is Hiring – AI/Software Engineering Contractor"
-      },
-      "lang": "en",
-      "url": "https://jobs.dover.com/autostep/6464a6d6-7483-4496-83c3-4e373e7b9244",
-      "source": "Hacker News",
-      "topic": "general",
-      "published_at": "2026-12-02T12:00:58.000Z"
-    },
-    {
       "id": "n_3763e6e29a36b5b5",
       "title": {
         "en": "Will Congress hunt Jensen Huang for sport?",
@@ -684,75 +1642,6 @@
       "topic": "general",
       "published_at": "2026-12-02T12:00:00.000Z",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307195070.jpg?quality=90&strip=all&crop=0%2C10.749469186438%2C100%2C78.501061627125&w=1200"
-    },
-    {
-      "id": "n_488644cd2609e754",
-      "title": {
-        "en": "The Bitter Lesson Ate Your AI Factory",
-        "zh": "The Bitter Lesson Ate Your AI Factory",
-        "original": "The Bitter Lesson Ate Your AI Factory"
-      },
-      "lang": "en",
-      "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
-      "source": "Hacker News",
-      "topic": "general",
-      "published_at": "2026-12-02T11:52:13.000Z",
-      "image": "https://zmievsa.org/static/social-card.png?v=a51d6c5a9c0070f0"
-    },
-    {
-      "id": "n_f8b6bc167aa67468",
-      "title": {
-        "en": "「ルールを増やせば安全」は本当か？ AIコーディングエージェントの権限設計を公開情報から整理する",
-        "zh": "「ルールを増やせば安全」は本当か？ AIコーディングエージェントの権限設計を公開情報から整理する",
-        "original": "「ルールを増やせば安全」は本当か？ AIコーディングエージェントの権限設計を公開情報から整理する"
-      },
-      "lang": "ja",
-      "url": "https://zenn.dev/yx/articles/60f40140806e65",
-      "source": "Zenn",
-      "topic": "coding-agents",
-      "published_at": "2026-12-02T11:44:37.000Z",
-      "image": "https://res.cloudinary.com/zenn/image/upload/s--xUODVmXY--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2580%258C%25E3%2583%25AB%25E3%2583%25BC%25E3%2583%25AB%25E3%2582%2592%25E5%25A2%2597%25E3%2582%2584%25E3%2581%259B%25E3%2581%25B0%25E5%25AE%2589%25E5%2585%25A8%25E3%2580%258D%25E3%2581%25AF%25E6%259C%25AC%25E5%25BD%2593%25E3%2581%258B%25EF%25BC%259F%2520AI%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2587%25E3%2582%25A3%25E3%2583%25B3%25E3%2582%25B0%25E3%2582%25A8%25E3%2583%25BC%25E3%2582%25B8%25E3%2582%25A7%25E3%2583%25B3%25E3%2583%2588%25E3%2581%25AE%25E6%25A8%25A9%25E9%2599%2590%25E8%25A8%25AD%25E8%25A8%2588%25E3%2582%2592%25E5%2585%25AC%25E9%2596%258B%25E6%2583%2585%25E5%25A0%25B1%25E3%2581%258B%25E3%2582%2589%25E6%2595%25B4%25E7%2590%2586%25E3%2581%2599%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:y%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzU4NzZlMGE1MTkuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
-    },
-    {
-      "id": "n_142a6358fdf323bc",
-      "title": {
-        "en": "1回約10ドルのAIコードレビューを安くする：チェックリスト生成→Haikuレビューの2段構え",
-        "zh": "1回約10ドルのAIコードレビューを安くする：チェックリスト生成→Haikuレビューの2段構え",
-        "original": "1回約10ドルのAIコードレビューを安くする：チェックリスト生成→Haikuレビューの2段構え"
-      },
-      "lang": "ja",
-      "url": "https://zenn.dev/miyan/articles/low-cost-mr-review-haiku",
-      "source": "Zenn",
-      "topic": "coding-agents",
-      "published_at": "2026-12-02T11:43:17.000Z",
-      "image": "https://res.cloudinary.com/zenn/image/upload/s--mS_0PakS--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:1%25E5%259B%259E%25E7%25B4%258410%25E3%2583%2589%25E3%2583%25AB%25E3%2581%25AEAI%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2589%25E3%2583%25AC%25E3%2583%2593%25E3%2583%25A5%25E3%2583%25BC%25E3%2582%2592%25E5%25AE%2589%25E3%2581%258F%25E3%2581%2599%25E3%2582%258B%25EF%25BC%259A%25E3%2583%2581%25E3%2582%25A7%25E3%2583%2583%25E3%2582%25AF%25E3%2583%25AA%25E3%2582%25B9%25E3%2583%2588%25E7%2594%259F%25E6%2588%2590%25E2%2586%2592Haiku%25E3%2583%25AC%25E3%2583%2593%25E3%2583%25A5%25E3%2583%25BC%25E3%2581%25AE2%25E6%25AE%25B5%25E6%25A7%258B%25E3%2581%2588%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:dtakamiya%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly96ZW5uLWRldi5naXRodWIuaW8vZGVmYXVsdC1hdmF0YXJzL2RhcmsvbS5wbmc=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
-    },
-    {
-      "id": "n_a8eba4f532a671c0",
-      "title": {
-        "en": "5999 → 4499 元：努比亚 NaviX Ultra 第二代豆包手机直降，赠百万安全保障服务",
-        "zh": "5999 → 4499 元：努比亚 NaviX Ultra 第二代豆包手机直降，赠百万安全保障服务",
-        "original": "5999 → 4499 元：努比亚 NaviX Ultra 第二代豆包手机直降，赠百万安全保障服务"
-      },
-      "lang": "zh",
-      "url": "https://www.ithome.com/1/035/929.htm",
-      "source": "IT之家",
-      "topic": "mobile-ai",
-      "published_at": "2026-12-02T11:07:25.000Z"
-    },
-    {
-      "id": "n_8d1bbde0bd0292ea",
-      "title": {
-        "en": "ローカルLLMを30 tok/sまで速くした最適化の全手順 ― 効いた変更と効かなかった変更",
-        "zh": "ローカルLLMを30 tok/sまで速くした最適化の全手順 ― 効いた変更と効かなかった変更",
-        "original": "ローカルLLMを30 tok/sまで速くした最適化の全手順 ― 効いた変更と効かなかった変更"
-      },
-      "lang": "ja",
-      "url": "https://zenn.dev/keithval/articles/glm53-exl3-optimization-30tps",
-      "source": "Zenn",
-      "topic": "personal-ai-systems",
-      "published_at": "2026-12-02T11:03:09.000Z",
-      "image": "https://res.cloudinary.com/zenn/image/upload/s--P5lQ-fJq--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2583%25AD%25E3%2583%25BC%25E3%2582%25AB%25E3%2583%25ABLLM%25E3%2582%259230%2520tok%252Fs%25E3%2581%25BE%25E3%2581%25A7%25E9%2580%259F%25E3%2581%258F%25E3%2581%2597%25E3%2581%259F%25E6%259C%2580%25E9%2581%25A9%25E5%258C%2596%25E3%2581%25AE%25E5%2585%25A8%25E6%2589%258B%25E9%25A0%2586%2520%25E2%2580%2595%2520%25E5%258A%25B9%25E3%2581%2584%25E3%2581%259F%25E5%25A4%2589%25E6%259B%25B4%25E3%2581%25A8%25E5%258A%25B9%25E3%2581%258B%25E3%2581%25AA%25E3%2581%258B%25E3%2581%25A3%25E3%2581%259F%25E5%25A4%2589%25E6%259B%25B4%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:KeithVal%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSmtWMnFvSFpRS3lSVGlaWUJDR2diU0h5dzVxUjZCM3ZERTNmSXBrdExKOGRiaThRPXMyNTAtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
     },
     {
       "id": "n_a78584fe248684f0",
@@ -783,17 +1672,31 @@
       "image": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY0NDU5NDIwJTJGN2ZmMDc4MDRlZWMzMDNhYTk0OWNlZjUwZjg3YTRhNzFlMWFiOTI3MSUyRnhfbGFyZ2UucG5nJTNGMTc5MzYzMTY2ND9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9ODI4OThkNTVlYjc3YmRkMWM2YmU1ZDQ5M2U0MTMyYjM%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D16ee3a49defe4bb53f389dcba4f98a2b?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9VDMlMjBDb2RlJTIwJUUzJTgxJUE4JTIwT3JjYSUyMCVFMyU4MSVBOSVFMyU4MSVBMSVFMyU4MiU4OSVFMyU4MiU5MiVFOSU4MSVCOCVFMyU4MSVCNiVFMyU4MSU4QiVFRiVCQyU5QSVFOCVBNCU4NyVFNiU5NSVCMCVFMyU4MSVBRSVFMyU4MiVCMyVFMyU4MyVCQyVFMyU4MyU4NyVFMyU4MiVBMyVFMyU4MyVCMyVFMyU4MiVCMCVFMyU4MiVBOCVFMyU4MyVCQyVFMyU4MiVCOCVFMyU4MiVBNyVFMyU4MyVCMyVFMyU4MyU4OCVFMyU4MiU5MiVFNCVCOCVBNiVFOCVBMSU4QyVFMyU4MSVBNyVFNSU4QiU5NSVFMyU4MSU4QiVFMyU4MSU5OSVFNyVBRSVBMSVFNyU5MCU4NiVFMyU4MiVBMiVFMyU4MyU5NyVFMyU4MyVBQSVFMyU4MSVBRSVFNyVBOCVBRSVFOSVBMSU5RSVFMyU4MSVBOCVFNiU4RSVBNSVFMiU4MCVBNiZ0eHQtYWxpZ249bGVmdCUyQ3RvcCZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTU2JnR4dC1wYWQ9MCZzPTI0ZGM2MzcwYmExYmU4MjAzMTY0NTJmN2M4ZTNmYThj&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBBSUh1Yk1peCZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPTBjOTQyZWY4ZTU2MGFjNTMzOTVlODJhNmJkMzRiYjZl&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=f9ba7187009c2255f5dbe64299859d1f"
     },
     {
-      "id": "n_1d3770483ffc5eda",
+      "id": "n_2e54e22cac874bfc",
       "title": {
-        "en": "腾讯混元：Hy4 系列模型单日 Tokens 调用量首次突破 100 万亿",
-        "zh": "腾讯混元：Hy4 系列模型单日 Tokens 调用量首次突破 100 万亿",
-        "original": "腾讯混元：Hy4 系列模型单日 Tokens 调用量首次突破 100 万亿"
+        "en": "Content authenticity and detection tools for generative AI transparency",
+        "zh": "Content authenticity and detection tools for generative AI transparency",
+        "original": "Content authenticity and detection tools for generative AI transparency"
+      },
+      "lang": "en",
+      "url": "https://mistral.ai/news/content-authenticity/",
+      "source": "Mistral AI",
+      "topic": "general",
+      "published_at": "2026-12-02T10:43:32.000Z",
+      "image": "https://mistral.ai/cms-media/api/media/file/cover-mistral-sovereign%20copie.webp"
+    },
+    {
+      "id": "n_3f91f399900a03b3",
+      "title": {
+        "en": "去HDD逛了一圈，我现场做出鸿蒙App了？",
+        "zh": "去HDD逛了一圈，我现场做出鸿蒙App了？",
+        "original": "去HDD逛了一圈，我现场做出鸿蒙App了？"
       },
       "lang": "zh",
-      "url": "https://www.ithome.com/1/035/914.htm",
-      "source": "IT之家",
+      "url": "https://www.bilibili.com/video/av117716094616872",
+      "source": "Bilibili",
       "topic": "coding-agents",
-      "published_at": "2026-12-02T10:36:07.000Z"
+      "published_at": "2026-12-02T10:14:08.000Z"
     },
     {
       "id": "p_f5844f54aabc2965",
@@ -810,20 +1713,6 @@
       "image": "https://image.cnbcfm.com/api/v1/image/108561444-1796132763325-108561444-1796132600591-gettyimages-2307680307-kbd15747_s41hkdxi.jpg?v=1796134471&w=1920&h=1080"
     },
     {
-      "id": "n_30b5b4678ed60791",
-      "title": {
-        "en": "Skills over MCP で作業手順をスキル化し、共通の AGENTS.md を約1/3にした",
-        "zh": "Skills over MCP で作業手順をスキル化し、共通の AGENTS.md を約1/3にした",
-        "original": "Skills over MCP で作業手順をスキル化し、共通の AGENTS.md を約1/3にした"
-      },
-      "lang": "ja",
-      "url": "https://zenn.dev/marvelousu/articles/skills-over-mcp-practice",
-      "source": "Zenn",
-      "topic": "coding-agents",
-      "published_at": "2026-12-02T10:11:11.000Z",
-      "image": "https://res.cloudinary.com/zenn/image/upload/s--o1mr9si4--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Skills%2520over%2520MCP%2520%25E3%2581%25A7%25E4%25BD%259C%25E6%25A5%25AD%25E6%2589%258B%25E9%25A0%2586%25E3%2582%2592%25E3%2582%25B9%25E3%2582%25AD%25E3%2583%25AB%25E5%258C%2596%25E3%2581%2597%25E3%2580%2581%25E5%2585%25B1%25E9%2580%259A%25E3%2581%25AE%2520AGENTS.md%2520%25E3%2582%2592%25E7%25B4%25841%252F3%25E3%2581%25AB%25E3%2581%2597%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Tom%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzZmOWVjOTE5YjEuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
-    },
-    {
       "id": "n_f1864fe97659da81",
       "title": {
         "en": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
@@ -836,75 +1725,6 @@
       "topic": "general",
       "published_at": "2026-12-02T10:00:00.000Z",
       "image": "https://wp.technologyreview.com/wp-content/uploads/2024/01/MIT-TR-Roundtables_12.7-Thumbnail-With-border-2.png?resize=1200,600"
-    },
-    {
-      "id": "n_ec61d04495462809",
-      "title": {
-        "en": "消息称三星考虑收购更多 AI 基础设施和医疗健康企业，缩减手机、家电业务人员规模减少亏损",
-        "zh": "消息称三星考虑收购更多 AI 基础设施和医疗健康企业，缩减手机、家电业务人员规模减少亏损",
-        "original": "消息称三星考虑收购更多 AI 基础设施和医疗健康企业，缩减手机、家电业务人员规模减少亏损"
-      },
-      "lang": "zh",
-      "url": "https://www.ithome.com/1/035/818.htm",
-      "source": "IT之家",
-      "topic": "mobile-ai",
-      "published_at": "2026-12-02T09:51:19.000Z"
-    },
-    {
-      "id": "n_fbcf2e90fced1d94",
-      "title": {
-        "en": "コード0行の非エンジニアがAIと8ヶ月で110万行・テスト約2万個のシステムを破綻させずに育てた4つのルール",
-        "zh": "コード0行の非エンジニアがAIと8ヶ月で110万行・テスト約2万個のシステムを破綻させずに育てた4つのルール",
-        "original": "コード0行の非エンジニアがAIと8ヶ月で110万行・テスト約2万個のシステムを破綻させずに育てた4つのルール"
-      },
-      "lang": "ja",
-      "url": "https://zenn.dev/kabu_vibe/articles/5df0af413b7105",
-      "source": "Zenn",
-      "topic": "coding-agents",
-      "published_at": "2026-12-02T08:46:09.000Z",
-      "image": "https://res.cloudinary.com/zenn/image/upload/s--HuGbC2Wj--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%25890%25E8%25A1%258C%25E3%2581%25AE%25E9%259D%259E%25E3%2582%25A8%25E3%2583%25B3%25E3%2582%25B8%25E3%2583%258B%25E3%2582%25A2%25E3%2581%258CAI%25E3%2581%25A88%25E3%2583%25B6%25E6%259C%2588%25E3%2581%25A7110%25E4%25B8%2587%25E8%25A1%258C%25E3%2583%25BB%25E3%2583%2586%25E3%2582%25B9%25E3%2583%2588%25E7%25B4%25842%25E4%25B8%2587%25E5%2580%258B%25E3%2581%25AE%25E3%2582%25B7%25E3%2582%25B9%25E3%2583%2586%25E3%2583%25A0%25E3%2582%2592%25E7%25A0%25B4%25E7%25B6%25BB%25E3%2581%2595%25E3%2581%259B%25E3%2581%259A%25E3%2581%25AB%25E8%2582%25B2%25E3%2581%25A6%25E3%2581%259F4%25E3%2581%25A4%25E3%2581%25AE%25E3%2583%25AB%25E3%2583%25BC%25E3%2583%25AB%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2589%25E3%2581%258C%25E6%259B%25B8%25E3%2581%2591%25E3%2581%25AA%25E3%2581%258452%25E6%25AD%25B3%25E3%2581%25AE%25E8%2587%25AA%25E5%258B%2595%25E5%25A3%25B2%25E8%25B2%25B7%25E6%2597%25A5%25E8%25AA%258C%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzZmOWJkOTIxN2QuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
-    },
-    {
-      "id": "n_15bdad2e162849af",
-      "title": {
-        "en": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
-        "zh": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
-        "original": "CellGemma – Model built to help accelerate discovery of new cancer therapies"
-      },
-      "lang": "en",
-      "url": "https://deepmind.google/models/gemma/cellgemma/",
-      "source": "Hacker News",
-      "topic": "general",
-      "published_at": "2026-12-02T08:41:23.000Z",
-      "image": "https://lh3.googleusercontent.com/dQ9tFQfbpIo-FZLbCcBjJ7xllFjnY5JFTTBGJTEO1nJMIN0jR23KxCndD5f81bqZw3SY7BWN1XqlclC_tisaqrWFueleAYS8XtrGdDAOQsf2CFX0=w1200-h630-n-nu-rw"
-    },
-    {
-      "id": "n_61429ec3a3105fd8",
-      "title": {
-        "en": "MCPサーバーからスキルを配布してみたら思ったより使いどころが難しかった話",
-        "zh": "MCPサーバーからスキルを配布してみたら思ったより使いどころが難しかった話",
-        "original": "MCPサーバーからスキルを配布してみたら思ったより使いどころが難しかった話"
-      },
-      "lang": "ja",
-      "url": "https://zenn.dev/takeyuwebinc/articles/e90a3c5bffe395",
-      "source": "Zenn",
-      "topic": "coding-agents",
-      "published_at": "2026-12-02T08:34:58.000Z",
-      "image": "https://res.cloudinary.com/zenn/image/upload/s--bP0vefRk--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:MCP%25E3%2582%25B5%25E3%2583%25BC%25E3%2583%2590%25E3%2583%25BC%25E3%2581%258B%25E3%2582%2589%25E3%2582%25B9%25E3%2582%25AD%25E3%2583%25AB%25E3%2582%2592%25E9%2585%258D%25E5%25B8%2583%25E3%2581%2597%25E3%2581%25A6%25E3%2581%25BF%25E3%2581%259F%25E3%2582%2589%25E6%2580%259D%25E3%2581%25A3%25E3%2581%259F%25E3%2582%2588%25E3%2582%258A%25E4%25BD%25BF%25E3%2581%2584%25E3%2581%25A9%25E3%2581%2593%25E3%2582%258D%25E3%2581%258C%25E9%259B%25A3%25E3%2581%2597%25E3%2581%258B%25E3%2581%25A3%25E3%2581%259F%25E8%25A9%25B1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:takeyuweb%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2UwMjNiOGM3N2MuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:%25E3%2582%25BF%25E3%2582%25B1%25E3%2583%25A6%25E3%2583%25BC%25E3%2583%25BB%25E3%2582%25A6%25E3%2582%25A7%25E3%2583%2596%25E6%25A0%25AA%25E5%25BC%258F%25E4%25BC%259A%25E7%25A4%25BE%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzI3YmYyNDVmOWMuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
-    },
-    {
-      "id": "n_7ab8cf5b4ed5a5ad",
-      "title": {
-        "en": "ChatGPTとCodexの利用枠は12月から共有へ：Instant・Thinkingとトークン計上の違い",
-        "zh": "ChatGPTとCodexの利用枠は12月から共有へ：Instant・Thinkingとトークン計上の違い",
-        "original": "ChatGPTとCodexの利用枠は12月から共有へ：Instant・Thinkingとトークン計上の違い"
-      },
-      "lang": "ja",
-      "url": "https://zenn.dev/sponge841841/articles/2026-11-24-chatgpt-codex-shared-usage",
-      "source": "Zenn",
-      "topic": "consumer-ai-apps",
-      "published_at": "2026-12-02T08:04:55.000Z",
-      "image": "https://res.cloudinary.com/zenn/image/upload/s--ouwnoBnH--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:ChatGPT%25E3%2581%25A8Codex%25E3%2581%25AE%25E5%2588%25A9%25E7%2594%25A8%25E6%259E%25A0%25E3%2581%25AF12%25E6%259C%2588%25E3%2581%258B%25E3%2582%2589%25E5%2585%25B1%25E6%259C%2589%25E3%2581%25B8%25EF%25BC%259AInstant%25E3%2583%25BBThinking%25E3%2581%25A8%25E3%2583%2588%25E3%2583%25BC%25E3%2582%25AF%25E3%2583%25B3%25E8%25A8%2588%25E4%25B8%258A%25E3%2581%25AE%25E9%2581%2595%25E3%2581%2584%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2581%25A1%25E3%2581%25A3%25E3%2581%25A1%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzgzMDYyMzRhYzguanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
     },
     {
       "id": "n_0c0a8ddb8d0e76f8",
@@ -934,18 +1754,18 @@
       "image": "https://avatars.githubusercontent.com/u/224641728?s=60&v=4"
     },
     {
-      "id": "n_b102d164a0deafbb",
+      "id": "n_7a06834cd28ce19f",
       "title": {
-        "en": "別AIへの引き継ぎはなぜうまくいかないのか｜実測から作った引き継ぎスキル",
-        "zh": "別AIへの引き継ぎはなぜうまくいかないのか｜実測から作った引き継ぎスキル",
-        "original": "別AIへの引き継ぎはなぜうまくいかないのか｜実測から作った引き継ぎスキル"
+        "en": "GLM-5.4 is now available on Mistral Cloud, on day zero.",
+        "zh": "GLM-5.4 is now available on Mistral Cloud, on day zero.",
+        "original": "GLM-5.4 is now available on Mistral Cloud, on day zero."
       },
-      "lang": "ja",
-      "url": "https://zenn.dev/anit/articles/c3904022b0dc1e",
-      "source": "Zenn",
-      "topic": "coding-agents",
-      "published_at": "2026-12-02T04:41:30.000Z",
-      "image": "https://res.cloudinary.com/zenn/image/upload/s--QBz03LWw--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E5%2588%25A5AI%25E3%2581%25B8%25E3%2581%25AE%25E5%25BC%2595%25E3%2581%258D%25E7%25B6%2599%25E3%2581%258E%25E3%2581%25AF%25E3%2581%25AA%25E3%2581%259C%25E3%2581%2586%25E3%2581%25BE%25E3%2581%258F%25E3%2581%2584%25E3%2581%258B%25E3%2581%25AA%25E3%2581%2584%25E3%2581%25AE%25E3%2581%258B%25EF%25BD%259C%25E5%25AE%259F%25E6%25B8%25AC%25E3%2581%258B%25E3%2582%2589%25E4%25BD%259C%25E3%2581%25A3%25E3%2581%259F%25E5%25BC%2595%25E3%2581%258D%25E7%25B6%2599%25E3%2581%258E%25E3%2582%25B9%25E3%2582%25AD%25E3%2583%25AB%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:AnIT%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2I1YWE1ZmY0MjAuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+      "lang": "en",
+      "url": "https://mistral.ai/news/glm-5-4/",
+      "source": "Mistral AI",
+      "topic": "general",
+      "published_at": "2026-12-02T05:19:19.000Z",
+      "image": "https://mistral.ai/cms-media/api/media/file/cover-mistral-sovereign%20copie.webp"
     },
     {
       "id": "n_56c601fff1b5b598",
@@ -960,20 +1780,6 @@
       "topic": "personal-ai-systems",
       "published_at": "2026-12-02T03:37:31.000Z",
       "image": "https://avatars.githubusercontent.com/in/15368?s=60&v=4"
-    },
-    {
-      "id": "n_af2306a147fba56a",
-      "title": {
-        "en": "Repository Is Maintained by the New Official Heretic Community",
-        "zh": "Repository Is Maintained by the New Official Heretic Community",
-        "original": "Repository Is Maintained by the New Official Heretic Community"
-      },
-      "lang": "en",
-      "url": "https://github.com/Vinay-Umrethe/heretic",
-      "source": "Hacker News",
-      "topic": "general",
-      "published_at": "2026-12-02T02:30:49.000Z",
-      "image": "https://opengraph.githubassets.com/06f366b09be2c7b6efbcf789ad80e8a8ac87da5b0e3310f997bd35e27e308223/Vinay-Umrethe/heretic"
     },
     {
       "id": "n_91fae2cb0a63160d",
@@ -1001,6 +1807,20 @@
       "source": "Bilibili",
       "topic": "coding-agents",
       "published_at": "2026-12-02T01:17:22.000Z"
+    },
+    {
+      "id": "n_a7ba952ed867e5a7",
+      "title": {
+        "en": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+        "zh": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+        "original": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots"
+      },
+      "lang": "en",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "source": "OpenAI",
+      "topic": "consumer-ai-apps",
+      "published_at": "2026-12-02T01:05:00.000Z",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/17cVvR9c9ngp0cAHLQkWQW/51d77b4b54aca84dcbc0e8b4f41c111d/openai-salesforce-partnership-social.png?w=1600&h=900&fit=fill"
     },
     {
       "id": "n_695d81b8a072c582",
@@ -1099,32 +1919,6 @@
       "image": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-2205754389.jpg?w=1024"
     },
     {
-      "id": "n_1c16fa455d9453d4",
-      "title": {
-        "en": "曾估值超 10 亿美元，破产的 Character.AI 拟以 1000 万美元向匿名竞标者出售 2100 万美国用户的数据",
-        "zh": "曾估值超 10 亿美元，破产的 Character.AI 拟以 1000 万美元向匿名竞标者出售 2100 万美国用户的数据",
-        "original": "曾估值超 10 亿美元，破产的 Character.AI 拟以 1000 万美元向匿名竞标者出售 2100 万美国用户的数据"
-      },
-      "lang": "zh",
-      "url": "https://www.ithome.com/1/035/401.htm",
-      "source": "IT之家",
-      "topic": "consumer-ai-apps",
-      "published_at": "2026-12-01T23:43:19.000Z"
-    },
-    {
-      "id": "n_34f6beca9dba5367",
-      "title": {
-        "en": "三星自研 Exynos 2700 芯片 AI 算力曝光：较 Exynos 2600 最多高约 35%",
-        "zh": "三星自研 Exynos 2700 芯片 AI 算力曝光：较 Exynos 2600 最多高约 35%",
-        "original": "三星自研 Exynos 2700 芯片 AI 算力曝光：较 Exynos 2600 最多高约 35%"
-      },
-      "lang": "zh",
-      "url": "https://www.ithome.com/1/035/394.htm",
-      "source": "IT之家",
-      "topic": "mobile-ai",
-      "published_at": "2026-12-01T23:21:58.000Z"
-    },
-    {
       "id": "n_2181f5b22a9f498d",
       "title": {
         "en": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
@@ -1139,33 +1933,6 @@
       "image": "https://iprsoftwaremedia.com/219/files/202612/accc0f4c9fca7870ca37e8f4dab4b97e/6b0f54e43d63321b41b08339_kari-briski-spotlight-1920x1080-1-842x450/kari-briski-spotlight-1920x1080-1-842x450_thmb.jpg?v=fe5bd567-80bd-444a-9e40-99bdfde367d9"
     },
     {
-      "id": "n_3d4a5203e710d1fd",
-      "title": {
-        "en": "三星 AI 电视商标 TVi 申请曝光，参考手机品类划分 Core / Pro / Ultra 档位",
-        "zh": "三星 AI 电视商标 TVi 申请曝光，参考手机品类划分 Core / Pro / Ultra 档位",
-        "original": "三星 AI 电视商标 TVi 申请曝光，参考手机品类划分 Core / Pro / Ultra 档位"
-      },
-      "lang": "zh",
-      "url": "https://www.ithome.com/1/035/388.htm",
-      "source": "IT之家",
-      "topic": "mobile-ai",
-      "published_at": "2026-12-01T23:03:18.000Z"
-    },
-    {
-      "id": "n_bf304a9e9306fc0b",
-      "title": {
-        "en": "iOS 27.3 Cuts Siri AI Daily Usage Limits by Up to 94%, Even with iCloud+",
-        "zh": "iOS 27.3 Cuts Siri AI Daily Usage Limits by Up to 94%, Even with iCloud+",
-        "original": "iOS 27.3 Cuts Siri AI Daily Usage Limits by Up to 94%, Even with iCloud+"
-      },
-      "lang": "en",
-      "url": "https://www.macobserver.com/news/ios-27-3-cuts-siri-ai-daily-usage-limits-by-up-to-94-even-with-icloud/",
-      "source": "Hacker News",
-      "topic": "mobile-ai",
-      "published_at": "2026-12-01T22:28:49.000Z",
-      "image": "https://www.macobserver.com/wp-content/uploads/2026/06/How-to-Use-Siri-AI-in-iOS-27.png"
-    },
-    {
       "id": "n_24416d2f30db07be",
       "title": {
         "en": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
@@ -1178,20 +1945,6 @@
       "topic": "general",
       "published_at": "2026-12-01T22:23:50.000Z",
       "image": "https://iprsoftwaremedia.com/219/files/202612/1c890693689947ac837dab79b633fabe/6b0f49283d6332e27ef104fe_26gtc-dc-dc61123-rrb-Building-Trust-in-the-Age-of-Agents-DEB36404-842x450/26gtc-dc-dc61123-rrb-Building-Trust-in-the-Age-of-Agents-DEB36404-842x450_thmb.jpg?v=97ed1bac-41d1-4ec8-a0db-c0d0409c356e"
-    },
-    {
-      "id": "n_5ec669379166e557",
-      "title": {
-        "en": "How to dehumanize AI chatbots",
-        "zh": "How to dehumanize AI chatbots",
-        "original": "How to dehumanize AI chatbots"
-      },
-      "lang": "en",
-      "url": "https://www.machinesociety.ai/p/how-to-dehumanize-ai-chatbots",
-      "source": "Hacker News",
-      "topic": "consumer-ai-apps",
-      "published_at": "2026-12-01T22:23:17.000Z",
-      "image": "https://substackcdn.com/image/fetch/$s_!5MsM!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff40242d2-9a23-4c51-9e82-50e3c0534e49_6601x4401.jpeg"
     },
     {
       "id": "n_34a3a49e940f5288",
@@ -1318,34 +2071,6 @@
       "published_at": "2026-12-01T21:29:07.000Z"
     },
     {
-      "id": "n_7c028fb6c42e3c9c",
-      "title": {
-        "en": "Character.AI to auction chats from 2.1M minors’ accounts, 42 AGs sue to stop it",
-        "zh": "Character.AI to auction chats from 2.1M minors’ accounts, 42 AGs sue to stop it",
-        "original": "Character.AI to auction chats from 2.1M minors’ accounts, 42 AGs sue to stop it"
-      },
-      "lang": "en",
-      "url": "https://fortune.com/2026/11/30/character-ai-auction-chats-2-1-million-minors-42-attorneys-general/",
-      "source": "Hacker News",
-      "topic": "consumer-ai-apps",
-      "published_at": "2026-12-01T21:20:50.000Z",
-      "image": "https://fortune.com/img-assets/wp-content/uploads/2026/11/GettyImages-2216108329-e1796060458515.jpg?resize=1200,600"
-    },
-    {
-      "id": "n_5275c82aad4f6e23",
-      "title": {
-        "en": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
-        "zh": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
-        "original": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)"
-      },
-      "lang": "en",
-      "url": "https://caveman.so/news/introducing-caveling-2-mini",
-      "source": "Hacker News",
-      "topic": "general",
-      "published_at": "2026-12-01T21:20:01.000Z",
-      "image": "https://caveman.so/news/introducing-caveling-2-mini/og.png"
-    },
-    {
       "id": "n_fa77d680c550e4e2",
       "title": {
         "en": "Upcoming GitHub platform limits protect the customer experience",
@@ -1374,20 +2099,6 @@
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS505_QUANTUM_COMPUTING_A.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
     },
     {
-      "id": "n_c6155b2c0e2141dd",
-      "title": {
-        "en": "There’s a lot of open-source robotics data all of a sudden",
-        "zh": "There’s a lot of open-source robotics data all of a sudden",
-        "original": "There’s a lot of open-source robotics data all of a sudden"
-      },
-      "lang": "en",
-      "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
-      "source": "TechCrunch",
-      "topic": "general",
-      "published_at": "2026-12-01T20:50:04.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/11/IMG_1827-rotated.jpg?resize=900,1200"
-    },
-    {
       "id": "n_e0c5c7bb92c3af66",
       "title": {
         "en": "AT Protocol: The Spaces Public Beta is Now Live",
@@ -1413,20 +2124,6 @@
       "topic": "general",
       "published_at": "2026-12-01T20:42:45.000Z",
       "image": "https://media.wired.com/photos/6b0db87536ddeb589ef175ca/master/pass/Science_Elonneuralink_v3.jpg"
-    },
-    {
-      "id": "n_0f65093ae91ea212",
-      "title": {
-        "en": "Apple prepares to expand App Store subscriptions to groups and organizations",
-        "zh": "Apple prepares to expand App Store subscriptions to groups and organizations",
-        "original": "Apple prepares to expand App Store subscriptions to groups and organizations"
-      },
-      "lang": "en",
-      "url": "https://9to5mac.com/2026/12/01/apple-prepares-to-expand-app-store-subscriptions-to-groups-and-organizations/",
-      "source": "9to5Mac",
-      "topic": "consumer-ai-apps",
-      "published_at": "2026-12-01T20:39:45.000Z",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/app-store-group.jpg?quality=82&strip=all&resize=1200,628"
     },
     {
       "id": "p_cf0a7c37534014a3",
@@ -1471,34 +2168,6 @@
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-01-at-12.10.10-PM.png?quality=90&strip=all&crop=0%2C12.892192456147%2C100%2C74.215615087706&w=1200"
     },
     {
-      "id": "n_72b12d5a9fa43cb2",
-      "title": {
-        "en": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
-        "zh": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
-        "original": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations"
-      },
-      "lang": "en",
-      "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
-      "source": "TechCrunch",
-      "topic": "general",
-      "published_at": "2026-12-01T20:16:23.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2151031610.jpeg?resize=1200,900"
-    },
-    {
-      "id": "n_c03e2bf59033e868",
-      "title": {
-        "en": "Meta’s Muse Charm is officially on sale",
-        "zh": "Meta’s Muse Charm is officially on sale",
-        "original": "Meta’s Muse Charm is officially on sale"
-      },
-      "lang": "en",
-      "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
-      "source": "TechCrunch",
-      "topic": "ai-wearables",
-      "published_at": "2026-12-01T20:11:18.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/09/meta-muse-charm.png?resize=1200,667"
-    },
-    {
       "id": "n_7ac3b9b814c50b18",
       "title": {
         "en": "The GitHub command palette, rebuilt",
@@ -1511,20 +2180,6 @@
       "topic": "general",
       "published_at": "2026-12-01T20:08:10.000Z",
       "image": "https://blog.github.com/media/changelog/a-rebuilt-command-palette-is-now-generally-available/header.png"
-    },
-    {
-      "id": "n_96b5c917a0287866",
-      "title": {
-        "en": "9to5Mac Daily: December 1, 2026 – Apple’s Siri AI partnerships, more",
-        "zh": "9to5Mac Daily: December 1, 2026 – Apple’s Siri AI partnerships, more",
-        "original": "9to5Mac Daily: December 1, 2026 – Apple’s Siri AI partnerships, more"
-      },
-      "lang": "en",
-      "url": "https://9to5mac.com/2026/12/01/daily-december-1-2026/",
-      "source": "9to5Mac",
-      "topic": "mobile-ai",
-      "published_at": "2026-12-01T19:54:03.000Z",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2021/12/9to5Mac-Daily-art-lead.jpg?quality=82&strip=all&resize=1200,628"
     },
     {
       "id": "n_19b880a89a204b87",
@@ -1666,20 +2321,6 @@
       "image": "https://www.androidauthority.com/wp-content/uploads/2026/05/Open-AI-ChatGPT-logo-on-phone-stock-photo-9.jpg"
     },
     {
-      "id": "n_a3e131a98cf5c23e",
-      "title": {
-        "en": "Apple releases iOS 27.3 public beta 3, here’s what’s new",
-        "zh": "Apple releases iOS 27.3 public beta 3, here’s what’s new",
-        "original": "Apple releases iOS 27.3 public beta 3, here’s what’s new"
-      },
-      "lang": "en",
-      "url": "https://9to5mac.com/2026/12/01/apple-releases-ios-27-3-public-beta-3-heres-whats-new/",
-      "source": "9to5Mac",
-      "topic": "mobile-ai",
-      "published_at": "2026-12-01T18:05:03.000Z",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/iOS-27.3-public.jpg?quality=82&strip=all&resize=1200,628"
-    },
-    {
       "id": "n_8b5c671d2ff05c64",
       "title": {
         "en": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
@@ -1692,20 +2333,6 @@
       "topic": "general",
       "published_at": "2026-12-01T18:00:22.000Z",
       "image": "https://iprsoftwaremedia.com/219/files/202612/bf218fbfbc5a027c5360173485b48409/6b0f0b733d6332b54edec46c_logo-lockup-press-aws-1920x1080-1-842x450/logo-lockup-press-aws-1920x1080-1-842x450_thmb.jpg?v=625d39b8-a769-4da9-a01b-e97dfaed279e"
-    },
-    {
-      "id": "n_62fe7566e112f14c",
-      "title": {
-        "en": "ChatGPT’s College Planner completes its rollout to US teens",
-        "zh": "ChatGPT’s College Planner completes its rollout to US teens",
-        "original": "ChatGPT’s College Planner completes its rollout to US teens"
-      },
-      "lang": "en",
-      "url": "https://9to5mac.com/2026/12/01/chatgpts-college-planner-completes-its-rollout-to-us-teens/",
-      "source": "9to5Mac",
-      "topic": "consumer-ai-apps",
-      "published_at": "2026-12-01T18:00:00.000Z",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/chatgpt-college-planner.webp?resize=1200,628"
     },
     {
       "id": "n_cb5610c24606adf5",
@@ -1762,6 +2389,20 @@
       "topic": "ai-wearables",
       "published_at": "2026-12-01T17:34:00.000Z",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/lcimg-3879511d-dd3d-430c-8072-616e2dfb3484.jpeg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+    },
+    {
+      "id": "n_012a0c2ec5067a9b",
+      "title": {
+        "en": "Does Training-Free Delegation Improve Cost Efficiency in Multi-Agent Software Engineering Systems? An Empirical Study",
+        "zh": "Does Training-Free Delegation Improve Cost Efficiency in Multi-Agent Software Engineering Systems? An Empirical Study",
+        "original": "Does Training-Free Delegation Improve Cost Efficiency in Multi-Agent Software Engineering Systems? An Empirical Study"
+      },
+      "lang": "en",
+      "url": "https://arxiv.org/abs/2612.02273v1",
+      "source": "arXiv",
+      "topic": "coding-agents",
+      "published_at": "2026-12-01T17:32:23.000Z",
+      "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png"
     },
     {
       "id": "n_78ece0910eb8622c",
@@ -1844,20 +2485,6 @@
       "source": "Bilibili",
       "topic": "coding-agents",
       "published_at": "2026-12-01T16:29:55.000Z"
-    },
-    {
-      "id": "n_d739459edd2a9c22",
-      "title": {
-        "en": "Deals: M5 MacBook Air still $400 off, OLED iPad mini $100 off, M5 iPad Pro $350 off, Series 12 $100 off, more",
-        "zh": "Deals: M5 MacBook Air still $400 off, OLED iPad mini $100 off, M5 iPad Pro $350 off, Series 12 $100 off, more",
-        "original": "Deals: M5 MacBook Air still $400 off, OLED iPad mini $100 off, M5 iPad Pro $350 off, Series 12 $100 off, more"
-      },
-      "lang": "en",
-      "url": "https://9to5mac.com/2026/12/01/deals-m5-macbook-air-oled-ipad-mini-100-off-series-12/",
-      "source": "9to5Mac",
-      "topic": "ai-wearables",
-      "published_at": "2026-12-01T16:29:42.000Z",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Apple-deals-Macbook-Air-Series-12-iPad-mini-OLED.jpg?quality=82&strip=all&resize=1200,628"
     },
     {
       "id": "p_61444d911f5b1f96",
@@ -1943,18 +2570,18 @@
       "image": "https://weli.dev/images/social_card_bg_hu_656ba5a49c23f352.webp"
     },
     {
-      "id": "n_52c9650a4fa6b350",
+      "id": "n_c113f6f4e2858d67",
       "title": {
-        "en": "iOS 27.3: Three new changes just arrived in beta 3",
-        "zh": "iOS 27.3: Three new changes just arrived in beta 3",
-        "original": "iOS 27.3: Three new changes just arrived in beta 3"
+        "en": "AI Coding Agents and Web Accessibility: Keyboard and Screen-Reader Access to Public-Benefit Forms",
+        "zh": "AI Coding Agents and Web Accessibility: Keyboard and Screen-Reader Access to Public-Benefit Forms",
+        "original": "AI Coding Agents and Web Accessibility: Keyboard and Screen-Reader Access to Public-Benefit Forms"
       },
       "lang": "en",
-      "url": "https://9to5mac.com/2026/12/01/ios-27-3-three-new-changes-just-arrived-in-beta-3/",
-      "source": "9to5Mac",
-      "topic": "mobile-ai",
-      "published_at": "2026-12-01T15:28:21.000Z",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/ios-27-3-iphone-fi.jpg?quality=82&strip=all&resize=1200,628"
+      "url": "https://arxiv.org/abs/2612.02028v1",
+      "source": "arXiv",
+      "topic": "coding-agents",
+      "published_at": "2026-12-01T15:28:16.000Z",
+      "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png"
     },
     {
       "id": "n_24249f769a7cf262",
@@ -1969,6 +2596,20 @@
       "topic": "general",
       "published_at": "2026-12-01T15:21:28.000Z",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307195070.jpg?quality=90&strip=all&crop=0%2C10.749469186438%2C100%2C78.501061627125&w=1200"
+    },
+    {
+      "id": "n_c97fd8335c8ed8c6",
+      "title": {
+        "en": "PrevisWorld: Benchmarking Agentic Video Creation through Multi-Level 3D Previsualization",
+        "zh": "PrevisWorld: Benchmarking Agentic Video Creation through Multi-Level 3D Previsualization",
+        "original": "PrevisWorld: Benchmarking Agentic Video Creation through Multi-Level 3D Previsualization"
+      },
+      "lang": "en",
+      "url": "https://arxiv.org/abs/2612.02018v1",
+      "source": "arXiv",
+      "topic": "coding-agents",
+      "published_at": "2026-12-01T15:19:48.000Z",
+      "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png"
     },
     {
       "id": "n_68f08b273e033eea",
@@ -1997,19 +2638,6 @@
       "topic": "mobile-ai",
       "published_at": "2026-12-01T14:55:32.000Z",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/11/STK083_NVIDIA_2_A.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
-    },
-    {
-      "id": "n_e34b5ead8a0daa2b",
-      "title": {
-        "en": "梅赛德斯-奔驰与 Meta 达成战略合作，将 AI 眼镜融入汽车数字化体验",
-        "zh": "梅赛德斯-奔驰与 Meta 达成战略合作，将 AI 眼镜融入汽车数字化体验",
-        "original": "梅赛德斯-奔驰与 Meta 达成战略合作，将 AI 眼镜融入汽车数字化体验"
-      },
-      "lang": "zh",
-      "url": "https://www.ithome.com/1/035/348.htm",
-      "source": "IT之家",
-      "topic": "ai-wearables",
-      "published_at": "2026-12-01T14:27:20.000Z"
     },
     {
       "id": "n_d67c17247bc53687",
@@ -2067,6 +2695,19 @@
       "published_at": "2026-12-01T13:53:48.000Z"
     },
     {
+      "id": "n_360c0feec63b30d2",
+      "title": {
+        "en": "【实测】阶跃星辰Step 5正式版来了，ERP屎山代码实测！",
+        "zh": "【实测】阶跃星辰Step 5正式版来了，ERP屎山代码实测！",
+        "original": "【实测】阶跃星辰Step 5正式版来了，ERP屎山代码实测！"
+      },
+      "lang": "zh",
+      "url": "https://www.bilibili.com/video/av117711245941116",
+      "source": "Bilibili",
+      "topic": "coding-agents",
+      "published_at": "2026-12-01T13:28:57.000Z"
+    },
+    {
       "id": "n_bfcb99626570f6f9",
       "title": {
         "en": "The Download: AI’s impacts on cryptography and medicine",
@@ -2093,20 +2734,6 @@
       "topic": "general",
       "published_at": "2026-12-01T13:00:00.000Z",
       "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/Crowdstrike-Social-Card-cover.png?resize=1200,600"
-    },
-    {
-      "id": "n_8be953f8ef187fc7",
-      "title": {
-        "en": "Leaker claims iPhone 18e will have a Dynamic Island, but reports differ",
-        "zh": "Leaker claims iPhone 18e will have a Dynamic Island, but reports differ",
-        "original": "Leaker claims iPhone 18e will have a Dynamic Island, but reports differ"
-      },
-      "lang": "en",
-      "url": "https://9to5mac.com/2026/12/01/leaker-claims-iphone-18e-will-have-a-dynamic-island-but-reports-differ/",
-      "source": "9to5Mac",
-      "topic": "mobile-ai",
-      "published_at": "2026-12-01T12:24:06.000Z",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/iphone-17-purple-hand.jpg?quality=82&strip=all&resize=1200,628"
     },
     {
       "id": "n_f9c7bc1db09b58d3",
@@ -2163,20 +2790,6 @@
       "published_at": "2026-12-01T11:03:54.000Z"
     },
     {
-      "id": "n_93432cafcb4156a3",
-      "title": {
-        "en": "The Inside Story of How ‘Blade Runner 2099’ Re-Creates One of Sci-Fi’s Most Iconic Worlds",
-        "zh": "The Inside Story of How ‘Blade Runner 2099’ Re-Creates One of Sci-Fi’s Most Iconic Worlds",
-        "original": "The Inside Story of How ‘Blade Runner 2099’ Re-Creates One of Sci-Fi’s Most Iconic Worlds"
-      },
-      "lang": "en",
-      "url": "https://www.wired.com/story/blade-runner-2099-behind-the-scenes/",
-      "source": "Wired",
-      "topic": "general",
-      "published_at": "2026-12-01T11:00:00.000Z",
-      "image": "https://media.wired.com/photos/6b00a81e4b64152328996629/master/pass/Blade-Runner-BTS-Culture-BLDR_S1_SpinnerRock_UT_240903_ENOCLA_00320-1_V5.jpg"
-    },
-    {
       "id": "p_8642e5e6bc202288",
       "title": {
         "en": "🆕 Announcing the NVIDIA Space Computing platform, featuring NVIDIA Kyber Galaxy infrastructure codesigned with @SpaceX. 🛰️",
@@ -2205,34 +2818,6 @@
       "image": "https://iprsoftwaremedia.com/219/files/202612/e1193c8c77964fd21c5f23a9d031dc89/6b0e9aeb3d63328a880270d5_telco-6g-announcement-pr-gtc-dc-2026-social-1920x1080-5956307-842x450/telco-6g-announcement-pr-gtc-dc-2026-social-1920x1080-5956307-842x450_thmb.jpg?v=f94cb3d6-d176-4196-a924-b85619532a9c"
     },
     {
-      "id": "n_d1e5c84e59e957fe",
-      "title": {
-        "en": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
-        "zh": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
-        "original": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit"
-      },
-      "lang": "en",
-      "url": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
-      "source": "NVIDIA Newsroom",
-      "topic": "general",
-      "published_at": "2026-12-01T10:00:47.000Z",
-      "image": "https://iprsoftwaremedia.com/219/files/202612/1122c1d3808510d4c4784ec52811f7da/6b0e9af03d63328a880270dc_gtc-dc-geonemo-842x450/gtc-dc-geonemo-842x450_thmb.jpg?v=6cf824d9-4cc5-47da-b0de-e17dc3994587"
-    },
-    {
-      "id": "n_980f5a5347002d7c",
-      "title": {
-        "en": "NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources",
-        "zh": "NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources",
-        "original": "NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources"
-      },
-      "lang": "en",
-      "url": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/",
-      "source": "NVIDIA Newsroom",
-      "topic": "general",
-      "published_at": "2026-12-01T10:00:31.000Z",
-      "image": "https://iprsoftwaremedia.com/219/files/202612/ce13f4a5ba881303f47f8c84298e9185/6b0e9af43d63328a880270e3_ai-for-science-blog-fusion-corp-blog-1920x1080-6002173-842x450/ai-for-science-blog-fusion-corp-blog-1920x1080-6002173-842x450_thmb.jpg?v=f8f402ac-6ab0-4285-814a-6b70a8e790fe"
-    },
-    {
       "id": "p_60cf7700051efa87",
       "title": {
         "en": "Trump serious about Nvidia stake as White House monitors Huang",
@@ -2247,20 +2832,6 @@
       "image": "https://img.semafor.com/64ba8040e817c66db39566be7cfba8bd01500879-3313x2262.jpg?rect=0,262,3313,1739&w=1200&h=630&q=75&auto=format"
     },
     {
-      "id": "n_73c26aca23de61a1",
-      "title": {
-        "en": "Fairphone adds Android 19 to the Fairphone 5’s software upgrade roadmap",
-        "zh": "Fairphone adds Android 19 to the Fairphone 5’s software upgrade roadmap",
-        "original": "Fairphone adds Android 19 to the Fairphone 5’s software upgrade roadmap"
-      },
-      "lang": "en",
-      "url": "https://www.androidauthority.com/fairphone-5-android-19-update-3741623/",
-      "source": "Android Authority",
-      "topic": "mobile-ai",
-      "published_at": "2026-12-01T09:33:08.000Z",
-      "image": "https://www.androidauthority.com/wp-content/uploads/2023/08/Fairphone-5-10.jpg"
-    },
-    {
       "id": "p_9347c6163037db5f",
       "title": {
         "en": "让 Claude Code 写后端、Codex 写前端，它俩互不认识，中间没有管道。Erwin 最近拆解了 T3 Code 和 Orca 两个开源编排工具，这期按他的思路，把多 Agent 编排器盖成四层楼来讲",
@@ -2273,19 +2844,6 @@
       "topic": "coding-agents",
       "published_at": "2026-12-01T09:22:36.000Z",
       "image": "https://pbs.twimg.com/amplify_video_thumb/2127694473148653568/img/NOJINTJWEwBaHFZz?format=webp&name=large"
-    },
-    {
-      "id": "n_75625e4c4f0aeef2",
-      "title": {
-        "en": "谁信啊？下班不看手机有多爽？实测千问办公2.0",
-        "zh": "谁信啊？下班不看手机有多爽？实测千问办公2.0",
-        "original": "谁信啊？下班不看手机有多爽？实测千问办公2.0"
-      },
-      "lang": "zh",
-      "url": "https://www.bilibili.com/video/av117697891275040",
-      "source": "Bilibili",
-      "topic": "mobile-ai",
-      "published_at": "2026-12-01T09:00:00.000Z"
     },
     {
       "id": "n_a4ef4ae89215ddf3",
@@ -2329,19 +2887,6 @@
       "published_at": "2026-12-01T05:00:22.000Z"
     },
     {
-      "id": "n_754cdafa33bc7aa8",
-      "title": {
-        "en": "循环歌曲｜'智能化的意义，是让生活更方便， 而不是抛下那些走得慢的人’｜《海阔天空尾奏AIの小曲",
-        "zh": "循环歌曲｜'智能化的意义，是让生活更方便， 而不是抛下那些走得慢的人’｜《海阔天空尾奏AIの小曲",
-        "original": "循环歌曲｜'智能化的意义，是让生活更方便， 而不是抛下那些走得慢的人’｜《海阔天空尾奏AIの小曲"
-      },
-      "lang": "ja",
-      "url": "https://www.bilibili.com/video/av117683295099410",
-      "source": "Bilibili",
-      "topic": "mobile-ai",
-      "published_at": "2026-12-01T04:00:00.000Z"
-    },
-    {
       "id": "n_3c9215d1b55b92f7",
       "title": {
         "en": "What’s new in Android’s November 2026 Google System Updates [U]",
@@ -2368,20 +2913,6 @@
       "topic": "general",
       "published_at": "2026-12-01T01:36:00.000Z",
       "image": "https://www.reuters.com/resizer/v2/BJGB7EN7J5MBVCCALK3O3COKEY.jpg?auth=772aace6a2e071aab06840025ff5d652f2e95f752c0c3a155cc07e429d8f52ec&height=1005&width=1920&quality=80&smart=true"
-    },
-    {
-      "id": "n_8cbc0f624bbbac85",
-      "title": {
-        "en": "OpenAI’s dots are everything Siri AI should (and could) be",
-        "zh": "OpenAI’s dots are everything Siri AI should (and could) be",
-        "original": "OpenAI’s dots are everything Siri AI should (and could) be"
-      },
-      "lang": "en",
-      "url": "https://9to5mac.com/2026/11/30/openais-dots-are-everything-siri-ai-should-and-could-be/",
-      "source": "9to5Mac",
-      "topic": "ai-wearables",
-      "published_at": "2026-12-01T00:18:04.000Z",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/openai-dots.jpg?quality=82&strip=all&resize=1200,628"
     },
     {
       "id": "n_1ece534181ca3606",
@@ -2523,20 +3054,6 @@
       "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png"
     },
     {
-      "id": "n_7bc72847fe4120db",
-      "title": {
-        "en": "A mystery cybersecurity paper is sowing panic in the AI world",
-        "zh": "A mystery cybersecurity paper is sowing panic in the AI world",
-        "original": "A mystery cybersecurity paper is sowing panic in the AI world"
-      },
-      "lang": "en",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
-      "source": "The Verge",
-      "topic": "general",
-      "published_at": "2026-11-30T23:06:28.000Z",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25299208/STK453_PRIVACY_E_CVirginia.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200"
-    },
-    {
       "id": "n_c641562b9a5e8a3d",
       "title": {
         "en": "Deprecating redirect URI fragments for OAuth and GitHub Apps",
@@ -2649,20 +3166,6 @@
       "image": "https://github.blog/wp-content/uploads/2026/11/723711140-88c7c120-1ea5-460d-8e10-428faad757b1.jpg"
     },
     {
-      "id": "n_e2dc310baeb88cae",
-      "title": {
-        "en": "Google wants to transform Search into a proactive ‘personal knowledge agent’ powered by your data",
-        "zh": "Google wants to transform Search into a proactive ‘personal knowledge agent’ powered by your data",
-        "original": "Google wants to transform Search into a proactive ‘personal knowledge agent’ powered by your data"
-      },
-      "lang": "en",
-      "url": "https://www.androidauthority.com/google-search-personal-knowledge-agent-3741411/",
-      "source": "Android Authority",
-      "topic": "personal-ai-systems",
-      "published_at": "2026-11-30T21:12:16.000Z",
-      "image": "https://www.androidauthority.com/wp-content/uploads/2025/05/google-ai-mode-vs-google-search-hero-photo-5-scaled.jpg"
-    },
-    {
       "id": "n_fc752a80e7258768",
       "title": {
         "en": "Automation and more in GitHub Copilot for JetBrains",
@@ -2759,20 +3262,6 @@
       "image": "https://pbs.twimg.com/media/HYZLEH9WIAIfj-s.jpg"
     },
     {
-      "id": "n_7558890f92dd990d",
-      "title": {
-        "en": "RoMA: VLM as Universal Robot Policy via Environment Scaling",
-        "zh": "RoMA: VLM as Universal Robot Policy via Environment Scaling",
-        "original": "RoMA: VLM as Universal Robot Policy via Environment Scaling"
-      },
-      "lang": "en",
-      "url": "https://arxiv.org/abs/2611.41797v1",
-      "source": "arXiv",
-      "topic": "coding-agents",
-      "published_at": "2026-11-30T18:21:28.000Z",
-      "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
       "id": "n_3f01dd2ef14acfcd",
       "title": {
         "en": "AI has helped crack the No. 1 problem in math. What now?",
@@ -2785,48 +3274,6 @@
       "topic": "general",
       "published_at": "2026-11-30T18:19:07.000Z",
       "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/math-wn2.jpg?resize=1200,600"
-    },
-    {
-      "id": "n_f644b717264e9ca1",
-      "title": {
-        "en": "GameRecreationBench: Can Multimodal Coding Agents Recreate Games through Interactive Play?",
-        "zh": "GameRecreationBench: Can Multimodal Coding Agents Recreate Games through Interactive Play?",
-        "original": "GameRecreationBench: Can Multimodal Coding Agents Recreate Games through Interactive Play?"
-      },
-      "lang": "en",
-      "url": "https://arxiv.org/abs/2611.41733v1",
-      "source": "arXiv",
-      "topic": "coding-agents",
-      "published_at": "2026-11-30T17:46:11.000Z",
-      "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "id": "n_eef128703d700735",
-      "title": {
-        "en": "npm batch approval releases for staged packages",
-        "zh": "npm batch approval releases for staged packages",
-        "original": "npm batch approval releases for staged packages"
-      },
-      "lang": "en",
-      "url": "https://github.blog/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages",
-      "source": "GitHub Changelog",
-      "topic": "general",
-      "published_at": "2026-11-30T17:36:51.000Z",
-      "image": "https://github.blog/wp-content/uploads/2026/11/Changelog_NewRelease_Unfurl_Centered_npmbatchapproval.jpg"
-    },
-    {
-      "id": "n_51d85365421ece55",
-      "title": {
-        "en": "Automatic amplitude generation with DiaGen",
-        "zh": "Automatic amplitude generation with DiaGen",
-        "original": "Automatic amplitude generation with DiaGen"
-      },
-      "lang": "en",
-      "url": "https://arxiv.org/abs/2611.41668v1",
-      "source": "arXiv",
-      "topic": "coding-agents",
-      "published_at": "2026-11-30T17:17:37.000Z",
-      "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png"
     },
     {
       "id": "n_c4edadac23ce7d8c",
@@ -2996,20 +3443,6 @@
       "image": "https://substackcdn.com/image/youtube/w_728,c_limit/Ud4sQz-5TOk"
     },
     {
-      "id": "n_eb0b655d9eb1a9a1",
-      "title": {
-        "en": "判断だけを返す AI「Jev」の使いどころを試行錯誤した",
-        "zh": "判断だけを返す AI「Jev」の使いどころを試行錯誤した",
-        "original": "判断だけを返す AI「Jev」の使いどころを試行錯誤した"
-      },
-      "lang": "ja",
-      "url": "https://qiita.com/t_maki/items/eaa31395bb216e9ef548",
-      "source": "Qiita",
-      "topic": "coding-agents",
-      "published_at": "2026-11-30T14:09:58.000Z",
-      "image": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkYwJTJGNjgwOTA1JTJGcHJvZmlsZS1pbWFnZXMlMkYxNzMxOTc4NjIyP2l4bGliPXJiLTQuMS4xJmFyPTElM0ExJmZpdD1jcm9wJm1hc2s9ZWxsaXBzZSZiZz1GRkZGRkYmZm09cG5nMzImcz0zNTA0MzIyNzQ2MWY0YzlkZmMyMThkY2ZjNjE4MTQ0NQ%26blend-x%3D120%26blend-y%3D462%26blend-w%3D90%26blend-h%3D90%26blend-mode%3Dnormal%26mark64%3DaHR0cHM6Ly9xaWl0YS1vcmdhbml6YXRpb24taW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1vcmdhbml6YXRpb24taW1hZ2UlMkZlNjNhOWY1YTk0YWZlNWZkYmVhNTRlZWRmNWVhODA5YzA3MGRiNTVhJTJGb3JpZ2luYWwuanBnJTNGMTUwNTI4MDA4ND9peGxpYj1yYi00LjEuMSZ3PTQ0Jmg9NDQmZml0PWNyb3AmbWFzaz1jb3JuZXJzJmNvcm5lci1yYWRpdXM9OCZiZz1GRkZGRkYmYm9yZGVyPTIlMkNGRkZGRkYmZm09cG5nMzImcz1lMWYxNDA5MjA0NWE5NTBlN2ExOWU4OTIzNjRmZWUwYQ%26mark-x%3D186%26mark-y%3D515%26mark-w%3D40%26mark-h%3D40%26s%3Dd7890f3276ef27688b9a81652172cb60?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUU1JTg4JUE0JUU2JTk2JUFEJUUzJTgxJUEwJUUzJTgxJTkxJUUzJTgyJTkyJUU4JUJGJTk0JUUzJTgxJTk5JTIwQUklRTMlODAlOENKZXYlRTMlODAlOEQlRTMlODElQUUlRTQlQkQlQkYlRTMlODElODQlRTMlODElQTklRTMlODElOTMlRTMlODIlOEQlRTMlODIlOTIlRTglQTklQTYlRTglQTElOEMlRTklOEMlQUYlRTglQUElQTQlRTMlODElOTclRTMlODElOUYmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz1iZjk3MTAxODlhNmVjYzBlMjg0MWQwN2E0MGVhNzNhNg&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDB0X21ha2kmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz05YTJiY2FkODY1MjdjODU5MjNiN2FiMTAwNzYyNzY3Mw&blend-x=242&blend-y=454&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&txt64=5qCq5byP5Lya56S-5pel5pys44K344K544OG44Og5oqA56CU&txt-x=242&txt-y=539&txt-width=838&txt-clip=end%2Cellipsis&txt-color=%231E2121&txt-font=Hiragino%20Sans%20W6&txt-size=28&s=c91752234d5d367336a8653c295747eb"
-    },
-    {
       "id": "p_03d73f7cd754740d",
       "title": {
         "en": "In between meals and football games, I found time for a personal project this Thanksgiving - a programming language designed for…",
@@ -3022,20 +3455,6 @@
       "topic": "coding-agents",
       "published_at": "2026-11-30T14:05:45.000Z",
       "image": "https://pbs.twimg.com/card_img/2127403609310814208/5uS_8T1T?format=jpg&name=medium"
-    },
-    {
-      "id": "n_8b9bb7bf19ad3503",
-      "title": {
-        "en": "Best Cyber Monday deals: Google, Samsung, new Kindles, Echo, Anker, more",
-        "zh": "Best Cyber Monday deals: Google, Samsung, new Kindles, Echo, Anker, more",
-        "original": "Best Cyber Monday deals: Google, Samsung, new Kindles, Echo, Anker, more"
-      },
-      "lang": "en",
-      "url": "https://9to5google.com/2026/11/30/best-cyber-monday-deals-google-samsung-kindle-echo/",
-      "source": "9to5Google",
-      "topic": "mobile-ai",
-      "published_at": "2026-11-30T14:01:14.000Z",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/11/Best-Cyber-Monday-deals-Android-Google-Samsung-2026.jpg?quality=82&strip=all&resize=1200,628"
     },
     {
       "id": "n_466eb818f2f37ec0",
@@ -3206,20 +3625,6 @@
       "image": "https://opengraph.githubassets.com/21008729fdd6dc5c7af4293b7ce5aad0257d57a6e42a604789bab6eaf6470e2c/xuliang2024/wechat-notify-agent"
     },
     {
-      "id": "n_96eacb7a2f3f793c",
-      "title": {
-        "en": "Amazon’s giant 2026 Cyber Monday main event sale now live! Millions of deals for today only",
-        "zh": "Amazon’s giant 2026 Cyber Monday main event sale now live! Millions of deals for today only",
-        "original": "Amazon’s giant 2026 Cyber Monday main event sale now live! Millions of deals for today only"
-      },
-      "lang": "en",
-      "url": "https://9to5toys.com/2026/11/30/amazon-2026-cyber-monday-sale-now-live/",
-      "source": "9to5Google",
-      "topic": "ai-wearables",
-      "published_at": "2026-11-30T08:01:44.000Z",
-      "image": "https://9to5toys.com/wp-content/uploads/sites/5/2026/11/Amazon-Cyber-Monday-2026-now-live.jpg?quality=82&strip=all&resize=1200,628"
-    },
-    {
       "id": "n_56ed04547c658dca",
       "title": {
         "en": "Netomi unlocks the agentic web for the enterprise",
@@ -3232,34 +3637,6 @@
       "topic": "general",
       "published_at": "2026-11-30T08:00:00.000Z",
       "image": "https://images.ctfassets.net/kftzwdyauwt9/1cciROJdXYO19P5WOvGQYF/4eec6a1c63d6a8dd0b38b93ab7a583c7/netomi-texture-b-seo.png?w=1600&h=900&fit=fill"
-    },
-    {
-      "id": "n_2cb265dc8cfa5f83",
-      "title": {
-        "en": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
-        "zh": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
-        "original": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of"
-      },
-      "lang": "en",
-      "url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
-      "source": "Wired",
-      "topic": "consumer-ai-apps",
-      "published_at": "2026-11-30T08:00:00.000Z",
-      "image": "https://media.wired.com/photos/6b05f7489c1c2c0e9c925d88/master/pass/Security_TheFirstEnd-to-EndEncryptedAIChatbotHasArrive.gif"
-    },
-    {
-      "id": "n_7ad943940759cd89",
-      "title": {
-        "en": "‘Like Being Friends With Your Drug Dealer’: Inside AA for AI",
-        "zh": "‘Like Being Friends With Your Drug Dealer’: Inside AA for AI",
-        "original": "‘Like Being Friends With Your Drug Dealer’: Inside AA for AI"
-      },
-      "lang": "en",
-      "url": "https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/",
-      "source": "Wired",
-      "topic": "consumer-ai-apps",
-      "published_at": "2026-11-30T07:00:00.000Z",
-      "image": "https://media.wired.com/photos/6afcd5f19b8ae6ebe897d2d8/master/pass/business_alcoholics_anonymous_ai.jpg"
     },
     {
       "id": "n_03760993d0e367ed",
@@ -3456,6 +3833,20 @@
       "topic": "general",
       "published_at": "2026-11-30T00:00:00.000Z",
       "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "id": "n_7bede08253ad89cd",
+      "title": {
+        "en": "On the Efficiency of Structured Pruning in Small Language Model Pretraining",
+        "zh": "On the Efficiency of Structured Pruning in Small Language Model Pretraining",
+        "original": "On the Efficiency of Structured Pruning in Small Language Model Pretraining"
+      },
+      "lang": "en",
+      "url": "https://machinelearning.apple.com/research/efficiency-structured-pruning",
+      "source": "Apple Machine Learning Research",
+      "topic": "general",
+      "published_at": "2026-11-30T00:00:00.000Z",
+      "image": "https://mlr.cdn-apple.com/media/Home_1200x630_48225d82e9.png"
     },
     {
       "id": "p_bac68c4c09ffe7d6",
@@ -4167,20 +4558,6 @@
       "image": "https://i.guim.co.uk/img/media/bf6bce003fbe74cd0f36f89414dd7b2fb6f3888f/996_0_5020_4016/master/5020.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=6e41aab7f165bd34c72c23b2fdf8e018"
     },
     {
-      "id": "n_b57a6df614de1e16",
-      "title": {
-        "en": "Claude sabotaging SOTA ML research tasks",
-        "zh": "Claude sabotaging SOTA ML research tasks",
-        "original": "Claude sabotaging SOTA ML research tasks"
-      },
-      "lang": "en",
-      "url": "https://twitter.com/RealAstropulse/status/2126119408997466389",
-      "source": "Hacker News (top, 150+ pts)",
-      "topic": "general",
-      "published_at": "2026-11-27T08:28:08.000Z",
-      "image": "https://pbs.twimg.com/media/HYF66EGWIAAF9lx?format=webp&name=large"
-    },
-    {
       "id": "p_128bc111966116b1",
       "title": {
         "en": "価格.comのAI駆動による全面刷新の現在地と振り返り",
@@ -4442,20 +4819,6 @@
       "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iakUPTFDW_Ms/v1/1200x799.jpg"
     },
     {
-      "id": "n_02a088434703556c",
-      "title": {
-        "en": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-        "zh": "介绍面向AMD Ryzen和Radeon的llama.cpp基准测试仪表盘",
-        "original": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon"
-      },
-      "lang": "en",
-      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-      "source": "Hugging Face Blog",
-      "topic": "personal-ai-systems",
-      "published_at": "2026-11-26T11:37:17.000Z",
-      "image": "https://cdn-uploads.huggingface.co/production/uploads/67289c93ff90038d9a6e5675/tbIvyMSISXCm64WYP3atl.png"
-    },
-    {
       "id": "p_985aa5b7408e2640",
       "title": {
         "en": "Apple Faces Korean Regulator Review Over iPhone 16 AI Advertising",
@@ -4677,20 +5040,6 @@
       "published_at": "2026-11-26T00:00:00.000Z"
     },
     {
-      "id": "n_c0d40e212e2d5948",
-      "title": {
-        "en": "Copilot code review billing will default to the organization",
-        "zh": "Copilot代码审查费用将默认由组织承担",
-        "original": "Copilot code review billing will default to the organization"
-      },
-      "lang": "en",
-      "url": "https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization",
-      "source": "GitHub Changelog",
-      "topic": "general",
-      "published_at": "2026-11-25T22:18:03.000Z",
-      "image": "https://github.blog/wp-content/themes/github-2021-child/dist/img/social-v3-improvements.jpg"
-    },
-    {
       "id": "p_8bf1664c9f561d5e",
       "title": {
         "en": "I deleted Linux completely, baked Qwen3-0.6B into a 24 KB pure x86-64 assembly OS, and it runs up to 54% faster than native Linux llama.cpp.",
@@ -4705,62 +5054,6 @@
       "image": "https://pbs.twimg.com/ext_tw_video_thumb/2125681516449550336/pu/img/HrWdYggoykJJTNeE?format=webp&name=large"
     },
     {
-      "id": "n_0701b6365593a13f",
-      "title": {
-        "en": "Mixture-of-Loops Transformer",
-        "zh": "循环混合转换器",
-        "original": "Mixture-of-Loops Transformer"
-      },
-      "lang": "en",
-      "url": "https://arxiv.org/abs/2611.34923v1",
-      "source": "arXiv cs.CL",
-      "topic": "general",
-      "published_at": "2026-11-25T18:58:53.000Z",
-      "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "id": "n_38d96de02cd0e1d5",
-      "title": {
-        "en": "DRBench Pro: A Knowledge-Centric Benchmark for Professional Deep Research Agents",
-        "zh": "DRBench Pro: A Knowledge-Centric Benchmark for Professional Deep Research Agents",
-        "original": "DRBench Pro: A Knowledge-Centric Benchmark for Professional Deep Research Agents"
-      },
-      "lang": "en",
-      "url": "https://arxiv.org/abs/2611.34852v1",
-      "source": "arXiv cs.AI",
-      "topic": "general",
-      "published_at": "2026-11-25T18:25:30.000Z",
-      "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "id": "n_86b16d1b32dcca07",
-      "title": {
-        "en": "Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models",
-        "zh": "Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models",
-        "original": "Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models"
-      },
-      "lang": "en",
-      "url": "https://arxiv.org/abs/2611.34813v1",
-      "source": "arXiv cs.AI",
-      "topic": "coding-agents",
-      "published_at": "2026-11-25T18:01:22.000Z",
-      "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "id": "n_1e213fee8e744895",
-      "title": {
-        "en": "HOG-WAM: Improving Visual Robustness through Future Gradient Prediction",
-        "zh": "HOG-WAM：通过未来梯度预测提升视觉鲁棒性",
-        "original": "HOG-WAM: Improving Visual Robustness through Future Gradient Prediction"
-      },
-      "lang": "en",
-      "url": "https://arxiv.org/abs/2611.34811v1",
-      "source": "arXiv cs.AI",
-      "topic": "general",
-      "published_at": "2026-11-25T17:59:24.000Z",
-      "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
       "id": "p_92419877312e3e17",
       "title": {
         "en": "Character.AI’s plan to auction off users’ private chats challenged by state AGs",
@@ -4773,61 +5066,6 @@
       "topic": "consumer-ai-apps",
       "published_at": "2026-11-25T17:35:00.000Z",
       "image": "https://techcrunch.com/wp-content/uploads/2024/06/Character-Calls-Image-feat.jpg?resize=1200,675"
-    },
-    {
-      "id": "n_8bc07deb0c8ad96d",
-      "title": {
-        "en": "How Anthropic builds software in 2026 with Katelyn Lesse",
-        "zh": "How Anthropic builds software in 2026 with Katelyn Lesse",
-        "original": "How Anthropic builds software in 2026 with Katelyn Lesse"
-      },
-      "lang": "en",
-      "url": "https://newsletter.pragmaticengineer.com/p/how-anthropic-builds-software-in",
-      "source": "The Pragmatic Engineer",
-      "topic": "general",
-      "published_at": "2026-11-25T17:31:32.000Z",
-      "image": "https://substackcdn.com/image/fetch/$s_!MUG0!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff7f42984-2bb8-4041-bee8-3c81b2fa48ab_1280x720.png"
-    },
-    {
-      "id": "n_e2ee4ad335699ba8",
-      "title": {
-        "en": "Verifiable Social Reasoning for LLM Assistants",
-        "zh": "适用于大语言模型助手的可验证社会推理",
-        "original": "Verifiable Social Reasoning for LLM Assistants"
-      },
-      "lang": "en",
-      "url": "https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/",
-      "source": "Google Research",
-      "topic": "general",
-      "published_at": "2026-11-25T17:10:27.000Z",
-      "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/VerifiableSocialReasoning1-UserMediatedReality.png"
-    },
-    {
-      "id": "n_d8155ccb000d3ebc",
-      "title": {
-        "en": "Maco-RL: Scaling Agent Capabilities with Mixed-Task Reinforcement Learning",
-        "zh": "Maco-RL: Scaling Agent Capabilities with Mixed-Task Reinforcement Learning",
-        "original": "Maco-RL: Scaling Agent Capabilities with Mixed-Task Reinforcement Learning"
-      },
-      "lang": "en",
-      "url": "https://arxiv.org/abs/2611.34703v1",
-      "source": "arXiv cs.AI",
-      "topic": "general",
-      "published_at": "2026-11-25T16:59:27.000Z",
-      "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "id": "n_bf23a0f9d78a9d8d",
-      "title": {
-        "en": "School Day | Make a day do anything with ChatGPT (Official)",
-        "zh": "学校日 | 用ChatGPT让一天变得无所不能（官方）",
-        "original": "School Day | Make a day do anything with ChatGPT (Official)"
-      },
-      "lang": "en",
-      "url": "https://www.youtube.com/watch?v=kfGYU_-SuaE",
-      "source": "YouTube · OpenAI",
-      "topic": "consumer-ai-apps",
-      "published_at": "2026-11-25T16:45:33.000Z"
     },
     {
       "id": "p_e065a02430bef179",

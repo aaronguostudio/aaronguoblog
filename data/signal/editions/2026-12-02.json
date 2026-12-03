@@ -1,0 +1,67 @@
+{
+  "cover": "editorial",
+  "date": "2026-12-02",
+  "headline": {
+    "en": "What are you approving when you’re away from your desk?",
+    "zh": "离开电脑后，你凭什么批准 Agent 的下一步？"
+  },
+  "intro": {
+    "en": "JetBrains shows the command on your phone. Claude lets you grant a tool permission from your watch. Grafana’s open-source tool shows what a coding agent did on your machine.",
+    "zh": "JetBrains 把待执行的命令发到手机上，Claude 让人在手表上决定工具能不能用，Grafana 则把编程 Agent 的运行记录留在本机。屏幕变小之后，什么信息得跟着审批一起走？"
+  },
+  "items": [
+    {
+      "id": "p_a921f6c44ebc51e1",
+      "title": {
+        "en": "Put the proposed action on the phone",
+        "zh": "手机上能看到它想执行的那条命令"
+      },
+      "note": {
+        "en": "JetBrains says Air shows the exact command or file edit before you approve or reject it on iOS or Android. The response goes back to the same IDE session. For local work, the IDE and computer still need to be running. The walkthrough shows what reaches the phone. It leaves open whether a short view gives you enough context to judge a consequential edit.",
+        "zh": "JetBrains 的演示显示，Air 会把拟执行的命令或文件改动发到手机上。你可以批准或拒绝，同一条 IDE 会话随即收到结果。接的是本地会话时，电脑要保持唤醒，IDE 也要开着。演示说明了手机上能看到什么。遇上牵涉多个文件的改动，屏幕上的信息够不够做判断，还得看任务。"
+      },
+      "evidence": "https://blog.jetbrains.com/air/2026/12/air-mobile-app/",
+      "discovery": "https://blog.jetbrains.com/air/2026/12/air-mobile-app/"
+    },
+    {
+      "id": "p_cf0a7c37534014a3",
+      "title": {
+        "en": "A tap can outlast the request",
+        "zh": "在手表上点一下，授权可能延续到下次"
+      },
+      "note": {
+        "en": "Anthropic’s watch guide says you can open the details of a connected-tool request, then allow it once, always allow it or decline. For supported tools, always allow applies across Claude. Requests for location, calendar and reminders only offer a one-time choice or decline. The guide shows these choices for connected tools such as a messaging integration, with limits that vary by request.",
+        "zh": "Anthropic 的手表使用指南说，Claude 申请调用连接工具时，可以先打开详情，再选仅允许一次、始终允许或拒绝。对支持的工具，「始终允许」会在其他 Claude 使用场景里继续生效。位置、日历和提醒事项的请求只有单次允许和拒绝两个选项。这份指南展示的是发消息等连接工具的授权，能选什么取决于具体请求。"
+      },
+      "evidence": "https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch",
+      "discovery": "https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch"
+    },
+    {
+      "id": "p_b27fa77e11e267c4",
+      "title": {
+        "en": "Check what actually ran when you get back",
+        "zh": "回到桌前，还能查到刚才执行了什么"
+      },
+      "note": {
+        "en": "Grafana’s open-source agento11y records supported coding-agent sessions locally and exposes details such as tool use, commands and outcomes. It can also guard actions that a configured host sends through the relevant hook. The project makes that coverage explicit. A missing record can mean the action passed outside the instrumented path, so test coverage before relying on the history.",
+        "zh": "Grafana 的开源工具 agento11y 把受支持的编程 Agent 会话记录在本机，可以回查工具、命令和结果。通过已配置拦截接口上报的动作，还能在执行前检查。项目文档列明了覆盖范围。找不到一条记录时，动作也可能是从没接入的路径走的，所以我会先测日志到底能看见哪些事。"
+      },
+      "evidence": "https://grafana.com/blog/agento11y-open-source-safety-and-observability-for-local-coding-agents-by-grafana-labs/",
+      "discovery": "https://grafana.com/blog/agento11y-open-source-safety-and-observability-for-local-coding-agents-by-grafana-labs/"
+    }
+  ],
+  "signal": {
+    "claim": {
+      "en": "When approval moves to a smaller screen, keep the action, permission scope and outcome visible.",
+      "zh": "审批可以移到手机或手表上。要看清它要做什么、允许多久，事后也要能查到结果。"
+    },
+    "reasoning": {
+      "en": "Imagine a coding agent asking to change a file while you're away from the desk. The request is easy to answer if you can see the actual change and know that it applies once. If the phone only says the agent needs permission, you'd have to remember which task was running, what file it was working on and whether the change would affect anything else. The fact that you can respond quickly tells you nothing about what you can inspect.\n\nJetBrains makes a concrete piece of the decision portable by carrying the proposed command or edit into the notification flow. Claude’s watch guide makes the scope question harder to ignore. A choice made in seconds can keep granting permission later, on other devices. Grafana addresses a different moment. Once you're back at the desk, the agent’s activity can tell you whether the action happened and where to look for the result. These are separate tools, so their documentation establishes three interface choices and leaves their integration open.\n\nFor actions that are easy to undo, I’d be comfortable with a compact request that identifies the target. If the change reaches outside the workspace, persists across sessions, or goes to other people, I want to see the destination and scope first. Later I want enough evidence to match the request I saw with the action the system took.",
+      "zh": "假设你离开电脑时，编程 Agent 提议改一份文件。手机能显示具体改动，你也知道授权只用这一次，这个决定可以很快做。如果屏幕只写着「需要批准」，你得自己回想刚才开的哪个任务、它要改哪份文件、改动还会影响哪里。能及时接到提醒，和有足够信息做决定，是两回事。\n\nJetBrains 把命令或文件改动随审批请求一起送过来，给了人一个可以核对的对象。Claude 的手表指南提醒了另一个细节，几秒钟做出的授权，可能在别的设备上继续生效。Grafana 补的是事后的一步，回到桌前，能沿着运行记录找到 Agent 做了什么、结果在哪里。这三份材料各自展示了一段流程，能否把一次请求、一次授权和一次执行串起来，还需要实测。\n\n容易撤销的小改动，只要手机说清改的是哪儿，我可以当场处理。会跨出工作区、持续授权或者把东西发给别人的动作，我会先看清范围和去向。事后还要能把我看到的那次请求，和系统真正执行的那一步对上。"
+    },
+    "nextCheck": {
+      "en": "Try a handful of harmless requests on the phone and at the desk. Include a mismatched destination, one persistent permission choice, and one action outside the logged path. Count which mismatches people catch and whether they can reconstruct what ran. If a short card consistently produces the same decisions and the same usable trail as the desktop view for a given class of task, I'd keep the smaller interface for that class.",
+      "zh": "拿几条无害的测试请求，在手机和桌面上各做一遍。混入一个去向不一致的请求、一项会继续生效的授权，再加一个没有被日志覆盖的动作。看人能抓到几个异常，事后又能还原几次执行。如果某类任务用短卡片也能稳定做出和桌面一样的判断，留下同样能用的记录，我就让这类任务继续用短卡片。"
+    }
+  }
+}
