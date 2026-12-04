@@ -1,0 +1,67 @@
+{
+  "cover": "editorial",
+  "date": "2026-12-03",
+  "headline": {
+    "en": "What does it take to run AI locally?",
+    "zh": "模型在本地跑，到底需要什么？"
+  },
+  "intro": {
+    "en": "A phone, a workstation with one active graphics card, and a model designed for offline health apps show three different limits on where a job can run.",
+    "zh": "一部手机、一台只用一张显卡的工作站，以及面向离线应用的医疗模型。它们各自说明了本地运行的一项条件。"
+  },
+  "items": [
+    {
+      "id": "p_c9360faea978d0f9",
+      "title": {
+        "en": "A phone can generate at 30 tokens a second",
+        "zh": "手机能以每秒 30 个 token 生成文字"
+      },
+      "note": {
+        "en": "OpenBMB’s model card reports roughly 30 decode tokens per second and about 3 GB of memory use on an iPhone 18 Pro Max. Its iOS guide describes a memory-saver mode and specifies at least 8 GB of device RAM for the app. The phone result gives a device and a speed to try. Timing the actual job would also include file and tool steps.",
+        "zh": "OpenBMB 的模型卡说，MiniCPM5 在 iPhone 18 Pro Max 的测试中，每秒解码约 30 个 token，内存用量约 3 GB。它的 iOS 指南把这组速度列在省内存模式下，同时写明应用要求设备至少有 8 GB 内存。这是一组可参照的手机测试，文件和工具步骤还得另计时间。"
+      },
+      "evidence": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
+      "discovery": "https://x.com/OpenBMB/status/2128481966773452987"
+    },
+    {
+      "id": "p_68bf163bbab6a3dc",
+      "title": {
+        "en": "Axel’s single-active-GPU run used 468.1 GiB of host RAM",
+        "zh": "Axel 这次单卡运算用了 468.1 GiB 主机内存"
+      },
+      "note": {
+        "en": "Axel Labs recorded a DeepSeek-V4.1-Flash run at the model’s released precision with one active RTX 4090 and an EPYC host. The process used 468.1 GiB of resident RAM. Its receipt separates time to first token, decode, and the full request. Those figures describe the maker’s machine and workload.",
+        "zh": "Axel Labs 的录屏里，DeepSeek-V4.1-Flash 以发布时的权重精度运行，只有一张 RTX 4090 参与运算，主机是 EPYC，进程常驻内存达 468.1 GiB。作者分开报了首 token 等待、解码和整次请求耗时，可以看出这个速度是在什么条件下测出来的。"
+      },
+      "evidence": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+      "discovery": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090"
+    },
+    {
+      "id": "p_ade2913cb6817ee2",
+      "title": {
+        "en": "An offline model still needs an application around it",
+        "zh": "模型能离线跑，应用还得接好工具"
+      },
+      "note": {
+        "en": "Google says developers can use the compact MedGemma 2 E4B to power offline mobile apps. Its clinical-support example also needs access to the relevant records, tools and guidelines. The release describes what developers can build and evaluate, with clinicians overseeing the workflow.",
+        "zh": "Google 说，紧凑的 MedGemma 2 E4B 可以用来做完全离线的移动应用。它展示的临床辅助方案还要取得相关记录，接上工具和指南，并由临床人员监督。这是供开发者搭建和验证应用的模型。"
+      },
+      "evidence": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/",
+      "discovery": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/"
+    }
+  ],
+  "signal": {
+    "claim": {
+      "en": "Decide which job you need to keep local, then test it on the whole machine with the data and tools it will actually use.",
+      "zh": "先选定哪项工作必须留在本地，再拿真实要用的数据和工具，在整台机器上跑一遍。"
+    },
+    "reasoning": {
+      "en": "Before I buy hardware for local AI, I'd pick one real job and see whether it finishes with the network off. OpenBMB's phone test gives me a reason to try. Its model can generate about 30 tokens a second on the reported setup. If the job is to work through a folder of documents, the app also has to read them, call tools, and deliver a result someone can check. The decoding measurement covers the time spent generating output once it starts.\n\nAxel Labs reports both the graphics card and the rest of the machine. Its active RTX 4090 had 24 GiB of video memory. The process took 468.1 GiB of system RAM because most of the weights lived there. If you're trying to build the same machine, that second number matters. The team measured 78.76 decode tokens a second while the model drew an SVG. In a separate long-context retrieval test, it took almost 197 seconds just to get the first token. I'd want to know which of those timings looks more like the job I'm bringing home.\n\nGoogle says its compact MedGemma 2 model can power offline mobile apps. The clinical tool it illustrates separately helps show what an app around a model has to do. It needs an authorized way to retrieve the right records, refer to the right guidance, and let a clinician check the answer. Those are the steps I'd test first when the reason to go local is to keep sensitive inputs on site.",
+      "zh": "要给本地 AI 配机器，我会先选一件真任务，看看断网以后还能不能做完。OpenBMB 的手机测试让这件事值得试一试。按团队公布的条件，模型大约每秒能生成 30 个 token。可如果要它处理一个文件夹，应用还得打开文档、调工具，最后交出一份人能核对的结果。每秒多少 token，量的是开始出字之后的速度。\n\nAxel Labs 公布了整台机器的配置。实际参与运算的 RTX 4090 有 24 GiB 显存，进程还占了 468.1 GiB 系统内存，大部分权重就放在那里。要配一台类似的机器，这个数字比显卡有几张更有用。画 SVG 的那次演示每秒解码 78.76 个 token。作者另测了一次长上下文检索，第一字出来前等了将近 197 秒。选设备之前，得先想清楚自己的任务更像哪一种。\n\nGoogle 说，紧凑版 MedGemma 2 可以用来做离线移动应用。它另外展示的临床辅助方案，也让人看到应用本身要做什么。它要在授权范围内拿到正确的记录，查对指南，再让临床人员核对答案。碰到敏感资料必须留在现场的工作，我会先验证这几步在现场能不能走通。"
+    },
+    "nextCheck": {
+      "en": "Run the same small document workflow connected and disconnected on the intended device using a non-sensitive test set. Log peak host and GPU memory, time to the first useful result, which steps finish, and which answers pass review. If the offline run repeatedly delivers usable results within the available memory and time, I would pilot that task locally and check that real data and tool access stay within the intended boundary.",
+      "zh": "用一批不含敏感信息的测试文档，在目标设备上联网、断网各跑一遍。记下内存和显存峰值、拿到第一份可用结果的时间、哪几步能走完，以及多少答案通过核对。如果断网后多跑几次，都能在手头的内存和时间预算里交出可用结果，我会先做小范围试点，再核对真实数据和工具访问都留在预期范围内。"
+    }
+  }
+}
