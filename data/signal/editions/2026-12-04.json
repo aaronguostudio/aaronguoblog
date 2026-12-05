@@ -1,0 +1,67 @@
+{
+  "cover": "editorial",
+  "date": "2026-12-04",
+  "headline": {
+    "en": "What does the test score tell you?",
+    "zh": "出了测试分数，能说明什么？"
+  },
+  "intro": {
+    "en": "When I choose a coding agent, I want to know which jobs it can finish and where a person still has to step in. A local experiment that landed at zero, a two-point leaderboard gap, and a proposal to pace model development all show what can get lost in a summary score.",
+    "zh": "选编程 Agent，我想知道它能独立做完多少工作，哪些环节还得人来收尾。今天有一项实验跑到 0%，一个榜单只差两分，还有一个用训练指标设上限的提议。三个例子都值得把分数拆开看。"
+  },
+  "items": [
+    {
+      "id": "p_0480adc42208cc36",
+      "title": {
+        "en": "All 4,200 calls ran and the main score was still zero",
+        "zh": "4,200 次调用正常完成，主指标还是 0%"
+      },
+      "note": {
+        "en": "Independent researcher shin used Qwen3 8B and synthetic tasks to compare ways of presenting rules and state. The model got some individual answers right. Under the primary criterion, which required six answers to be right together, both conditions scored zero at all three difficulty levels. The author paused under a predetermined protocol. The write-up describes the setup without a complete replication package.",
+        "zh": "独立研究者 shin 用 Qwen3 8B 和合成题比较规则和状态的不同写法。模型有答对的单题，但主要比较要求六个子题同时答对，两种写法在三个难度上都得了 0%。作者按预先定好的流程暂停实验，格式是否有帮助仍未测出。文章交代了设置，单凭这一篇还不能完整复现。"
+      },
+      "evidence": "https://zenn.dev/shinyahayakawa/articles/c722002373b62b",
+      "discovery": "https://zenn.dev/shinyahayakawa/articles/c722002373b62b"
+    },
+    {
+      "id": "p_5fbad8eaf1d5d052",
+      "title": {
+        "en": "The 60–58 result changes when you split up the tests",
+        "zh": "60 对 58，拆开看就有不同的胜负"
+      },
+      "note": {
+        "en": "Artificial Analysis gives Copilot Fusion (max) 60 and Claude Code with Fable 5.2 (Xhigh, default fallback) 58 on its v2.1 index, which weights three benchmarks equally. Fusion scores 71 to 64 on the terminal benchmark and 46 to 49 on FrontierCode. The breakdown is a better starting point for choosing a tool for a particular job.",
+        "zh": "Artificial Analysis 在 三项等权的 v2.1 榜单上给 Copilot Fusion（max）60 分，给 Claude Code 搭配 Fable 5.2（Xhigh，默认回退）58 分。Fusion 的终端测试是 71 对 64，FrontierCode 则是 46 对 49。对要选工具的人，分项比这两分总差距更接近实际问题。"
+      },
+      "evidence": "https://artificialanalysis.ai/agents/coding-agents/comparisons/claude-code-vs-copilot-cli",
+      "discovery": "https://artificialanalysis.ai/agents/coding-agents/comparisons/claude-code-vs-copilot-cli"
+    },
+    {
+      "id": "p_3267369d65391175",
+      "title": {
+        "en": "Nearly the same pretraining loss, different capabilities",
+        "zh": "预训练 loss 相近，后续能力仍可能拉开"
+      },
+      "note": {
+        "en": "Anthropic reports almost identical pretraining losses across three Claude Sonnet versions, with scores of 130, 133 and 140 on its internal capability index. That is a concrete example of what pretraining loss can miss. The two labs' loss curves use different data and units, so their heights cannot be compared directly.",
+        "zh": "Anthropic 公布的三代 Claude Sonnet 预训练 loss 接近，内部综合能力分数分别是 130、133、140。这给出了一个具体反例，说明单独用预训练 loss 衡量成品能力会漏掉什么。两家实验室用不同数据和单位测 loss，曲线的高度也不能直接对比。"
+      },
+      "evidence": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "discovery": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+    }
+  ],
+  "signal": {
+    "claim": {
+      "en": "Before using a test to make a decision, check that it can detect the difference you care about.",
+      "zh": "用评测做决定前，先验证它能不能分出你在乎的差别。"
+    },
+    "reasoning": {
+      "en": "If I were choosing a coding agent for a team, I would give it a real bug to reproduce, fix and verify against a realistic input. I would count how many sampled jobs pass all three steps and where each failed job stops. The first number tells me what share of these jobs met the acceptance criteria. The breakdown tells me where the team has to step in.\n\nThat distinction is what makes shin's experiment worth reading. A group of six questions with five correct answers gets the same zero as a group with none. The 4,200 calls completed, and the primary score hit its floor. The experiment left the formatting question open. More calls on the same items would still leave the comparison hard to read. Artificial Analysis shows a different problem. Its summary puts Fusion two points ahead, while the breakdown shows Claude Code ahead on FrontierCode. For a team that spends most of its time changing existing repositories, that slice might matter more than terminal tasks.\n\nIf labs use a shared measure to pace model development, I would measure the finished system's abilities as well. Pretraining loss measures a base model's prediction error on text. A threshold that only tracks loss could shift effort into reinforcement learning, improving performance on tasks while the loss curve barely moves. Anthropic's curves give that possibility a concrete example. Independent evaluations of the finished system would need to document its post-training stage, tool setup, observed behavior and gaps in coverage.",
+      "zh": "要给团队选编程 Agent，我会先给它一件真的修复任务。让它复现问题、做出修改，再用一份接近实际使用的数据验证。记下三步都过了的比例，也分别记哪一步没过。前一个数字说明抽测的工作里有多少可以交付，后面三个数字让你看到团队会在哪一步接手。\n\nshin 的实验就卡在这里。六个答案要同时正确，一组子题对五个和一组全错，在主指标上都记零。4,200 次调用能说明试验正常跑完了，也暴露了评分规则的下限。拿相同的题继续跑，仍然很难知道哪种写法更有帮助。Artificial Analysis 的分数处在另一个位置。总分拉开了两分，分项还能看出排序在哪类任务上倒过来。对于经常要改现有代码库的团队，那一项可能比终端作业更重要。\n\n如果实验室真要协调用什么指标控制开发速度，我会把成品能力也纳入测量。预训练 loss 量的是基础模型预测文本的误差。假如上限只看 loss，团队可以多投入强化学习，让模型在实际任务上的能力继续提升，而那条曲线几乎不动。Anthropic 公布的曲线让这件事有了可以讨论的例子。接下来需要独立评测成品系统，记录后训练阶段、工具配置、观察到的行为和还没测过的场景。"
+    },
+    "nextCheck": {
+      "en": "Take a dozen recent jobs, lock the acceptance rules before testing, and run each configuration several times. Keep the results for each step, the full completion rate and the time people spent on rework. If the public ranking repeats on this unseen set and predicts less rework, give it more weight the next time you shortlist tools. If scores pile up at zero or full marks, change the tasks until the test can distinguish the outcomes.",
+      "zh": "拿十几项最近做过的工作，在测试前锁定验收规则，让两个配置各跑几次。保留单项结果、整项交付率和人工返工时间。若公开榜单的排序在这批未见过的任务上反复出现，且能预测哪套配置更少返工，下次筛选时就值得给榜单更大的权重。若结果集中在满分或零分，先换一批能拉开差距的题。"
+    }
+  }
+}
