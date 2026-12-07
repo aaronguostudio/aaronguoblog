@@ -276,15 +276,19 @@ html.dark .portfolio {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  filter: brightness(var(--reel-brightness, 0.87));
+}
+.folio-hero :is(.reel-poster, .reel-video, .folio-inline-project img) {
+  filter: var(--reel-filter, grayscale(1) brightness(0.87));
 }
 .reel-media.is-playing,
-.reel-media:has(:focus-visible) {
-  --reel-brightness: 1;
+.reel-media:has(:focus-visible),
+.folio-inline-project:focus-visible {
+  --reel-filter: none;
 }
 @media (hover: hover) and (pointer: fine) {
-  .reel-media:hover {
-    --reel-brightness: 1;
+  .reel-media:hover,
+  .folio-inline-project:hover {
+    --reel-filter: none;
   }
 }
 .reel-video {
@@ -622,7 +626,8 @@ html.dark .portfolio {
   text-underline-offset: 0.19em;
 }
 @media (prefers-reduced-motion: no-preference) {
-  .reel-poster {
+  .reel-poster,
+  .folio-inline-project img {
     transition: filter 260ms ease-out;
   }
   .reel-video {
