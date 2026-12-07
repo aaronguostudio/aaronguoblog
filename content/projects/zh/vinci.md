@@ -6,6 +6,8 @@ status: building
 tech: ['macOS', 'Electron', 'TypeScript']
 published: true
 featured: true
+portfolioCover: /portfolio/vinci.webp
+portfolioCoverAlt: "浅绿色的 Vinci 吉祥物坐在深绿色展台上。"
 order: 0
 layout: media-copy
 tone: vinci

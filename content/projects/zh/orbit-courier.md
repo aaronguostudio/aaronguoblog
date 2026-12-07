@@ -7,6 +7,8 @@ status: shipped
 tech: ['JavaScript', 'Three.js', 'WebGL', 'Vercel']
 published: true
 featured: true
+portfolioCover: /portfolio/orbit-courier.webp
+portfolioCoverAlt: "点亮的木桥穿过云海，连起小车前方的浮空岛。"
 order: 5
 layout: media-copy
 logo: /projects/orbit-courier/orbit-courier-logo.png

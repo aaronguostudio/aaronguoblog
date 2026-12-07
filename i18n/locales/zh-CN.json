@@ -1,4 +1,24 @@
 {
+  "portfolio": {
+    "siteLinks": "站点链接",
+    "intro": "你好，我是",
+    "bio": "我做软件产品，也喜欢{drums}和{films}。",
+    "drums": "打鼓",
+    "films": "做短片",
+    "now": "最近在做",
+    "current": "{vinci}，一款 Mac 应用。我把重复工作交给 AI，再逐次查看结果。",
+    "work": "精选作品",
+    "allWork": "全部作品",
+    "navWork": "作品",
+    "writing": "写作",
+    "allWriting": "全部文章",
+    "notes": "手记",
+    "allNotes": "全部手记",
+    "contact": "产品交流与合作",
+    "contactText": "有想聊的产品或想一起做的项目，可以{email}，也可以在 {linkedin} 找到我。",
+    "email": "给我写信",
+    "meta": "我是 Aaron Guo，做软件产品，也打鼓、做短片。这里收着我的作品、文章和手记。"
+  },
   "home": {
     "latestBrief": "The AI Brief · 最新一期",
     "briefVideoLabel": "视频",

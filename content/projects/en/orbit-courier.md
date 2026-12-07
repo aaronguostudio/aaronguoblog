@@ -7,6 +7,8 @@ status: shipped
 tech: ['JavaScript', 'Three.js', 'WebGL', 'Vercel']
 published: true
 featured: true
+portfolioCover: /portfolio/orbit-courier.webp
+portfolioCoverAlt: "A little rover follows a lit bridge between floating islands above the clouds."
 order: 5
 layout: media-copy
 logo: /projects/orbit-courier/orbit-courier-logo.png

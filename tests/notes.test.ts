@@ -119,60 +119,14 @@ describe('Builder Notes surface', () => {
     expect(homePage).toContain('<MainNotes />')
   })
 
-  it('supports optional, responsive WebP note images', () => {
+  it('keeps responsive note illustrations in the archive and detail page', () => {
     const config = readFileSync(join(root, 'content.config.ts'), 'utf8')
-    const homeNotes = readFileSync(join(root, 'components', 'main', 'notes.vue'), 'utf8')
     const archiveCard = readFileSync(join(root, 'components', 'notes', 'Card.vue'), 'utf8')
     const detailPage = readFileSync(join(root, 'pages', 'notes', '[slug].vue'), 'utf8')
 
     expect(config).toContain('image: z.string().optional()')
     expect(config).toContain('alt: z.string().optional()')
-    expect(homeNotes).toContain('format="webp"')
     expect(archiveCard).toContain('quality="82"')
     expect(detailPage).toContain('preload')
-  })
-
-  it('uses uncropped 16:9 images and a motion-safe homepage note carousel', () => {
-    const homeNotes = readFileSync(join(root, 'components', 'main', 'notes.vue'), 'utf8')
-
-    expect(homeNotes).toContain(".slice(0, 5)")
-    expect(homeNotes).toContain("grid-cols-[minmax(0,1fr)_auto]")
-    expect(homeNotes).toContain('class="group relative aspect-video w-28')
-    expect(homeNotes).toContain('height="180"')
-    expect(homeNotes).toContain("window.matchMedia('(prefers-reduced-motion: reduce)')")
-    expect(homeNotes).toContain('aria-roledescription="carousel"')
-    expect(homeNotes).toContain('@touchend.passive="handleTouchEnd"')
-    expect(homeNotes).toContain("window.setInterval")
-    expect(homeNotes).toContain('desktopTransitionName')
-    expect(homeNotes).not.toContain('heroicons:chevron-left')
-    expect(homeNotes).not.toContain('heroicons:chevron-right')
-    expect(homeNotes).not.toContain("t('notes.previousSlide')")
-    expect(homeNotes).not.toContain("t('notes.nextSlide')")
-    expect(homeNotes).toContain('isCarouselPaused.value')
-    expect(homeNotes).toContain('document.hidden')
-    expect(homeNotes).not.toContain('isMobileViewport')
-
-    const desktopSection = homeNotes.slice(homeNotes.indexOf('v-if="desktopNote"'))
-    expect(desktopSection.indexOf('mt-1 flex min-h-7 shrink-0')).toBeGreaterThan(
-      desktopSection.indexOf('</Transition>'),
-    )
-  })
-
-  it('uses the responsive featured writing layout on the homepage', () => {
-    const writing = readFileSync(join(root, 'components', 'main', 'writing.vue'), 'utf8')
-
-    const featuredImage = writing.match(/<NuxtImg\b[^>]*:src="heroPost\.image[^>]*\/>/)?.[0]
-    expect(featuredImage).toContain('aspect-video')
-    expect(featuredImage).toContain('object-contain')
-    expect(featuredImage).not.toContain('scale-')
-    expect(writing).not.toContain('lg:h-[360px]')
-    const featuredCard = writing.match(/<NuxtLink\b[^>]*:to="localePath\(heroPost\.path\)"[^>]*>[\s\S]*?<\/NuxtLink>/)?.[0]
-    expect(featuredCard).toBeDefined()
-    expect(featuredCard).toMatch(/\blg:h-full\b/)
-    expect(featuredCard).not.toMatch(/(?:^|\s)h-full\b|\bmt-auto\b/)
-    expect(writing).toMatch(/<div v-if="heroPost" class="[^"]*\bitems-start\b[^"]*\blg:items-stretch\b/)
-    expect(writing).toContain("t('home.readArticle')")
-    expect(writing).toContain('class="group flex h-full"')
-    expect(writing).toContain('min-h-[6.75rem] flex-1 flex-col justify-between p-4')
   })
 })

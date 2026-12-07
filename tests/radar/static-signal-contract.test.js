@@ -15,7 +15,7 @@ const ZH_SIGNAL_BRIEF_BLOG_POST = new URL(
   import.meta.url,
 )
 const HOME_PAGE = readFileSync(new URL('../../pages/index.vue', import.meta.url), 'utf8')
-const MAIN_WRITING = readFileSync(new URL('../../components/main/writing.vue', import.meta.url), 'utf8')
+const PORTFOLIO_FOOTER = readFileSync(new URL('../../components/main/PortfolioFooter.vue', import.meta.url), 'utf8')
 const MAIN_SIGNAL = readFileSync(new URL('../../components/main/signal.vue', import.meta.url), 'utf8')
 const SIGNAL_RESEARCH_THREADS_COMPONENT = readFileSync(
   new URL('../../components/signal/ResearchThreads.vue', import.meta.url),
@@ -51,18 +51,9 @@ describe('static Signal contract', () => {
     expect(HOME_PAGE + MAIN_SIGNAL).not.toContain('useStaticRadarSnapshot')
   })
 
-  it('places the latest video below Signal on desktop and mobile', () => {
-    expect(HOME_PAGE).toMatch(/<MainSignal class="mx-4 lg:hidden" \/>\s*<MainLatestBrief class="lg:hidden" \/>/)
-    expect(MAIN_WRITING).toMatch(/<MainSignal class="hidden shrink-0 lg:block" \/>\s*<MainLatestBrief class="hidden lg:block" \/>/)
-    expect(MAIN_WRITING.indexOf(':to="localePath(heroPost.path)"')).toBeLessThan(
-      MAIN_WRITING.indexOf('<MainSignal'),
-    )
-    expect(MAIN_WRITING.indexOf('<MainLatestBrief')).toBeLessThan(
-      MAIN_WRITING.indexOf('v-for="post in sidebarPosts"'),
-    )
-    expect(MAIN_WRITING).toContain("t('home.readArticle')")
-    expect(EN_LOCALE).toContain('"readArticle": "Read article"')
-    expect(ZH_LOCALE).toContain('"readArticle": "阅读全文"')
+  it('keeps Signal and the video archive reachable from the personal homepage', () => {
+    expect(PORTFOLIO_FOOTER).toContain("localePath('/signal')")
+    expect(PORTFOLIO_FOOTER).toContain("localePath('/videos')")
   })
 
   it('uses the generated static Radar JSON during SSG and public JSON as fallback', () => {

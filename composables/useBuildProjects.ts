@@ -23,6 +23,8 @@ interface ProjectMeta {
   mediaAspect?: 'standard' | 'wide' | 'landscape'
   mediaLabel?: string
   imageAlt?: string
+  portfolioCover?: string
+  portfolioCoverAlt?: string
   cardImage?: string
   cardSummary?: string
 }
@@ -68,6 +70,8 @@ function toBuildProject(entry: PageCollectionItemBase) {
     mediaAspect: meta.mediaAspect ?? root.mediaAspect ?? 'standard',
     mediaLabel: meta.mediaLabel ?? root.mediaLabel,
     imageAlt: meta.imageAlt ?? root.imageAlt,
+    portfolioCover: meta.portfolioCover ?? root.portfolioCover,
+    portfolioCoverAlt: meta.portfolioCoverAlt ?? root.portfolioCoverAlt,
     cardImage: meta.cardImage ?? root.cardImage,
     cardSummary: meta.cardSummary ?? root.cardSummary,
   }

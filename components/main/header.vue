@@ -4,6 +4,7 @@ import { useI18n } from 'vue-i18n'
 /**
  * Internationalization setup
  */
+const props = defineProps<{ compact?: boolean }>()
 const { t, locale } = useI18n()
 const localePath = useLocalePath()
 const switchLocalePath = useSwitchLocalePath()
@@ -77,14 +78,21 @@ function toggleMobileMenu() {
  * Navigation items - computed to be reactive to language changes
  */
 const navItems = computed(() => [
-  { name: t('navigation.blogs'), path: '/blogs', exact: false },
+  { name: props.compact ? t('portfolio.writing') : t('navigation.blogs'), path: '/blogs', exact: false },
   { name: t('navigation.notes'), path: '/notes', exact: false },
   { name: t('navigation.videos'), path: '/videos', exact: false },
   { name: t('navigation.signal'), path: '/signal', exact: false },
-  { name: t('navigation.build'), path: '/build', exact: false },
+  { name: props.compact ? t('portfolio.navWork') : t('navigation.build'), path: '/build', exact: false },
   { name: t('navigation.learn'), path: '/learn', exact: false },
   { name: t('navigation.about'), path: '/about', exact: false },
 ])
+
+const desktopNavItems = computed(() => {
+  if (!props.compact) return navItems.value
+  return ['/build', '/blogs', '/notes', '/about'].flatMap((path) =>
+    navItems.value.filter((item) => item.path === path),
+  )
+})
 
 /**
  * Active route detection
@@ -110,22 +118,26 @@ function isActive(path: string, exact = false) {
     class="site-header-glass sticky top-0 z-50 py-4 text-foreground"
     :class="{ 'site-header-glass--scrolled': isScrolled }"
   >
-    <div class="flex items-center px-4 container max-w-8xl justify-between mx-auto">
+    <div
+      data-header-row
+      class="flex items-center px-4 container max-w-8xl justify-between mx-auto"
+    >
       <!-- Logo/Site Title -->
       <NuxtLink
         :to="localePath('/')"
+        data-header-brand
         class="flex items-center gap-2.5 hover:opacity-80 transition-opacity"
       >
         <img
           src="/android-chrome-192x192.png"
-          alt="AG Logo"
+          :alt="compact ? '' : 'AG Logo'"
           class="w-11 h-11 sm:w-14 sm:h-14 rounded-xl"
         />
         <div class="flex flex-col items-start">
           <span class="text-base sm:text-2xl font-bold leading-tight">
             {{ t('navigation.homeTitle') }}
           </span>
-          <span class="hidden sm:block text-sm text-muted-foreground leading-tight">
+          <span v-if="!compact" class="hidden sm:block text-sm text-muted-foreground leading-tight">
             AI-native builder. Human-first thinker.
           </span>
         </div>
@@ -134,17 +146,20 @@ function isActive(path: string, exact = false) {
       <!-- Mobile menu button -->
       <button
         class="xl:hidden p-2 rounded-md hover:bg-secondary"
-        aria-label="Toggle menu"
+        data-menu-toggle
+        :aria-expanded="isMobileMenuOpen"
+        aria-controls="mobile-site-navigation"
+        :aria-label="isChinese ? '菜单' : 'Menu'"
         @click="toggleMobileMenu"
       >
         <Icon :name="isMobileMenuOpen ? 'heroicons:x-mark' : 'heroicons:bars-3'" class="w-6 h-6" />
       </button>
 
       <!-- Desktop Navigation -->
-      <nav class="hidden xl:flex items-center space-x-4 2xl:space-x-6">
+      <nav data-desktop-nav class="hidden xl:flex items-center space-x-4 2xl:space-x-6">
         <!-- Navigation Links -->
         <ul class="flex items-center space-x-4 text-sm 2xl:space-x-6 2xl:text-base">
-          <li v-for="item in navItems" :key="item.path">
+          <li v-for="item in desktopNavItems" :key="item.path">
             <NuxtLink
               :to="localePath(item.path)"
               :class="[
@@ -157,11 +172,11 @@ function isActive(path: string, exact = false) {
               {{ item.name }}
             </NuxtLink>
           </li>
-          <li><MainSkillsLink /></li>
+          <li v-if="!compact"><MainSkillsLink /></li>
         </ul>
 
         <!-- Language & Theme Toggle Pill -->
-        <div class="flex items-center rounded-full bg-secondary p-0.5 gap-0.5">
+        <div data-preferences class="flex items-center rounded-full bg-secondary p-0.5 gap-0.5">
           <NuxtLink
             :to="switchLocalePath('en')"
             class="px-2.5 py-1 text-xs font-medium rounded-full transition-all"
@@ -188,7 +203,7 @@ function isActive(path: string, exact = false) {
           </NuxtLink>
           <ClientOnly>
             <button
-              aria-label="Toggle dark mode"
+              :aria-label="isChinese ? '切换深浅模式' : 'Toggle dark mode'"
               class="flex items-center justify-center px-2 py-1 rounded-full text-muted-foreground hover:text-foreground transition-colors"
               @click="toggleColorMode"
             >
@@ -255,7 +270,7 @@ function isActive(path: string, exact = false) {
             </NuxtLink>
             <ClientOnly>
               <button
-                aria-label="Toggle dark mode"
+                :aria-label="isChinese ? '切换深浅模式' : 'Toggle dark mode'"
                 class="flex items-center justify-center px-2 py-1.5 rounded-full text-muted-foreground hover:text-foreground transition-colors"
                 @click="toggleColorMode"
               >

@@ -1,4 +1,24 @@
 {
+  "portfolio": {
+    "siteLinks": "More site links",
+    "intro": "Hi, I’m",
+    "bio": "I build software, {drums}, and {films}.",
+    "drums": "play drums",
+    "films": "make short films",
+    "now": "These days",
+    "current": "I’m building {vinci}, a Mac workspace where I can give AI agents a job and review what they did.",
+    "work": "Selected work",
+    "allWork": "All projects",
+    "navWork": "Work",
+    "writing": "Writing",
+    "allWriting": "All essays",
+    "notes": "Notes",
+    "allNotes": "All notes",
+    "contact": "Product conversations & collaborations",
+    "contactText": "Have a product idea or a project in mind? {email} or find me on {linkedin}.",
+    "email": "Email me",
+    "meta": "Aaron Guo builds software, plays drums, and makes short films. Explore his projects, essays, and notes."
+  },
   "home": {
     "latestBrief": "The AI Brief · Latest episode",
     "briefVideoLabel": "Video",

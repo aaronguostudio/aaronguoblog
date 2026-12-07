@@ -1,86 +1,39 @@
 <script setup lang="ts">
-import { useI18n } from 'vue-i18n'
 import { socialLinks } from '~/data'
+import { youtubeChannels } from '~/data/channels'
 
 const { t } = useI18n()
 const localePath = useLocalePath()
+const filmChannel = youtubeChannels.find((channel) => channel.id === 'visual-and-sound')!
 </script>
 
 <template>
-  <div class="relative flex items-center overflow-hidden px-5 py-4 sm:px-7 lg:px-8 xl:px-10">
-    <!-- Decorative subtle background -->
-    <div
-      class="pointer-events-none absolute inset-0 bg-foreground/[0.02] blur-3xl dark:bg-foreground/[0.03]"
-    />
-
-    <div class="relative w-full max-w-3xl">
-      <div class="flex flex-col gap-3">
-        <!-- Headline -->
-        <h1
-          class="text-balance text-[1.75rem] font-bold leading-[1.1] tracking-tight text-foreground sm:text-4xl xl:text-[2.5rem]"
+  <section class="folio-hero" aria-labelledby="folio-name">
+    <div class="folio-intro">
+      <p class="folio-greeting">{{ t('portfolio.intro') }}</p>
+      <h1 id="folio-name">Aaron <em>Guo</em></h1>
+      <i18n-t keypath="portfolio.bio" tag="p" class="folio-bio" scope="global">
+        <template #drums
+          ><a :href="socialLinks.youtubeLink">{{ t('portfolio.drums') }}</a></template
         >
-          {{ t('home.title') }}
-        </h1>
-
-        <!-- Subscribe + Social links -->
-        <div class="flex flex-wrap items-center gap-x-3 gap-y-2">
-          <NuxtLink
-            :to="localePath('/subscribe')"
-            class="inline-flex items-center gap-2 rounded-lg bg-primary px-4 py-1.5 text-sm font-semibold text-primary-foreground transition-all duration-300 hover:bg-foreground"
-            data-rybbit-event="subscribe_click"
-            data-rybbit-prop-location="hero"
-          >
-            <Icon name="heroicons:envelope" class="w-4 h-4" />
-            {{ t('footer.subscribe') }}
-          </NuxtLink>
-          <NuxtLink
-            :to="localePath('/about')"
-            class="inline-flex items-center gap-1.5 rounded-lg px-4 py-1.5 text-sm font-semibold text-foreground transition-colors duration-300 hover:text-primary"
-          >
-            {{ t('navigation.about') }}
-            <Icon name="heroicons:arrow-right" class="w-3.5 h-3.5" />
-          </NuxtLink>
-
-          <div class="w-px h-5 bg-border" />
-
-          <a
-            :href="socialLinks.githubLink"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="text-muted-foreground hover:text-foreground transition-colors"
-            aria-label="GitHub"
-            data-rybbit-event="outbound_click"
-            data-rybbit-prop-platform="github"
-            data-rybbit-prop-location="hero"
-          >
-            <Icon name="mdi:github" class="w-5 h-5" />
-          </a>
-          <a
-            :href="socialLinks.linkedinLink"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="text-muted-foreground hover:text-foreground transition-colors"
-            aria-label="LinkedIn"
-            data-rybbit-event="outbound_click"
-            data-rybbit-prop-platform="linkedin"
-            data-rybbit-prop-location="hero"
-          >
-            <Icon name="mdi:linkedin" class="w-5 h-5" />
-          </a>
-          <a
-            :href="socialLinks.twitterLink"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="text-muted-foreground hover:text-foreground transition-colors"
-            aria-label="Twitter/X"
-            data-rybbit-event="outbound_click"
-            data-rybbit-prop-platform="twitter"
-            data-rybbit-prop-location="hero"
-          >
-            <Icon name="ri:twitter-x-fill" class="w-5 h-5" />
-          </a>
-        </div>
+        <template #films
+          ><a :href="filmChannel.url">{{ t('portfolio.films') }}</a></template
+        >
+      </i18n-t>
+      <div class="folio-now">
+        <span class="folio-now-label"><i aria-hidden="true" />{{ t('portfolio.now') }}</span>
+        <i18n-t keypath="portfolio.current" tag="p" scope="global">
+          <template #vinci><NuxtLink :to="localePath('/build/vinci')">Vinci</NuxtLink></template>
+        </i18n-t>
       </div>
     </div>
-  </div>
+    <img
+      class="folio-still"
+      src="/portfolio/studio.webp"
+      width="1080"
+      height="720"
+      alt=""
+      fetchpriority="high"
+    />
+  </section>
 </template>

@@ -168,7 +168,7 @@ describe('Build projects content', () => {
     expect(projectData).not.toContain('process.env.NODE_ENV')
     expect(buildPage).toContain('await useBuildProjects()')
     expect(homeBuild).toContain('await useBuildProjects()')
-    expect(homePage).toMatch(/<MainBuild \/>\s*<MainChannels \/>/)
+    expect(homePage).toContain('<MainBuild />')
     expect(buildPage).toContain(':id="project.slug"')
   })
 

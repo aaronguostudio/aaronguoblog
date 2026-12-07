@@ -6,6 +6,8 @@ status: building
 tech: ['macOS', 'Electron', 'TypeScript']
 published: true
 featured: true
+portfolioCover: /portfolio/vinci.webp
+portfolioCoverAlt: "The pale green Vinci mascot on a dark green plinth."
 order: 0
 layout: media-copy
 tone: vinci
