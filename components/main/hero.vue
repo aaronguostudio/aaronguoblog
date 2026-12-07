@@ -1,39 +1,80 @@
 <script setup lang="ts">
-import { socialLinks } from '~/data'
-import { youtubeChannels } from '~/data/channels'
-
 const { t } = useI18n()
 const localePath = useLocalePath()
-const filmChannel = youtubeChannels.find((channel) => channel.id === 'visual-and-sound')!
 </script>
 
 <template>
   <section class="folio-hero" aria-labelledby="folio-name">
     <div class="folio-intro">
-      <p class="folio-greeting">{{ t('portfolio.intro') }}</p>
-      <h1 id="folio-name">Aaron <em>Guo</em></h1>
-      <i18n-t keypath="portfolio.bio" tag="p" class="folio-bio" scope="global">
-        <template #drums
-          ><a :href="socialLinks.youtubeLink">{{ t('portfolio.drums') }}</a></template
-        >
-        <template #films
-          ><a :href="filmChannel.url">{{ t('portfolio.films') }}</a></template
-        >
+      <i18n-t id="folio-name" keypath="portfolio.intro" tag="h1" scope="global">
+        <template #name><em>Aaron Guo</em></template>
       </i18n-t>
-      <div class="folio-now">
-        <span class="folio-now-label"><i aria-hidden="true" />{{ t('portfolio.now') }}</span>
-        <i18n-t keypath="portfolio.current" tag="p" scope="global">
-          <template #vinci><NuxtLink :to="localePath('/build/vinci')">Vinci</NuxtLink></template>
-        </i18n-t>
-      </div>
+      <p class="folio-interests">{{ t('portfolio.interests') }}</p>
+      <i18n-t keypath="portfolio.current" tag="p" class="folio-current" scope="global">
+        <template #vinci>
+          <NuxtLink :to="localePath('/build/vinci')" class="folio-inline-project">
+            <img src="/projects/vinci/avatar.webp" width="25" height="25" alt="" />
+            Vinci
+          </NuxtLink>
+        </template>
+      </i18n-t>
+      <i18n-t keypath="portfolio.writingLine" tag="p" class="folio-writing-invite" scope="global">
+        <template #essays>
+          <NuxtLink :to="localePath('/blogs')">{{ t('portfolio.readMyWriting') }}</NuxtLink>
+        </template>
+      </i18n-t>
     </div>
-    <img
-      class="folio-still"
-      src="/portfolio/studio.webp"
-      width="1080"
-      height="720"
-      alt=""
-      fetchpriority="high"
-    />
+
+    <nav class="folio-objects" :aria-label="t('portfolio.interestLinks')">
+      <NuxtLink
+        class="folio-object object-rover"
+        :to="localePath('/blogs/building-orbit-courier')"
+        :aria-label="t('portfolio.roverLink')"
+      >
+        <span class="object-art">
+          <img src="/portfolio/rover.webp" width="438" height="440" alt="" />
+        </span>
+        <span class="object-caption">Orbit Courier <span aria-hidden="true">→</span></span>
+      </NuxtLink>
+      <a
+        class="folio-object object-drums"
+        href="https://www.youtube.com/watch?v=jkl_v7qkvsA"
+        :aria-label="t('portfolio.drumLink')"
+      >
+        <span class="object-art">
+          <img src="/portfolio/cymbals.webp" width="440" height="389" alt="" />
+        </span>
+        <span class="object-caption"
+          >{{ t('portfolio.drums') }} <span aria-hidden="true">↗</span></span
+        >
+      </a>
+      <a
+        class="folio-object object-film"
+        href="https://www.youtube.com/watch?v=uqqumZesB4c"
+        :aria-label="t('portfolio.filmLink')"
+      >
+        <span class="object-art">
+          <span class="folio-film-mount">
+            <img src="/portfolio/getaway-frame.webp" width="440" height="248" alt="" />
+            <span aria-hidden="true" class="folio-film-title">Getaway</span>
+          </span>
+        </span>
+        <span class="object-caption"
+          >{{ t('portfolio.films') }} <span aria-hidden="true">↗</span></span
+        >
+      </a>
+      <NuxtLink
+        class="folio-object object-notebook"
+        :to="localePath('/notes')"
+        :aria-label="t('portfolio.notebookLink')"
+      >
+        <span class="object-art">
+          <img src="/portfolio/notebook.webp" width="347" height="440" alt="" />
+        </span>
+        <span class="object-caption"
+          >{{ t('portfolio.notes') }} <span aria-hidden="true">→</span></span
+        >
+      </NuxtLink>
+    </nav>
   </section>
 </template>
