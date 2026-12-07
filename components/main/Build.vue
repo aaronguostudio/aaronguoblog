@@ -1,4 +1,6 @@
 <script setup lang="ts">
+import type { BuildProject } from '~/composables/useBuildProjects'
+
 const { t, locale } = useI18n()
 const localePath = useLocalePath()
 const { data } = await useBuildProjects()
@@ -7,6 +9,17 @@ const featuredProjects = computed(() =>
     (project) => project.featured && project.portfolioCover,
   ),
 )
+const previewing = ref<string | null>(null)
+
+function previewProject(event: PointerEvent, project: BuildProject) {
+  if (
+    project.portfolioClip &&
+    event.pointerType === 'mouse' &&
+    !window.matchMedia('(prefers-reduced-motion: reduce)').matches
+  ) {
+    previewing.value = project.slug
+  }
+}
 </script>
 
 <template>
@@ -30,6 +43,8 @@ const featuredProjects = computed(() =>
         :external="!project.caseStudy"
         :to="localePath(project.caseStudy || { path: '/build', hash: '#' + project.slug })"
         class="folio-project"
+        @pointerenter="previewProject($event, project)"
+        @pointerleave="previewing = null"
       >
         <div class="folio-project-art">
           <img
@@ -38,6 +53,17 @@ const featuredProjects = computed(() =>
             width="1120"
             height="700"
             decoding="async"
+          />
+          <video
+            v-if="previewing === project.slug && project.portfolioClip"
+            :src="project.portfolioClip"
+            :poster="project.portfolioCover"
+            autoplay
+            muted
+            playsinline
+            loop
+            aria-hidden="true"
+            @error="previewing = null"
           />
         </div>
         <div class="folio-project-caption">

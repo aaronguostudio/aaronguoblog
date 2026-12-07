@@ -8,6 +8,7 @@ tech: ['JavaScript', 'Three.js', 'WebGL', 'Vercel']
 published: true
 featured: true
 portfolioCover: /portfolio/orbit-courier.webp
+portfolioClip: /portfolio/reel/orbit.mp4
 portfolioCoverAlt: "A little rover follows a lit bridge between floating islands above the clouds."
 order: 5
 layout: media-copy

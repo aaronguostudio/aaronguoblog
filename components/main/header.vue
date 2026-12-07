@@ -7,7 +7,6 @@ import { useI18n } from 'vue-i18n'
 const props = defineProps<{ compact?: boolean }>()
 const { t, locale } = useI18n()
 const localePath = useLocalePath()
-const switchLocalePath = useSwitchLocalePath()
 const route = useRoute()
 
 /**
@@ -28,14 +27,6 @@ watch(
 )
 
 /**
- * Hydration guard: the SSR/pre-render can produce the wrong locale (defaults to 'en'),
- * causing a class mismatch that Vue's production hydration won't patch.
- * By deferring the active highlight until after mount, server and client both render
- * "no highlight" initially → no mismatch. After mount, the correct button lights up.
- */
-const isHydrated = ref(false)
-
-/**
  * Give the sticky header a more legible glass treatment once page content
  * begins moving underneath it, while keeping the top-of-page state airy.
  */
@@ -45,7 +36,6 @@ function updateHeaderScrollState() {
 }
 
 onMounted(() => {
-  isHydrated.value = true
   updateHeaderScrollState()
   window.addEventListener('scroll', updateHeaderScrollState, { passive: true })
 })
@@ -55,16 +45,6 @@ onBeforeUnmount(() => {
 })
 
 const isChinese = computed(() => locale.value === 'zh')
-const showEnActive = computed(() => isHydrated.value && !isChinese.value)
-const showZhActive = computed(() => isHydrated.value && isChinese.value)
-
-/**
- * Color mode toggle
- */
-const colorMode = useColorMode()
-function toggleColorMode() {
-  colorMode.preference = colorMode.value === 'dark' ? 'light' : 'dark'
-}
 
 /**
  * Mobile menu state
@@ -78,11 +58,19 @@ function toggleMobileMenu() {
  * Navigation items - computed to be reactive to language changes
  */
 const navItems = computed(() => [
-  { name: props.compact ? t('portfolio.writing') : t('navigation.blogs'), path: '/blogs', exact: false },
+  {
+    name: props.compact ? t('portfolio.writing') : t('navigation.blogs'),
+    path: '/blogs',
+    exact: false,
+  },
   { name: t('navigation.notes'), path: '/notes', exact: false },
   { name: t('navigation.videos'), path: '/videos', exact: false },
   { name: t('navigation.signal'), path: '/signal', exact: false },
-  { name: props.compact ? t('portfolio.work') : t('navigation.build'), path: '/build', exact: false },
+  {
+    name: props.compact ? t('portfolio.work') : t('navigation.build'),
+    path: '/build',
+    exact: false,
+  },
   { name: t('navigation.learn'), path: '/learn', exact: false },
   { name: t('navigation.about'), path: '/about', exact: false },
 ])
@@ -118,10 +106,7 @@ function isActive(path: string, exact = false) {
     class="site-header-glass sticky top-0 z-50 py-4 text-foreground"
     :class="{ 'site-header-glass--scrolled': isScrolled }"
   >
-    <div
-      data-header-row
-      class="flex items-center px-4 container max-w-8xl justify-between mx-auto"
-    >
+    <div data-header-row class="flex items-center px-4 container max-w-8xl justify-between mx-auto">
       <!-- Logo/Site Title -->
       <NuxtLink
         :to="localePath('/')"
@@ -175,48 +160,7 @@ function isActive(path: string, exact = false) {
           <li v-if="!compact"><MainSkillsLink /></li>
         </ul>
 
-        <!-- Language & Theme Toggle Pill -->
-        <div data-preferences class="flex items-center rounded-full bg-secondary p-0.5 gap-0.5">
-          <NuxtLink
-            :to="switchLocalePath('en')"
-            class="px-2.5 py-1 text-xs font-medium rounded-full transition-all"
-            :class="
-              showEnActive
-                ? 'bg-background text-foreground shadow-sm'
-                : 'text-muted-foreground hover:text-foreground'
-            "
-            aria-label="Switch to English"
-          >
-            EN
-          </NuxtLink>
-          <NuxtLink
-            :to="switchLocalePath('zh')"
-            class="px-2.5 py-1 text-xs font-medium rounded-full transition-all"
-            :class="
-              showZhActive
-                ? 'bg-background text-foreground shadow-sm'
-                : 'text-muted-foreground hover:text-foreground'
-            "
-            aria-label="Switch to Chinese"
-          >
-            中
-          </NuxtLink>
-          <ClientOnly>
-            <button
-              :aria-label="isChinese ? '切换深浅模式' : 'Toggle dark mode'"
-              class="flex items-center justify-center px-2 py-1 rounded-full text-muted-foreground hover:text-foreground transition-colors"
-              @click="toggleColorMode"
-            >
-              <Icon
-                :name="colorMode.value === 'dark' ? 'heroicons:sun' : 'heroicons:moon'"
-                class="w-3.5 h-3.5"
-              />
-            </button>
-            <template #fallback>
-              <div class="w-3.5 h-3.5 px-2 py-1"></div>
-            </template>
-          </ClientOnly>
-        </div>
+        <MainHeaderPreferences data-preferences />
       </nav>
     </div>
 
@@ -242,45 +186,7 @@ function isActive(path: string, exact = false) {
         </ul>
 
         <div class="flex items-center justify-between pt-4 border-t border-border">
-          <!-- Language & Theme Toggle Pill -->
-          <div class="flex items-center rounded-full bg-secondary p-0.5 gap-0.5">
-            <NuxtLink
-              :to="switchLocalePath('en')"
-              class="px-3 py-1.5 text-xs font-medium rounded-full transition-all"
-              :class="
-                showEnActive
-                  ? 'bg-background text-foreground shadow-sm'
-                  : 'text-muted-foreground hover:text-foreground'
-              "
-              @click="isMobileMenuOpen = false"
-            >
-              EN
-            </NuxtLink>
-            <NuxtLink
-              :to="switchLocalePath('zh')"
-              class="px-3 py-1.5 text-xs font-medium rounded-full transition-all"
-              :class="
-                showZhActive
-                  ? 'bg-background text-foreground shadow-sm'
-                  : 'text-muted-foreground hover:text-foreground'
-              "
-              @click="isMobileMenuOpen = false"
-            >
-              中
-            </NuxtLink>
-            <ClientOnly>
-              <button
-                :aria-label="isChinese ? '切换深浅模式' : 'Toggle dark mode'"
-                class="flex items-center justify-center px-2 py-1.5 rounded-full text-muted-foreground hover:text-foreground transition-colors"
-                @click="toggleColorMode"
-              >
-                <Icon
-                  :name="colorMode.value === 'dark' ? 'heroicons:sun' : 'heroicons:moon'"
-                  class="w-3.5 h-3.5"
-                />
-              </button>
-            </ClientOnly>
-          </div>
+          <MainHeaderPreferences @select="isMobileMenuOpen = false" />
         </div>
       </nav>
     </div>
@@ -293,6 +199,9 @@ function isActive(path: string, exact = false) {
   border-bottom: 1px solid transparent;
   -webkit-backdrop-filter: blur(6px) saturate(115%);
   backdrop-filter: blur(6px) saturate(115%);
+}
+
+.site-header-glass:where(:not(.folio-header)) {
   transition:
     background-color 180ms ease,
     border-color 180ms ease,

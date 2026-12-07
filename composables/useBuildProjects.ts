@@ -25,6 +25,7 @@ interface ProjectMeta {
   imageAlt?: string
   portfolioCover?: string
   portfolioCoverAlt?: string
+  portfolioClip?: string
   cardImage?: string
   cardSummary?: string
 }
@@ -72,6 +73,7 @@ function toBuildProject(entry: PageCollectionItemBase) {
     imageAlt: meta.imageAlt ?? root.imageAlt,
     portfolioCover: meta.portfolioCover ?? root.portfolioCover,
     portfolioCoverAlt: meta.portfolioCoverAlt ?? root.portfolioCoverAlt,
+    portfolioClip: meta.portfolioClip ?? root.portfolioClip,
     cardImage: meta.cardImage ?? root.cardImage,
     cardSummary: meta.cardSummary ?? root.cardSummary,
   }

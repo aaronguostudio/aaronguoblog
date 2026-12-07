@@ -4,21 +4,32 @@
   --folio-soft: #606367;
   --folio-rule: #dedfe1;
   --folio-highlight: #244bc4;
+  --folio-grain: url('../images/portfolio-grain.png');
+  --folio-intro-light: radial-gradient(ellipse at 16% 0%, #fff 12%, #f7f7f7 100%);
   --folio-width: 69rem;
   --folio-gutter: clamp(1.35rem, 5vw, 4rem);
   min-height: 100vh;
-  background: var(--folio-bg);
+  background-color: var(--folio-bg);
+  background-image: var(--folio-page-surface, none);
+  background-size:
+    160px 160px,
+    100% 100%;
+  background-blend-mode: soft-light, normal;
   color: var(--folio-ink);
   font-family:
     -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
   -webkit-font-smoothing: antialiased;
 }
 html.dark .portfolio {
-  --folio-bg: #101112;
+  --folio-bg: #121314;
   --folio-ink: #f2f2f2;
   --folio-soft: #a5a7ab;
   --folio-rule: #333537;
   --folio-highlight: #a2bbff;
+  --folio-page-surface:
+    var(--folio-grain),
+    radial-gradient(ellipse 78rem 44rem at 48% 2rem, #1d1e20 0%, transparent 90%);
+  --folio-intro-light: radial-gradient(ellipse at 12% 0%, #2c2d2f, #1f2022 56%, #191a1c);
 }
 .folio-frame,
 .folio-work,
@@ -80,28 +91,6 @@ html.dark .portfolio {
 }
 .folio-header [data-desktop-nav] li a:hover {
   color: var(--folio-ink);
-}
-.folio-header [data-preferences] {
-  padding: 0 0 0 0.9rem;
-  border-radius: 0;
-  border-left: 1px solid var(--folio-rule);
-  gap: 0.15rem;
-  background: transparent;
-}
-.folio-header [data-preferences] a,
-.folio-header [data-preferences] button {
-  color: var(--folio-soft);
-  font-size: 0.73rem;
-  padding: 0.35rem;
-  box-shadow: none;
-  background: transparent;
-}
-.folio-header [data-preferences] a[aria-current='page'] {
-  color: var(--folio-ink);
-}
-.folio-header [data-preferences] button {
-  width: 1.7rem;
-  height: 1.7rem;
 }
 .folio-header #mobile-site-navigation {
   border-top: 1px solid var(--folio-rule);
@@ -184,7 +173,12 @@ html.dark .portfolio {
   padding: clamp(1.45rem, 2.8vw, 3.1rem);
   border: 1px solid var(--folio-rule);
   color: var(--folio-ink);
-  background: var(--folio-bg);
+  background-color: var(--folio-bg);
+  background-image: var(--folio-grain), var(--folio-intro-light);
+  background-size:
+    160px 160px,
+    100% 100%;
+  background-blend-mode: soft-light, normal;
   text-align: center;
   text-wrap: balance;
 }
@@ -286,7 +280,7 @@ html.dark .portfolio {
 .reel-video {
   opacity: 0;
 }
-.reel-video.is-playing {
+.reel-media.is-playing .reel-video {
   opacity: 1;
 }
 .reel-media[data-panel='drums'] :is(.reel-poster, .reel-video) {
@@ -296,7 +290,7 @@ html.dark .portfolio {
   object-position: 47% 50%;
 }
 .reel-media[data-panel='vinci'] {
-  background: #142518;
+  background: #222324;
 }
 .reel-media[data-panel='vinci'] .reel-poster {
   object-position: 40% 50%;
@@ -481,6 +475,7 @@ html.dark .portfolio {
     height: auto;
     padding: 2.3rem 0.15rem 1.8rem;
     border: 0;
+    background: transparent;
     scroll-snap-align: none;
     z-index: 1;
   }
@@ -572,15 +567,21 @@ html.dark .portfolio {
   min-width: 0;
 }
 .folio-project-art {
+  position: relative;
   aspect-ratio: 1.7;
   overflow: hidden;
   border-radius: 0.65rem;
   background: var(--folio-rule);
 }
-.folio-project-art img {
+.folio-project-art :is(img, video) {
   width: 100%;
   height: 100%;
   object-fit: cover;
+}
+.folio-project-art video {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
 }
 .folio-project[data-project='vinci'] img {
   object-position: 50% 45%;
@@ -615,9 +616,52 @@ html.dark .portfolio {
   text-decoration-thickness: 1px;
   text-underline-offset: 0.19em;
 }
+.portfolio
+  :where(
+    .reel-poster,
+    .reel-video,
+    .folio-project-art :is(img, video),
+    .folio-essay-thumb,
+    .folio-inline-project img,
+    [data-header-brand] img
+  ) {
+  filter: grayscale(var(--folio-grayscale, 1));
+}
+.reel-media.is-playing,
+.reel-media:has(:focus-visible),
+.portfolio
+  :is(.folio-project, .folio-essay, .folio-inline-project, [data-header-brand]):is(
+    :focus-visible,
+    :active
+  ) {
+  --folio-grayscale: 0;
+}
+@media (hover: hover) and (pointer: fine) {
+  .portfolio
+    :is(
+      .reel-media,
+      .folio-project,
+      .folio-essay,
+      .folio-inline-project,
+      [data-header-brand]
+    ):hover {
+    --folio-grayscale: 0;
+  }
+}
 @media (prefers-reduced-motion: no-preference) {
+  .portfolio
+    :where(.reel-poster, .folio-essay-thumb, .folio-inline-project img, [data-header-brand] img) {
+    transition: filter 260ms ease-out;
+  }
+  .reel-video {
+    transition:
+      filter 260ms ease-out,
+      opacity 140ms ease-out;
+  }
   .folio-project-art img {
-    transition: transform 330ms ease-out;
+    transition:
+      filter 260ms ease-out,
+      transform 330ms ease-out;
   }
   @media (hover: hover) {
     .folio-project:hover img {

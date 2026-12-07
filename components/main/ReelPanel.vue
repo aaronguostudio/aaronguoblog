@@ -93,13 +93,18 @@ onBeforeUnmount(() => {
 </script>
 
 <template>
-  <article ref="panel" class="reel-card reel-media" @pointerenter="hover" @pointerleave="leave">
+  <article
+    ref="panel"
+    class="reel-card reel-media"
+    :class="{ 'is-playing': playing }"
+    @pointerenter="hover"
+    @pointerleave="leave"
+  >
     <img class="reel-poster" :src="image" alt="" decoding="async" />
     <video
       v-if="clip && !failed"
       ref="video"
       class="reel-video"
-      :class="{ 'is-playing': playing }"
       :src="clip"
       :poster="image"
       :preload="eager ? 'auto' : 'none'"
