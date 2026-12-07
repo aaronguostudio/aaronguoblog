@@ -52,7 +52,6 @@ const viewport = ref<HTMLElement | null>(null)
 const track = ref<HTMLElement | null>(null)
 const activeSlide = ref('intro')
 const playing = ref<string | null>(null)
-const sound = ref(false)
 const compact = ref(false)
 const stops = computed(() => slides.value.filter((slide) => !compact.value || slide.id !== 'intro'))
 const activeIndex = computed(() => stops.value.findIndex((slide) => slide.id === activeSlide.value))
@@ -242,9 +241,7 @@ onBeforeUnmount(() => {
             :has-audio="slide.hasAudio"
             :eager="slide.eager"
             :active="playing === slide.id"
-            :sound="sound"
             @preview="preview(slide.id, $event)"
-            @sound="sound = $event"
           />
         </template>
       </div>

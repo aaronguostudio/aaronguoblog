@@ -9,13 +9,12 @@ const props = defineProps<{
   hasAudio?: boolean
   eager?: boolean
   active: boolean
-  sound: boolean
 }>()
 const emit = defineEmits<{
   preview: [active: boolean]
-  sound: [enabled: boolean]
 }>()
 const { t } = useI18n()
+const sound = useVideoSound()
 const video = ref<HTMLVideoElement | null>(null)
 const panel = ref<HTMLElement | null>(null)
 const playing = ref(false)
@@ -43,37 +42,33 @@ function failedPreview() {
   emit('preview', false)
 }
 
-function toggleSound() {
-  emit('sound', !(props.active && props.sound))
-  emit('preview', true)
-}
-
-watch(
-  () => [props.active, props.sound],
-  async (_state, _previous, onCleanup) => {
-    const media = video.value
-    if (!media) return
-    if (!props.active) {
-      media.pause()
-      return
+watch([() => props.active, sound], async ([active, audible], _previous, onCleanup) => {
+  const media = video.value
+  if (!media) return
+  media.muted = !(active && props.hasAudio && audible)
+  if (!active) {
+    media.pause()
+    return
+  }
+  let cancelled = false
+  onCleanup(() => {
+    cancelled = true
+  })
+  try {
+    await media.play()
+  } catch (error) {
+    if (cancelled) return
+    if (error instanceof DOMException && error.name === 'NotAllowedError' && !media.muted) {
+      // A fresh tab can require a gesture even when the visitor has saved sound on.
+      media.muted = true
+      media.play().catch(() => {
+        if (!cancelled) emit('preview', false)
+      })
+    } else {
+      emit('preview', false)
     }
-    let cancelled = false
-    onCleanup(() => {
-      cancelled = true
-    })
-    media.muted = !(props.hasAudio && props.sound)
-    try {
-      await media.play()
-    } catch (error) {
-      if (cancelled) return
-      if (error instanceof DOMException && error.name === 'NotAllowedError' && !media.muted) {
-        emit('sound', false)
-      } else {
-        emit('preview', false)
-      }
-    }
-  },
-)
+  }
+})
 
 onMounted(() => {
   if (!props.clip || !panel.value) return
@@ -123,31 +118,14 @@ onBeforeUnmount(() => {
         <Icon name="heroicons:arrow-up-right" aria-hidden="true" />
       </NuxtLink>
     </div>
-    <div v-if="clip && !failed" class="reel-media-controls">
-      <button
-        type="button"
-        class="reel-media-button"
-        :aria-label="t(active ? 'portfolio.pausePreview' : 'portfolio.playPreview', { title })"
-        @click="emit('preview', !active)"
-      >
-        <Icon
-          :name="active ? 'heroicons:pause-solid' : 'heroicons:play-solid'"
-          aria-hidden="true"
-        />
-      </button>
-      <button
-        v-if="hasAudio"
-        type="button"
-        class="reel-media-button"
-        :aria-label="t('portfolio.previewSound', { title })"
-        :aria-pressed="sound && active"
-        @click="toggleSound"
-      >
-        <Icon
-          :name="sound && active ? 'heroicons:speaker-wave' : 'heroicons:speaker-x-mark'"
-          aria-hidden="true"
-        />
-      </button>
-    </div>
+    <button
+      v-if="clip && !failed"
+      type="button"
+      class="reel-media-button"
+      :aria-label="t(active ? 'portfolio.pausePreview' : 'portfolio.playPreview', { title })"
+      @click="emit('preview', !active)"
+    >
+      <Icon :name="active ? 'heroicons:pause-solid' : 'heroicons:play-solid'" aria-hidden="true" />
+    </button>
   </article>
 </template>

@@ -8,6 +8,7 @@ const props = defineProps<{ compact?: boolean }>()
 const { t, locale } = useI18n()
 const localePath = useLocalePath()
 const route = useRoute()
+const videoSound = useVideoSound()
 
 /**
  * Sync the i18n_redirected cookie with the current locale.
@@ -128,18 +129,6 @@ function isActive(path: string, exact = false) {
         </div>
       </NuxtLink>
 
-      <!-- Mobile menu button -->
-      <button
-        class="xl:hidden p-2 rounded-md hover:bg-secondary"
-        data-menu-toggle
-        :aria-expanded="isMobileMenuOpen"
-        aria-controls="mobile-site-navigation"
-        :aria-label="isChinese ? '菜单' : 'Menu'"
-        @click="toggleMobileMenu"
-      >
-        <Icon :name="isMobileMenuOpen ? 'heroicons:x-mark' : 'heroicons:bars-3'" class="w-6 h-6" />
-      </button>
-
       <!-- Desktop Navigation -->
       <nav data-desktop-nav class="hidden xl:flex items-center space-x-4 2xl:space-x-6">
         <!-- Navigation Links -->
@@ -162,6 +151,32 @@ function isActive(path: string, exact = false) {
 
         <MainHeaderPreferences data-preferences />
       </nav>
+
+      <button
+        type="button"
+        class="site-sound-toggle"
+        :aria-label="t('navigation.videoSound')"
+        :aria-pressed="videoSound"
+        :title="t(videoSound ? 'navigation.muteVideos' : 'navigation.enableVideoSound')"
+        @click="videoSound = !videoSound"
+      >
+        <Icon
+          :name="videoSound ? 'heroicons:speaker-wave' : 'heroicons:speaker-x-mark'"
+          aria-hidden="true"
+        />
+      </button>
+
+      <!-- Mobile menu button -->
+      <button
+        class="xl:hidden p-2 rounded-md hover:bg-secondary"
+        data-menu-toggle
+        :aria-expanded="isMobileMenuOpen"
+        aria-controls="mobile-site-navigation"
+        :aria-label="isChinese ? '菜单' : 'Menu'"
+        @click="toggleMobileMenu"
+      >
+        <Icon :name="isMobileMenuOpen ? 'heroicons:x-mark' : 'heroicons:bars-3'" class="w-6 h-6" />
+      </button>
     </div>
 
     <!-- Mobile Navigation Menu -->
@@ -194,6 +209,34 @@ function isActive(path: string, exact = false) {
 </template>
 
 <style scoped>
+[data-header-brand] {
+  margin-inline-end: auto;
+}
+.site-sound-toggle {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 2rem;
+  height: 2.25rem;
+  color: var(--folio-soft, var(--muted-foreground));
+  font-size: 1rem;
+  background: transparent;
+}
+.site-sound-toggle:is(:hover, :focus-visible, [aria-pressed='true']) {
+  color: var(--folio-ink, var(--foreground));
+}
+.site-sound-toggle:focus-visible {
+  outline: 2px solid var(--folio-highlight, var(--ring));
+  outline-offset: -2px;
+  border-radius: 0.2rem;
+}
+@media (pointer: coarse) {
+  .site-sound-toggle {
+    width: 2.75rem;
+    height: 2.75rem;
+  }
+}
+
 .site-header-glass {
   background-color: color-mix(in srgb, var(--background) 42%, transparent);
   border-bottom: 1px solid transparent;

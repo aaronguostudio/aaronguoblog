@@ -30,7 +30,6 @@
     "vinciLink": "了解 Vinci",
     "playPreview": "播放《{title}》片段",
     "pausePreview": "暂停《{title}》片段",
-    "previewSound": "《{title}》预览原声",
     "previousPanel": "上一个格子",
     "nextPanel": "下一个格子"
   },
@@ -49,6 +48,9 @@
     "readArticle": "阅读全文"
   },
   "navigation": {
+    "videoSound": "视频原声",
+    "enableVideoSound": "开启视频原声",
+    "muteVideos": "将视频静音",
     "homeTitle": "Aaron Guo",
     "home": "首页",
     "start": "从这里开始",

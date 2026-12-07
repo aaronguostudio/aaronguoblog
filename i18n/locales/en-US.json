@@ -30,7 +30,6 @@
     "vinciLink": "Explore Vinci",
     "playPreview": "Play {title} preview",
     "pausePreview": "Pause {title} preview",
-    "previewSound": "Sound for {title}",
     "previousPanel": "Previous panel",
     "nextPanel": "Next panel"
   },
@@ -49,6 +48,9 @@
     "readArticle": "Read article"
   },
   "navigation": {
+    "videoSound": "Video sound",
+    "enableVideoSound": "Turn on video sound",
+    "muteVideos": "Mute videos",
     "homeTitle": "Aaron Guo",
     "home": "Home",
     "start": "Start Here",

@@ -100,7 +100,7 @@ html.dark .portfolio {
 .folio-header #mobile-site-navigation li a {
   font-size: 0.88rem;
 }
-@media (min-width: 720px) {
+@media (min-width: 768px) {
   .folio-header [data-menu-toggle],
   .folio-header #mobile-site-navigation {
     display: none;
@@ -276,6 +276,16 @@ html.dark .portfolio {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  filter: brightness(var(--reel-brightness, 0.87));
+}
+.reel-media.is-playing,
+.reel-media:has(:focus-visible) {
+  --reel-brightness: 1;
+}
+@media (hover: hover) and (pointer: fine) {
+  .reel-media:hover {
+    --reel-brightness: 1;
+  }
 }
 .reel-video {
   opacity: 0;
@@ -338,16 +348,11 @@ html.dark .portfolio {
   inset: 3px;
   border-radius: inherit;
 }
-.reel-media-controls {
+.reel-media-button {
   position: absolute;
   z-index: 2;
-  top: 0.55rem;
-  right: 0.55rem;
-  display: flex;
-  gap: 0.12rem;
-}
-.reel-media-button {
-  position: relative;
+  top: 0.4rem;
+  right: 0.4rem;
   display: grid;
   place-items: center;
   width: 2.75rem;
@@ -357,20 +362,20 @@ html.dark .portfolio {
 .reel-media-button::before {
   content: '';
   position: absolute;
-  inset: 0.27rem;
+  inset: 0.65rem;
   border-radius: 50%;
-  background: rgb(12 15 18 / 73%);
-  box-shadow: inset 0 0 0 1px rgb(255 255 255 / 25%);
+  background: rgb(8 10 12 / 46%);
 }
 .reel-media-button .icon {
   position: relative;
-  font-size: 1rem;
+  font-size: 0.76rem;
+  filter: drop-shadow(0 1px 1px rgb(0 0 0 / 42%));
 }
 .reel-media-button:focus-visible {
   outline-offset: -1px;
 }
-.reel-media-button:hover::before {
-  background: rgb(12 15 18 / 95%);
+.reel-media-button:is(:hover, :focus-visible)::before {
+  background: rgb(8 10 12 / 76%);
 }
 .reel-nav {
   display: flex;
@@ -516,7 +521,7 @@ html.dark .portfolio {
   .reel-tabs [data-tab='intro'] {
     display: none;
   }
-  .reel-media-controls {
+  .reel-media-button {
     top: 0.2rem;
     right: 0.2rem;
   }
@@ -616,41 +621,8 @@ html.dark .portfolio {
   text-decoration-thickness: 1px;
   text-underline-offset: 0.19em;
 }
-.portfolio
-  :where(
-    .reel-poster,
-    .reel-video,
-    .folio-project-art :is(img, video),
-    .folio-essay-thumb,
-    .folio-inline-project img,
-    [data-header-brand] img
-  ) {
-  filter: grayscale(var(--folio-grayscale, 1));
-}
-.reel-media.is-playing,
-.reel-media:has(:focus-visible),
-.portfolio
-  :is(.folio-project, .folio-essay, .folio-inline-project, [data-header-brand]):is(
-    :focus-visible,
-    :active
-  ) {
-  --folio-grayscale: 0;
-}
-@media (hover: hover) and (pointer: fine) {
-  .portfolio
-    :is(
-      .reel-media,
-      .folio-project,
-      .folio-essay,
-      .folio-inline-project,
-      [data-header-brand]
-    ):hover {
-    --folio-grayscale: 0;
-  }
-}
 @media (prefers-reduced-motion: no-preference) {
-  .portfolio
-    :where(.reel-poster, .folio-essay-thumb, .folio-inline-project img, [data-header-brand] img) {
+  .reel-poster {
     transition: filter 260ms ease-out;
   }
   .reel-video {
@@ -659,9 +631,7 @@ html.dark .portfolio {
       opacity 140ms ease-out;
   }
   .folio-project-art img {
-    transition:
-      filter 260ms ease-out,
-      transform 330ms ease-out;
+    transition: transform 330ms ease-out;
   }
   @media (hover: hover) {
     .folio-project:hover img {

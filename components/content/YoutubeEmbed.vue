@@ -10,7 +10,8 @@ const embedUrl = computed(() => `https://www.youtube-nocookie.com/embed/${props.
 <template>
   <div class="my-8 not-prose">
     <div class="aspect-video rounded-xl overflow-hidden border border-border">
-      <iframe
+      <MediaYoutubeFrame
+        :key="embedUrl"
         :src="embedUrl"
         :title="title || 'YouTube video'"
         class="w-full h-full"

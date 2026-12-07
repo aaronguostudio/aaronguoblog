@@ -1,8 +1,14 @@
 <script setup>
+import { syncRef, useLocalStorage } from '@vueuse/core'
 import { useI18n } from 'vue-i18n'
 import { siteMetaData } from './data'
 
 const { locale } = useI18n()
+const savedVideoSound = useLocalStorage('aaron-video-sound', false, {
+  initOnMounted: true,
+  writeDefaults: false,
+})
+syncRef(savedVideoSound, useVideoSound())
 
 useHead({
   htmlAttrs: {

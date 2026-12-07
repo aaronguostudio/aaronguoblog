@@ -15,7 +15,7 @@ const playerUrl = computed(() => {
 
 <template>
   <div class="video-frame">
-    <iframe
+    <MediaYoutubeFrame
       v-if="playback"
       :key="playback.key"
       :src="playerUrl"

@@ -3,6 +3,7 @@ import type { BuildProject } from '~/composables/useBuildProjects'
 
 const { t, locale } = useI18n()
 const localePath = useLocalePath()
+const sound = useVideoSound()
 const { data } = await useBuildProjects()
 const featuredProjects = computed(() =>
   (data.value?.[locale.value === 'zh' ? 'zh' : 'en'] ?? []).filter(
@@ -59,7 +60,7 @@ function previewProject(event: PointerEvent, project: BuildProject) {
             :src="project.portfolioClip"
             :poster="project.portfolioCover"
             autoplay
-            muted
+            :muted="!sound"
             playsinline
             loop
             aria-hidden="true"
