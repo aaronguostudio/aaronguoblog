@@ -82,14 +82,14 @@ const navItems = computed(() => [
   { name: t('navigation.notes'), path: '/notes', exact: false },
   { name: t('navigation.videos'), path: '/videos', exact: false },
   { name: t('navigation.signal'), path: '/signal', exact: false },
-  { name: props.compact ? t('portfolio.navWork') : t('navigation.build'), path: '/build', exact: false },
+  { name: props.compact ? t('portfolio.work') : t('navigation.build'), path: '/build', exact: false },
   { name: t('navigation.learn'), path: '/learn', exact: false },
   { name: t('navigation.about'), path: '/about', exact: false },
 ])
 
-const desktopNavItems = computed(() => {
+const visibleNavItems = computed(() => {
   if (!props.compact) return navItems.value
-  return ['/build', '/blogs', '/notes', '/about'].flatMap((path) =>
+  return ['/build', '/blogs', '/notes', '/signal', '/videos', '/learn', '/about'].flatMap((path) =>
     navItems.value.filter((item) => item.path === path),
   )
 })
@@ -159,7 +159,7 @@ function isActive(path: string, exact = false) {
       <nav data-desktop-nav class="hidden xl:flex items-center space-x-4 2xl:space-x-6">
         <!-- Navigation Links -->
         <ul class="flex items-center space-x-4 text-sm 2xl:space-x-6 2xl:text-base">
-          <li v-for="item in desktopNavItems" :key="item.path">
+          <li v-for="item in visibleNavItems" :key="item.path">
             <NuxtLink
               :to="localePath(item.path)"
               :class="[
@@ -224,7 +224,7 @@ function isActive(path: string, exact = false) {
     <div v-show="isMobileMenuOpen" id="mobile-site-navigation" class="xl:hidden">
       <nav class="container max-w-8xl mx-auto px-4 py-4 flex flex-col space-y-4">
         <ul class="flex flex-col space-y-3">
-          <li v-for="item in navItems" :key="item.path">
+          <li v-for="item in visibleNavItems" :key="item.path">
             <NuxtLink
               :to="localePath(item.path)"
               :class="[

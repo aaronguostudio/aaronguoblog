@@ -2,7 +2,6 @@
   <div class="portfolio">
     <MainHeader compact class="folio-header" />
     <slot />
-    <MainPortfolioFooter />
   </div>
 </template>
 

@@ -16,13 +16,14 @@ const { data: posts } = await useAsyncData('portfolio-writing-' + language, asyn
     .limit(1000)
     .all()
   const published = entries.flatMap((entry) => {
-    const { published, date } = extractBlogPostMeta(entry)
+    const { published, date, image } = extractBlogPostMeta(entry)
     if (!published) return []
     return [
       {
         sourceId: entry.id,
         date: formatISODate(date),
         path: entry.path.replace(/^\/blogs\/(en|zh)\//, '/blogs/'),
+        image,
         title: entry.title,
         description: entry.description,
       },
@@ -51,9 +52,25 @@ const { data: posts } = await useAsyncData('portfolio-writing-' + language, asyn
     </div>
     <ul class="folio-essays">
       <li v-for="post in posts" :key="post.path">
-        <NuxtLink class="folio-essay" :to="localePath(post.path)">
-          <time :datetime="post.date">{{ post.date }}</time>
+        <NuxtLink
+          class="folio-essay"
+          :class="{ 'has-cover': post.image }"
+          :to="localePath(post.path)"
+        >
+          <NuxtImg
+            v-if="post.image"
+            class="folio-essay-thumb"
+            :src="post.image"
+            width="110"
+            height="76"
+            densities="1x 2x"
+            fit="cover"
+            format="webp"
+            loading="lazy"
+            alt=""
+          />
           <div>
+            <time :datetime="post.date">{{ post.date }}</time>
             <h3>{{ post.title }}</h3>
             <p>{{ post.description }}</p>
           </div>

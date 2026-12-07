@@ -1,7 +1,7 @@
 <script lang="ts" setup>
 import { seoData } from '~/data'
 
-definePageMeta({ layout: 'portfolio' })
+definePageMeta({ layout: 'portfolio', pageTransition: false })
 const { t } = useI18n()
 const socialImageUrl = new URL('/social/aaron-guo-midnight-v1.jpg', seoData.mySite).href
 const socialImageAlt = 'Aaron Guo — a blue glass sphere and lavender triangle on a dark background.'
@@ -25,10 +25,13 @@ useHead(() => ({
 </script>
 
 <template>
-  <main class="folio-frame">
-    <MainHero />
-    <MainBuild />
-    <MainWriting />
-    <MainNotes />
-  </main>
+  <div>
+    <main class="folio-frame folio-main">
+      <MainHero />
+      <MainBuild />
+      <MainWriting />
+      <MainNotes />
+    </main>
+    <MainPortfolioFooter />
+  </div>
 </template>
