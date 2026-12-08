@@ -106,9 +106,13 @@ def evaluate(command, base):
                 "detail": str(exc), "action": "Run the named checker directly against the local preview."}]}
 
 
+def completed(stage):
+    return stage["state"] in COMPLETE and stage.get("coverageComplete", True)
+
+
 def previous_complete(history, suite):
     return max((r for r in history if r["suite"] == suite and r["stages"] and
-                all(s["state"] in COMPLETE for s in r["stages"].values())),
+                all(completed(s) for s in r["stages"].values())),
                key=lambda r: r["id"], default=None)
 
 
@@ -116,7 +120,7 @@ def compare(previous, current):
     change = {"added": [], "resolved": [], "ongoing": [], "uncompared": []}
     for name, new in current.items():
         old = previous.get(name)
-        if not old or new["state"] not in COMPLETE or old["state"] not in COMPLETE:
+        if not old or not completed(new) or not completed(old):
             change["uncompared"].append(name)
             continue
         before = {(i["id"], i["path"]): i for i in old["issues"]}
@@ -131,6 +135,8 @@ def compare(previous, current):
 def history_at(folder):
     records = []
     for path in sorted(folder.glob("*/result.json")):
+        if path.parent.name.startswith("."):
+            continue
         data = json.loads(path.read_text())
         if data.get("version") == 1:
             records.append(data)
@@ -239,7 +245,7 @@ def main():
     imports = sorted((folder / "bing").glob("*.json"))
     if imports:
         # A newly imported older export must not replace the most recent observation window.
-        latest = max((json.loads(p.read_text()) for p in imports), key=lambda obs: obs["end"])
+        latest = max((json.loads(p.read_text()) for p in imports), key=lambda obs: (obs["end"], obs["start"]))
         run["bingCitations"] = latest
     else:
         run["bingCitations"] = {"state": "unmeasured"}

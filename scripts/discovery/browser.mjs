@@ -315,6 +315,27 @@ async function main() {
       )
     }
 
+    if (issues.some((issue) => ['tools-registered', 'site-unreachable'].includes(issue.id))) {
+      await browser.close()
+      emit(
+        {
+          version: 1,
+          coverageComplete: false,
+          browser: { name: 'chromium', version: browserVersion },
+          metrics: {
+            caseCount: 0,
+            passedCases: 0,
+            checkCount,
+            checksPassed,
+            issueCount: issues.length,
+          },
+          cases,
+          issues,
+        },
+        1,
+      )
+    }
+
     for (const [path, lang, query, kind] of [
       ['/', 'en', 'Vinci', 'project'],
       ['/zh', 'zh', '量子', 'article'],
@@ -506,6 +527,6 @@ main().catch((err) =>
         },
       ],
     },
-    1,
+    2,
   ),
 )

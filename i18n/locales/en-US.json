@@ -472,7 +472,7 @@
     "fieldTitle": "Can Vinci skip a story it has already read?",
     "fieldDate": "Local run · December 8, 2026",
     "fieldInput": "We gave the Vinci research runner this site’s public English RSS feed and asked it to find an essay about what happens to attention when creative work gets cheaper.",
-    "fieldResult": "It selected “Making Got Cheap. Attention Didn’t.” It linked back to the essay and kept one concrete finding in the summary. The essay reports that 1,055 Douyin titles passed 100 million views.",
+    "fieldResult": "It selected “Making Got Cheap. Attention Didn’t.” It linked back to the essay and kept a figure readers can check there. Of the AI dramas and animated series released on Douyin in the first half of 2026, 1,055 passed 100 million views.",
     "fieldReplay": "With the same feed and the first result in its history, Vinci found nothing new. The second run made no model call for a summary.",
     "fieldSource": "Read the source essay",
     "about": "About Aaron"

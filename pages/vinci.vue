@@ -190,7 +190,10 @@ useHead(() => ({
           <p class="folio-meta">
             <time datetime="2026-12-08">{{ t('vinciCase.fieldDate') }}</time>
           </p>
-          <h2 id="vinci-field-title" class="mt-2 text-2xl font-semibold tracking-tight sm:text-4xl">
+          <h2
+            id="vinci-field-title"
+            class="mt-2 text-balance text-2xl font-semibold tracking-tight sm:text-4xl"
+          >
             {{ t('vinciCase.fieldTitle') }}
           </h2>
         </div>

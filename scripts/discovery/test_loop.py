@@ -28,6 +28,12 @@ class ComparisonTest(unittest.TestCase):
         self.assertEqual(previous_complete([previous, baseline, partial], "new"), baseline)
         self.assertIsNone(previous_complete([previous], "other"))
 
+    def test_missing_tools_blocks_comparison_even_when_a_real_finding_was_recorded(self):
+        old = stage([("rank", "/about")], "findings")
+        blocked = {**stage([("tools-registered", "/")], "findings"), "coverageComplete": False}
+        self.assertEqual(compare({"browser": old}, {"browser": blocked})["resolved"], [])
+        self.assertIsNone(previous_complete([record("02", "suite", {"browser": blocked})], "suite"))
+
     def test_issue_is_scoped_to_page_and_stage(self):
         change = compare({"http": stage([("title", "/en")])}, {"http": stage([("title", "/zh")])})
         self.assertEqual(change["added"][0]["path"], "/zh")

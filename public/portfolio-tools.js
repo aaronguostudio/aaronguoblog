@@ -135,6 +135,7 @@ async function searchContent(input, { signal } = {}) {
     slug: indexField(urlSlug(item.url), segmenter),
   }))
   const totalDocs = docs.length || 1
+  const uniqueTerms = new Set()
   const idf = new Map(
     terms.map((term) => {
       let df = 0
@@ -147,6 +148,7 @@ async function searchContent(input, { signal } = {}) {
         )
           df++
       }
+      if (df === 1 && term.length >= 2) uniqueTerms.add(term)
       return [term, Math.log(1 + (totalDocs - df + 0.5) / (df + 0.5))]
     }),
   )
@@ -160,6 +162,7 @@ async function searchContent(input, { signal } = {}) {
       ? fullText.includes(phrase)
       : doc.title.exact.has(phrase) || doc.tags.exact.has(phrase) || doc.desc.exact.has(phrase)
     let matchedCount = 0
+    const uniqueMatches = new Set()
     let matchedIdf = 0
     let fieldScore = 0
     for (const term of terms) {
@@ -171,13 +174,19 @@ async function searchContent(input, { signal } = {}) {
       )
       if (best > 0) {
         matchedCount++
+        if (uniqueTerms.has(term)) uniqueMatches.add(LATIN_RE.test(term) ? stemEn(term) : term)
         const weight = idf.get(term)
         matchedIdf += weight
         fieldScore += weight * best
       }
     }
     const idfCoverage = matchedIdf / totalIdf
-    if (!exactPhrase && !(matchedCount >= minMatched && idfCoverage >= 0.38)) continue
+    // Two distinct terms found only in this document can identify it in a long conversational query.
+    if (
+      !exactPhrase &&
+      (matchedCount < minMatched || (idfCoverage < 0.38 && uniqueMatches.size < 2))
+    )
+      continue
     let score = fieldScore * (0.4 + idfCoverage)
     if (doc.title.norm === phrase) score += 100
     else if (doc.title.norm.includes(phrase) && (allowSubPhrase || doc.title.exact.has(phrase)))

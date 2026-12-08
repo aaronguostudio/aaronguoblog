@@ -2,7 +2,7 @@
 
 > Aaron Guo builds AI-native products, plays drums, and makes short films. He writes in English and Chinese about what he learns from making things. The links below lead to his own work.
 
-On a browser with WebMCP enabled, call `search_portfolio` with `{"query":"Vinci","kind":"project","language":"en"}` to find the project, or `get_page_citation` with `{}` to cite the open page. Both tools are read-only. The JSON indexes below can be read directly over HTTP.
+On a browser with WebMCP enabled, call `search_portfolio` with `{"query":"Vinci","kind":"project","language":"en"}` to find the project, or `get_page_citation` with `{}` to cite the open page. Open the URL returned by the search, read the source, then use its citation metadata in the answer. For an article, check the publication date and use the reader’s language when available. Both tools are read-only. An agent without WebMCP can follow the same steps by reading the JSON catalog and the linked article’s HTML.
 
 ## About and projects
 
