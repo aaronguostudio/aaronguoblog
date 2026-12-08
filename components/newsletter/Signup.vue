@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { ref } from 'vue'
 import { useI18n } from 'vue-i18n'
+import { seoData } from '~/data'
 
 const { t, locale } = useI18n()
 const { trackEvent } = useRybbitAnalytics()
@@ -73,11 +74,12 @@ const subscribe = async () => {
 // RSS state
 const copied = ref(false)
 const showRss = ref(false)
-const rssFeedUrl = 'https://aaronguo.com/rss.xml'
+const rssPath = computed(() => (locale.value === 'zh' ? '/zh/rss.xml' : '/rss.xml'))
+const rssFeedUrl = computed(() => new URL(rssPath.value, seoData.mySite).href)
 
 const copyToClipboard = async () => {
   try {
-    await navigator.clipboard.writeText(rssFeedUrl)
+    await navigator.clipboard.writeText(rssFeedUrl.value)
     copied.value = true
     setTimeout(() => {
       copied.value = false
@@ -221,7 +223,7 @@ const copyToClipboard = async () => {
                 The Old Reader
               </a>
               <a
-                href="/rss.xml"
+                :href="rssPath"
                 target="_blank"
                 rel="noopener noreferrer"
                 class="px-3 py-1.5 text-xs font-medium text-muted-foreground bg-card border border-border rounded-lg hover:bg-secondary transition-colors text-center"

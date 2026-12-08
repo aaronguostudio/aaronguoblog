@@ -57,21 +57,11 @@ function getDemoLabel(project: BuildProject) {
   return `${t('build.openProject')} ${project.name}`
 }
 
-useHead({
-  title: t('build.title'),
-  meta: [
-    {
-      name: 'description',
-      content: t('build.description'),
-    },
-  ],
-})
-
-defineOgImageComponent('Test', {
-  headline: 'Aaron Guo',
-  title: t('build.title'),
-  description: t('build.description'),
-})
+useSectionSeo(
+  () => t('build.title'),
+  () => t('build.description'),
+  '/projects/vinci/cover.webp',
+)
 </script>
 
 <template>

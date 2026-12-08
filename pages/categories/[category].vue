@@ -6,6 +6,22 @@ import {
   getBlogCategoryLabel,
   normalizeBlogCategoryId,
 } from '~/utils/blog-taxonomy'
+
+definePageMeta({
+  middleware: (to) => {
+    const slug = String(to.params.category)
+    const canonical = normalizeBlogCategoryId(slug)
+    if (!canonical) throw createError({ statusCode: 404, statusMessage: 'Category not found' })
+    if (canonical !== slug) {
+      const base = to.path.startsWith('/zh/') ? '/zh/categories/' : '/categories/'
+      return navigateTo(
+        { path: base + canonical, query: to.query, hash: to.hash },
+        { redirectCode: 301, replace: true },
+      )
+    }
+  },
+})
+
 const route = useRoute()
 const { locale } = useI18n()
 
@@ -86,25 +102,11 @@ const description = computed(() =>
     ? '关于' + categoryTitle.value + '的文章'
     : 'Writing on ' + categoryTitle.value,
 )
-useHead(() => ({
-  title: categoryTitle.value,
-  meta: [
-    {
-      name: 'description',
-      content: description.value,
-    },
-  ],
-}))
+useSectionSeo(
+  () => categoryTitle.value,
+  () => description.value,
+)
 
-// Generate OG Image
-const siteData = useSiteConfig()
-defineOgImage({
-  props: {
-    title: categoryTitle.value?.toUpperCase(),
-    description: description.value,
-    siteName: siteData.url,
-  },
-})
 </script>
 
 <template>

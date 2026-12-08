@@ -5,7 +5,10 @@ import { coverImage, signalEditions } from '~/data/signal/editions'
 const { locale, t } = useI18n()
 const localePath = useLocalePath()
 const language = computed(() => (locale.value === 'zh' ? 'zh' : 'en'))
-useSeoMeta({ title: () => 'Signal · ' + t('signal.coverArchive') })
+useSectionSeo(
+  () => 'Signal · ' + t('signal.coverArchive'),
+  () => t('signal.atlasDesk'),
+)
 </script>
 
 <template>

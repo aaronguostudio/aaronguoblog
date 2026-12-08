@@ -2,6 +2,7 @@
 import { seoData } from '~/data'
 import { formatNoteDate, formatNoteNumber } from '~/utils/notes'
 import { useSeo } from '~/utils/seo'
+import { useArticleJsonLd } from '~/utils/article-schema'
 
 definePageMeta({
   name: 'notes-single',
@@ -32,7 +33,7 @@ const noteDescription = computed(() => note.value?.description || note.value?.su
 const noteDate = computed(() => note.value?.date || '')
 const noteTopics = computed(() => note.value?.topics || [])
 const noteNumber = computed(() => formatNoteNumber(note.value?.number))
-const socialImage = computed(() => note.value?.socialImage || note.value?.image || '/og-image.jpg')
+const socialImage = computed(() => note.value?.socialImage || note.value?.image || '/social/aaron-guo-midnight-v1.jpg')
 const formattedDate = computed(() =>
   formatNoteDate(noteDate.value, locale.value === 'zh' ? 'zh-CN' : 'en-US'),
 )
@@ -82,6 +83,21 @@ useSeo({
   tags: noteTopics.value,
   locale: locale.value === 'zh' ? 'zh_CN' : 'en_US',
 })
+
+useArticleJsonLd(() =>
+  note.value?.published === true
+    ? {
+        type: 'Article',
+        path: normalizedRoutePath.value,
+        locale: locale.value,
+        headline: note.value.title,
+        description: noteDescription.value,
+        datePublished: noteDate.value,
+        image: note.value.socialImage || note.value.image,
+        keywords: noteTopics.value,
+      }
+    : null,
+)
 
 const { useScrollDepthTracking } = useRybbitAnalytics()
 useScrollDepthTracking(normalizedRoutePath.value)

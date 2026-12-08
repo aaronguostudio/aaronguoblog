@@ -37,11 +37,6 @@ useSeo({
   locale: locale.value === 'zh' ? 'zh_CN' : 'en_US',
 })
 
-defineOgImageComponent('Note', {
-  title: t('notes.title'),
-  description: t('notes.description'),
-  number: t('notes.ongoing'),
-})
 </script>
 
 <template>

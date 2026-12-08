@@ -9,22 +9,8 @@ const readers = [
   { name: 'Reeder', url: 'https://reederapp.com', platforms: 'macIos' },
 ]
 
-useHead({
-  title: t('subscribe.title'),
-  meta: [
-    {
-      name: 'description',
-      content: t('subscribe.description'),
-    },
-  ],
-})
+useSectionSeo(() => t('subscribe.title'), () => t('subscribe.description'))
 
-// Generate OG Image
-defineOgImageComponent('About', {
-  headline: 'Subscribe 📬',
-  title: t('subscribe.title'),
-  description: t('subscribe.description'),
-})
 </script>
 
 <template>

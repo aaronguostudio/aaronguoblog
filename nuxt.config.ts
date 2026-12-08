@@ -1,4 +1,11 @@
+import { fileURLToPath } from 'node:url'
 import { seoData } from './data'
+
+const riemannTranslations = [
+  { hreflang: 'en-US', href: new URL('/riemann/zeros.html', seoData.mySite).href },
+  { hreflang: 'zh-CN', href: new URL('/riemann/zeros-zh.html', seoData.mySite).href },
+  { hreflang: 'x-default', href: new URL('/riemann/zeros.html', seoData.mySite).href },
+]
 
 // https://nuxt.com/docs/api/configuration/nuxt-config
 export default defineNuxtConfig({
@@ -40,7 +47,9 @@ export default defineNuxtConfig({
       viewport: 'width=device-width,initial-scale=1',
       title: seoData.title,
       titleTemplate: `%s | Aaron Guo`,
+      link: [{ rel: 'describedby', type: 'text/plain', href: '/llms.txt' }],
       script: [
+        { type: 'module', src: '/portfolio-tools.js' },
         {
           src: 'https://app.rybbit.io/api/script.js',
           'data-site-id': '82289e0e12a1',
@@ -53,6 +62,35 @@ export default defineNuxtConfig({
   },
 
   sitemap: {
+    urls: [
+      { loc: riemannTranslations[0].href, _sitemap: 'en-US', alternatives: riemannTranslations },
+      { loc: riemannTranslations[1].href, _sitemap: 'zh-CN', alternatives: riemannTranslations },
+      { loc: new URL('/aaron-studio-youtube.html', seoData.mySite).href, _sitemap: 'en-US' },
+      {
+        loc: new URL(
+          '/learning/karpathy-understanding-ai-output/understanding-lab.html',
+          seoData.mySite,
+        ).href,
+        _sitemap: 'en-US',
+      },
+      {
+        loc: new URL(
+          '/learning/karpathy-understanding-ai-output/webb-output-lab.html',
+          seoData.mySite,
+        ).href,
+        _sitemap: 'zh-CN',
+      },
+    ],
+    exclude: [
+      '/rss.xml',
+      '/zh/rss.xml',
+      '/llms.txt',
+      '/content-index/**',
+      '/start',
+      '/zh/start',
+      '/drum',
+      '/zh/drum',
+    ],
     // Disable external sources during build to avoid network errors
     sources: process.env.NODE_ENV === 'production' ? [] : [seoData.mySite],
   },
@@ -67,9 +105,15 @@ export default defineNuxtConfig({
   },
 
   nitro: {
+    serverAssets: [
+      {
+        baseName: 'signal-editions',
+        dir: fileURLToPath(new URL('./data/signal/editions', import.meta.url)),
+      },
+    ],
     prerender: {
       crawlLinks: true,
-      routes: ['/rss.xml'],
+      routes: ['/rss.xml', '/zh/rss.xml', '/content-index/en.json', '/content-index/zh.json'],
       ignore: ['/__og-image__'], // Ignore OG image generation during build
     },
   },
@@ -123,17 +167,18 @@ export default defineNuxtConfig({
   },
 
   i18n: {
+    baseUrl: seoData.mySite,
     locales: [
       // Define your supported languages
       {
         code: 'en',
-        iso: 'en-US',
+        language: 'en-US',
         name: 'English',
         file: 'en-US.json', // Specify translation file
       },
       {
         code: 'zh',
-        iso: 'zh-CN',
+        language: 'zh-CN',
         name: '简体中文',
         file: 'zh-CN.json', // Specify translation file
       },

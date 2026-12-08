@@ -2,6 +2,7 @@
 import '~/assets/css/folio-signal.css'
 import { coverImage, signalEditions } from '~/data/signal/editions'
 import { useSeo } from '~/utils/seo'
+import { useArticleJsonLd } from '~/utils/article-schema'
 
 definePageMeta({ key: (route) => route.path })
 const route = useRoute()
@@ -28,6 +29,29 @@ useSeo({
   type: 'article',
   publishedTime: edition.date,
 })
+
+useArticleJsonLd(() => ({
+  type: 'Article',
+  additionalType: 'https://schema.org/Collection',
+  path: route.path,
+  locale: language.value,
+  headline: edition.headline[language.value],
+  description: edition.intro[language.value],
+  datePublished: edition.date,
+  image: coverImage(edition),
+  articleSection: 'Signal',
+  isPartOf: { name: 'Signal', path: localePath('/signal/editions') },
+  sources: [
+    ...edition.items.flatMap((item) => [
+      { title: item.title[language.value], url: item.evidence },
+      ...(item.discovery !== item.evidence ? [{ url: item.discovery }] : []),
+    ]),
+    ...(edition.collection || []).map((item) => ({
+      title: item.title[language.value],
+      url: item.url,
+    })),
+  ],
+}))
 </script>
 
 <template>

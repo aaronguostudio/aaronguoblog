@@ -35,16 +35,11 @@ const channels = youtubeChannels.map((channel) => ({
 
 const { data: premiere } = await useFetch('/api/latest-ai-brief')
 
-useHead({
-  title: t('videos.title'),
-  meta: [{ name: 'description', content: t('videos.description') }],
-})
-
-defineOgImageComponent('About', {
-  headline: 'Videos',
-  title: t('videos.title'),
-  description: t('videos.description'),
-})
+useSectionSeo(
+  () => t('videos.title'),
+  () => t('videos.description'),
+  '/portfolio/reel/getaway.webp',
+)
 
 const chunkSize = 6
 const activeChannelId = ref(channels[0].id)

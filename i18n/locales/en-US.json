@@ -1,7 +1,8 @@
 {
   "portfolio": {
     "siteLinks": "More site links",
-    "intro": "I’m {name}. I build products and write code.",
+    "intro": "I’m {name}. {lineBreak}I build AI-native products.",
+    "pageTitle": "Aaron Guo — AI-native products, writing, and films",
     "interests": "I play drums and make short films. I also built a game set above the clouds.",
     "current": "I’m working on {vinci}, a Mac app for handing repeat tasks to AI.",
     "writingLine": "When building something changes my mind, I {essays}.",
@@ -20,7 +21,7 @@
     "contact": "Product conversations & collaborations",
     "contactText": "Have a product idea or a project in mind? {email} or find me on {linkedin}.",
     "email": "Email me",
-    "meta": "Aaron Guo builds software, plays drums, and makes short films. Explore his projects, essays, and notes.",
+    "meta": "I build AI-native products like Vinci, play drums, and make short films. Here are my projects and what I’ve learned building them.",
     "gameTab": "Game",
     "drumsTab": "Drums",
     "filmTab": "Film",

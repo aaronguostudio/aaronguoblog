@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { seoData, socialLinks } from '~/data'
 
-const { t } = useI18n()
+const { t, locale } = useI18n()
 const localePath = useLocalePath()
 </script>
 
@@ -30,7 +30,7 @@ const localePath = useLocalePath()
           data-rybbit-prop-location="footer"
           >{{ t('footer.subscribe') }}</NuxtLink
         >
-        <a href="/rss.xml">RSS</a>
+        <a :href="locale === 'zh' ? '/zh/rss.xml' : '/rss.xml'">RSS</a>
         <ClientOnly><VoiceAaronAssistant class="folio-voice" /></ClientOnly>
       </nav>
     </div>

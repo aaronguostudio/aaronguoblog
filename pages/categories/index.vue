@@ -40,25 +40,8 @@ const categoryCards = computed(() =>
   })),
 )
 
-useHead({
-  title: t('categories.title'),
-  meta: [
-    {
-      name: 'description',
-      content: t('categories.description'),
-    },
-  ],
-})
+useSectionSeo(() => t('categories.title'), () => t('categories.description'))
 
-// Generate OG Image
-const siteData = useSiteConfig()
-defineOgImage({
-  props: {
-    title: t('categories.title'),
-    description: t('categories.description'),
-    siteName: siteData.url,
-  },
-})
 </script>
 
 <template>

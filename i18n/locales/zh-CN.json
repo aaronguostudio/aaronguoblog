@@ -1,7 +1,8 @@
 {
   "portfolio": {
     "siteLinks": "站点链接",
-    "intro": "我是 {name}，做产品，也写代码。",
+    "intro": "我是 {name}，{lineBreak}做 AI 原生产品。",
+    "pageTitle": "Aaron Guo 的 AI 原生产品、写作与短片",
     "interests": "我打鼓，做短片，还做了个在云上开车的小游戏。",
     "current": "最近在打磨 {vinci}，把重复的工作交给 AI。",
     "writingLine": "有些事是做完才想明白的，我会{essays}。",
@@ -20,7 +21,7 @@
     "contact": "产品交流与合作",
     "contactText": "有想聊的产品或想一起做的项目，可以{email}，也可以在 {linkedin} 找到我。",
     "email": "给我写信",
-    "meta": "我是 Aaron Guo，做软件产品，也打鼓、做短片。这里收着我的作品、文章和手记。",
+    "meta": "我是 Aaron Guo。我做 Vinci 这样的 AI 原生产品，也打鼓、拍短片。这里收着我的作品，以及做这些东西时写下的文章和手记。",
     "gameTab": "游戏",
     "drumsTab": "打鼓",
     "filmTab": "短片",

@@ -48,7 +48,7 @@ describe('blog social metadata', () => {
     )
     const socialImage = 'public/notes-img/rest-is-part-of-the-ai-stack-social.jpg'
 
-    expect(source).toContain("note.value?.socialImage || note.value?.image || '/og-image.jpg'")
+    expect(source).toContain("note.value?.socialImage || note.value?.image || '/social/aaron-guo-midnight-v1.jpg'")
     expect(source).toContain('image: socialImage.value')
     expect(source).not.toContain('defineOgImageComponent')
     expect(englishNote).toContain('socialImage: \'/notes-img/rest-is-part-of-the-ai-stack-social.jpg\'')
@@ -68,7 +68,7 @@ describe('blog social metadata', () => {
     )
     const socialImage = 'public/learn-img/optimistic-concurrency/og-1200x627.jpg'
 
-    expect(source).toContain("image: concept.value.socialImage || '/og-image.jpg'")
+    expect(source).toContain("image: concept.value.socialImage || '/social/aaron-guo-midnight-v1.jpg'")
     expect(source).toContain('imageAlt: concept.value.socialImageAlt || concept.value.title')
     expect(source).not.toContain('defineOgImageComponent')
     expect(englishConcept).toContain(

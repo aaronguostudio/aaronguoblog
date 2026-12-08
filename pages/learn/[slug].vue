@@ -3,6 +3,7 @@ import { defineAsyncComponent, type Component } from 'vue'
 import type { LearnContentItem } from '~/utils/learn'
 import { getLearnSlug } from '~/utils/learn'
 import { useSeo } from '~/utils/seo'
+import { useArticleJsonLd } from '~/utils/article-schema'
 
 definePageMeta({ name: 'learn-concept' })
 
@@ -62,9 +63,27 @@ useSeo({
   modifiedTime: `${concept.value.updated}T00:00:00.000Z`,
   tags: concept.value.tags || [],
   locale: locale.value === 'zh' ? 'zh_CN' : 'en_US',
-  image: concept.value.socialImage || '/og-image.jpg',
+  image: concept.value.socialImage || '/social/aaron-guo-midnight-v1.jpg',
   imageAlt: concept.value.socialImageAlt || concept.value.title,
 })
+
+useArticleJsonLd(() =>
+  rawConcept.value?.published === true
+    ? {
+        type: 'LearningResource',
+        path: normalizedRoutePath.value,
+        locale: locale.value,
+        headline: concept.value.title,
+        description: concept.value.description,
+        datePublished: concept.value.date,
+        dateModified: concept.value.updated,
+        image: concept.value.socialImage || concept.value.cardImage,
+        about: concept.value.domain,
+        keywords: concept.value.tags,
+        sources: concept.value.sources,
+      }
+    : null,
+)
 
 const { useScrollDepthTracking } = useRybbitAnalytics()
 useScrollDepthTracking(normalizedRoutePath.value)

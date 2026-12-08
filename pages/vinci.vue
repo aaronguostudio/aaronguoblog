@@ -1,5 +1,7 @@
 <script setup lang="ts">
 import { useI18n } from 'vue-i18n'
+import { seoData } from '~/data'
+import { serializeJsonLd } from '~/utils/article-schema'
 
 definePageMeta({
   name: 'build-vinci',
@@ -16,11 +18,39 @@ const screens = [
   { key: 'automations', file: 'automations.webp', width: 2240, height: 1188 },
 ] as const
 
+useSectionSeo(
+  () => 'Vinci',
+  () => t('vinciCase.description'),
+)
+const image = new URL(assetPath + '/cover.webp', seoData.mySite).href
+const url = new URL(localePath('/build/vinci'), seoData.mySite).href
 useSeoMeta({
-  title: 'Vinci',
-  description: () => t('vinciCase.description'),
-  ogImage: `${assetPath}/cover.webp`,
+  ogImage: image,
+  twitterImage: image,
 })
+useHead(() => ({
+  script: [
+    {
+      key: 'vinci-software',
+      type: 'application/ld+json',
+      textContent: serializeJsonLd({
+        '@context': 'https://schema.org',
+        '@type': 'SoftwareApplication',
+        '@id': new URL('/build/vinci#software', seoData.mySite).href,
+        name: 'Vinci',
+        operatingSystem: 'macOS',
+        url,
+        image,
+        description: t('vinciCase.description'),
+        author: {
+          '@type': 'Person',
+          '@id': new URL('/about#person', seoData.mySite).href,
+          name: 'Aaron Guo',
+        },
+      }),
+    },
+  ],
+}))
 </script>
 
 <template>

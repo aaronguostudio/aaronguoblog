@@ -124,7 +124,7 @@
           )}</p>`
     const [notes, videos, signal, learn, subscribe] = links(FOOT_PATHS, t.foot)
     footer.innerHTML = `${contact}<div class="folio-colophon"><span>© Aaron Guo</span>
-      <nav aria-label="${t.siteLinks}">${notes}${videos}${signal}${learn}<a href="https://skills.aaronguo.com">Skills</a>${subscribe}<a href="/rss.xml">RSS</a></nav></div>`
+      <nav aria-label="${t.siteLinks}">${notes}${videos}${signal}${learn}<a href="https://skills.aaronguo.com">Skills</a>${subscribe}<a href="${zh ? '/zh/rss.xml' : '/rss.xml'}">RSS</a></nav></div>`
     // In-page links to a localized Nuxt route follow the chrome language.
     document.querySelectorAll('[data-folio-path]').forEach((a) => {
       a.href = local(a.dataset.folioPath)

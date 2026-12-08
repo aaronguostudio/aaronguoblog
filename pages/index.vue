@@ -2,12 +2,16 @@
 import { seoData } from '~/data'
 
 const { t } = useI18n()
+usePortfolioIdentity('home')
 const socialImageUrl = new URL('/social/aaron-guo-midnight-v1.jpg', seoData.mySite).href
 const socialImageAlt = 'Aaron Guo — a blue glass sphere and lavender triangle on a dark background.'
 
 useHead(() => ({
-  title: t('navigation.home'),
+  title: t('portfolio.pageTitle'),
+  titleTemplate: '%s',
   meta: [
+    { property: 'og:title', content: t('portfolio.pageTitle') },
+    { name: 'twitter:title', content: t('portfolio.pageTitle') },
     { name: 'description', content: t('portfolio.meta') },
     { property: 'og:description', content: t('portfolio.meta') },
     { property: 'og:image', content: socialImageUrl },

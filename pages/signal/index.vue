@@ -39,21 +39,8 @@ type SignalItem = {
   topic_slug?: string
 }
 
-useHead({
-  title: t('signal.title'),
-  meta: [
-    {
-      name: 'description',
-      content: t('signal.description'),
-    },
-  ],
-})
+useSectionSeo(() => t('signal.title'), () => t('signal.description'))
 
-defineOgImageComponent('About', {
-  headline: 'Signal',
-  title: 'Signal — AI Product Research',
-  description: "Evidence, working theses, and the product ideas I'm watching.",
-})
 
 const activeSource = ref('')
 const activeCategory = ref('')

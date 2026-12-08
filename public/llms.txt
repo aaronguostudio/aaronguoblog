@@ -1,0 +1,34 @@
+# Aaron Guo
+
+> Aaron Guo builds AI-native products, plays drums, and makes short films. He writes in English and Chinese about what he learns from making things. The links below lead to his own work.
+
+On a browser with WebMCP enabled, call `search_portfolio` with `{"query":"Vinci","kind":"project","language":"en"}` to find the project, or `get_page_citation` with `{}` to cite the open page. Both tools are read-only. The JSON indexes below can be read directly over HTTP.
+
+## About and projects
+
+- [About Aaron](/about): Background and public profiles.
+- [关于 Aaron](/zh/about): 个人介绍与公开账号。
+- [Vinci](/build/vinci): Aaron’s Mac app for handing recurring work to AI.
+- [Vinci 中文介绍](/zh/build/vinci): Mac 上的 AI 工作流与运行记录。
+- [Build](/build): Projects, including the browser game Orbit Courier.
+- [中文作品集](/zh/build): 产品、实验和游戏。
+
+## Writing and research
+
+- [Writing](/blogs): Essays on AI-native systems and product work.
+- [写作](/zh/blogs): 中文文章。
+- [Notes](/notes): Short personal observations.
+- [手记](/zh/notes): 工作和生活中的短记录。
+- [Learn](/learn): Illustrated explanations and working examples.
+- [学习](/zh/learn): 中文讲解和动手示例。
+- [Signal editions](/signal/editions): Dated research editions with sources.
+- [信号往期](/zh/signal/editions): 按日期浏览带出处的研究记录。
+- [Videos](/videos): Drumming, films, and other video work.
+- [视频](/zh/videos): 打鼓、短片和其他影像作品。
+
+## Public content indexes
+
+- [English JSON catalog](/content-index/en.json): Projects, essays, notes, lessons, and Signal editions with titles, summaries, and original URLs. Use each item’s URL to read or cite the full source.
+- [中文 JSON 目录](/content-index/zh.json): 中文作品与内容条目，附对应语言的原文地址。
+- [English writing RSS](/rss.xml): Published essays, newest first.
+- [中文写作 RSS](/zh/rss.xml): 按发布时间排序的中文文章。

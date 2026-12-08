@@ -260,19 +260,12 @@ const copy = computed(() => {
  * SEO configuration
  */
 useSeo({
-  title: t('blogs.title'),
-  description: t('blogs.description'),
-  url: '/blogs',
+  title: t('portfolio.writing'),
+  description: t('blogs.pageDescription'),
+  url: route.path,
+  locale: locale.value === 'zh' ? 'zh_CN' : 'en_US',
 })
 
-// Generate OG Image
-defineOgImage({
-  props: {
-    title: t('blogs.title'),
-    description: t('blogs.description'),
-    siteName: 'Aaron Guo',
-  },
-})
 </script>
 
 <template>
@@ -282,7 +275,7 @@ defineOgImage({
       <p class="folio-deck">{{ t('blogs.pageDescription') }}</p>
     </header>
 
-    <div class="grid grid-cols-1 gap-x-12 lg:grid-cols-4">
+    <div class="grid grid-cols-1 gap-x-12 pt-4 lg:grid-cols-4 lg:pt-6">
       <!-- Category filter column -->
       <div class="hidden lg:col-span-1 lg:block">
         <div class="sticky top-24">

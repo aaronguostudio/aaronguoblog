@@ -6,22 +6,8 @@ import { extractBlogPostMeta } from '~/utils/type-guards'
 const { t, locale } = useI18n()
 const localePath = useLocalePath()
 
-useHead({
-  title: t('playbooks.title'),
-  meta: [
-    {
-      name: 'description',
-      content: t('playbooks.description'),
-    },
-  ],
-})
+useSectionSeo(() => t('playbooks.title'), () => t('playbooks.description'))
 
-// Generate OG Image
-defineOgImageComponent('About', {
-  headline: 'Playbooks 📚',
-  title: t('playbooks.title'),
-  description: t('playbooks.description'),
-})
 
 /**
  * Query blog posts and filter for playbooks

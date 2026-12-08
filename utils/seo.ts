@@ -8,7 +8,7 @@ const siteConfig = {
   name: 'Aaron Guo',
   url: 'https://www.aaronguo.com',
   description: siteDescription,
-  defaultImage: '/og-image.jpg',
+  defaultImage: '/social/aaron-guo-midnight-v1.jpg',
   twitterHandle: '@aaronguostudio',
 }
 

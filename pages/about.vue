@@ -22,17 +22,17 @@ const profiles = [
   { name: 'X', url: socialLinks.twitterLink },
   { name: 'YouTube', url: socialLinks.youtubeLink },
 ]
-useSeoMeta({ title: () => t('about.title'), description: () => t('about.description') })
-defineOgImageComponent('About', {
-  headline: 'Aaron Guo',
-  title: t('about.title'),
-  description: t('about.description'),
-})
+usePortfolioIdentity('about')
+useSectionSeo(
+  () => t('about.title'),
+  () => t('about.description'),
+  '/about/aaron-about-road-hero.webp',
+)
 </script>
 
 <template>
   <main class="folio-page about-page">
-    <header class="folio-page-head about-heading">
+    <header id="person" class="folio-page-head about-heading">
       <div>
         <p class="folio-meta">{{ t('navigation.about') }}</p>
         <h1 class="folio-title">Aaron <em>Guo</em></h1>

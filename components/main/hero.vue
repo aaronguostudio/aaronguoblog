@@ -208,6 +208,7 @@ onBeforeUnmount(() => {
             <div class="folio-intro-copy">
               <i18n-t id="folio-name" keypath="portfolio.intro" tag="h1" scope="global">
                 <template #name><em>Aaron Guo</em></template>
+                <template #lineBreak><br /></template>
               </i18n-t>
               <p class="folio-interests">{{ t('portfolio.interests') }}</p>
               <i18n-t keypath="portfolio.current" tag="p" class="folio-current" scope="global">

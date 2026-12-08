@@ -1,7 +1,9 @@
 <script setup lang="ts">
 import type { BlogPost } from '@/types/blog'
 import { navbarData, seoData } from '~/data'
-import { getBlogCategories } from '~/utils/blog-taxonomy'
+import { getBlogCategories, getBlogCategoryLabel } from '~/utils/blog-taxonomy'
+import { toIsoDate } from '~/utils/date'
+import { useArticleJsonLd } from '~/utils/article-schema'
 
 // Define a custom page name to avoid route name conflicts
 definePageMeta({
@@ -82,13 +84,10 @@ useHead(() => ({
   title: data.value.title || '',
   meta: [
     { name: 'description', content: data.value.description },
-    {
-      name: 'description',
-      content: data.value.description,
-    },
     // Test on: https://developers.facebook.com/tools/debug/ or https://socialsharepreview.com/
     { property: 'og:site_name', content: navbarData.homeTitle },
-    { property: 'og:type', content: 'website' },
+    { property: 'og:type', content: 'article' },
+    { property: 'article:published_time', content: toIsoDate(data.value.date) },
     {
       property: 'og:url',
       content: canonicalUrl.value,
@@ -132,6 +131,26 @@ useHead(() => ({
     },
   ],
 }))
+
+useArticleJsonLd(() => {
+  const meta = articles.value?.meta as Record<string, unknown> | undefined
+  if (!articles.value || meta?.published !== true || meta?.draft === true) return null
+  return {
+    type: 'BlogPosting',
+    path: route.path,
+    locale: locale.value,
+    headline: articles.value.title,
+    description: articles.value.description,
+    datePublished: typeof meta.date === 'string' ? meta.date : undefined,
+    dateModified: typeof meta.updated === 'string' ? meta.updated : undefined,
+    image: socialImageUrl.value,
+    author: typeof meta.author === 'string' ? meta.author : undefined,
+    articleSection: data.value.categories?.[0]
+      ? getBlogCategoryLabel(data.value.categories[0], locale.value)
+      : undefined,
+    keywords: data.value.tags,
+  }
+})
 </script>
 
 <template>
