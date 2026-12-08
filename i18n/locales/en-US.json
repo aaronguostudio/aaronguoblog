@@ -294,6 +294,7 @@
     "eyebrow": "Studio",
     "channelLineup": "Browse channels",
     "fullLength": "Videos",
+    "toolsPrivacy": "How I use YouTube data in Aaron Studio",
     "loadMore": "Show more",
     "selectedChannel": "Selected channel",
     "latestRelease": "Latest release",
@@ -468,6 +469,12 @@
     "resultImageAlt": "A sample release watch result with two findings and their source references.",
     "decisionTitle": "The decision behind the approval step",
     "decision": "I designed the approval to apply to a specific job definition. Changing the schedule, scope, or budget calls for another review, so the person delegating the work can see what changed before the next run.",
+    "fieldTitle": "Can Vinci skip a story it has already read?",
+    "fieldDate": "Local run · December 8, 2026",
+    "fieldInput": "We gave the Vinci research runner this site’s public English RSS feed and asked it to find an essay about what happens to attention when creative work gets cheaper.",
+    "fieldResult": "It selected “Making Got Cheap. Attention Didn’t.” It linked back to the essay and kept one concrete finding in the summary. The essay reports that 1,055 Douyin titles passed 100 million views.",
+    "fieldReplay": "With the same feed and the first result in its history, Vinci found nothing new. The second run made no model call for a summary.",
+    "fieldSource": "Read the source essay",
     "about": "About Aaron"
   },
   "playbooks": {

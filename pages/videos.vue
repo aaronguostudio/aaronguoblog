@@ -347,6 +347,17 @@ const getVideoUrl = (id: string) => `https://www.youtube.com/watch?v=${id}`
         </dl>
       </section>
     </section>
+    <p class="mt-6 text-xs text-muted-foreground">
+      <a
+        :href="
+          locale.startsWith('zh')
+            ? '/aaron-studio-youtube.html?lang=zh'
+            : '/aaron-studio-youtube.html'
+        "
+        class="underline underline-offset-4"
+        >{{ t('videos.toolsPrivacy') }}</a
+      >
+    </p>
   </main>
 </template>
 

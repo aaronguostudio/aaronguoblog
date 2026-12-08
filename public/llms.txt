@@ -8,8 +8,8 @@ On a browser with WebMCP enabled, call `search_portfolio` with `{"query":"Vinci"
 
 - [About Aaron](/about): Background and public profiles.
 - [关于 Aaron](/zh/about): 个人介绍与公开账号。
-- [Vinci](/build/vinci): Aaron’s Mac app for handing recurring work to AI.
-- [Vinci 中文介绍](/zh/build/vinci): Mac 上的 AI 工作流与运行记录。
+- [Vinci](/build/vinci): Aaron’s Mac app for handing recurring work to AI. [A recorded RSS run](/build/vinci#feed-replay) shows how it selects an essay and skips a repeat.
+- [Vinci 中文介绍](/zh/build/vinci): Mac 上的 AI 工作流。[阅读实测](/zh/build/vinci#feed-replay)记录了它如何选出一篇文章，以及重跑时如何跳过已读内容。
 - [Build](/build): Projects, including the browser game Orbit Courier.
 - [中文作品集](/zh/build): 产品、实验和游戏。
 

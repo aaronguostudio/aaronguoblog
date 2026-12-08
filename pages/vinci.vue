@@ -181,6 +181,32 @@ useHead(() => ({
           </section>
         </div>
       </div>
+      <section
+        id="feed-replay"
+        class="vinci-field mt-10 border-t border-border pt-7 sm:mt-14"
+        aria-labelledby="vinci-field-title"
+      >
+        <div>
+          <p class="folio-meta">
+            <time datetime="2026-12-08">{{ t('vinciCase.fieldDate') }}</time>
+          </p>
+          <h2 id="vinci-field-title" class="mt-2 text-2xl font-semibold tracking-tight sm:text-4xl">
+            {{ t('vinciCase.fieldTitle') }}
+          </h2>
+        </div>
+        <div class="max-w-prose space-y-3 leading-relaxed">
+          <p>{{ t('vinciCase.fieldInput') }}</p>
+          <p>{{ t('vinciCase.fieldResult') }}</p>
+          <p>{{ t('vinciCase.fieldReplay') }}</p>
+          <NuxtLink
+            :to="localePath('/blogs/making-got-cheap-attention-did-not')"
+            class="inline-flex items-center gap-1.5 underline underline-offset-4"
+          >
+            {{ t('vinciCase.fieldSource') }}
+            <Icon name="heroicons:arrow-right" class="h-4 w-4" aria-hidden="true" />
+          </NuxtLink>
+        </div>
+      </section>
       <footer class="mt-10 flex flex-wrap gap-x-7 gap-y-3 border-t border-border pt-6 text-sm">
         <NuxtLink :to="localePath('/about')" class="underline-offset-4 hover:underline">
           {{ t('vinciCase.about') }}
@@ -345,6 +371,7 @@ useHead(() => ({
   object-fit: contain;
 }
 
+.vinci-field,
 .vinci-workflow-intro,
 .vinci-workflow-grid {
   display: grid;
@@ -398,6 +425,7 @@ useHead(() => ({
 }
 
 @media (max-width: 820px) {
+  .vinci-field,
   .vinci-workflow-intro,
   .vinci-workflow-grid {
     grid-template-columns: minmax(0, 1fr);

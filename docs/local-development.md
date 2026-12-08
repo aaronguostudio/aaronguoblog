@@ -14,7 +14,9 @@ corepack pnpm run verify:local
 ```
 
 The local gate runs deployment-policy regressions, the bilingual blog catalog
-check, Vitest in non-watch mode with at most two workers, lint, and Nuxt build.
+check, the discovery regression tests, Vitest in non-watch mode with at most two workers,
+lint, the Nuxt build, and a loopback crawl and browser citation check. The
+[search and agent discovery guide](./search-discovery.md) explains the evidence and local triggers.
 The existing `test` command remains interactive for development. The default
 gate does not also run `nuxt generate`: that is a separate static-export target,
 not a second required build for every normal Vercel release.

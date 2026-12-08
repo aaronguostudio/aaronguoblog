@@ -1,0 +1,134 @@
+{
+  "version": 1,
+  "defaultTopK": 3,
+  "cases": [
+    {
+      "id": "en-vinci-workflow",
+      "language": "en",
+      "intent": "Find the enterprise AI agent workflow product (Vinci)",
+      "query": "enterprise AI agent workflow automation",
+      "expectedPath": "/build/vinci",
+      "expectDate": false
+    },
+    {
+      "id": "zh-vinci-workflow",
+      "language": "zh",
+      "intent": "找到面向企业自动化的 AI Agent 产品 Vinci",
+      "query": "面向企业自动化的 AI Agent 工作流产品 Vinci",
+      "expectedPath": "/zh/build/vinci",
+      "expectDate": false
+    },
+    {
+      "id": "en-cloud-bill",
+      "language": "en",
+      "intent": "Find the article pricing the $200 OpenAI subscription like a cloud bill",
+      "query": "How did OpenAI's $200 subscription turn into an AI cloud bill?",
+      "expectedPath": "/blogs/ai-subscription-cloud-bill",
+      "expectDate": true
+    },
+    {
+      "id": "zh-cloud-bill",
+      "language": "zh",
+      "intent": "找到估算 OpenAI 订阅变成 AI 云账单的文章",
+      "query": "OpenAI 订阅套餐怎么变成了 AI 云账单？",
+      "expectedPath": "/zh/blogs/ai-subscription-cloud-bill",
+      "expectDate": true
+    },
+    {
+      "id": "en-learn-concurrency",
+      "language": "en",
+      "intent": "Find the interactive learning lesson on optimistic concurrency",
+      "query": "How does optimistic concurrency reject stale database writes?",
+      "expectedPath": "/learn/optimistic-concurrency",
+      "expectDate": true
+    },
+    {
+      "id": "zh-learn-idempotency",
+      "language": "zh",
+      "intent": "找到讲解分布式 API 安全重试与幂等性的学习课程",
+      "query": "分布式 API 安全重试怎样保证幂等性？",
+      "expectedPath": "/zh/learn/idempotency",
+      "expectDate": true
+    },
+    {
+      "id": "en-non-ai-drumnext",
+      "language": "en",
+      "intent": "Find the non-AI drumming metronome project",
+      "query": "drumming metronome app for iPhone practice",
+      "expectedPath": "/build#drum-next",
+      "expectDate": false
+    },
+    {
+      "id": "zh-practical-school-fair",
+      "language": "zh",
+      "intent": "找到从女儿学校摆摊中反思客户需求的实践文章",
+      "query": "女儿在学校摆摊学到了什么客户需求",
+      "expectedPath": "/zh/blogs/school-fair-stall",
+      "expectDate": true
+    },
+    {
+      "id": "en-note-slow-iteration",
+      "language": "en",
+      "intent": "Find the short note comparing slow iteration to writing a novel",
+      "query": "why treat building a game like writing a novel with slow iteration?",
+      "expectedPath": "/notes/slow-iteration",
+      "expectDate": true
+    },
+    {
+      "id": "zh-signal-local-ai",
+      "language": "zh",
+      "intent": "找到讨论模型本地运行硬件条件的 Signal 期刊",
+      "query": "模型在本地跑需要什么显卡或手机",
+      "expectedPath": "/zh/signal/editions/2026-12-03",
+      "expectDate": true
+    },
+    {
+      "id": "en-literal-pqc",
+      "language": "en",
+      "intent": "Preserve literal keyword lookup for post-quantum cryptography",
+      "query": "post-quantum cryptography",
+      "expectedPath": "/blogs/pqc-explained",
+      "expectDate": true
+    },
+    {
+      "id": "zh-literal-karpathy",
+      "language": "zh",
+      "intent": "保留中文短关键词检索：Karpathy 理解工具",
+      "query": "Karpathy 理解工具",
+      "expectedPath": "/zh/blogs/karpathy-understanding-ai-output",
+      "expectDate": true
+    },
+    {
+      "id": "en-kitchen",
+      "language": "en",
+      "intent": "Understand language models through the cooking analogy",
+      "query": "How does the kitchen apprentice explain what happens when ChatGPT learns?",
+      "expectedPath": "/blogs/chatgpt-explained-kitchen-metaphor",
+      "expectDate": true
+    },
+    {
+      "id": "zh-kitchen",
+      "language": "zh",
+      "intent": "用厨房学徒理解聊天模型的训练过程",
+      "query": "用厨房的小明当例子，ChatGPT 是怎么学会回答问题的？",
+      "expectedPath": "/zh/blogs/chatgpt-explained-kitchen-metaphor",
+      "expectDate": true
+    },
+    {
+      "id": "en-personal-os",
+      "language": "en",
+      "intent": "Find the personal operating system essay connected to a real trip",
+      "query": "Which essay describes giving Codex work from a Tesla and using it as a personal operating system?",
+      "expectedPath": "/blogs/ai-became-my-operating-system",
+      "expectDate": true
+    },
+    {
+      "id": "zh-personal-os",
+      "language": "zh",
+      "intent": "找在车上把工作交给智能体的亲身经历",
+      "query": "Aaron 在特斯拉上把什么工作交给了 Codex？",
+      "expectedPath": "/zh/blogs/ai-became-my-operating-system",
+      "expectDate": true
+    }
+  ]
+}
