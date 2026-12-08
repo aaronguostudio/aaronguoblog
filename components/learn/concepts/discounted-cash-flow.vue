@@ -552,7 +552,7 @@ function formatControl(control: Control) {
 </script>
 
 <template>
-  <section ref="labRoot" class="dcf-lab" aria-labelledby="dcf-lab-title">
+  <section ref="labRoot" class="dcf-lab folio-lab" aria-labelledby="dcf-lab-title">
     <section class="life-example" aria-labelledby="dcf-life-example-title">
       <header class="life-header">
         <div>

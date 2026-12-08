@@ -1,5 +1,6 @@
 <script lang="ts" setup>
 import type { BlogPost } from '@/types/blog'
+import { sortBlogPosts } from '~/utils/blog-order'
 import {
   getBlogCategories,
   getBlogCategoryLabel,
@@ -45,11 +46,14 @@ const formattedData = computed(() => {
   const filteredPosts = posts.filter((article) => {
     const meta = article.meta as unknown as BlogPost
     if (!categoryId.value) return false
-    return getBlogCategories(meta).includes(categoryId.value)
+    return (
+      (!import.meta.env.PROD || meta.published === true) &&
+      getBlogCategories(meta).includes(categoryId.value)
+    )
   })
 
-  // Map content data to BlogPost objects
-  return filteredPosts.map((article) => {
+  // Same publication order as the Writing archive
+  const cards = filteredPosts.map((article) => {
     const meta = article.meta as unknown as BlogPost
 
     // Extract the blog slug from the content path
@@ -60,10 +64,11 @@ const formattedData = computed(() => {
     const localePath = locale.value === 'en' ? `/blogs/${blogSlug}` : `/zh/blogs/${blogSlug}`
 
     return {
+      sourceId: article.id,
       path: localePath,
       title: article.title || 'no-title available',
       description: article.description || 'no-description available',
-      image: meta.image || '/blogs-img/blog.jpg',
+      image: meta.image || '',
       alt: meta.alt || 'no alter data available',
       ogImage: meta.ogImage || '/blogs-img/blog.jpg',
       date: meta.date || 'not-date-available',
@@ -72,36 +77,43 @@ const formattedData = computed(() => {
       published: meta.published || false,
     }
   })
+
+  return sortBlogPosts(cards)
 })
 
-useHead({
+const description = computed(() =>
+  locale.value === 'zh'
+    ? '关于' + categoryTitle.value + '的文章'
+    : 'Writing on ' + categoryTitle.value,
+)
+useHead(() => ({
   title: categoryTitle.value,
   meta: [
     {
       name: 'description',
-      content: `You will find all the ${categoryTitle.value} related post here`,
+      content: description.value,
     },
   ],
-})
+}))
 
 // Generate OG Image
 const siteData = useSiteConfig()
 defineOgImage({
   props: {
     title: categoryTitle.value?.toUpperCase(),
-    description: `You will find all the ${categoryTitle.value} related post here`,
+    description: description.value,
     siteName: siteData.url,
   },
 })
 </script>
 
 <template>
-  <main class="container max-w-8xl mx-auto text-zinc-600 px-4">
+  <main class="folio-page wr-page">
     <CategoryTopic />
-    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3">
-      <BlogCard
+    <div v-if="formattedData.length" class="wr-list">
+      <ArchiveCard
         v-for="post in formattedData"
-        :key="post.title"
+        :key="post.path"
         :path="post.path"
         :title="post.title"
         :date="post.date"
@@ -113,7 +125,9 @@ defineOgImage({
         :tags="post.tags"
         :published="post.published"
       />
-      <BlogEmpty v-if="formattedData.length === 0" />
     </div>
+    <BlogEmpty v-else />
   </main>
 </template>
+
+<style src="~/assets/css/folio-writing.css"></style>

@@ -1,11 +1,9 @@
 <script setup lang="ts">
-import { motion, useReducedMotion } from 'motion-v'
 import { useI18n } from 'vue-i18n'
 import type { BuildProject } from '~/composables/useBuildProjects'
 
 const { t, locale } = useI18n()
 const localePath = useLocalePath()
-const prefersReducedMotion = useReducedMotion()
 
 const { data } = await useBuildProjects()
 const projects = computed(() => {
@@ -51,21 +49,12 @@ onKeyStroke('Escape', () => {
   if (lightboxImage.value) closeLightbox()
 })
 
-function formatProjectNumber(index: number) {
-  return String(index + 1).padStart(2, '0')
-}
-
 function getImageAlt(project: BuildProject) {
   return project.imageAlt || `${project.name} ${t('build.projectVisual')}`
 }
 
 function getDemoLabel(project: BuildProject) {
   return `${t('build.openProject')} ${project.name}`
-}
-
-const revealTransition = {
-  duration: 0.72,
-  ease: [0.22, 1, 0.36, 1] as const,
 }
 
 useHead({
@@ -87,32 +76,21 @@ defineOgImageComponent('Test', {
 
 <template>
   <div class="build-page">
-    <main class="build-shell mx-auto max-w-[90rem] px-5 sm:px-8 lg:px-12">
-      <motion.header
-        class="build-intro"
-        :initial="prefersReducedMotion ? false : { opacity: 0, y: 22 }"
-        :animate="{ opacity: 1, y: 0 }"
-        :transition="revealTransition"
-      >
-        <p class="build-eyebrow font-mono text-[10px] uppercase tracking-[0.2em] sm:text-[11px]">
-          {{ t('build.eyebrow') }}
-        </p>
-        <div class="mt-5 flex flex-wrap items-end justify-between gap-x-10 gap-y-6">
-          <div>
-            <h1
-              class="build-heading text-5xl font-semibold leading-[0.96] tracking-[-0.055em] sm:text-6xl lg:text-7xl"
-            >
-              {{ t('build.title') }}
-            </h1>
-            <p class="build-subtitle mt-5 max-w-2xl text-base leading-7 sm:text-lg sm:leading-8">
-              {{ t('build.subtitle') }}
-            </p>
-          </div>
-          <p class="build-count font-mono text-[10px] uppercase tracking-[0.16em] sm:text-[11px]">
-            {{ t('build.projectCount', { count: String(projects.length).padStart(2, '0') }) }}
-          </p>
+    <main class="folio-page build-shell">
+      <header class="folio-page-head build-intro">
+        <div>
+          <h1 class="folio-title">{{ t('portfolio.work') }}</h1>
+          <p class="folio-deck">{{ t('build.subtitle') }}</p>
         </div>
-      </motion.header>
+        <nav v-if="projects.length" class="build-contents" :aria-label="t('build.title')">
+          <p class="folio-meta">{{ t('build.projectCount', { count: projects.length }) }}</p>
+          <div>
+            <a v-for="project in projects" :key="project.slug" :href="'#' + project.slug">{{
+              project.name
+            }}</a>
+          </div>
+        </nav>
+      </header>
 
       <p
         v-if="projects.length === 0"
@@ -122,7 +100,7 @@ defineOgImageComponent('Test', {
       </p>
 
       <section v-else class="build-project-list" :aria-label="t('build.title')">
-        <motion.article
+        <article
           v-for="(project, index) in projects"
           :id="project.slug"
           :key="project.slug"
@@ -133,9 +111,6 @@ defineOgImageComponent('Test', {
             'build-project--vinci': project.tone === 'vinci',
             'build-project--featured': project.featured,
           }"
-          :initial="prefersReducedMotion ? false : { opacity: 0, y: 34 }"
-          :animate="{ opacity: 1, y: 0 }"
-          :transition="{ ...revealTransition, delay: index * 0.06 }"
         >
           <div
             class="build-project-dossier"
@@ -199,8 +174,8 @@ defineOgImageComponent('Test', {
                 </p>
                 <div class="flex shrink-0 items-center gap-2">
                   <span class="mr-2 font-mono text-[11px] tabular-nums">
-                    {{ formatProjectNumber(selectedIndex(project)) }} /
-                    {{ String(project.screenshots.length).padStart(2, '0') }}
+                    {{ selectedIndex(project) + 1 }} /
+                    {{ project.screenshots.length }}
                   </span>
                   <button
                     type="button"
@@ -323,13 +298,7 @@ defineOgImageComponent('Test', {
 
             <div class="build-project-copy flex flex-col justify-between">
               <div>
-                <p
-                  class="build-project-index font-mono text-[10px] uppercase tracking-[0.18em] sm:text-[11px]"
-                >
-                  {{ formatProjectNumber(index) }} / {{ t('build.projectLabel') }}
-                </p>
-
-                <div class="mt-7 flex items-center gap-4 sm:gap-5">
+                <div class="flex items-center gap-3">
                   <img
                     v-if="project.logo"
                     :src="project.logo"
@@ -429,7 +398,7 @@ defineOgImageComponent('Test', {
                   </a>
                   <NuxtLink
                     v-if="project.blog"
-                    :to="project.blog"
+                    :to="localePath(project.blog.replace(/^\/zh(?=\/)/, ''))"
                     class="build-secondary-action inline-flex items-center gap-2 outline-none focus-visible:ring-2"
                   >
                     <Icon name="heroicons:document-text" class="h-4 w-4" />
@@ -439,7 +408,7 @@ defineOgImageComponent('Test', {
               </div>
             </div>
           </div>
-        </motion.article>
+        </article>
       </section>
     </main>
 
@@ -484,10 +453,9 @@ defineOgImageComponent('Test', {
   --build-line: color-mix(in srgb, var(--foreground) 12%, transparent);
   --build-line-strong: color-mix(in srgb, var(--foreground) 20%, transparent);
   --build-surface: color-mix(in srgb, var(--foreground) 3%, transparent);
-  --build-accent: #3959e8;
-  --build-accent-hover: #2745cc;
+  --build-accent: var(--folio-ink);
+  --build-accent-hover: var(--folio-soft);
   --build-accent-ink: #fff;
-  background: var(--background);
   color: var(--build-text);
 }
 
@@ -498,8 +466,8 @@ defineOgImageComponent('Test', {
   --build-line: rgb(255 255 255 / 0.1);
   --build-line-strong: rgb(255 255 255 / 0.18);
   --build-surface: rgb(255 255 255 / 0.035);
-  --build-accent: #7085ff;
-  --build-accent-hover: #91a0ff;
+  --build-accent: var(--folio-ink);
+  --build-accent-hover: var(--folio-soft);
   --build-accent-ink: #080a12;
 }
 
@@ -537,7 +505,7 @@ defineOgImageComponent('Test', {
 .build-project-list {
   display: grid;
   gap: clamp(4rem, 7vw, 7rem);
-  border-block: 1px solid var(--build-line);
+  border-bottom: 1px solid var(--build-line);
   padding-block: clamp(2.25rem, 3.5vw, 3.25rem);
 }
 
@@ -558,7 +526,6 @@ defineOgImageComponent('Test', {
 .build-project-media:hover,
 .build-project-media:focus-visible {
   border-color: color-mix(in srgb, var(--build-accent) 62%, var(--build-line-strong));
-  box-shadow: 0 16px 48px color-mix(in srgb, var(--build-accent) 15%, transparent);
 }
 
 .build-project-gallery {
@@ -703,8 +670,7 @@ defineOgImageComponent('Test', {
 }
 
 .build-project--tesra .build-project-name {
-  letter-spacing: 0.17em;
-  text-transform: uppercase;
+  letter-spacing: -0.035em;
 }
 
 .build-project-tech {
@@ -820,5 +786,41 @@ defineOgImageComponent('Test', {
 .build-fade-enter-from,
 .build-fade-leave-to {
   opacity: 0;
+}
+.build-intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1.22fr) minmax(0, 0.78fr);
+  gap: 3rem;
+  align-items: end;
+}
+.build-contents div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.25rem;
+  margin-top: 0.5rem;
+}
+.build-contents a {
+  font-size: 0.88rem;
+  text-underline-offset: 0.2em;
+}
+.build-contents a:hover {
+  color: var(--folio-highlight);
+  text-decoration: underline;
+}
+.build-project-name {
+  font-size: clamp(1.65rem, 3vw, 2.6rem);
+  letter-spacing: -0.05em;
+}
+.build-project-tech {
+  text-transform: none;
+  letter-spacing: 0;
+  font-family: inherit;
+  font-size: 0.8rem;
+}
+@media (max-width: 720px) {
+  .build-intro {
+    grid-template-columns: 1fr;
+    gap: 1.35rem;
+  }
 }
 </style>

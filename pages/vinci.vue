@@ -24,34 +24,34 @@ useSeoMeta({
 </script>
 
 <template>
-  <article>
+  <main class="folio-page vinci-page">
     <header class="vinci-hero">
-      <div class="vinci-shell mx-auto max-w-[90rem] px-5 sm:px-8 lg:px-12">
+      <div class="vinci-shell">
         <div class="vinci-masthead">
           <NuxtLink :to="localePath('/build')" class="vinci-back">
             <Icon name="heroicons:arrow-left" class="h-4 w-4" aria-hidden="true" />
             {{ t('vinciCase.back') }}
           </NuxtLink>
+        </div>
+
+        <div class="vinci-lead">
+          <div>
+            <h1 class="folio-title">Vinci</h1>
+            <p class="vinci-tagline">
+              {{ t('vinciCase.category') }}<br />{{ t('vinciCase.purpose') }}
+            </p>
+            <p class="folio-deck">{{ t('vinciCase.description') }}</p>
+            <p class="folio-meta mt-5">{{ t('vinciCase.status') }}</p>
+          </div>
           <img
-            :src="`${assetPath}/wordmark.png`"
-            alt="Vinci by AT Studio"
-            width="1600"
-            height="640"
-            class="vinci-wordmark"
+            src="/portfolio/vinci.webp"
+            alt=""
+            class="vinci-portrait"
+            width="1120"
+            height="700"
+            fetchpriority="high"
           />
         </div>
-
-        <div class="vinci-intro">
-          <h1 class="vinci-title">
-            {{ t('vinciCase.category') }}
-            <span>{{ t('vinciCase.purpose') }}</span>
-          </h1>
-          <div class="min-w-0">
-            <p class="vinci-description">{{ t('vinciCase.description') }}</p>
-            <p class="vinci-status">{{ t('vinciCase.status') }}</p>
-          </div>
-        </div>
-
         <figure class="vinci-cover">
           <div class="vinci-screens">
             <a
@@ -90,10 +90,7 @@ useSeoMeta({
       </div>
     </header>
 
-    <section
-      class="vinci-shell mx-auto max-w-[90rem] px-5 py-12 sm:px-8 sm:py-16 lg:px-12"
-      aria-labelledby="vinci-workflow-title"
-    >
+    <section class="vinci-shell py-12 sm:py-16" aria-labelledby="vinci-workflow-title">
       <div class="vinci-workflow-intro">
         <h2 id="vinci-workflow-title" class="text-3xl font-semibold tracking-tight sm:text-5xl">
           {{ t('vinciCase.workflowTitle') }}
@@ -169,14 +166,12 @@ useSeoMeta({
         </a>
       </footer>
     </section>
-  </article>
+  </main>
 </template>
 
 <style scoped>
 .vinci-hero {
-  background: #101b17;
-  color: #f5f8f4;
-  padding-block: 1rem 1.625rem;
+  padding-block: clamp(2rem, 4vw, 3.5rem) 1rem;
 }
 
 .vinci-masthead {
@@ -191,7 +186,7 @@ useSeoMeta({
   align-items: center;
   gap: 0.5rem;
   padding-block: 0.375rem;
-  color: #c5d9cb;
+  color: var(--folio-soft);
   font-size: 0.875rem;
 }
 
@@ -207,44 +202,30 @@ useSeoMeta({
   outline-offset: 4px;
 }
 
-.vinci-intro {
+.vinci-lead {
   display: grid;
-  grid-template-columns: minmax(0, 1.26fr) minmax(0, 1fr);
-  align-items: end;
-  gap: clamp(1rem, 4vw, 3.5rem);
-  padding-block: 0.5rem 1.125rem;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  align-items: center;
+  gap: clamp(1.5rem, 5vw, 4rem);
+  margin-block: 1.5rem 2.5rem;
 }
-
-.vinci-wordmark {
-  display: block;
-  width: clamp(7rem, 13vw, 11.75rem);
-  height: auto;
+.vinci-tagline {
+  font-size: clamp(1.2rem, 1.8vw, 1.55rem);
+  line-height: 1.32;
+  margin-top: 0.9rem;
+  letter-spacing: -0.035em;
 }
-
-.vinci-title {
-  font-size: clamp(1.75rem, 3.6vw, 3rem);
-  font-weight: 560;
-  letter-spacing: -0.046em;
-  line-height: 1.05;
+.vinci-portrait {
+  width: 100%;
+  aspect-ratio: 1.6;
+  object-fit: cover;
+  border-radius: 0.5rem;
 }
-
-.vinci-title span {
-  display: block;
-  color: #c5e2d1;
+@media (max-width: 720px) {
+  .vinci-lead {
+    grid-template-columns: 1fr;
+  }
 }
-
-.vinci-description {
-  max-width: 58ch;
-  color: #d1ddd4;
-  line-height: 1.55;
-}
-
-.vinci-status {
-  margin-top: 0.625rem;
-  color: #b6c9bd;
-  font-size: 0.8125rem;
-}
-
 .vinci-cover {
   padding: clamp(0.875rem, min(2.15vw, 3svh), 1.875rem) clamp(0.875rem, 2.65vw, 2.25rem) 0.875rem;
   border: 1px solid #a3c8ae4d;
@@ -360,18 +341,6 @@ useSeoMeta({
 }
 
 @media (min-width: 900px) {
-  .vinci-hero .vinci-shell {
-    max-width: clamp(62rem, 138svh, 90rem);
-  }
-
-  .vinci-wordmark {
-    max-width: 18svh;
-  }
-
-  .vinci-title {
-    font-size: clamp(1.75rem, min(3.6vw, 5.4svh), 3rem);
-  }
-
   .vinci-screens {
     grid-template-columns: minmax(0, 3fr) repeat(2, minmax(0, 2fr));
   }
@@ -395,13 +364,6 @@ useSeoMeta({
 
   .vinci-screen--automations {
     grid-column: 3;
-  }
-}
-
-@media (max-width: 899px) {
-  .vinci-intro {
-    grid-template-columns: minmax(0, 1fr);
-    gap: 0.75rem;
   }
 }
 

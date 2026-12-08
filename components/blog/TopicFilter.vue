@@ -15,9 +15,9 @@ const emit = defineEmits<{
 
 // Define available topics
 const availableTopics = [
-  { id: 'ai-native', label: 'AI Native', icon: '🤖' },
-  { id: 'execution', label: 'Execution', icon: '⚡' },
-  { id: 'building-in-public', label: 'Building in Public', icon: '🚀' },
+  { id: 'ai-native', label: 'AI Native' },
+  { id: 'execution', label: 'Execution' },
+  { id: 'building-in-public', label: 'Building in Public' },
 ]
 
 function toggleTopic(topicId: string) {
@@ -45,79 +45,27 @@ function isSelected(topicId: string) {
 </script>
 
 <template>
-  <div class="mb-8">
-    <!-- Header with gradient accent -->
-    <div class="flex items-center justify-between mb-6">
-      <div class="flex items-center gap-3">
-        <div class="w-1 h-8 bg-foreground rounded-full" />
-        <h3 class="text-xl font-bold text-foreground">
-          {{ t('blogs.filterByTopic') }}
-        </h3>
-      </div>
-      <button
-        v-if="selectedTopics.length > 0"
-        class="group flex items-center gap-1.5 px-3 py-1.5 text-sm font-medium text-muted-foreground hover:text-foreground transition-colors"
-        @click="clearAll"
-      >
-        <Icon
-          name="heroicons:x-mark"
-          class="w-4 h-4 group-hover:rotate-90 transition-transform duration-300"
-        />
-        <span>{{ t('categories.clearAll') }}</span>
-      </button>
-    </div>
+  <section class="wr-filter">
+    <h3 class="wr-label">{{ t('blogs.filterByTopic') }}</h3>
 
-    <!-- Topic Pills with Modern Design -->
-    <div class="flex flex-wrap gap-3">
-      <button
-        v-for="topic in availableTopics"
-        :key="topic.id"
-        :class="[
-          'group relative inline-flex items-center gap-2.5 px-5 py-2.5 rounded-xl text-sm font-semibold transition-all duration-300 overflow-hidden',
-          isSelected(topic.id)
-            ? 'bg-primary text-primary-foreground shadow-lg scale-105'
-            : 'bg-card text-foreground border border-border hover:border-foreground/20 hover:shadow-md hover:scale-105',
-        ]"
-        @click="toggleTopic(topic.id)"
-      >
-        <!-- Animated background gradient on hover -->
-        <div
-          v-if="!isSelected(topic.id)"
-          class="absolute inset-0 bg-secondary opacity-0 group-hover:opacity-100 transition-opacity duration-300"
-        />
-
-        <!-- Icon with animation -->
-        <span
-          :class="[
-            'text-lg transition-transform duration-300 relative z-10',
-            isSelected(topic.id) ? 'scale-110' : 'group-hover:scale-110',
-          ]"
+    <ul class="wr-filter-list">
+      <li v-for="topic in availableTopics" :key="topic.id">
+        <button
+          type="button"
+          class="wr-filter-option"
+          :aria-pressed="isSelected(topic.id)"
+          @click="toggleTopic(topic.id)"
         >
-          {{ topic.icon }}
-        </span>
+          <span>{{ topic.label }}</span>
+        </button>
+      </li>
+    </ul>
 
-        <!-- Label -->
-        <span class="relative z-10">{{ topic.label }}</span>
-
-        <!-- Checkmark for selected state -->
-        <Icon
-          v-if="isSelected(topic.id)"
-          name="heroicons:check-circle-solid"
-          class="w-4 h-4 relative z-10 animate-in fade-in zoom-in duration-300"
-        />
+    <p v-if="selectedTopics.length > 0" class="wr-filter-status">
+      <span>{{ selectedTopics.length }} {{ t('categories.selected') }}</span>
+      <button type="button" class="wr-quiet-link" @click="clearAll">
+        {{ t('categories.clearAll') }}
       </button>
-    </div>
-
-    <!-- Selection Counter with Badge -->
-    <div v-if="selectedTopics.length > 0" class="mt-4 flex items-center gap-2">
-      <div
-        class="inline-flex items-center gap-2 px-3 py-1.5 bg-secondary border border-border rounded-lg"
-      >
-        <div class="w-2 h-2 bg-foreground rounded-full animate-pulse" />
-        <span class="text-sm font-medium text-foreground">
-          {{ selectedTopics.length }} {{ t('categories.selected') }}
-        </span>
-      </div>
-    </div>
-  </div>
+    </p>
+  </section>
 </template>

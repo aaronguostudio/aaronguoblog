@@ -1,18 +1,19 @@
+<script setup lang="ts">
+const { locale } = useI18n()
+</script>
+
 <template>
-  <div class="flex min-h-dvh flex-col bg-background text-foreground transition-colors duration-300">
-    <header class="sticky top-0 z-50 flex-none">
-      <MainHeader />
-    </header>
-    <main class="flex-1">
+  <div class="portfolio">
+    <a class="folio-skip" href="#folio-content">{{
+      locale === 'zh' ? '跳至正文' : 'Skip to content'
+    }}</a>
+    <MainHeader class="folio-header" />
+    <div id="folio-content" tabindex="-1">
       <slot />
-    </main>
-    <footer class="flex-none">
-      <MainFooter />
-    </footer>
-    <ClientOnly>
-      <VoiceAaronAssistant />
-    </ClientOnly>
+    </div>
+    <MainFooter />
   </div>
 </template>
 
-<style scoped></style>
+<style src="~/assets/css/portfolio.css"></style>
+<style src="~/assets/css/folio-pages.css"></style>

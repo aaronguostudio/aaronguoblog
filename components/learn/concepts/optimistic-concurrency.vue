@@ -498,7 +498,7 @@ function reset() {
 </script>
 
 <template>
-  <div class="learn-visual">
+  <div class="learn-visual folio-lab">
     <section class="visual-section" aria-labelledby="conflict-lab-title">
       <p class="eyebrow">{{ content.labEyebrow }}</p>
       <h2 id="conflict-lab-title">{{ content.labTitle }}</h2>

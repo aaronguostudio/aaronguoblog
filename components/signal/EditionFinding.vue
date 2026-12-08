@@ -8,26 +8,34 @@ const language = computed(() => (locale.value === 'zh' ? 'zh' : 'en'))
 
 <template>
   <section v-if="edition.signal" class="finding" aria-labelledby="issue-finding">
-    <div>
-      <p class="label">
+    <div class="finding-main">
+      <p class="folio-meta">
         {{ t('signal.issueFinding') }} · <time :datetime="edition.date">{{ edition.date }}</time>
       </p>
-      <h2 id="issue-finding">{{ edition.signal.claim[language] }}</h2>
-      <p
-        v-for="(paragraph, index) in edition.signal.reasoning[language].split(/\n\s*\n/)"
-        :key="index"
-        class="interpretation"
-      >
-        {{ paragraph }}
-      </p>
-      <h3 class="label">{{ t('signal.nextCheck') }}</h3>
-      <p class="question">{{ edition.signal.nextCheck[language] }}</p>
+      <h2 id="issue-finding" class="folio-section-title finding-claim">
+        {{ edition.signal.claim[language] }}
+      </h2>
+      <div class="finding-body">
+        <p
+          v-for="(paragraph, index) in edition.signal.reasoning[language].split(/\n\s*\n/)"
+          :key="index"
+          class="folio-prose"
+        >
+          {{ paragraph }}
+        </p>
+      </div>
+      <div class="finding-check">
+        <h3 class="folio-meta">{{ t('signal.nextCheck') }}</h3>
+        <p class="folio-prose">{{ edition.signal.nextCheck[language] }}</p>
+      </div>
     </div>
-    <aside>
-      <h3 class="label">{{ t('signal.issueEvidence') }}</h3>
+    <aside class="finding-evidence">
+      <h3 class="folio-meta">{{ t('signal.issueEvidence') }}</h3>
       <ul>
         <li v-for="item in edition.items" :key="item.id">
-          <a :href="item.evidence">{{ item.title[language] }} <span aria-hidden="true">↗</span></a>
+          <a class="sig-link" :href="item.evidence" target="_blank" rel="noopener noreferrer">
+            {{ item.title[language] }} <span aria-hidden="true">↗</span>
+          </a>
           <p>{{ item.note[language] }}</p>
         </li>
       </ul>
@@ -38,57 +46,64 @@ const language = computed(() => (locale.value === 'zh' ? 'zh' : 'en'))
 <style scoped>
 .finding {
   display: grid;
-  gap: clamp(2rem, 5vw, 6rem);
-  padding-block: clamp(2.5rem, 5vw, 5rem);
-  border-bottom: 1px solid var(--signal-line);
+  gap: clamp(2rem, 5vw, 4.5rem);
+  padding-block: clamp(2.25rem, 4.5vw, 3.8rem);
+  border-top: 1px solid var(--sig-rule);
 }
-@media (min-width: 900px) {
+
+@media (min-width: 860px) {
   .finding {
-    grid-template-columns: 1.35fr 1fr;
+    grid-template-columns: minmax(0, 1.32fr) minmax(0, 1fr);
+    align-items: start;
   }
 }
-.label {
-  color: var(--muted-foreground);
-  font:
-    600 0.78rem/1.5 system-ui,
-    sans-serif;
-  letter-spacing: 0.06em;
+
+.finding-claim {
+  margin-top: 0.65rem;
+  font-size: clamp(1.65rem, 2.8vw, 2.45rem);
+  line-height: 1.18;
+  letter-spacing: -0.045em;
 }
-h2 {
-  font-size: clamp(2rem, 3.3vw, 3.4rem);
-  line-height: 1.12;
-  letter-spacing: -0.035em;
-  text-wrap: balance;
-  margin: 0.8rem 0 1.3rem;
+
+.finding-body {
+  display: grid;
+  gap: 1.05rem;
+  margin-top: 1.35rem;
 }
-.interpretation,
-.question {
-  max-width: 54ch;
-  line-height: 1.7;
+
+.finding-check {
+  margin-top: 1.85rem;
+  padding-left: 1.1rem;
+  border-left: 2px solid var(--sig-rule);
 }
-.interpretation {
-  font-size: 1.1rem;
-  margin-bottom: 1.8rem;
+
+.finding-check p {
+  margin-top: 0.45rem;
+  color: var(--sig-soft);
+  font-size: 0.92rem;
+  line-height: 1.68;
 }
-.question {
-  margin-top: 0.4rem;
+
+.finding-evidence ul {
+  margin-top: 0.85rem;
+  border-top: 1px solid var(--sig-rule);
 }
-li {
+
+.finding-evidence li {
   padding-block: 1rem;
-  border-bottom: 1px solid var(--signal-line);
+  border-bottom: 1px solid var(--sig-rule);
 }
-li:last-child {
-  border-bottom: 0;
+
+.finding-evidence a {
+  font-size: 0.95rem;
+  font-weight: 560;
+  line-height: 1.45;
 }
-li a {
-  font-weight: 600;
-  text-decoration: underline;
-  text-underline-offset: 0.2em;
-}
-li p {
-  margin-top: 0.4rem;
-  font-size: 0.94rem;
-  line-height: 1.65;
-  color: var(--muted-foreground);
+
+.finding-evidence p {
+  margin-top: 0.35rem;
+  color: var(--sig-soft);
+  font-size: 0.87rem;
+  line-height: 1.62;
 }
 </style>

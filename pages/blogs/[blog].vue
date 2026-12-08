@@ -9,7 +9,8 @@ definePageMeta({
 })
 
 const route = useRoute()
-const { locale } = useI18n()
+const { locale, t } = useI18n()
+const localePath = useLocalePath()
 
 // Track scroll depth milestones (25%, 50%, 75%, 100%)
 const { useScrollDepthTracking } = useRybbitAnalytics()
@@ -34,8 +35,6 @@ const contentPath = computed(() => {
   return `/blogs/${collection.value}/${blogSlug}`
 })
 
-console.log('Content path:', contentPath.value)
-
 const { data: articles, error } = await useAsyncData(
   `blog-post-${route.path}`,
   () =>
@@ -47,7 +46,10 @@ const { data: articles, error } = await useAsyncData(
   },
 )
 
-if (error.value) navigateTo('/404')
+if (error.value) throw error.value
+if (!articles.value || (import.meta.env.PROD && articles.value.meta?.published === false)) {
+  throw createError({ statusCode: 404, statusMessage: 'Article not found' })
+}
 
 const data = computed<BlogPost>(() => {
   const meta = articles?.value?.meta as unknown as BlogPost
@@ -70,7 +72,10 @@ const data = computed<BlogPost>(() => {
 
 const canonicalUrl = computed(() => new URL(route.path, seoData.mySite).toString())
 const socialImageUrl = computed(() =>
-  new URL(data.value.ogImage || data.value.image || '/blogs-img/blog.jpg', seoData.mySite).toString(),
+  new URL(
+    data.value.ogImage || data.value.image || '/blogs-img/blog.jpg',
+    seoData.mySite,
+  ).toString(),
 )
 
 useHead(() => ({
@@ -127,38 +132,45 @@ useHead(() => ({
     },
   ],
 }))
-
-console.log(articles.value)
 </script>
 
 <template>
-  <div class="px-4 pb-16 container max-w-8xl mx-auto sm:grid grid-cols-12 gap-x-12">
-    <div class="col-span-12 lg:col-span-9">
-      <BlogHeader
-        :title="data.title"
-        :image="data.image"
-        :alt="data.alt"
-        :date="data.date"
-        :description="data.description"
-        :categories="data.categories || []"
-        :tags="data.tags"
-      />
-      <div class="lg:hidden mb-6">
+  <main class="folio-page wr-page">
+    <NuxtLink class="folio-back" :to="localePath('/blogs')">
+      <span aria-hidden="true">←</span> {{ t('portfolio.writing') }}
+    </NuxtLink>
+
+    <div class="wr-article">
+      <article class="min-w-0">
+        <BlogHeader
+          :title="data.title"
+          :image="data.image"
+          :alt="data.alt"
+          :date="data.date"
+          :description="data.description"
+          :categories="data.categories || []"
+          :tags="data.tags"
+        />
+        <div class="wr-inline-media">
+          <BlogMediaLinks :youtube="data.youtube" :audio="data.audio" />
+        </div>
+        <div
+          class="folio-prose wr-body prose prose-pre:max-w-full prose-sm sm:prose-base md:prose-lg prose-h1:hidden prose-zinc dark:prose-invert prose-img:rounded-lg"
+        >
+          <ContentRenderer v-if="articles" :value="articles">
+            <template #empty>
+              <p>No content found.</p>
+            </template>
+          </ContentRenderer>
+        </div>
+      </article>
+
+      <aside class="wr-rail">
+        <BlogToc />
         <BlogMediaLinks :youtube="data.youtube" :audio="data.audio" />
-      </div>
-      <div
-        class="prose prose-pre:max-w-full prose-sm sm:prose-base md:prose-lg prose-h1:hidden max-w-8xl mx-auto prose-zinc dark:prose-invert prose-img:rounded-lg"
-      >
-        <ContentRenderer v-if="articles" :value="articles">
-          <template #empty>
-            <p>No content found.</p>
-          </template>
-        </ContentRenderer>
-      </div>
+      </aside>
     </div>
-    <div class="lg:col-span-3 hidden lg:block sticky top-24 self-start">
-      <BlogToc />
-      <BlogMediaLinks :youtube="data.youtube" :audio="data.audio" />
-    </div>
-  </div>
+  </main>
 </template>
+
+<style src="~/assets/css/folio-writing.css"></style>

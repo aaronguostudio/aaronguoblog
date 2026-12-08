@@ -1,0 +1,544 @@
+.folio-learn {
+  padding-bottom: clamp(3.2rem, 7vw, 5.75rem);
+  color: var(--folio-ink, var(--foreground));
+}
+
+.folio-learn :is(figure, blockquote) {
+  margin: 0;
+}
+
+.folio-learn :focus-visible {
+  outline: 2px solid var(--folio-highlight, #244bc4);
+  outline-offset: 3px;
+}
+
+.folio-learn .folio-page-head .folio-back {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  margin-bottom: 0.45rem;
+}
+
+.folio-learn .folio-page-head .folio-meta {
+  margin-top: 0.15rem;
+}
+
+.learn-search {
+  position: relative;
+  margin-top: 1.35rem;
+}
+
+.learn-search input {
+  width: 100%;
+  height: 2.75rem;
+  padding: 0 2.5rem 0 0;
+  border: 0;
+  border-bottom: 1px solid var(--folio-rule, #dedfe1);
+  border-radius: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-size: 1rem;
+}
+
+.learn-search input::placeholder {
+  color: var(--folio-soft, var(--muted-foreground));
+}
+
+.learn-search kbd {
+  position: absolute;
+  top: 50%;
+  right: 0;
+  color: var(--folio-soft, var(--muted-foreground));
+  font:
+    0.72rem/1 ui-monospace,
+    SFMono-Regular,
+    Consolas,
+    monospace;
+  transform: translateY(-50%);
+}
+
+.learn-browser {
+  display: grid;
+  grid-template-columns: minmax(9.5rem, 13.5rem) minmax(0, 1fr);
+  gap: clamp(1.4rem, 3vw, 3rem);
+  align-items: start;
+  margin-top: 1.6rem;
+}
+
+.learn-domains {
+  position: sticky;
+  top: 4.25rem;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+}
+
+.learn-domain-label {
+  margin-bottom: 0.35rem;
+}
+
+.learn-domains button {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.75rem;
+  width: 100%;
+  min-height: 2.75rem;
+  padding: 0.35rem 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--folio-soft, var(--muted-foreground));
+  font: inherit;
+  font-size: 0.92rem;
+  line-height: 1.35;
+  text-align: start;
+  cursor: pointer;
+}
+
+.learn-domains button span {
+  color: var(--folio-soft, var(--muted-foreground));
+  font:
+    0.72rem/1.4 ui-monospace,
+    SFMono-Regular,
+    Consolas,
+    monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.learn-domains button.is-selected {
+  color: var(--folio-ink, var(--foreground));
+  font-weight: 620;
+  box-shadow: inset 0 -1px 0 currentColor;
+}
+
+.learn-list-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 0.35rem;
+}
+
+.learn-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-bottom: 1px solid var(--folio-rule, #dedfe1);
+}
+
+.learn-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 0.35rem 1rem;
+  align-items: center;
+  padding: 1.05rem 0;
+  border-top: 1px solid var(--folio-rule, #dedfe1);
+  color: inherit;
+  text-decoration: none;
+}
+
+.learn-row.has-card {
+  grid-template-columns: auto minmax(0, 1fr) auto;
+}
+
+.learn-row-art {
+  width: 3.15rem;
+  overflow: hidden;
+  border-radius: 0.2rem;
+}
+
+.learn-row-copy {
+  min-width: 0;
+}
+
+.learn-row h2 {
+  margin: 0.18rem 0 0;
+  font-size: clamp(1.05rem, 1.45vw, 1.28rem);
+  font-weight: 550;
+  line-height: 1.4;
+  letter-spacing: -0.035em;
+}
+
+.learn-row .folio-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.15rem 0.65rem;
+}
+
+.learn-row .folio-meta > :not(:first-child)::before {
+  content: '·';
+  margin-right: 0.65rem;
+}
+
+.learn-row-copy p {
+  display: -webkit-box;
+  margin: 0.28rem 0 0;
+  overflow: hidden;
+  color: var(--folio-soft, var(--muted-foreground));
+  font-size: 0.87rem;
+  line-height: 1.55;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+
+.learn-row-go {
+  color: var(--folio-soft, var(--muted-foreground));
+  font-size: 1rem;
+}
+
+.learn-row:hover h2 {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+}
+
+.learn-empty {
+  padding: 2.5rem 0 1rem;
+  border-top: 1px solid var(--folio-rule, #dedfe1);
+}
+
+.learn-empty p {
+  max-width: 34rem;
+  margin: 0.55rem 0 0;
+  color: var(--folio-soft, var(--muted-foreground));
+  line-height: 1.6;
+}
+
+.learn-text-button {
+  min-height: 2.75rem;
+  margin-top: 0.85rem;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--folio-ink, var(--foreground));
+  font: inherit;
+  font-size: 0.92rem;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+  cursor: pointer;
+}
+
+.learn-model,
+.learn-figure,
+.learn-reading,
+.learn-neighbors,
+.learn-sources {
+  margin-top: clamp(1.8rem, 3.4vw, 2.8rem);
+  padding-top: 1.15rem;
+  border-top: 1px solid var(--folio-rule, #dedfe1);
+}
+
+.learn-model blockquote {
+  max-width: 40rem;
+  margin: 0.75rem 0 0;
+  color: var(--folio-ink, var(--foreground));
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(1.28rem, 2.15vw, 1.72rem);
+  font-weight: 500;
+  font-style: italic;
+  line-height: 1.45;
+  letter-spacing: -0.03em;
+}
+
+.learn-figure {
+  display: grid;
+  grid-template-columns: minmax(8.5rem, 15rem) minmax(0, 1fr);
+  gap: clamp(1.1rem, 3vw, 2.4rem);
+  align-items: center;
+}
+
+.learn-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 0.25rem;
+}
+
+.learn-figure .folio-section-title {
+  margin-top: 0.4rem;
+}
+
+.learn-figure p,
+.learn-neighbors li p,
+.learn-sources .folio-deck {
+  max-width: 38rem;
+  margin: 0.55rem 0 0;
+  color: var(--folio-soft, var(--muted-foreground));
+  font-size: 0.95rem;
+  line-height: 1.65;
+}
+
+.learn-download {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  margin-top: 0.35rem;
+  color: var(--folio-ink, var(--foreground));
+  font-size: 0.92rem;
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, var(--folio-soft, currentColor) 55%, transparent);
+  text-underline-offset: 0.2em;
+}
+
+.learn-download:hover,
+.learn-sources a:hover,
+.folio-learn .concept-prose a:hover {
+  color: var(--folio-highlight, #244bc4);
+  text-decoration-color: currentColor;
+}
+
+.learn-lab {
+  min-width: 0;
+  margin-top: clamp(1.8rem, 3.4vw, 2.8rem);
+  padding-top: 0.35rem;
+  border-top: 1px solid var(--folio-rule, #dedfe1);
+}
+
+.folio-learn .concept-prose {
+  max-width: 46rem;
+  margin-top: 0.9rem;
+  font-size: 1.02rem;
+  line-height: 1.75;
+}
+
+.folio-learn .concept-prose :is(h1, h2, h3) {
+  color: var(--folio-ink, var(--foreground));
+  font-weight: 620;
+  letter-spacing: -0.04em;
+  line-height: 1.3;
+}
+
+.folio-learn .concept-prose h1,
+.folio-learn .concept-prose h2 {
+  margin: 2.1rem 0 0.7rem;
+  font-size: clamp(1.25rem, 2vw, 1.55rem);
+}
+
+.folio-learn .concept-prose h3 {
+  margin: 1.45rem 0 0.45rem;
+  font-size: 1.05rem;
+}
+
+.folio-learn .concept-prose :is(p, ul, ol) {
+  margin: 0.75rem 0 0;
+}
+
+.folio-learn .concept-prose :is(ul, ol) {
+  padding-left: 1.2rem;
+}
+
+.folio-learn .concept-prose li + li {
+  margin-top: 0.35rem;
+}
+
+.folio-learn .concept-prose a {
+  color: var(--folio-ink, var(--foreground));
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, var(--folio-soft, currentColor) 58%, transparent);
+  text-underline-offset: 0.18em;
+}
+
+.folio-learn .concept-prose :is(code) {
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+  font-size: 0.88em;
+}
+
+.folio-learn .concept-prose pre {
+  max-width: 100%;
+  margin: 1rem 0 0;
+  padding: 0.9rem 1rem;
+  overflow-x: auto;
+  border: 1px solid var(--folio-rule, #dedfe1);
+  border-radius: 0.3rem;
+  background: color-mix(in srgb, var(--folio-ink, #191a1b) 4%, transparent);
+  font-size: 0.84rem;
+  line-height: 1.55;
+}
+
+.folio-learn .concept-prose table {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  margin-top: 1rem;
+  overflow-x: auto;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+  white-space: nowrap;
+}
+
+.folio-learn .concept-prose :is(th, td) {
+  padding: 0.45rem 0.8rem;
+  border-bottom: 1px solid var(--folio-rule, #dedfe1);
+  text-align: start;
+  vertical-align: top;
+}
+
+.learn-neighbors ul,
+.learn-sources ul {
+  margin: 0.85rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.learn-neighbors li,
+.learn-sources li {
+  padding: 0.95rem 0;
+  border-top: 1px solid var(--folio-rule, #dedfe1);
+}
+
+.learn-neighbors h3 {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 600;
+  letter-spacing: -0.03em;
+}
+
+.learn-neighbors .folio-meta,
+.learn-sources .folio-meta {
+  margin-top: 0.25rem;
+}
+
+.learn-sources a {
+  color: var(--folio-ink, var(--foreground));
+  font-size: 0.98rem;
+  line-height: 1.45;
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, var(--folio-soft, currentColor) 55%, transparent);
+  text-underline-offset: 0.18em;
+}
+
+@media (min-width: 800px) {
+  .learn-neighbors ul {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 2.4rem;
+  }
+}
+
+/* Pull interactive shells onto the same paper as the reader. Keep simulation color. */
+
+.folio-learn .learn-lab .folio-lab :is(h2, .insight-section > h3) {
+  max-width: 40rem;
+  font-size: clamp(1.4rem, 2.2vw, 1.9rem);
+  font-weight: 620;
+  line-height: 1.28;
+  letter-spacing: -0.045em;
+}
+
+.folio-learn .learn-lab .folio-lab :is(.eyebrow, .panel-label) {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+}
+
+.folio-learn .learn-lab .folio-lab :is(.visual-section, .concept-section) {
+  margin-block: clamp(1.5rem, 3vw, 2.4rem);
+  padding-block: 0.2rem;
+}
+
+.folio-learn .learn-lab .folio-lab.dvl-visual {
+  gap: clamp(1.5rem, 3vw, 2.4rem);
+}
+
+.folio-learn
+  .learn-lab
+  .folio-lab
+  :is(
+    .lab-shell,
+    .lab-frame,
+    .strategy-frame,
+    .theme-lab,
+    .life-example,
+    .lab-header,
+    .lab-workspace,
+    .model-status,
+    .genre-selector,
+    .preset-library,
+    .control-panel,
+    .chart-card,
+    .actor-card,
+    .database-card,
+    .metric,
+    .export-window,
+    .mode-switch button,
+    .genre-button,
+    .filter-button,
+    .preset-button
+  ) {
+  border-radius: 0.3rem;
+}
+
+.folio-learn
+  .learn-lab
+  .folio-lab
+  :is(.lab-shell, .theme-lab, .life-example, .lab-frame, .strategy-frame) {
+  background: transparent;
+  box-shadow: none;
+}
+
+.folio-learn .learn-lab .folio-lab button {
+  border-radius: 0.2rem;
+}
+
+.folio-learn .learn-lab .folio-lab button:focus-visible {
+  outline: 2px solid var(--folio-highlight, #244bc4);
+  outline-offset: 3px;
+}
+
+:lang(zh) .folio-learn :is(.folio-title, .learn-row h2, .learn-model blockquote),
+:lang(zh) .folio-learn .learn-lab .folio-lab :is(h2, .insight-section > h3) {
+  line-height: 1.5;
+  letter-spacing: -0.03em;
+}
+
+:lang(zh) .learn-model blockquote {
+  font-family: inherit;
+  font-style: normal;
+  font-weight: 550;
+}
+
+@media (max-width: 720px) {
+  .learn-browser {
+    grid-template-columns: 1fr;
+    gap: 0.4rem;
+  }
+
+  .learn-domains {
+    position: static;
+    flex-direction: row;
+    gap: 0.9rem;
+    padding: 0.25rem 0.15rem 0.45rem;
+    overflow-x: auto;
+    border-bottom: 1px solid var(--folio-rule, #dedfe1);
+  }
+
+  .learn-domain-label {
+    display: none;
+  }
+
+  .learn-domains button {
+    flex: 0 0 auto;
+    width: auto;
+    white-space: nowrap;
+  }
+
+  .learn-search kbd {
+    display: none;
+  }
+
+  .learn-search input {
+    padding-right: 0;
+  }
+
+  .learn-figure {
+    grid-template-columns: minmax(0, 14rem);
+  }
+
+  .learn-list-head {
+    align-items: start;
+    flex-direction: column;
+    gap: 0.2rem;
+  }
+}

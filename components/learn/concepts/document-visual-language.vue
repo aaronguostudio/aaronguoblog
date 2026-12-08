@@ -1344,7 +1344,7 @@ function downloadManifest() {
 </script>
 
 <template>
-  <div class="dvl-visual">
+  <div class="dvl-visual folio-lab">
     <section class="section-heading">
       <p>{{ copy.eyebrow }}</p>
       <h2>{{ copy.title }}</h2>

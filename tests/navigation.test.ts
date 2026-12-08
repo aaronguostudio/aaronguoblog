@@ -13,14 +13,11 @@ describe('main navigation', () => {
     expect(header.indexOf("path: '/notes'")).toBeLessThan(header.indexOf("path: '/videos'"))
   })
 
-  it('keeps Learn as a separate menu after Build', () => {
+  it('keeps the homepage section order throughout the portfolio', () => {
     const header = readFileSync(join(root, 'components', 'main', 'header.vue'), 'utf8')
-
-    expect(header).toContain("t('navigation.build')")
-    expect(header).toContain("t('navigation.learn')")
-    expect(header.indexOf("path: '/signal'")).toBeLessThan(header.indexOf("path: '/build'"))
-    expect(header.indexOf("path: '/build'")).toBeLessThan(header.indexOf("path: '/learn'"))
-    expect(header.indexOf("path: '/learn'")).toBeLessThan(header.indexOf("path: '/about'"))
+    const paths = [...header.matchAll(/path: '(\/[a-z]+)'/g)].map(match => match[1])
+    expect(paths).toEqual(['/build','/blogs','/notes','/signal','/videos','/learn','/about'])
+    expect(header).toContain(':to="localePath(item.path)"')
   })
 
   it('uses the compact navigation below the width needed for the full menu', () => {
@@ -32,11 +29,12 @@ describe('main navigation', () => {
     expect(header).not.toContain('class="hidden md:flex items-center space-x-6"')
   })
 
-  it('ends both menus with a clearly marked Skills link that opens a new tab', () => {
+  it('makes Skills available in the mobile menu and shared footer', () => {
     const header = readFileSync(join(root, 'components', 'main', 'header.vue'), 'utf8')
     const skillsLink = readFileSync(join(root, 'components', 'main', 'SkillsLink.vue'), 'utf8')
 
-    expect(header.match(/<MainSkillsLink\b[^>]*\/>\s*<\/li>\s*<\/ul>/g)).toHaveLength(2)
+    expect(header).toContain('<MainSkillsLink ')
+    expect(readFileSync(join(root, 'components','main','footer.vue'),'utf8')).toContain('https://skills.aaronguo.com')
     expect(skillsLink).toContain('href="https://skills.aaronguo.com"')
     expect(skillsLink).toContain('target="_blank"')
     expect(skillsLink).toContain('rel="noopener noreferrer"')

@@ -15,7 +15,7 @@ const ZH_SIGNAL_BRIEF_BLOG_POST = new URL(
   import.meta.url,
 )
 const HOME_PAGE = readFileSync(new URL('../../pages/index.vue', import.meta.url), 'utf8')
-const PORTFOLIO_FOOTER = readFileSync(new URL('../../components/main/PortfolioFooter.vue', import.meta.url), 'utf8')
+const PORTFOLIO_FOOTER = readFileSync(new URL('../../components/main/footer.vue', import.meta.url), 'utf8')
 const MAIN_SIGNAL = readFileSync(new URL('../../components/main/signal.vue', import.meta.url), 'utf8')
 const SIGNAL_RESEARCH_THREADS_COMPONENT = readFileSync(
   new URL('../../components/signal/ResearchThreads.vue', import.meta.url),
@@ -95,7 +95,7 @@ describe('static Signal contract', () => {
     expect(SIGNAL_PAGE).toContain('const pulseCards = computed')
     expect(SIGNAL_PAGE).toContain('showPulseEvidence')
     expect(SIGNAL_PAGE).not.toContain('/api/signal-pulse')
-    expect(SIGNAL_PAGE).toContain('max-w-[90rem]')
+    expect(SIGNAL_PAGE).toContain('folio-page')
 
     const findingComponent = readFileSync(SIGNAL_FINDING_COMPONENT, 'utf8')
     const signalPulseComponent = readFileSync(SIGNAL_PULSE_COMPONENT, 'utf8')

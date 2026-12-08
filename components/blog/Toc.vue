@@ -79,28 +79,18 @@ onBeforeUnmount(() => {
 </script>
 
 <template>
-  <nav v-if="links.length" :aria-label="$t('blogs.tableOfContent')">
-    <div
-      class="flex min-w-[200px] flex-col gap-2 rounded-md border p-4 dark:border-gray-800 dark:bg-slate-900"
-    >
-      <h2 class="text-lg font-bold">{{ $t('blogs.tableOfContent') }}</h2>
-      <div class="flex flex-col gap-0.5">
+  <nav v-if="links.length" class="wr-toc" :aria-label="$t('blogs.tableOfContent')">
+    <h2 class="wr-label">{{ $t('blogs.tableOfContent') }}</h2>
+    <ul>
+      <li v-for="link in links" :key="link.id">
         <NuxtLink
-          v-for="link in links"
-          :key="link.id"
           :to="`#${link.id}`"
           :aria-current="activeId === link.id ? 'location' : undefined"
-          :class="[
-            'relative block rounded-sm py-1 pl-3 text-sm leading-snug transition-colors duration-150 motion-reduce:transition-none before:absolute before:inset-y-1 before:left-0 before:w-px before:bg-transparent before:transition-colors before:duration-150 motion-reduce:before:transition-none',
-            activeId === link.id
-              ? 'font-medium text-foreground before:bg-foreground'
-              : 'text-muted-foreground hover:text-foreground',
-          ]"
           @click="setActiveLink(link.id)"
         >
           {{ link.text }}
         </NuxtLink>
-      </div>
-    </div>
+      </li>
+    </ul>
   </nav>
 </template>

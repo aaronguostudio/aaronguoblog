@@ -143,20 +143,18 @@ const getVideoUrl = (id: string) => `https://www.youtube.com/watch?v=${id}`
 </script>
 
 <template>
-  <main class="videos-page mx-auto max-w-[90rem] px-4 pb-16 pt-5 sm:px-8 sm:pt-8 lg:px-12 xl:px-16">
-    <h1
-      class="border-b border-[var(--line-subtle)] pb-3 text-3xl font-semibold tracking-tight text-foreground sm:pb-4 sm:text-4xl"
-    >
-      {{ t('videos.title') }}
-    </h1>
-
+  <main class="folio-page videos-page">
+    <header class="folio-page-head">
+      <h1 class="folio-title">{{ t('videos.title') }}</h1>
+      <p class="folio-deck">{{ t('videos.description') }}</p>
+    </header>
     <section v-if="premiere" aria-labelledby="video-premiere-title">
       <a
         :href="getVideoUrl(premiere.id)"
         target="_blank"
         rel="noopener noreferrer"
         aria-labelledby="video-premiere-title video-premiere-watch"
-        class="video-premiere group grid items-center gap-5 border-b border-[var(--line-subtle)] py-5 sm:gap-8 md:grid-cols-[minmax(0,0.78fr)_minmax(0,1.22fr)] md:py-7 lg:gap-12"
+        class="video-premiere group grid items-center gap-5 border-b border-[var(--line-subtle)] py-5 sm:gap-8 md:grid-cols-[minmax(0,1.15fr)_minmax(0,0.85fr)] md:py-7 lg:gap-12"
       >
         <div class="min-w-0">
           <p class="video-kicker text-xs font-semibold uppercase tracking-[0.12em]">The AI Brief</p>
@@ -186,7 +184,7 @@ const getVideoUrl = (id: string) => `https://www.youtube.com/watch?v=${id}`
           width="1280"
           height="720"
           fetchpriority="high"
-          class="order-first aspect-video w-full rounded-lg bg-muted object-contain md:order-none"
+          class="order-first aspect-video w-full rounded-lg bg-muted object-cover"
         />
       </a>
     </section>
@@ -282,25 +280,19 @@ const getVideoUrl = (id: string) => `https://www.youtube.com/watch?v=${id}`
         <div id="video-releases" class="mt-2 sm:mt-3">
           <ul
             v-if="visibleVideos.length"
+            id="video-releases"
             ref="releaseList"
-            :key="`${activeChannelId}-${currentFormat}`"
-            class="grid gap-x-6 gap-y-1 sm:grid-cols-2 lg:grid-cols-3"
+            class="video-grid"
+            :class="{ 'video-grid--shorts': currentFormat === 'shorts' }"
           >
             <li v-for="video in visibleVideos" :key="video.id">
               <a
                 :href="getVideoUrl(video.id)"
                 target="_blank"
                 rel="noopener noreferrer"
-                class="video-release group flex min-h-full items-center gap-3 rounded-lg px-2 py-2.5 transition-colors sm:gap-4"
+                class="video-release group block"
               >
-                <div
-                  class="relative shrink-0 overflow-hidden rounded-md bg-muted"
-                  :class="
-                    currentFormat === 'shorts'
-                      ? 'aspect-[9/16] w-16 sm:w-[4.5rem]'
-                      : 'aspect-video w-[6.5rem] sm:w-[7.25rem]'
-                  "
-                >
+                <div class="video-still relative overflow-hidden rounded-md bg-muted">
                   <img
                     :src="video.thumbnail"
                     alt=""
@@ -365,27 +357,12 @@ const getVideoUrl = (id: string) => `https://www.youtube.com/watch?v=${id}`
 
 <style scoped>
 .videos-page {
-  --video-accent: #915009;
-  --video-warm-ink: var(--foreground);
-  --video-glow: rgb(237 174 86 / 0.13);
-  --video-tint: rgb(145 80 9 / 0.07);
-  --video-watch-bg: #21180f;
-  --video-watch-ink: #fff6e8;
+  --video-accent: var(--folio-ink);
+  --video-warm-ink: var(--folio-ink);
+  --video-tint: var(--folio-wash);
+  --video-watch-bg: var(--folio-ink);
+  --video-watch-ink: var(--folio-bg);
 }
-
-:global(html.dark .videos-page) {
-  --video-accent: #ffcb70;
-  --video-warm-ink: #f8eee0;
-  --video-glow: rgb(183 100 29 / 0.18);
-  --video-tint: rgb(255 203 112 / 0.08);
-  --video-watch-bg: #f7ebd8;
-  --video-watch-ink: #1d160f;
-}
-
-.video-premiere {
-  background: radial-gradient(ellipse at 57% 52%, var(--video-glow), transparent 72%);
-}
-
 .video-kicker {
   color: var(--video-accent);
 }
@@ -428,5 +405,47 @@ const getVideoUrl = (id: string) => `https://www.youtube.com/watch?v=${id}`
 
 .video-format[aria-pressed='true'] {
   border-color: var(--video-accent);
+}
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 2rem 1.3rem;
+  margin-block: 1.4rem;
+}
+.video-grid--shorts {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.video-still {
+  aspect-ratio: 16/9;
+  margin-bottom: 0.7rem;
+}
+.video-grid--shorts .video-still {
+  aspect-ratio: 9/14;
+}
+.video-release:hover {
+  background: transparent;
+}
+.video-kicker {
+  text-transform: none;
+  letter-spacing: 0.01em;
+}
+.video-premiere-title {
+  font-family: inherit;
+  font-weight: 590;
+  line-height: 1.1;
+  letter-spacing: -0.055em;
+  font-size: clamp(1.65rem, 3vw, 2.85rem);
+}
+@media (max-width: 760px) {
+  .video-grid,
+  .video-grid--shorts {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.4rem 0.85rem;
+  }
+}
+@media (max-width: 430px) {
+  .video-grid:not(.video-grid--shorts) {
+    grid-template-columns: 1fr;
+  }
 }
 </style>

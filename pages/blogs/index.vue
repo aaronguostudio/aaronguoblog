@@ -11,6 +11,7 @@ import { useSeo } from '~/utils/seo'
 
 const { t, locale } = useI18n()
 const route = useRoute()
+const router = useRouter()
 
 // Nuxt Content applies a default query cap. Keep this above the complete
 // published archive so pagination can operate on the full catalog.
@@ -19,7 +20,7 @@ const BLOG_ARCHIVE_QUERY_LIMIT = 1000
 /**
  * Pagination and search state
  */
-const elementPerPage = ref(24) // Display 24 posts per page for a 4×6 grid
+const elementPerPage = ref(24)
 const pageNumber = ref(1)
 const searchQuery = ref('')
 const isMobileFilterPanelOpen = ref(false)
@@ -27,7 +28,27 @@ const isMobileFilterPanelOpen = ref(false)
 /**
  * Category filter state
  */
-const selectedCategories = ref<string[]>([])
+// Prerendered archives initially share the unfiltered HTML; the URL owns filters after hydration.
+const filtersReady = ref(false)
+onMounted(() => {
+  filtersReady.value = true
+})
+const selectedCategories = computed<string[]>({
+  get() {
+    if (!filtersReady.value) return []
+    const raw = route.query.categories
+    const value = Array.isArray(raw) ? raw.join(',') : raw || ''
+    return value
+      .split(',')
+      .map(normalizeBlogCategoryId)
+      .filter((id) => id !== null)
+  },
+  set(value) {
+    router.push({
+      query: { ...route.query, categories: value.length ? value.join(',') : undefined },
+    })
+  },
+})
 
 const activeMobileFilterCount = computed(() => {
   return selectedCategories.value.length + (searchQuery.value.trim() ? 1 : 0)
@@ -50,17 +71,6 @@ watch(
   },
   { deep: true },
 )
-
-// Initialize selected categories from URL query parameters
-onMounted(() => {
-  const categoriesParam = route.query.categories as string
-  if (categoriesParam) {
-    selectedCategories.value = categoriesParam
-      .split(',')
-      .map((category) => normalizeBlogCategoryId(category))
-      .filter((category): category is string => Boolean(category))
-  }
-})
 
 /**
  * Query blog posts from the collection corresponding to the current locale
@@ -179,15 +189,72 @@ const totalPages = computed(() => {
 })
 
 /**
- * Pagination controls
+ * Pagination controls. A page change returns the reader to the top of the list.
  */
+const listTop = ref<HTMLElement | null>(null)
+
+function goToPage(page: number) {
+  if (page < 1 || page > totalPages.value) return
+  pageNumber.value = page
+  nextTick(() => listTop.value?.scrollIntoView({ block: 'start' }))
+}
+
 function onPreviousPage() {
-  if (pageNumber.value > 1) pageNumber.value -= 1
+  goToPage(pageNumber.value - 1)
 }
 
 function onNextPage() {
-  if (pageNumber.value < totalPages.value) pageNumber.value += 1
+  goToPage(pageNumber.value + 1)
 }
+
+function clearCategories() {
+  selectedCategories.value = []
+}
+
+/**
+ * Mobile filter sheet: focus moves into it, Escape closes it, focus returns to the trigger.
+ */
+const filterTrigger = ref<HTMLElement | null>(null)
+const filterClose = ref<HTMLElement | null>(null)
+
+function closeMobileFilters() {
+  isMobileFilterPanelOpen.value = false
+  nextTick(() => filterTrigger.value?.focus())
+}
+
+watch(isMobileFilterPanelOpen, (open) => {
+  if (open) nextTick(() => filterClose.value?.focus())
+})
+
+// Strings that only this page needs, kept beside it instead of in the shared locale files.
+const copy = computed(() => {
+  const count = searchData.value.length
+  const filtered = Boolean(searchQuery.value.trim()) || selectedCategories.value.length > 0
+
+  return locale.value === 'zh'
+    ? {
+        results: `${count} 篇文章`,
+        emptyTitle: '没有找到文章',
+        emptyText: filtered ? '换一个搜索词或分类，或浏览全部文章。' : '暂时还没有文章。',
+        clearSearch: '清除搜索',
+        clearCategories: '清除分类',
+        pagination: '文章分页',
+        previous: '上一页',
+        next: '下一页',
+      }
+    : {
+        results: count === 1 ? '1 post' : `${count} posts`,
+        emptyTitle: 'No posts found',
+        emptyText: filtered
+          ? 'Try different search terms, categories, or browse all posts.'
+          : 'No blog posts are available yet.',
+        clearSearch: 'Clear search',
+        clearCategories: 'Clear categories',
+        pagination: 'Writing pages',
+        previous: 'Previous page',
+        next: 'Next page',
+      }
+})
 
 /**
  * SEO configuration
@@ -209,17 +276,14 @@ defineOgImage({
 </script>
 
 <template>
-  <main class="container max-w-8xl mx-auto py-8">
-    <!-- Page Header -->
-    <div class="px-4 mb-10">
-      <h1 class="text-4xl md:text-5xl font-bold text-foreground mb-3">{{ t('blogs.title') }}</h1>
-      <p class="text-lg text-muted-foreground max-w-2xl">
-        {{ t('blogs.pageDescription') }}
-      </p>
-    </div>
+  <main class="folio-page wr-page">
+    <header class="folio-page-head">
+      <h1 class="folio-title">{{ t('portfolio.writing') }}</h1>
+      <p class="folio-deck">{{ t('blogs.pageDescription') }}</p>
+    </header>
 
-    <div class="px-4 grid grid-cols-1 lg:grid-cols-4 gap-8">
-      <!-- Category filter sidebar -->
+    <div class="grid grid-cols-1 gap-x-12 lg:grid-cols-4">
+      <!-- Category filter column -->
       <div class="hidden lg:col-span-1 lg:block">
         <div class="sticky top-24">
           <BlogCategoryFilter
@@ -230,118 +294,103 @@ defineOgImage({
         </div>
       </div>
 
-      <!-- Blog posts section -->
-      <div class="lg:col-span-3">
+      <div class="min-w-0 lg:col-span-3">
         <div class="mb-5 lg:hidden">
           <button
+            ref="filterTrigger"
             type="button"
-            class="flex w-full items-center justify-between rounded-xl border border-border bg-card px-4 py-3 text-left shadow-sm transition-colors hover:border-foreground/30"
+            class="wr-filter-trigger"
+            aria-haspopup="dialog"
             @click="isMobileFilterPanelOpen = true"
           >
-            <span class="inline-flex items-center gap-2 font-semibold text-foreground">
-              <Icon name="heroicons:adjustments-horizontal" class="h-5 w-5" />
+            <span>
+              <Icon name="heroicons:adjustments-horizontal" aria-hidden="true" />
               {{ t('blogs.filterAndSearch') }}
             </span>
-            <span class="inline-flex items-center gap-2 text-muted-foreground">
+            <span>
               <span
                 v-if="activeMobileFilterCount"
-                class="inline-flex min-w-6 items-center justify-center rounded-full bg-secondary px-2 py-0.5 text-xs font-semibold text-secondary-foreground"
                 :aria-label="t('blogs.activeFilters', { count: activeMobileFilterCount })"
               >
                 {{ activeMobileFilterCount }}
               </span>
-              <Icon name="heroicons:chevron-down" class="h-4 w-4" />
+              <Icon name="heroicons:chevron-down" aria-hidden="true" />
             </span>
           </button>
         </div>
 
-        <!-- Search bar with enhanced design -->
         <div class="hidden pb-8 lg:block">
-          <div class="relative w-full mx-auto group">
-            <div class="absolute inset-y-0 left-0 flex items-center pl-4 pointer-events-none">
-              <Icon
-                name="heroicons:magnifying-glass"
-                class="w-5 h-5 text-muted-foreground group-focus-within:text-foreground transition-colors"
-              />
-            </div>
+          <label class="wr-search">
+            <Icon name="heroicons:magnifying-glass" aria-hidden="true" />
             <input
               v-model="searchQuery"
               type="search"
               :placeholder="t('blogs.searchPlaceholder')"
-              class="block w-full pl-12 pr-4 py-4 bg-card border-2 border-border rounded-xl focus:ring-4 focus:ring-ring/20 focus:border-ring transition-all duration-300 text-foreground placeholder:text-muted-foreground shadow-sm hover:shadow-md"
               :aria-label="t('blogs.searchPlaceholder')"
             />
-          </div>
+          </label>
         </div>
-        <!-- Blog posts grid -->
-        <div v-auto-animate class="grid grid-cols-1 md:grid-cols-2 gap-6 pb-6">
-          <template v-for="post in paginatedData" :key="post.title">
-            <ArchiveCard
-              :path="post.path"
-              :title="post.title"
-              :date="post.date"
-              :description="post.description"
-              :image="post.image"
-              :alt="post.alt"
-              :og-image="post.ogImage"
-              :categories="post.categories"
-              :tags="post.tags"
-              :published="post.published"
-            />
-          </template>
 
-          <!-- Empty state -->
-          <div
-            v-if="paginatedData.length === 0"
-            class="col-span-full flex flex-col items-center justify-center py-12 text-center"
-          >
-            <h2 class="text-xl font-semibold mb-2">No posts found</h2>
-            <p class="text-muted-foreground max-w-md">
-              {{
-                searchQuery || selectedCategories.length > 0
-                  ? 'Try different search terms, categories, or browse all posts.'
-                  : 'No blog posts are available yet.'
-              }}
-            </p>
-            <div class="flex gap-4 mt-4">
-              <button
-                v-if="searchQuery"
-                class="px-4 py-2 bg-primary text-primary-foreground rounded-md hover:bg-primary/90 transition-colors"
-                @click="searchQuery = ''"
-              >
-                Clear search
-              </button>
-              <button
-                v-if="selectedCategories.length > 0"
-                class="px-4 py-2 bg-primary text-primary-foreground rounded-md hover:bg-primary/90 transition-colors"
-                @click="selectedCategories = []"
-              >
-                Clear categories
-              </button>
-            </div>
+        <p ref="listTop" class="wr-status" role="status">{{ copy.results }}</p>
+
+        <div v-auto-animate class="wr-list">
+          <ArchiveCard
+            v-for="post in paginatedData"
+            :key="post.path"
+            :path="post.path"
+            :title="post.title"
+            :date="post.date"
+            :description="post.description"
+            :image="post.image"
+            :alt="post.alt"
+            :og-image="post.ogImage"
+            :categories="post.categories"
+            :tags="post.tags"
+            :published="post.published"
+          />
+        </div>
+
+        <div v-if="paginatedData.length === 0" class="wr-empty">
+          <h2 class="folio-section-title">{{ copy.emptyTitle }}</h2>
+          <p>{{ copy.emptyText }}</p>
+          <div class="wr-empty-actions">
+            <button v-if="searchQuery" type="button" class="wr-link" @click="searchQuery = ''">
+              {{ copy.clearSearch }}
+            </button>
+            <button
+              v-if="selectedCategories.length > 0"
+              type="button"
+              class="wr-link"
+              @click="clearCategories"
+            >
+              {{ copy.clearCategories }}
+            </button>
           </div>
         </div>
 
-        <!-- Pagination controls -->
-        <div class="flex justify-center items-center space-x-6 py-8">
-          <button
-            :disabled="pageNumber <= 1"
-            class="p-2 rounded-full hover:bg-secondary disabled:opacity-50 disabled:cursor-not-allowed transition-colors"
-            aria-label="Previous page"
-            @click="onPreviousPage"
-          >
-            <Icon name="heroicons:chevron-left" size="24" class="text-foreground" />
-          </button>
-          <div class="text-foreground font-medium">{{ pageNumber }} / {{ totalPages || 1 }}</div>
-          <button
-            :disabled="pageNumber >= totalPages"
-            class="p-2 rounded-full hover:bg-secondary disabled:opacity-50 disabled:cursor-not-allowed transition-colors"
-            aria-label="Next page"
-            @click="onNextPage"
-          >
-            <Icon name="heroicons:chevron-right" size="24" class="text-foreground" />
-          </button>
-        </div>
+        <nav v-if="totalPages > 1" class="wr-pagination" :aria-label="copy.pagination">
+          <span>{{ pageNumber }} / {{ totalPages }}</span>
+          <div>
+            <button
+              type="button"
+              class="wr-icon-button"
+              :disabled="pageNumber <= 1"
+              :aria-label="copy.previous"
+              @click="onPreviousPage"
+            >
+              <Icon name="heroicons:chevron-left" aria-hidden="true" />
+            </button>
+            <button
+              type="button"
+              class="wr-icon-button"
+              :disabled="pageNumber >= totalPages"
+              :aria-label="copy.next"
+              @click="onNextPage"
+            >
+              <Icon name="heroicons:chevron-right" aria-hidden="true" />
+            </button>
+          </div>
+        </nav>
       </div>
     </div>
 
@@ -351,44 +400,40 @@ defineOgImage({
       role="dialog"
       aria-modal="true"
       aria-labelledby="mobile-writing-filters-title"
+      @keydown.esc="closeMobileFilters"
     >
       <button
         type="button"
         class="absolute inset-0 bg-black/70"
+        tabindex="-1"
         :aria-label="t('blogs.closeFilters')"
-        @click="isMobileFilterPanelOpen = false"
+        @click="closeMobileFilters"
       />
-      <div
-        class="absolute inset-x-0 bottom-0 flex max-h-[86vh] flex-col rounded-t-2xl border-t border-border bg-background p-4 pb-[calc(env(safe-area-inset-bottom)+1rem)] shadow-2xl"
-      >
-        <div class="mb-4 flex items-center justify-between">
-          <h2 id="mobile-writing-filters-title" class="text-lg font-semibold text-foreground">
+      <div class="wr-sheet">
+        <div class="wr-sheet-head">
+          <h2 id="mobile-writing-filters-title" class="folio-section-title">
             {{ t('blogs.filterDialogTitle') }}
           </h2>
           <button
+            ref="filterClose"
             type="button"
-            class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-border bg-card text-muted-foreground transition-colors hover:text-foreground"
+            class="wr-icon-button"
             :aria-label="t('blogs.closeFilters')"
-            @click="isMobileFilterPanelOpen = false"
+            @click="closeMobileFilters"
           >
-            <Icon name="heroicons:x-mark" class="h-5 w-5" />
+            <Icon name="heroicons:x-mark" aria-hidden="true" />
           </button>
         </div>
 
-        <div class="mb-4">
-          <div class="relative w-full">
-            <div class="pointer-events-none absolute inset-y-0 left-0 flex items-center pl-4">
-              <Icon name="heroicons:magnifying-glass" class="h-5 w-5 text-muted-foreground" />
-            </div>
-            <input
-              v-model="searchQuery"
-              type="search"
-              :placeholder="t('blogs.searchPlaceholder')"
-              class="block w-full rounded-xl border-2 border-border bg-card py-4 pl-12 pr-4 text-foreground shadow-sm transition-all duration-300 placeholder:text-muted-foreground focus:border-ring focus:ring-4 focus:ring-ring/20"
-              :aria-label="t('blogs.searchPlaceholder')"
-            />
-          </div>
-        </div>
+        <label class="wr-search mb-5">
+          <Icon name="heroicons:magnifying-glass" aria-hidden="true" />
+          <input
+            v-model="searchQuery"
+            type="search"
+            :placeholder="t('blogs.searchPlaceholder')"
+            :aria-label="t('blogs.searchPlaceholder')"
+          />
+        </label>
 
         <div class="min-h-0 flex-1 overflow-y-auto">
           <BlogCategoryFilter
@@ -398,14 +443,12 @@ defineOgImage({
           />
         </div>
 
-        <button
-          type="button"
-          class="mt-4 w-full flex-none rounded-xl bg-primary px-4 py-3 font-semibold text-primary-foreground transition-colors hover:bg-primary/90"
-          @click="isMobileFilterPanelOpen = false"
-        >
+        <button type="button" class="wr-sheet-apply" @click="closeMobileFilters">
           {{ t('blogs.showResults') }}
         </button>
       </div>
     </div>
   </main>
 </template>
+
+<style src="~/assets/css/folio-writing.css"></style>

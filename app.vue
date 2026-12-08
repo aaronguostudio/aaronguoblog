@@ -27,8 +27,8 @@ useHead({
 </script>
 
 <template>
-  <div class="min-h-dvh bg-background text-foreground transition-colors duration-300">
-    <NuxtLoadingIndicator />
+  <div class="min-h-dvh">
+    <NuxtLoadingIndicator color="var(--folio-highlight, #627bd2)" />
     <NuxtLayout>
       <NuxtPage :key="locale" />
     </NuxtLayout>
@@ -36,42 +36,6 @@ useHead({
 </template>
 
 <style>
-.page-enter-active,
-.page-leave-active {
-  transition: all 0.4s;
-}
-.page-enter-from,
-.page-leave-to {
-  opacity: 0;
-  filter: blur(1rem);
-}
-
-.layout-enter-active,
-.layout-leave-active {
-  transition: all 0.4s;
-}
-.layout-enter-from,
-.layout-leave-to {
-  opacity: 0;
-  filter: blur(1rem);
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .page-enter-active,
-  .page-leave-active,
-  .layout-enter-active,
-  .layout-leave-active {
-    transition-duration: 0.01ms;
-  }
-
-  .page-enter-from,
-  .page-leave-to,
-  .layout-enter-from,
-  .layout-leave-to {
-    filter: none;
-  }
-}
-
 html.dark {
   color-scheme: dark;
 }

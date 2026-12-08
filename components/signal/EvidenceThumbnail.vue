@@ -5,7 +5,9 @@ defineProps<{ image?: string }>()
 
 const loadedImage = ref<HTMLImageElement | null>(null)
 const imageElement = ref<HTMLImageElement | null>(null)
-const showImage = computed(() => imageElement.value !== null && loadedImage.value === imageElement.value)
+const showImage = computed(
+  () => imageElement.value !== null && loadedImage.value === imageElement.value,
+)
 
 // Cached or broken images can finish before Vue hydrates the row.
 function checkImage(vnode: VNode) {
@@ -19,23 +21,14 @@ function onLoad(event: Event) {
 </script>
 
 <template>
-  <span
-    aria-hidden="true"
-    class="relative grid place-items-center"
-    :class="image ? 'h-16 w-16' : 'h-4 w-4'"
-  >
-    <Icon
-      v-if="!showImage"
-      name="heroicons:arrow-up-right"
-      class="h-4 w-4 text-muted-foreground opacity-50 transition-colors group-hover:text-[var(--signal-accent)] group-hover:opacity-100"
-    />
+  <span aria-hidden="true" class="sig-thumb" :class="{ 'has-image': Boolean(image) }">
+    <Icon v-if="!showImage" name="heroicons:arrow-up-right" class="sig-thumb-arrow" />
     <img
       v-if="image"
       :key="image"
       ref="imageElement"
       :src="image"
       :class="{ invisible: !showImage }"
-      class="absolute inset-0 h-16 w-16 rounded object-cover"
       alt=""
       width="64"
       height="64"
@@ -47,3 +40,35 @@ function onLoad(event: Event) {
     />
   </span>
 </template>
+
+<style scoped>
+.sig-thumb {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 1.25rem;
+  height: 1.25rem;
+  color: var(--sig-soft);
+  flex: none;
+}
+
+.sig-thumb.has-image {
+  width: 4rem;
+  height: 4rem;
+}
+
+.sig-thumb-arrow {
+  width: 1rem;
+  height: 1rem;
+}
+
+.sig-thumb img {
+  position: absolute;
+  inset: 0;
+  width: 4rem;
+  height: 4rem;
+  border-radius: 0.3rem;
+  border: 1px solid var(--sig-rule);
+  object-fit: cover;
+}
+</style>

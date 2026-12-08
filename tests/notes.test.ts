@@ -119,14 +119,15 @@ describe('Builder Notes surface', () => {
     expect(homePage).toContain('<MainNotes />')
   })
 
-  it('keeps responsive note illustrations in the archive and detail page', () => {
+  it('keeps the archive text-first and shows the original illustration on the detail page', () => {
     const config = readFileSync(join(root, 'content.config.ts'), 'utf8')
     const archiveCard = readFileSync(join(root, 'components', 'notes', 'Card.vue'), 'utf8')
     const detailPage = readFileSync(join(root, 'pages', 'notes', '[slug].vue'), 'utf8')
 
     expect(config).toContain('image: z.string().optional()')
     expect(config).toContain('alt: z.string().optional()')
-    expect(archiveCard).toContain('quality="82"')
+    expect(archiveCard).not.toMatch(/<(?:NuxtImg|img)\b/i)
+    expect(detailPage).toContain('quality="82"')
     expect(detailPage).toContain('preload')
   })
 })

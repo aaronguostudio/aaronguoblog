@@ -44,9 +44,9 @@ const playerUrl = computed(() => {
   position: relative;
   aspect-ratio: 16 / 9;
   min-height: 200px;
-  background: #0d0c0a;
-  border: 1px solid var(--signal-line);
-  border-radius: 0.6rem;
+  background: #121314;
+  border: 1px solid var(--sig-rule);
+  border-radius: 0.45rem;
   overflow: hidden;
 }
 
@@ -64,24 +64,24 @@ const playerUrl = computed(() => {
 }
 
 .video-frame button:focus-visible {
-  outline: 2px solid var(--signal-editorial-accent);
+  outline: 2px solid var(--sig-accent-link);
   outline-offset: -4px;
 }
 
 .play-button {
   position: relative;
   display: inline-grid;
-  width: 3.6rem;
-  height: 3.6rem;
+  width: 3.4rem;
+  height: 3.4rem;
   place-items: center;
-  background: rgb(0 0 0 / 80%);
-  border: 1px solid rgb(255 255 255 / 85%);
+  background: rgb(8 10 12 / 64%);
+  border: 1px solid rgb(255 255 255 / 72%);
   border-radius: 50%;
-  color: white;
-  font-size: 1.55rem;
+  color: #fff;
+  font-size: 1.45rem;
 }
 
 .video-frame button:hover .play-button {
-  background: #171613;
+  background: rgb(8 10 12 / 86%);
 }
 </style>

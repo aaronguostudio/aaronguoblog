@@ -1,333 +1,293 @@
-<script lang="ts" setup>
-import { MotionConfig, motion, useReducedMotion } from 'motion-v'
-import AboutScrollJourney from '~/components/about/AboutScrollJourney.vue'
+<script setup lang="ts">
 import { socialLinks } from '~/data'
 
 const { t } = useI18n()
 const localePath = useLocalePath()
-const prefersReducedMotion = useReducedMotion()
-
-useHead({
-  title: t('about.title'),
-  meta: [
-    {
-      name: 'description',
-      content: t('about.description'),
-    },
-  ],
-})
-
+const stages = [
+  { key: 'build', path: '/build', image: '/about/aaron-about-road-hero.webp' },
+  { key: 'think', path: '/blogs', image: '/blogs-img/2026-06-20-ai-os-cover.webp' },
+  { key: 'play', path: '/videos', image: '/portfolio/reel/black-holes.webp' },
+] as const
+const stageIndex = ref(0)
+const stage = computed(() => stages[stageIndex.value])
+const ways = [
+  { key: 'build', path: '/build' },
+  { key: 'write', path: '/blogs' },
+  { key: 'play', path: '/videos' },
+  { key: 'live', path: '/notes' },
+]
+const profiles = [
+  { name: 'LinkedIn', url: socialLinks.linkedinLink },
+  { name: 'GitHub', url: socialLinks.githubLink },
+  { name: 'X', url: socialLinks.twitterLink },
+  { name: 'YouTube', url: socialLinks.youtubeLink },
+]
+useSeoMeta({ title: () => t('about.title'), description: () => t('about.description') })
 defineOgImageComponent('About', {
-  headline: 'About 👋',
+  headline: 'Aaron Guo',
   title: t('about.title'),
   description: t('about.description'),
 })
-
-const nowItems = computed(() => [
-  {
-    key: 'building',
-    icon: 'heroicons:cube-transparent',
-    title: t('about.now.building.title'),
-    description: t('about.now.building.description'),
-  },
-  {
-    key: 'writing',
-    icon: 'heroicons:pencil-square',
-    title: t('about.now.writing.title'),
-    description: t('about.now.writing.description'),
-  },
-  {
-    key: 'making-room',
-    icon: 'heroicons:moon',
-    title: t('about.now.makingRoom.title'),
-    description: t('about.now.makingRoom.description'),
-  },
-])
-
-const socialItems = computed(() => [
-  { key: 'linkedin', label: 'LinkedIn', icon: 'mdi:linkedin', href: socialLinks.linkedinLink },
-  { key: 'github', label: 'GitHub', icon: 'mdi:github', href: socialLinks.githubLink },
-  { key: 'twitter', label: 'X', icon: 'ri:twitter-x-fill', href: socialLinks.twitterLink },
-  { key: 'youtube', label: 'YouTube', icon: 'mdi:youtube', href: socialLinks.youtubeLink },
-])
-
-const revealTransition = {
-  duration: 0.82,
-  ease: [0.22, 1, 0.36, 1] as const,
-}
 </script>
 
 <template>
-  <div class="about-page">
-    <MotionConfig reduced-motion="user" :transition="{ duration: 0.72, ease: [0.22, 1, 0.36, 1] }">
-      <main class="overflow-clip">
-        <AboutScrollJourney />
-
-        <section class="about-section border-t px-5 py-24 sm:px-8 lg:px-12 lg:py-32">
-          <motion.div
-            class="mx-auto grid max-w-7xl gap-10 lg:grid-cols-[minmax(0,1.45fr)_minmax(18rem,0.55fr)] lg:items-end"
-            :initial="prefersReducedMotion ? false : { opacity: 0, y: 44 }"
-            :while-in-view="{ opacity: 1, y: 0 }"
-            :viewport="{ once: true, amount: 0.3 }"
-            :transition="revealTransition"
+  <main class="folio-page about-page">
+    <header class="folio-page-head about-heading">
+      <div>
+        <p class="folio-meta">{{ t('navigation.about') }}</p>
+        <h1 class="folio-title">Aaron <em>Guo</em></h1>
+      </div>
+      <p class="folio-deck">{{ t('about.bio1') }}</p>
+    </header>
+    <section class="about-portrait" aria-labelledby="about-stage-heading">
+      <div class="about-stage-art">
+        <img :src="stage.image" alt="" width="1200" height="780" fetchpriority="high" />
+      </div>
+      <div class="about-stage-copy">
+        <div class="about-index" role="group" :aria-label="t('about.title')">
+          <button
+            v-for="(item, i) in stages"
+            :key="item.key"
+            type="button"
+            :aria-pressed="stageIndex === i"
+            aria-controls="about-stage-heading"
+            @click="stageIndex = i"
           >
-            <div>
-              <p class="about-accent font-mono text-[11px] uppercase tracking-[0.18em]">
-                {{ t('about.humanFirst.eyebrow') }}
-              </p>
-              <blockquote class="mt-6 flex gap-5 sm:gap-8">
-                <Icon
-                  name="tabler:quote"
-                  class="about-accent mt-1 h-10 w-10 shrink-0 sm:h-14 sm:w-14"
-                />
-                <p
-                  class="about-heading max-w-4xl text-4xl font-semibold leading-[1.03] tracking-[-0.05em] sm:text-5xl lg:text-7xl"
-                >
-                  {{ t('about.humanFirst.quote') }}
-                </p>
-              </blockquote>
-            </div>
-            <p class="about-description-rule about-muted border-l pl-6 text-base leading-7">
-              {{ t('about.humanFirst.description') }}
-            </p>
-          </motion.div>
-        </section>
-
-        <section class="about-section border-t px-5 py-24 sm:px-8 lg:px-12 lg:py-28">
-          <div class="mx-auto max-w-7xl">
-            <motion.div
-              :initial="prefersReducedMotion ? false : { opacity: 0, y: 30 }"
-              :while-in-view="{ opacity: 1, y: 0 }"
-              :viewport="{ once: true, amount: 0.45 }"
-              :transition="revealTransition"
-            >
-              <p class="about-accent font-mono text-[11px] uppercase tracking-[0.18em]">
-                {{ t('about.now.eyebrow') }}
-              </p>
-              <h2 class="about-heading mt-4 text-4xl font-semibold tracking-[-0.045em] sm:text-5xl">
-                {{ t('about.now.title') }}
-              </h2>
-            </motion.div>
-
-            <div class="about-divider-grid mt-12 grid border-y md:grid-cols-3">
-              <motion.article
-                v-for="(item, index) in nowItems"
-                :key="item.key"
-                class="about-divider-card border-b py-8 md:border-b-0 md:border-l md:px-8 md:first:border-l-0 md:first:pl-0 md:last:pr-0"
-                :initial="prefersReducedMotion ? false : { opacity: 0, y: 30 }"
-                :while-in-view="{ opacity: 1, y: 0 }"
-                :viewport="{ once: true, amount: 0.45 }"
-                :transition="{ ...revealTransition, delay: index * 0.08 }"
-              >
-                <div
-                  class="about-icon-box flex h-10 w-10 items-center justify-center rounded-lg border"
-                >
-                  <Icon :name="item.icon" class="h-5 w-5" />
-                </div>
-                <h3 class="about-heading mt-5 text-xl font-semibold">{{ item.title }}</h3>
-                <p class="about-muted mt-3 max-w-sm leading-7">{{ item.description }}</p>
-              </motion.article>
-            </div>
-          </div>
-        </section>
-
-        <section class="about-section border-t px-5 py-24 sm:px-8 lg:px-12 lg:py-32">
-          <div
-            class="mx-auto grid max-w-7xl gap-12 lg:grid-cols-[minmax(0,1.12fr)_minmax(22rem,0.88fr)] lg:items-center"
+            {{ t('about.stages.' + item.key + '.label') }}
+          </button>
+        </div>
+        <div aria-live="polite">
+          <h2 id="about-stage-heading">{{ t('about.stages.' + stage.key + '.title') }}</h2>
+          <p>{{ t('about.stages.' + stage.key + '.description') }}</p>
+          <NuxtLink class="folio-text-link" :to="localePath(stage.path)"
+            >{{ t('about.stages.' + stage.key + '.cta') }}
+            <span aria-hidden="true">↗</span></NuxtLink
           >
-            <motion.figure
-              class="about-media-frame group overflow-hidden rounded-2xl border"
-              :initial="prefersReducedMotion ? false : { opacity: 0, y: 42, scale: 0.985 }"
-              :while-in-view="{ opacity: 1, y: 0, scale: 1 }"
-              :viewport="{ once: true, amount: 0.3 }"
-              :transition="revealTransition"
-            >
-              <img
-                src="/blogs-img/2026-06-20-ai-os-cover.webp"
-                :alt="t('about.road.body1')"
-                width="2048"
-                height="1152"
-                loading="lazy"
-                decoding="async"
-                class="aspect-video h-auto w-full object-cover transition-transform duration-1000 ease-out group-hover:scale-[1.018] motion-reduce:transition-none"
-              />
-            </motion.figure>
-
-            <motion.div
-              :initial="prefersReducedMotion ? false : { opacity: 0, y: 38 }"
-              :while-in-view="{ opacity: 1, y: 0 }"
-              :viewport="{ once: true, amount: 0.35 }"
-              :transition="{ ...revealTransition, delay: 0.08 }"
-            >
-              <p class="about-accent font-mono text-[11px] uppercase tracking-[0.18em]">
-                {{ t('about.road.eyebrow') }}
-              </p>
-              <h2
-                class="about-heading mt-4 max-w-[12ch] text-4xl font-semibold leading-[1.02] tracking-[-0.045em] sm:text-5xl"
-              >
-                {{ t('about.road.title') }}
-              </h2>
-              <p class="about-copy mt-7 text-lg leading-8">{{ t('about.road.body1') }}</p>
-              <p class="about-muted mt-5 leading-7">{{ t('about.road.body2') }}</p>
-              <NuxtLink
-                :to="localePath('/blogs')"
-                class="about-outline-link group mt-8 inline-flex items-center gap-3 rounded-lg border px-5 py-3 font-medium outline-none transition-colors focus-visible:ring-2"
-              >
-                {{ t('about.road.cta') }}
-                <Icon
-                  name="heroicons:arrow-right"
-                  class="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1 motion-reduce:transition-none"
-                />
-              </NuxtLink>
-            </motion.div>
-          </div>
-        </section>
-
-        <section class="about-section border-t px-5 py-24 sm:px-8 lg:px-12 lg:py-32">
-          <motion.div
-            class="mx-auto grid max-w-7xl gap-12 lg:grid-cols-[minmax(0,1.15fr)_minmax(22rem,0.85fr)] lg:items-end"
-            :initial="prefersReducedMotion ? false : { opacity: 0, y: 36 }"
-            :while-in-view="{ opacity: 1, y: 0 }"
-            :viewport="{ once: true, amount: 0.35 }"
-            :transition="revealTransition"
-          >
-            <div>
-              <p class="about-accent font-mono text-[11px] uppercase tracking-[0.18em]">
-                {{ t('about.connect.eyebrow') }}
-              </p>
-              <h2
-                class="about-heading mt-4 max-w-[13ch] text-4xl font-semibold leading-[1.02] tracking-[-0.045em] sm:text-5xl lg:text-6xl"
-              >
-                {{ t('about.connect.title') }}
-              </h2>
-              <p class="about-muted mt-6 max-w-xl text-lg leading-8">
-                {{ t('about.connect.description') }}
-              </p>
-            </div>
-
-            <div>
-              <div class="flex flex-wrap gap-3">
-                <a
-                  v-for="item in socialItems"
-                  :key="item.key"
-                  :href="item.href"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="about-outline-link group inline-flex items-center gap-2.5 rounded-lg border px-4 py-3 text-sm font-medium outline-none transition-colors focus-visible:ring-2"
-                  data-rybbit-event="outbound_click"
-                  :data-rybbit-prop-platform="item.key"
-                  data-rybbit-prop-location="about"
-                >
-                  <Icon :name="item.icon" class="h-4 w-4" />
-                  {{ item.label }}
-                  <Icon
-                    name="heroicons:arrow-up-right"
-                    class="about-faint h-3.5 w-3.5 transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 motion-reduce:transition-none"
-                  />
-                </a>
-              </div>
-              <NuxtLink
-                :to="localePath('/notes')"
-                class="about-text-link mt-5 inline-flex items-center gap-3 font-medium outline-none focus-visible:ring-2"
-              >
-                {{ t('about.connect.notesCta') }}
-                <Icon name="heroicons:arrow-right" class="h-4 w-4" />
-              </NuxtLink>
-            </div>
-          </motion.div>
-        </section>
-      </main>
-    </MotionConfig>
-  </div>
+        </div>
+      </div>
+    </section>
+    <section class="about-chapter">
+      <div>
+        <h2 class="folio-section-title">{{ t('about.ways.title') }}</h2>
+        <p class="folio-deck">{{ t('about.ways.intro') }}</p>
+      </div>
+      <div class="about-ways">
+        <NuxtLink v-for="way in ways" :key="way.key" :to="localePath(way.path)">
+          <h3>{{ t('about.ways.' + way.key + '.title') }} <span aria-hidden="true">↗</span></h3>
+          <p>{{ t('about.ways.' + way.key + '.description') }}</p>
+        </NuxtLink>
+      </div>
+    </section>
+    <section class="about-pull">
+      <blockquote>{{ t('about.humanFirst.quote') }}</blockquote>
+      <p>{{ t('about.humanFirst.description') }}</p>
+    </section>
+    <section class="about-chapter">
+      <h2 class="folio-section-title">{{ t('about.now.title') }}</h2>
+      <div class="about-ways">
+        <article v-for="key in ['building', 'writing', 'makingRoom']" :key="key">
+          <h3>{{ t('about.now.' + key + '.title') }}</h3>
+          <p>{{ t('about.now.' + key + '.description') }}</p>
+        </article>
+      </div>
+    </section>
+    <section class="about-chapter">
+      <h2 class="folio-section-title">{{ t('about.road.title') }}</h2>
+      <div class="folio-prose">
+        <img
+          class="about-road"
+          src="/blogs-img/2026-06-20-ai-os-cover.webp"
+          loading="lazy"
+          alt=""
+          width="2048"
+          height="1152"
+        />
+        <p>{{ t('about.road.body1') }}</p>
+        <p>{{ t('about.road.body2') }}</p>
+        <NuxtLink class="folio-text-link" :to="localePath('/blogs')"
+          >{{ t('about.road.cta') }} ↗</NuxtLink
+        >
+      </div>
+    </section>
+    <section class="about-chapter">
+      <div>
+        <h2 class="folio-section-title">{{ t('about.connect.title') }}</h2>
+        <p class="folio-deck">{{ t('about.connect.description') }}</p>
+      </div>
+      <div class="about-social">
+        <a
+          v-for="profile in profiles"
+          :key="profile.name"
+          :href="profile.url"
+          target="_blank"
+          rel="noopener noreferrer"
+          data-rybbit-event="outbound_click"
+          :data-rybbit-prop-platform="profile.name"
+          data-rybbit-prop-location="about"
+          >{{ profile.name }} ↗</a
+        ><NuxtLink :to="localePath('/notes')">{{ t('about.connect.notesCta') }} →</NuxtLink>
+      </div>
+    </section>
+  </main>
 </template>
 
 <style scoped>
-.about-page {
-  --about-bg: #f6f3ec;
-  --about-surface: #fffdf8;
-  --about-text: #191714;
-  --about-copy: #45413a;
-  --about-muted: #625f58;
-  --about-faint: #817c73;
-  --about-line: rgb(25 23 20 / 0.13);
-  --about-line-strong: rgb(25 23 20 / 0.24);
-  --about-accent: #0e7490;
-  --about-accent-hover: #075985;
-
-  background: var(--about-bg);
-  color: var(--about-text);
-  transition:
-    background-color 300ms ease,
-    color 300ms ease;
+.about-heading,
+.about-chapter {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  gap: clamp(2rem, 6vw, 6rem);
 }
-
-:global(html.dark .about-page) {
-  --about-bg: #050608;
-  --about-surface: #070809;
-  --about-text: #f8f1e4;
-  --about-copy: rgb(255 255 255 / 0.68);
-  --about-muted: rgb(255 255 255 / 0.58);
-  --about-faint: rgb(255 255 255 / 0.38);
-  --about-line: rgb(255 255 255 / 0.1);
-  --about-line-strong: rgb(255 255 255 / 0.18);
-  --about-accent: #67e8f9;
-  --about-accent-hover: #cffafe;
-}
-
-.about-section,
-.about-divider-grid,
-.about-divider-card,
-.about-description-rule {
-  border-color: var(--about-line);
-}
-
 .about-heading {
-  color: var(--about-text);
+  align-items: end;
 }
-
-.about-copy {
-  color: var(--about-copy);
+.about-heading .folio-title {
+  margin-top: 0.5rem;
 }
-
-.about-muted {
-  color: var(--about-muted);
+.about-heading em {
+  font-family: Georgia, serif;
+  font-weight: 450;
 }
-
-.about-faint {
-  color: var(--about-faint);
+.about-heading .folio-deck {
+  font-size: clamp(1.02rem, 1.6vw, 1.27rem);
+  max-width: 47ch;
 }
-
-.about-accent {
-  color: var(--about-accent);
+.about-portrait {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.7fr);
+  gap: clamp(1.6rem, 4vw, 4rem);
+  align-items: center;
+  padding-block: 2rem clamp(3rem, 5vw, 5rem);
 }
-
-.about-icon-box {
-  border-color: var(--about-line-strong);
-  color: var(--about-accent);
+.about-stage-art {
+  overflow: hidden;
+  border-radius: 0.5rem;
+  background: var(--folio-wash);
+  aspect-ratio: 1.52;
 }
-
-.about-media-frame {
-  border-color: var(--about-line);
-  background: var(--about-surface);
+.about-stage-art img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
 }
-
-.about-outline-link {
-  border-color: var(--about-line-strong);
-  color: var(--about-text);
-  --tw-ring-color: var(--about-accent);
+.about-stage-copy h2 {
+  font-size: clamp(1.65rem, 3.3vw, 2.8rem);
+  font-weight: 580;
+  line-height: 1.16;
+  letter-spacing: -0.045em;
+  text-wrap: balance;
 }
-
-.about-outline-link:hover {
-  border-color: var(--about-accent);
-  color: var(--about-accent-hover);
+.about-stage-copy p,
+.about-ways p,
+.about-pull p {
+  color: var(--folio-soft);
+  line-height: 1.7;
+  margin-top: 0.7rem;
 }
-
-.about-text-link {
-  color: var(--about-accent);
-  --tw-ring-color: var(--about-accent);
+.about-stage-copy a,
+.about-chapter .folio-text-link {
+  margin-top: 1.3rem;
+  font-size: 0.88rem;
 }
-
-.about-text-link:hover {
-  color: var(--about-accent-hover);
+.about-index {
+  display: flex;
+  gap: 1.2rem;
+  margin-bottom: 1.5rem;
+}
+.about-index button {
+  padding-block: 0.55rem;
+  border-bottom: 1px solid transparent;
+  color: var(--folio-soft);
+  font-size: 0.78rem;
+  letter-spacing: 0.025em;
+}
+.about-index button[aria-pressed='true'] {
+  border-color: currentColor;
+  color: var(--folio-ink);
+}
+.about-chapter,
+.about-pull {
+  padding-block: clamp(2.25rem, 5vw, 4.5rem);
+  border-top: 1px solid var(--folio-rule);
+}
+.about-ways > * {
+  display: block;
+  padding-block: 1rem;
+  border-top: 1px solid var(--folio-rule);
+}
+.about-ways > :first-child {
+  padding-top: 0;
+  border: 0;
+}
+.about-ways h3 {
+  font-size: 1.14rem;
+  font-weight: 600;
+  letter-spacing: -0.025em;
+}
+.about-ways h3 span {
+  float: right;
+  color: var(--folio-soft);
+  font-size: 0.9rem;
+}
+.about-ways a:hover h3,
+.about-social a:hover {
+  color: var(--folio-highlight);
+}
+.about-ways p {
+  font-size: 0.95rem;
+  margin-top: 0.25rem;
+}
+.about-pull {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 0.6fr);
+  gap: 4rem;
+  align-items: center;
+}
+.about-pull blockquote {
+  max-width: 24ch;
+  font:
+    italic 400 clamp(1.8rem, 3.65vw, 3.25rem) / 1.18 Georgia,
+    serif;
+  letter-spacing: -0.045em;
+}
+:lang(zh) .about-pull blockquote {
+  font-family: 'Songti SC', 'STSong', serif;
+  font-style: normal;
+  line-height: 1.5;
+}
+.about-prose,
+.about-social {
+  min-width: 0;
+}
+.about-road {
+  width: 100%;
+  border-radius: 0.4rem;
+  margin-bottom: 1.25rem;
+}
+.about-social {
+  display: flex;
+  align-content: flex-start;
+  gap: 1rem 1.4rem;
+  flex-wrap: wrap;
+  font-size: 0.95rem;
+}
+.about-social a {
+  text-decoration: underline;
+  text-underline-offset: 0.22em;
+}
+@media (max-width: 720px) {
+  .about-heading,
+  .about-portrait,
+  .about-chapter,
+  .about-pull {
+    grid-template-columns: 1fr;
+    gap: 1.35rem;
+  }
+  .about-heading .folio-deck {
+    margin-top: 0;
+  }
+  .about-index {
+    margin-bottom: 1.1rem;
+  }
 }
 </style>

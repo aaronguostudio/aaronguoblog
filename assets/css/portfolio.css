@@ -4,7 +4,7 @@
   --folio-soft: #606367;
   --folio-rule: #dedfe1;
   --folio-highlight: #244bc4;
-  --folio-grain: url('../images/portfolio-grain.png');
+  --folio-grain: url('/portfolio/grain.png');
   --folio-intro-light: radial-gradient(ellipse at 16% 0%, #fff 12%, #f7f7f7 100%);
   --folio-width: 69rem;
   --folio-gutter: clamp(1.35rem, 5vw, 4rem);

@@ -1,0 +1,143 @@
+.portfolio {
+  --background: var(--folio-bg);
+  --foreground: var(--folio-ink);
+  --muted-foreground: var(--folio-soft);
+  --primary: var(--folio-ink);
+  --primary-foreground: var(--folio-bg);
+  --border: var(--folio-rule);
+  --line-subtle: var(--folio-rule);
+  --line-card: var(--folio-rule);
+  --ring: var(--folio-highlight);
+  --folio-wash: color-mix(in srgb, var(--folio-ink) 4%, var(--folio-bg));
+  --secondary: var(--folio-wash);
+  --muted: var(--folio-wash);
+  --card: var(--folio-bg);
+  --card-foreground: var(--folio-ink);
+  display: flex;
+  flex-direction: column;
+  min-height: 100dvh;
+}
+#folio-content {
+  flex: 1 0 auto;
+  outline: none;
+  min-width: 0;
+}
+.folio-skip {
+  position: fixed;
+  top: 0.4rem;
+  left: 0.5rem;
+  translate: 0 -160%;
+  z-index: 100;
+  padding: 0.6rem 1rem;
+  color: var(--folio-bg);
+  background: var(--folio-ink);
+}
+.folio-skip:focus {
+  translate: 0;
+}
+.folio-header [data-desktop-nav] a[data-current],
+.folio-header #mobile-site-navigation a[data-current] {
+  color: var(--folio-ink);
+  text-decoration: underline;
+  text-underline-offset: 0.36em;
+  text-decoration-thickness: 1px;
+}
+.folio-page {
+  width: min(calc(100% - 2 * var(--folio-gutter)), var(--folio-width));
+  margin-inline: auto;
+  min-width: 0;
+}
+.folio-page-head {
+  padding-block: clamp(3rem, 6vw, 5.4rem) clamp(1.65rem, 3vw, 2.8rem);
+  border-bottom: 1px solid var(--folio-rule);
+}
+.folio-title {
+  max-width: 23ch;
+  color: var(--folio-ink);
+  font-size: clamp(2.65rem, 5.5vw, 4.75rem);
+  font-weight: 590;
+  line-height: 1.04;
+  letter-spacing: -0.065em;
+  text-wrap: balance;
+  overflow-wrap: break-word;
+}
+:lang(zh) .folio-title {
+  line-height: 1.18;
+  letter-spacing: -0.055em;
+}
+.folio-deck {
+  max-width: 62ch;
+  margin-top: 1.05rem;
+  color: var(--folio-soft);
+  font-size: clamp(1rem, 1.35vw, 1.17rem);
+  line-height: 1.65;
+}
+.folio-section-title {
+  color: var(--folio-ink);
+  font-size: clamp(1.35rem, 2.2vw, 1.95rem);
+  letter-spacing: -0.045em;
+  font-weight: 600;
+  line-height: 1.2;
+}
+.folio-meta,
+.folio-back {
+  color: var(--folio-soft);
+  font-size: 0.82rem;
+  line-height: 1.55;
+}
+.folio-back,
+.folio-text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.42rem;
+  text-underline-offset: 0.23em;
+}
+.folio-back:hover,
+.folio-text-link:hover {
+  color: var(--folio-highlight);
+  text-decoration: underline;
+}
+.folio-prose {
+  max-width: 72ch;
+  min-width: 0;
+  line-height: 1.8;
+  color: var(--folio-ink);
+  overflow-wrap: break-word;
+}
+.folio-prose p + p {
+  margin-top: 1.1em;
+}
+.folio-prose :is(h2, h3, h4) {
+  scroll-margin-top: 5rem;
+  letter-spacing: -0.03em;
+}
+.folio-prose img {
+  max-width: 100%;
+  height: auto;
+}
+.folio-prose a {
+  text-decoration: underline;
+  text-underline-offset: 0.19em;
+}
+.folio-prose pre {
+  max-width: 100%;
+  overflow: auto;
+}
+.folio-prose :where(figure, iframe) {
+  max-width: 100%;
+}
+.folio-prose :where(table) {
+  display: block;
+  overflow-x: auto;
+}
+.portfolio .folio-footer {
+  flex: none;
+}
+@media (max-width: 640px) {
+  .folio-page-head {
+    padding-block: 2.55rem 1.65rem;
+  }
+  .folio-title {
+    font-size: clamp(2.4rem, 10vw, 3.4rem);
+  }
+}

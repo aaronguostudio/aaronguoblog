@@ -1,4 +1,5 @@
 <script lang="ts" setup>
+import '~/assets/css/folio-signal.css'
 import { useI18n } from 'vue-i18n'
 import type { RadarLanguage, StaticRadarItem } from '~/composables/useStaticRadarSnapshot'
 import { signalEditions } from '~/data/signal/editions'
@@ -10,9 +11,10 @@ import { createSignalThreadCards } from '~/utils/signal-threads'
 
 const { t, locale } = useI18n()
 const route = useRoute()
-const featuredEdition = computed(() =>
-  (import.meta.dev && signalEditions.find((issue) => issue.date === route.query.edition)) ||
-  signalEditions[0],
+const featuredEdition = computed(
+  () =>
+    (import.meta.dev && signalEditions.find((issue) => issue.date === route.query.edition)) ||
+    signalEditions[0],
 )
 const previousEditions = computed(() =>
   signalEditions.filter((issue) => issue.date < featuredEdition.value.date).slice(0, 2),
@@ -61,9 +63,24 @@ const visibleLimit = ref(50)
 const showPulseEvidence = ref(false)
 const activeThreadSlug = ref('')
 const { data: staticSnapshot, status } = await useStaticRadarSnapshot('signal-radar-latest')
-const titleLanguage = computed(() => locale.value === 'zh' ? 'zh' : 'en')
+const titleLanguage = computed(() => (locale.value === 'zh' ? 'zh' : 'en'))
 const topics = computed(() => staticSnapshot.value?.topics || [])
-const topicCategories = computed(() => new Map(topics.value.map(topic => [topic.slug, topic.category])))
+const topicCategories = computed(
+  () => new Map(topics.value.map((topic) => [topic.slug, topic.category])),
+)
+const hasActiveFilters = computed(() =>
+  Boolean(
+    searchQuery.value.trim() || activeSource.value || activeCategory.value || activeTopic.value,
+  ),
+)
+const resetLabel = computed(() => (locale.value === 'zh' ? '清除筛选' : 'Reset filters'))
+
+function resetFilters() {
+  searchQuery.value = ''
+  activeSource.value = ''
+  activeCategory.value = ''
+  activeTopic.value = ''
+}
 
 function languageLabel(lang?: RadarLanguage) {
   return lang && lang !== titleLanguage.value ? lang.toUpperCase() : ''
@@ -119,8 +136,14 @@ const filteredItems = computed(() => {
     if (activeSource.value && item.source !== activeSource.value) return false
     if (activeCategory.value && item.category !== activeCategory.value) return false
     if (activeTopic.value && item.topic_slug !== activeTopic.value) return false
-    return !query || [...item.searchTitles, item.source, item.summary, item.ai_summary]
-      .filter(Boolean).join(' ').toLowerCase().includes(query)
+    return (
+      !query ||
+      [...item.searchTitles, item.source, item.summary, item.ai_summary]
+        .filter(Boolean)
+        .join(' ')
+        .toLowerCase()
+        .includes(query)
+    )
   })
 })
 watch([searchQuery, activeSource, activeCategory, activeTopic, staticSnapshot], () => {
@@ -250,9 +273,11 @@ function categoryLabel(category: string) {
   return labels[category] || category
 }
 
-const availableSources = computed(() => (staticSnapshot.value?.stats || []).map(stat => stat.source))
+const availableSources = computed(() =>
+  (staticSnapshot.value?.stats || []).map((stat) => stat.source),
+)
 const availableCategories = computed(() =>
-  [...new Set(researchSignalItems.value.map(item => item.category).filter(Boolean))].sort(),
+  [...new Set(researchSignalItems.value.map((item) => item.category).filter(Boolean))].sort(),
 )
 
 const threadCards = computed(() =>
@@ -317,17 +342,23 @@ async function openEvidenceWorkbench(topic = '') {
       :previous-editions="previousEditions"
       link-cover
     />
-    <main class="mx-auto max-w-[90rem] px-5 sm:px-8 lg:px-12 xl:px-16">
+    <main class="folio-page sig-main">
       <SignalEditionFinding :edition="featuredEdition" />
 
       <button
         type="button"
-        class="signal-accent py-5 text-sm underline underline-offset-4"
+        class="sig-disclosure-bar"
         :aria-expanded="showPulseEvidence"
+        aria-controls="signal-evidence"
         @click="showPulseEvidence = !showPulseEvidence"
       >
-        {{ t('signal.radarReadout')
-        }}<template v-if="pulseDate"> · {{ formatDisplayDate(pulseDate, true) }}</template>
+        <span class="sig-disclosure-label">
+          {{ t('signal.radarReadout') }}
+          <span v-if="pulseDate" class="folio-meta">
+            · {{ formatDisplayDate(pulseDate, true) }}
+          </span>
+        </span>
+        <Icon name="heroicons:chevron-down" class="sig-chevron" aria-hidden="true" />
       </button>
 
       <SignalPulse
@@ -346,9 +377,13 @@ async function openEvidenceWorkbench(topic = '') {
         @open-workbench="openEvidenceWorkbench()"
       />
 
-      <details class="signal-rule border-y py-5">
-        <summary class="cursor-pointer text-sm font-medium">
-          {{ t('signal.priorThreads') }} · {{ formatDisplayDate(lastThreadUpdate, true) }}
+      <details class="sig-details">
+        <summary class="sig-disclosure-bar">
+          <span class="sig-disclosure-label">
+            {{ t('signal.priorThreads') }}
+            <span class="folio-meta"> · {{ formatDisplayDate(lastThreadUpdate, true) }}</span>
+          </span>
+          <Icon name="heroicons:chevron-down" class="sig-chevron" aria-hidden="true" />
         </summary>
         <SignalResearchThreads
           v-model:open-slug="activeThreadSlug"
@@ -394,46 +429,34 @@ async function openEvidenceWorkbench(topic = '') {
         :close-label="t('signal.closeBrief')"
       />
 
-      <section id="signal-workbench" class="signal-rule scroll-mt-28 border-b py-12 lg:py-16">
-        <div class="flex flex-col gap-5 lg:flex-row lg:items-end lg:justify-between">
+      <section id="signal-workbench" class="sig-section">
+        <div class="sig-section-head">
           <div>
-            <p class="signal-accent font-mono text-[10px] uppercase tracking-[0.18em]">
-              {{ t('signal.evidenceEyebrow') }}
-            </p>
-            <h2 class="mt-3 text-3xl font-semibold tracking-[-0.035em] text-foreground sm:text-4xl">
-              {{ t('signal.researchWorkbench') }}
-            </h2>
-            <p
-              class="mt-3 max-w-2xl text-sm leading-6 text-muted-foreground sm:text-base sm:leading-7"
-            >
-              {{ t('signal.workbenchDescription') }}
-            </p>
+            <p class="folio-meta">{{ t('signal.evidenceEyebrow') }}</p>
+            <h2 class="folio-section-title mt-1.5">{{ t('signal.researchWorkbench') }}</h2>
+            <p class="folio-deck">{{ t('signal.workbenchDescription') }}</p>
           </div>
         </div>
 
-        <div
-          class="signal-rule signal-sticky sticky top-[5.5rem] z-30 mt-8 grid gap-3 border-y py-4 backdrop-blur-xl sm:grid-cols-2 lg:grid-cols-[minmax(15rem,1fr)_12rem_12rem_14rem]"
-        >
+        <div class="sig-filter-bar">
           <label class="relative block">
             <span class="sr-only">{{ t('signal.search') }}</span>
             <Icon
               name="heroicons:magnifying-glass"
-              class="absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground opacity-70"
+              class="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 opacity-55"
+              aria-hidden="true"
             />
             <input
               v-model="searchQuery"
               type="search"
               :placeholder="t('signal.searchEvidence')"
-              class="signal-control form-input w-full rounded-lg py-2.5 pl-10 pr-3 text-sm"
+              class="sig-input"
             />
           </label>
 
           <label>
             <span class="sr-only">{{ t('signal.sourceFilter') }}</span>
-            <select
-              v-model="activeSource"
-              class="signal-control form-select w-full rounded-lg py-2.5 text-sm"
-            >
+            <select v-model="activeSource" class="sig-select">
               <option value="">{{ t('signal.allSources') }}</option>
               <option v-for="source in availableSources" :key="source" :value="source">
                 {{ sourceLabel(source) }}
@@ -443,10 +466,7 @@ async function openEvidenceWorkbench(topic = '') {
 
           <label>
             <span class="sr-only">{{ t('signal.categoryFilter') }}</span>
-            <select
-              v-model="activeCategory"
-              class="signal-control form-select w-full rounded-lg py-2.5 text-sm"
-            >
+            <select v-model="activeCategory" class="sig-select">
               <option value="">{{ t('signal.allCategories') }}</option>
               <option v-for="category in availableCategories" :key="category" :value="category">
                 {{ categoryLabel(category) }}
@@ -456,10 +476,7 @@ async function openEvidenceWorkbench(topic = '') {
 
           <label>
             <span class="sr-only">{{ t('signal.topicFilter') }}</span>
-            <select
-              v-model="activeTopic"
-              class="signal-control form-select w-full rounded-lg py-2.5 text-sm"
-            >
+            <select v-model="activeTopic" class="sig-select">
               <option value="">{{ t('signal.allTopics') }}</option>
               <option v-for="topic in topics" :key="topic.slug" :value="topic.slug">
                 {{ topic.name }}
@@ -468,57 +485,50 @@ async function openEvidenceWorkbench(topic = '') {
           </label>
         </div>
 
-        <div
-          class="mt-5 flex flex-wrap items-center gap-3 font-mono text-[10px] text-muted-foreground opacity-75"
-        >
-          <span>{{ allItems.length }} / {{ totalCount }} {{ t('signal.browseableItems') }}</span>
+        <div class="mt-4 flex flex-wrap items-center justify-between gap-3">
+          <span class="folio-meta">
+            {{ allItems.length }} / {{ totalCount }} {{ t('signal.browseableItems') }}
+          </span>
+          <button
+            v-if="hasActiveFilters"
+            type="button"
+            class="sig-link-quiet"
+            @click="resetFilters"
+          >
+            {{ resetLabel }}
+          </button>
         </div>
 
         <div
           v-if="status === 'pending' && allItems.length === 0"
-          class="flex items-center justify-center gap-3 py-24 text-muted-foreground"
+          class="flex items-center justify-center gap-3 py-16"
         >
-          <Icon name="svg-spinners:180-ring" class="signal-accent h-5 w-5" />
-          <span class="text-sm">{{ t('signal.loading') }}</span>
+          <Icon name="svg-spinners:180-ring" class="h-5 w-5" aria-hidden="true" />
+          <span class="folio-meta">{{ t('signal.loading') }}</span>
         </div>
 
-        <div
-          v-else-if="allItems.length > 0"
-          class="signal-divide signal-rule mt-4 divide-y border-y"
-        >
+        <div v-else-if="allItems.length > 0" class="sig-list mt-3">
           <a
             v-for="item in allItems"
             :key="item.id"
             :href="item.url"
             target="_blank"
             rel="noopener noreferrer"
-            class="signal-row group grid grid-cols-[minmax(0,1fr)_auto] items-start gap-3 px-5 py-5 outline-none transition-colors focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-[var(--signal-accent)] sm:px-6 sm:py-6"
+            class="sig-row"
             @click="trackSignalClick(item)"
           >
             <span class="min-w-0">
-              <span
-                class="flex flex-wrap items-center gap-2 font-mono text-[10px] text-muted-foreground opacity-75"
-              >
-                <span class="h-1.5 w-1.5 rounded-full bg-current" />
-                <span>{{ sourceLabel(item.source) }}</span>
-                <span aria-hidden="true">·</span>
-                <span>{{ categoryLabel(item.category) }}</span>
-                <span aria-hidden="true">·</span>
-                <span>{{ formatDisplayDate(item.published_at || item.created_at) }}</span>
+              <span class="folio-meta">
+                {{ sourceLabel(item.source) }} · {{ categoryLabel(item.category) }} ·
+                {{ formatDisplayDate(item.published_at || item.created_at) }}
               </span>
-              <span
-                class="mt-2 block text-base font-semibold leading-snug text-foreground opacity-80 transition-opacity group-hover:opacity-100 sm:text-lg"
-              >
+              <span class="sig-row-title">
                 {{ stripHtml(item.title) }}
-                <span
-                  v-if="languageLabel(item.lang)"
-                  class="ml-1 rounded border px-1 py-0.5 align-middle font-mono text-[10px] font-normal text-muted-foreground"
-                >{{ languageLabel(item.lang) }}</span>
+                <span v-if="languageLabel(item.lang)" class="sig-lang-code">
+                  {{ languageLabel(item.lang) }}
+                </span>
               </span>
-              <span
-                v-if="getSummary(item)"
-                class="mt-2 line-clamp-2 block max-w-4xl text-sm leading-6 text-muted-foreground"
-              >
+              <span v-if="getSummary(item)" class="sig-row-summary">
                 {{ getSummary(item)!.text }}
               </span>
             </span>
@@ -526,25 +536,17 @@ async function openEvidenceWorkbench(topic = '') {
           </a>
         </div>
 
-        <div v-else class="flex flex-col items-center justify-center py-24 text-center">
-          <Icon
-            name="heroicons:magnifying-glass"
-            class="h-8 w-8 text-muted-foreground opacity-55"
-          />
-          <p class="mt-4 text-sm text-muted-foreground">{{ t('signal.empty') }}</p>
+        <div v-else class="flex flex-col items-center justify-center py-16 text-center">
+          <p class="folio-deck">{{ t('signal.empty') }}</p>
         </div>
 
         <div
           v-if="canLoadMore"
           ref="loadMoreSentinel"
-          class="flex min-h-28 items-center justify-center py-8"
+          class="flex min-h-24 items-center justify-center py-8"
           aria-live="polite"
         >
-          <button
-            type="button"
-            class="signal-rule-strong inline-flex items-center gap-2 rounded-lg border px-5 py-2.5 text-sm font-medium text-muted-foreground outline-none transition-colors hover:border-[var(--signal-accent)] hover:text-foreground focus-visible:ring-2 focus-visible:ring-[var(--signal-accent)] disabled:cursor-wait disabled:opacity-60"
-            @click="loadMore"
-          >
+          <button type="button" class="sig-button" @click="loadMore">
             {{ t('signal.loadMore') }}
           </button>
         </div>

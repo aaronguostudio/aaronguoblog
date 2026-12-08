@@ -20,7 +20,7 @@ describe('editorial page themes', () => {
 
   it('gives Signal semantic light and dark palettes without a forced dark root', () => {
     const page = read('pages', 'signal', 'index.vue')
-    const styles = read('assets', 'css', 'tailwind.css')
+    const styles = read('assets', 'css', 'folio-signal.css')
     const components = ['EditionFinding.vue', 'Pulse.vue', 'ResearchThreads.vue', 'Briefs.vue']
       .map((file) => read('components', 'signal', file))
       .join('\n')
@@ -29,31 +29,26 @@ describe('editorial page themes', () => {
     expect(page).not.toContain('<div class="dark')
     expect(read('components', 'signal', 'ReadingDesk.vue')).not.toContain('site-header-glass')
     expect(styles).toContain('.signal-page {')
-    expect(styles).toContain('.dark .signal-page {')
-    expect(styles).toContain('--signal-accent: #44403c')
-    expect(styles).toContain('--signal-accent: #d6d3d1')
+    expect(styles).toContain('var(--folio-bg)')
+    expect(styles).toContain('var(--folio-ink)')
+    expect(styles).toContain('var(--folio-highlight)')
     expect(components).not.toMatch(/(?:border|divide)-white/)
     expect(components).not.toContain('text-[#f8f1e4]')
   })
 
-  it('keeps the About hero cinematic while its surrounding content follows color mode', () => {
-    const page = read('pages', 'about.vue')
-    const journey = read('components', 'about', 'AboutScrollJourney.vue')
-
-    expect(page).toContain('<div class="about-page">')
-    expect(page).toContain(':global(html.dark .about-page)')
-    expect(journey).toContain('about-hero-panel')
-    expect(journey).toContain('about-ways-panel')
-    expect(journey).toMatch(/about-hero-panel[^\n]+bg-\[#050608\][^\n]+text-\[#f8f1e4\]/)
+  it('connects all three About portraits to their work in the active locale', () => {
+    const page = read('pages','about.vue')
+    for (const path of ['/build','/blogs','/videos']) expect(page).toContain("'" + path + "'")
+    expect(page).toContain('localePath(stage.path)')
+    expect(page).toContain('aria-pressed')
   })
 
-  it('keeps Writing archive cards on semantic surfaces in dark mode', () => {
-    const card = read('components', 'archive', 'card.vue')
-
-    expect(card).toContain('bg-card')
-    expect(card).toContain('border-[var(--line-card)]')
-    expect(card).not.toMatch(/dark:bg-(?:gray|slate)-/)
-    expect(card).not.toMatch(/dark:text-(?:gray|slate|zinc)-/)
+  it('keeps article thumbnails in color on a theme-aware archive', () => {
+    const card = read('components','archive','card.vue')
+    const style = read('assets','css','folio-writing.css')
+    expect(card).toContain(':src="image"')
+    expect(style).toContain('var(--folio-rule)')
+    expect(style).not.toContain('grayscale')
   })
 
   it('keeps the Videos premiere separate from the channel library', () => {
@@ -67,7 +62,7 @@ describe('editorial page themes', () => {
     expect(page).toContain('v-for="video in visibleVideos"')
     expect(page).toContain('@click="showMore"')
     expect(page).toContain(':href="activeChannel.url"')
-    expect(page).toContain(':global(html.dark .videos-page)')
+    expect(page).toContain('var(--folio-ink)')
     expect(fetcher).toContain("['maxres', 'standard', 'high', 'medium', 'default']")
     expect(fetcher).toContain("'snippet,contentDetails,statistics,status'")
   })
@@ -80,9 +75,9 @@ describe('editorial page themes', () => {
 
     expect(threads).toContain('signal-disclosure')
     expect(briefs).toContain('signal-disclosure')
-    expect(threads).toContain('px-5 py-5')
-    expect(briefs).toContain('px-5 py-5')
-    expect(pulse).toContain('px-5 py-4')
-    expect(signalPage).toContain('px-5 py-5')
+    expect(threads).toContain('aria-expanded')
+    expect(briefs).toContain('aria-expanded')
+    expect(pulse).toContain('sig-row')
+    expect(signalPage).toContain('sig-row')
   })
 })

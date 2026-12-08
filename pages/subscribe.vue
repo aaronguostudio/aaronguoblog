@@ -2,6 +2,12 @@
 import { useI18n } from 'vue-i18n'
 
 const { t } = useI18n()
+const readers = [
+  { name: 'Feedly', url: 'https://feedly.com', platforms: 'webMobile' },
+  { name: 'Inoreader', url: 'https://www.inoreader.com', platforms: 'webMobile' },
+  { name: 'NetNewsWire', url: 'https://netnewswire.com', platforms: 'macIos' },
+  { name: 'Reeder', url: 'https://reederapp.com', platforms: 'macIos' },
+]
 
 useHead({
   title: t('subscribe.title'),
@@ -22,142 +28,98 @@ defineOgImageComponent('About', {
 </script>
 
 <template>
-  <main class="container max-w-4xl mx-auto px-4 py-12">
-    <!-- Page Header -->
-    <div class="mb-12 text-center">
-      <h1 class="text-4xl md:text-5xl font-bold mb-4 text-foreground">
-        {{ t('subscribe.title') }}
-      </h1>
-      <p class="text-lg text-muted-foreground max-w-2xl mx-auto">
-        {{ t('subscribe.description') }}
-      </p>
+  <main class="folio-page subscription">
+    <header class="folio-page-head">
+      <h1 class="folio-title">{{ t('subscribe.title') }}</h1>
+      <p class="folio-deck">{{ t('subscribe.description') }}</p>
+    </header>
+    <div class="subscription-columns">
+      <NewsletterSignup variant="inline" />
+      <dl>
+        <div v-for="item in ['playbooks', 'lessons', 'tools']" :key="item">
+          <dt>{{ t('subscribe.' + item) }}</dt>
+          <dd>{{ t('subscribe.' + item + 'Desc') }}</dd>
+        </div>
+      </dl>
     </div>
-
-    <!-- RSS Subscription Component -->
-    <NewsletterSignup variant="inline" />
-
-    <!-- What You'll Get -->
-    <div class="mt-12 grid md:grid-cols-3 gap-6">
-      <div class="p-6 bg-card rounded-lg border border-border">
-        <div class="text-3xl mb-3">📚</div>
-        <h3 class="font-semibold text-lg mb-2 text-foreground">
-          {{ t('subscribe.playbooks') }}
-        </h3>
-        <p class="text-sm text-muted-foreground">
-          {{ t('subscribe.playbooksDesc') }}
-        </p>
+    <section class="subscription-info">
+      <h2 class="folio-section-title">{{ t('subscribe.whatIsRss') }}</h2>
+      <div>
+        <p>{{ t('subscribe.rssExplanation') }}</p>
+        <ul>
+          <li v-for="number in 4" :key="number">{{ t('subscribe.rssBenefit' + number) }}</li>
+        </ul>
       </div>
-      <div class="p-6 bg-card rounded-lg border border-border">
-        <div class="text-3xl mb-3">💡</div>
-        <h3 class="font-semibold text-lg mb-2 text-foreground">
-          {{ t('subscribe.lessons') }}
-        </h3>
-        <p class="text-sm text-muted-foreground">
-          {{ t('subscribe.lessonsDesc') }}
-        </p>
-      </div>
-      <div class="p-6 bg-card rounded-lg border border-border">
-        <div class="text-3xl mb-3">🛠️</div>
-        <h3 class="font-semibold text-lg mb-2 text-foreground">
-          {{ t('subscribe.tools') }}
-        </h3>
-        <p class="text-sm text-muted-foreground">
-          {{ t('subscribe.toolsDesc') }}
-        </p>
-      </div>
-    </div>
-
-    <!-- What is RSS? -->
-    <div class="mt-12 p-8 bg-secondary rounded-lg border border-border">
-      <h2 class="text-2xl font-bold mb-4 text-foreground">
-        {{ t('subscribe.whatIsRss') }}
-      </h2>
-      <p class="text-muted-foreground mb-4">
-        {{ t('subscribe.rssExplanation') }}
-      </p>
-      <div class="space-y-3">
-        <div class="flex items-start gap-3">
-          <Icon
-            name="mdi:check-circle"
-            class="w-5 h-5 text-green-600 dark:text-green-400 mt-0.5 flex-shrink-0"
-          />
-          <p class="text-sm text-muted-foreground">
-            {{ t('subscribe.rssBenefit1') }}
-          </p>
-        </div>
-        <div class="flex items-start gap-3">
-          <Icon
-            name="mdi:check-circle"
-            class="w-5 h-5 text-green-600 dark:text-green-400 mt-0.5 flex-shrink-0"
-          />
-          <p class="text-sm text-muted-foreground">
-            {{ t('subscribe.rssBenefit2') }}
-          </p>
-        </div>
-        <div class="flex items-start gap-3">
-          <Icon
-            name="mdi:check-circle"
-            class="w-5 h-5 text-green-600 dark:text-green-400 mt-0.5 flex-shrink-0"
-          />
-          <p class="text-sm text-muted-foreground">
-            {{ t('subscribe.rssBenefit3') }}
-          </p>
-        </div>
-        <div class="flex items-start gap-3">
-          <Icon
-            name="mdi:check-circle"
-            class="w-5 h-5 text-green-600 dark:text-green-400 mt-0.5 flex-shrink-0"
-          />
-          <p class="text-sm text-muted-foreground">
-            {{ t('subscribe.rssBenefit4') }}
-          </p>
-        </div>
-      </div>
-    </div>
-
-    <!-- Popular RSS Readers -->
-    <div class="mt-12">
-      <h2 class="text-2xl font-bold mb-6 text-foreground text-center">
-        {{ t('subscribe.popularReaders') }}
-      </h2>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+    </section>
+    <section class="subscription-info">
+      <h2 class="folio-section-title">{{ t('subscribe.popularReaders') }}</h2>
+      <div class="reader-list">
         <a
-          href="https://feedly.com"
+          v-for="reader in readers"
+          :key="reader.name"
+          :href="reader.url"
           target="_blank"
           rel="noopener noreferrer"
-          class="p-4 bg-card rounded-lg border border-border hover:border-foreground/20 transition-colors text-center"
+          ><strong>{{ reader.name }}</strong>
+          <span>{{ t('subscribe.' + reader.platforms) }} ↗</span></a
         >
-          <h3 class="font-semibold text-foreground">Feedly</h3>
-          <p class="text-xs text-muted-foreground mt-1">{{ t('subscribe.webMobile') }}</p>
-        </a>
-        <a
-          href="https://www.inoreader.com"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="p-4 bg-card rounded-lg border border-border hover:border-foreground/20 transition-colors text-center"
-        >
-          <h3 class="font-semibold text-foreground">Inoreader</h3>
-          <p class="text-xs text-muted-foreground mt-1">{{ t('subscribe.webMobile') }}</p>
-        </a>
-        <a
-          href="https://netnewswire.com"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="p-4 bg-card rounded-lg border border-border hover:border-foreground/20 transition-colors text-center"
-        >
-          <h3 class="font-semibold text-foreground">NetNewsWire</h3>
-          <p class="text-xs text-muted-foreground mt-1">{{ t('subscribe.macIos') }}</p>
-        </a>
-        <a
-          href="https://reederapp.com"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="p-4 bg-card rounded-lg border border-border hover:border-foreground/20 transition-colors text-center"
-        >
-          <h3 class="font-semibold text-foreground">Reeder</h3>
-          <p class="text-xs text-muted-foreground mt-1">{{ t('subscribe.macIos') }}</p>
-        </a>
       </div>
-    </div>
+    </section>
   </main>
 </template>
+<style scoped>
+.subscription-columns,
+.subscription-info {
+  display: grid;
+  grid-template-columns: 1.25fr 0.75fr;
+  gap: clamp(2rem, 7vw, 7rem);
+  padding-block: clamp(2.2rem, 4.5vw, 4rem);
+}
+.subscription dl > div + div {
+  margin-top: 1.2rem;
+}
+.subscription dt,
+.reader-list strong {
+  font-weight: 600;
+}
+.subscription dd,
+.subscription-info p,
+.subscription-info ul,
+.reader-list span {
+  color: var(--folio-soft);
+  line-height: 1.65;
+  font-size: 0.95rem;
+}
+.subscription dd {
+  margin-top: 0.25rem;
+}
+.subscription-info {
+  grid-template-columns: 0.75fr 1.25fr;
+  border-top: 1px solid var(--folio-rule);
+}
+.subscription-info ul {
+  list-style: disc;
+  padding-left: 1.2rem;
+  margin-top: 1rem;
+}
+.reader-list a {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  border-bottom: 1px solid var(--folio-rule);
+  padding: 0.7rem 0;
+}
+.reader-list a:first-child {
+  padding-top: 0;
+}
+.reader-list a:hover {
+  color: var(--folio-highlight);
+}
+@media (max-width: 740px) {
+  .subscription-columns,
+  .subscription-info {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+}
+</style>

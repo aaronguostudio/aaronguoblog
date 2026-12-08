@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { getBlogCategoryLabel } from '~/utils/blog-taxonomy'
+import { formatDate, formatISODate } from '~/utils/date'
 
 const localePath = useLocalePath()
 const { locale } = useI18n()
@@ -30,45 +31,32 @@ const categoryLinks = computed(() =>
     label: getBlogCategoryLabel(category, locale.value),
   })),
 )
+
+// Frontmatter placeholders such as "not-date-available" carry no year and are not shown.
+const hasDate = computed(() => /\d{4}/.test(props.date))
+const isoDate = computed(() => (hasDate.value ? formatISODate(props.date) : ''))
+const displayDate = computed(() =>
+  hasDate.value ? formatDate(props.date, locale.value === 'zh' ? 'zh-CN' : 'en-US') : '',
+)
 </script>
 
 <template>
-  <header class="flex flex-col gap-4 py-8">
-    <!-- Title -->
-    <h1 class="text-3xl sm:text-4xl md:text-5xl font-bold text-foreground leading-tight">
-      {{ title }}
-    </h1>
+  <header class="wr-article-head">
+    <p class="folio-meta wr-meta-row">
+      <time v-if="hasDate" :datetime="isoDate">{{ displayDate }}</time>
+      <NuxtLink
+        v-for="category in categoryLinks"
+        :key="category.id"
+        class="wr-quiet-link"
+        :to="localePath({ path: '/blogs', query: { categories: category.id } })"
+      >
+        {{ category.label }}
+      </NuxtLink>
+    </p>
 
-    <!-- Meta: date + tags -->
-    <div class="flex items-center gap-6 text-sm text-muted-foreground flex-wrap">
-      <div class="flex items-center gap-1.5 font-medium">
-        <LogoDate class="w-4 h-4" />
-        <span>{{ date || '' }}</span>
-      </div>
-      <div v-if="categoryLinks.length > 0" class="flex items-center gap-2 flex-wrap">
-        <LogoTag class="w-4 h-4" />
-        <span v-for="category in categoryLinks" :key="category.id">
-          <NuxtLink
-            v-slot="{ navigate }"
-            :to="localePath(`/blogs?categories=${category.id}`)"
-            custom
-          >
-            <span
-              class="bg-secondary text-secondary-foreground rounded-md px-2 py-0.5 font-medium hover:bg-muted transition-colors duration-200 cursor-pointer"
-              @click="navigate"
-              >{{ category.label }}</span
-            >
-          </NuxtLink>
-        </span>
-      </div>
-    </div>
+    <h1 class="folio-title">{{ title }}</h1>
 
-    <!-- Feature Image - Only shown if image is provided -->
-    <img
-      v-if="image && image !== '' && image !== '#'"
-      :src="image"
-      :alt="alt"
-      class="rounded-2xl shadow-lg w-full mt-2"
-    />
+    <!-- Feature image, in its original colours, only when the post provides one -->
+    <img v-if="image && image !== '#'" :src="image" :alt="alt" class="wr-cover" />
   </header>
 </template>

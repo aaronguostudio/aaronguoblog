@@ -45,45 +45,17 @@ defineOgImageComponent('Note', {
 </script>
 
 <template>
-  <main class="container mx-auto max-w-6xl px-4 pb-20 pt-8 sm:pt-12">
-    <section
-      class="border-b border-[color:var(--line-subtle)] pb-10 sm:pb-12"
-      aria-labelledby="notes-title"
-    >
-      <p
-        class="mb-5 font-mono text-[11px] font-medium uppercase tracking-[0.2em] text-[color:var(--notes-accent)]"
-      >
-        {{ t('notes.eyebrow') }}
-      </p>
+  <main class="folio-page wr-page">
+    <header class="folio-page-head">
+      <p class="folio-meta">{{ t('notes.eyebrow') }}</p>
+      <h1 id="notes-title" class="folio-title">{{ t('notes.title') }}</h1>
+      <p class="folio-deck">{{ t('notes.description') }}</p>
+    </header>
 
-      <div class="max-w-3xl">
-        <h1
-          id="notes-title"
-          class="text-5xl font-semibold tracking-[-0.045em] text-foreground sm:text-6xl lg:text-7xl"
-        >
-          {{ t('notes.title') }}
-        </h1>
-        <p class="mt-5 max-w-2xl text-lg leading-8 text-muted-foreground sm:text-xl">
-          {{ t('notes.description') }}
-        </p>
-      </div>
-    </section>
-
-    <section v-if="notes.length" class="py-10 sm:py-14" :aria-label="t('notes.archiveLabel')">
-      <div
-        v-for="group in notesByYear"
-        :key="group.year"
-        class="grid gap-6 border-b border-[color:var(--line-subtle)] pb-10 last:border-b-0 last:pb-0 lg:grid-cols-[7rem_minmax(0,44rem)] lg:gap-10"
-      >
-        <aside class="lg:pt-1">
-          <p
-            class="font-mono text-sm font-medium tracking-[0.18em] text-[color:var(--notes-accent)] lg:sticky lg:top-28"
-          >
-            {{ group.year }}
-          </p>
-        </aside>
-
-        <div class="space-y-5">
+    <div v-if="notes.length" role="region" :aria-label="t('notes.archiveLabel')">
+      <section v-for="group in notesByYear" :key="group.year" class="wr-year">
+        <h2 class="folio-section-title">{{ group.year }}</h2>
+        <div>
           <NotesCard
             v-for="(note, index) in group.notes"
             :key="note.path"
@@ -91,41 +63,20 @@ defineOgImageComponent('Note', {
             :index="index"
           />
         </div>
-      </div>
-    </section>
+      </section>
+    </div>
 
-    <section v-else class="py-24 text-center">
-      <Icon
-        name="heroicons:pencil-square"
-        class="mx-auto mb-5 h-8 w-8 text-[color:var(--notes-accent)]"
-      />
-      <p class="text-lg text-muted-foreground">{{ t('notes.empty') }}</p>
-    </section>
+    <p v-else class="wr-empty">{{ t('notes.empty') }}</p>
 
-    <aside
-      class="mt-6 grid gap-5 border-t border-[color:var(--line-subtle)] pt-8 sm:grid-cols-[10rem_minmax(0,1fr)]"
-      aria-labelledby="notes-rules-title"
-    >
-      <h2
-        id="notes-rules-title"
-        class="font-mono text-[11px] font-medium uppercase tracking-[0.18em] text-muted-foreground"
-      >
-        {{ t('notes.whatLivesHere') }}
-      </h2>
-      <ol class="grid gap-3 text-sm text-muted-foreground sm:grid-cols-3">
-        <li class="flex items-center gap-3">
-          <span class="font-mono text-[color:var(--notes-accent)]">01</span>
-          {{ t('notes.ruleClaim') }}
-        </li>
-        <li class="flex items-center gap-3">
-          <span class="font-mono text-[color:var(--notes-accent)]">02</span>
-          {{ t('notes.ruleObservation') }}
-        </li>
-        <li class="flex items-center gap-3">
-          <span class="font-mono text-[color:var(--notes-accent)]">03</span>
-          {{ t('notes.ruleImplication') }}
-        </li>
+    <aside class="wr-rules wr-year" aria-labelledby="notes-rules-title">
+      <h2 id="notes-rules-title" class="wr-label">{{ t('notes.whatLivesHere') }}</h2>
+      <ol>
+        <li>{{ t('notes.ruleClaim') }}</li>
+        <li>{{ t('notes.ruleObservation') }}</li>
+        <li>{{ t('notes.ruleImplication') }}</li>
       </ol>
     </aside>
   </main>
 </template>
+
+<style src="~/assets/css/folio-writing.css"></style>

@@ -1,29 +1,21 @@
 <script setup lang="ts">
 const localePath = useLocalePath()
+const { locale, t } = useI18n()
+
+const copy = computed(() =>
+  locale.value === 'zh'
+    ? { title: '暂无文章', back: '查看全部文章' }
+    : { title: 'No Post Available', back: 'Browse all writing' },
+)
 </script>
 
 <template>
-  <article
-    class="group border dark:border-gray-800 m-2 rounded-2xl overflow-hidden shadow-lg text-zinc-700"
-  >
-    <NuxtLink :to="localePath('/')">
-      <div
-        class="lg:h-48 md:h-36 w-full object-cover object-center group-hover:scale-[1.05] transition-all duration-500"
-      >
-        <LogoConfused />
-      </div>
-      <div class="p-5">
-        <h2
-          class="text-3xl font-semibold text-black dark:text-zinc-300 pb-1 group-hover:text-sky-700 dark:group-hover:text-sky-400"
-        >
-          No Post Available
-        </h2>
-
-        <div class="flex group-hover:underline items-center pt-2">
-          <p>Back To Home</p>
-          <LogoArrow />
-        </div>
-      </div>
-    </NuxtLink>
-  </article>
+  <div class="wr-empty">
+    <h2 class="folio-section-title">{{ copy.title }}</h2>
+    <p>
+      <NuxtLink class="wr-link" :to="localePath('/blogs')">{{ copy.back }}</NuxtLink>
+      ·
+      <NuxtLink class="wr-link" :to="localePath('/')">{{ t('navigation.home') }}</NuxtLink>
+    </p>
+  </div>
 </template>

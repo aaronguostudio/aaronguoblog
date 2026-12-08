@@ -61,68 +61,48 @@ function toggleThread(slug: string) {
 </script>
 
 <template>
-  <section
-    v-if="threads.length > 0"
-    id="signal-horizon"
-    class="signal-rule scroll-mt-28 border-b py-12 lg:py-16"
-  >
-    <div class="mb-8 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
+  <section v-if="threads.length > 0" id="signal-horizon" class="sig-threads">
+    <div class="sig-section-head">
       <div>
-        <p class="signal-accent font-mono text-[10px] uppercase tracking-[0.18em]">
-          Signal horizon
-        </p>
-        <h2 class="mt-3 text-3xl font-semibold tracking-[-0.035em] text-foreground sm:text-4xl">
-          {{ heading }}
-        </h2>
-        <p class="mt-3 max-w-2xl text-sm leading-6 text-muted-foreground sm:text-base sm:leading-7">
-          {{ description }}
-        </p>
+        <h2 class="folio-section-title">{{ heading }}</h2>
+        <p class="folio-deck">{{ description }}</p>
       </div>
+      <button type="button" class="sig-link-quiet" @click="emit('exploreAll')">
+        {{ exploreAllLabel }} <span aria-hidden="true">→</span>
+      </button>
     </div>
 
-    <div class="signal-rule border-y">
-      <article
-        v-for="thread in threads"
-        :key="thread.slug"
-        class="signal-rule border-b last:border-b-0"
-      >
+    <div class="sig-list">
+      <article v-for="thread in threads" :key="thread.slug">
         <button
           type="button"
-          class="signal-row group grid w-full gap-4 px-5 py-5 text-left outline-none transition-colors focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-[var(--signal-accent)] sm:grid-cols-[8rem_minmax(0,1fr)_auto_auto] sm:gap-6 sm:px-6 sm:py-6"
+          class="sig-accordion-trigger"
           :aria-expanded="openSlug === thread.slug"
           :aria-controls="`signal-thread-${thread.slug}`"
           :aria-label="`${openSlug === thread.slug ? collapseLabel : expandLabel}: ${thread.title}`"
           @click="toggleThread(thread.slug)"
         >
-          <span class="flex items-center gap-3">
-            <Icon :name="horizonMeta[thread.horizon].icon" class="h-5 w-5 text-muted-foreground" />
-            <span
-              class="font-mono text-[11px] font-semibold uppercase tracking-[0.16em] text-muted-foreground"
-            >
-              {{ horizonMeta[thread.horizon].label }}
-            </span>
-          </span>
-
-          <span class="flex min-w-0 items-center gap-4">
-            <span
-              class="hidden h-2 w-2 shrink-0 rounded-full bg-current sm:block"
+          <span class="folio-meta sig-horizon-tag sig-accordion-meta">
+            <Icon
+              :name="horizonMeta[thread.horizon].icon"
+              class="sig-horizon-icon"
+              aria-hidden="true"
             />
-            <span
-              class="text-base font-medium leading-snug text-foreground opacity-80 transition-opacity group-hover:opacity-100 sm:text-lg"
-            >
-              {{ thread.title }}
+            <span>{{ horizonMeta[thread.horizon].label }}</span>
+          </span>
+
+          <span class="min-w-0">
+            <span class="sig-row-title sig-thread-title">{{ thread.title }}</span>
+            <span class="folio-meta sig-thread-count">
+              {{ thread.relatedSignalCount }} {{ relatedItemsLabel }}
             </span>
           </span>
 
-          <span class="font-mono text-[10px] text-muted-foreground opacity-75 sm:text-right">
-            {{ thread.relatedSignalCount }} {{ relatedItemsLabel }}
-          </span>
-
-          <span class="signal-disclosure flex h-9 w-9 items-center justify-center rounded-md border" aria-hidden="true">
+          <span class="signal-disclosure" aria-hidden="true">
             <Icon
               name="heroicons:chevron-down"
-              class="h-4 w-4 transition-transform duration-300 motion-reduce:transition-none"
-              :class="openSlug === thread.slug ? 'signal-accent rotate-180' : ''"
+              class="h-4 w-4 transition-transform duration-200 motion-reduce:transition-none"
+              :class="openSlug === thread.slug ? 'rotate-180' : ''"
             />
           </span>
         </button>
@@ -130,206 +110,263 @@ function toggleThread(slug: string) {
         <motion.div
           v-if="openSlug === thread.slug"
           :id="`signal-thread-${thread.slug}`"
-          class="px-5 pb-8 pt-1 sm:pr-6 sm:pl-[10.5rem]"
-          :initial="prefersReducedMotion ? false : { opacity: 0, y: -10 }"
+          class="sig-accordion-panel"
+          :initial="prefersReducedMotion ? false : { opacity: 0, y: -8 }"
           :animate="{ opacity: 1, y: 0 }"
-          :transition="{ duration: 0.46, ease: [0.22, 1, 0.36, 1] }"
+          :transition="{ duration: 0.3, ease: [0.22, 1, 0.36, 1] }"
         >
-          <div class="signal-rule grid gap-7 border-l pl-5 lg:grid-cols-2 lg:gap-x-12 lg:gap-y-8">
+          <div class="sig-thread-grid">
             <div>
-              <p
-                class="font-mono text-[10px] uppercase tracking-[0.16em] text-muted-foreground opacity-75"
-              >
-                {{ thesisLabel }}
-              </p>
-              <p class="mt-3 text-base leading-7 text-foreground opacity-75">
-                {{ thread.thesis }}
-              </p>
+              <p class="folio-meta">{{ thesisLabel }}</p>
+              <p class="folio-prose sig-thread-copy">{{ thread.thesis }}</p>
             </div>
             <div>
-              <p class="signal-accent font-mono text-[10px] uppercase tracking-[0.16em] opacity-80">
-                {{ takeLabel }}
-              </p>
-              <p class="mt-3 text-base leading-7 text-foreground opacity-75">
-                {{ thread.builderImplication }}
-              </p>
+              <p class="folio-meta">{{ takeLabel }}</p>
+              <p class="folio-prose sig-thread-copy">{{ thread.builderImplication }}</p>
             </div>
             <div>
-              <p
-                class="font-mono text-[10px] uppercase tracking-[0.16em] text-muted-foreground opacity-75"
-              >
-                {{ questionLabel }}
-              </p>
-              <p class="mt-3 text-sm leading-6 text-muted-foreground">
-                {{ thread.openQuestion }}
-              </p>
+              <p class="folio-meta">{{ questionLabel }}</p>
+              <p class="sig-thread-muted">{{ thread.openQuestion }}</p>
             </div>
             <div>
-              <p
-                class="font-mono text-[10px] uppercase tracking-[0.16em] text-muted-foreground opacity-75"
-              >
-                {{ productAngleLabel }}
-              </p>
-              <p class="mt-3 text-sm leading-6 text-muted-foreground">
-                {{ thread.productHypothesis }}
-              </p>
+              <p class="folio-meta">{{ productAngleLabel }}</p>
+              <p class="sig-thread-muted">{{ thread.productHypothesis }}</p>
             </div>
           </div>
 
-          <section v-if="thread.deepRead" class="signal-rule mt-7 border-t pt-6">
-            <div class="flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between">
+          <section v-if="thread.deepRead" class="sig-subblock">
+            <div class="sig-subblock-head">
               <div>
-                <p class="signal-accent font-mono text-[10px] uppercase tracking-[0.16em]">
-                  {{ deepReadSectionLabel }}
-                </p>
-                <h3 class="mt-2 text-xl font-medium tracking-[-0.02em] text-foreground">
-                  {{ thread.deepRead.title }}
-                </h3>
+                <p class="folio-meta">{{ deepReadSectionLabel }}</p>
+                <h3 class="sig-subblock-title">{{ thread.deepRead.title }}</h3>
               </div>
-              <span class="font-mono text-[10px] text-muted-foreground opacity-75 sm:pt-1">
-                {{ deepReadReadAtLabel }} {{ thread.deepRead.readAt }}
-              </span>
+              <span class="folio-meta">{{ deepReadReadAtLabel }} {{ thread.deepRead.readAt }}</span>
             </div>
 
-            <div class="mt-6 grid gap-7 border-l pl-5 lg:grid-cols-2 lg:gap-x-12">
+            <div class="sig-thread-grid sig-deep-grid">
               <div>
-                <p
-                  class="font-mono text-[10px] uppercase tracking-[0.16em] text-muted-foreground opacity-75"
-                >
-                  {{ deepReadQuestionLabel }}
-                </p>
-                <p class="mt-3 text-sm leading-6 text-foreground opacity-80">
-                  {{ thread.deepRead.question }}
-                </p>
+                <p class="folio-meta">{{ deepReadQuestionLabel }}</p>
+                <p class="sig-thread-muted">{{ thread.deepRead.question }}</p>
               </div>
               <div>
-                <p
-                  class="font-mono text-[10px] uppercase tracking-[0.16em] text-muted-foreground opacity-75"
-                >
-                  {{ deepReadSynthesisLabel }}
-                </p>
-                <p class="mt-3 text-sm leading-7 text-foreground opacity-80">
-                  {{ thread.deepRead.synthesis }}
-                </p>
+                <p class="folio-meta">{{ deepReadSynthesisLabel }}</p>
+                <p class="sig-thread-muted">{{ thread.deepRead.synthesis }}</p>
               </div>
             </div>
 
-            <div class="mt-7 border-t pt-5">
-              <p
-                class="font-mono text-[10px] uppercase tracking-[0.16em] text-muted-foreground opacity-70"
-              >
-                {{ deepReadEvidenceLabel }}
-              </p>
-              <div class="mt-3 grid gap-4 lg:grid-cols-3">
-                <article
-                  v-for="source in thread.deepRead.sources"
-                  :key="source.url"
-                  class="border-l border-[var(--signal-accent)]/30 pl-4"
-                >
+            <div class="sig-deep-sources">
+              <p class="folio-meta">{{ deepReadEvidenceLabel }}</p>
+              <div class="sig-source-grid">
+                <article v-for="source in thread.deepRead.sources" :key="source.url">
                   <a
+                    class="sig-link sig-source-link"
                     :href="source.url"
                     target="_blank"
                     rel="noopener noreferrer"
-                    class="text-sm font-medium text-foreground transition-colors hover:text-[var(--signal-accent)]"
                   >
-                    {{ source.title }}
-                    <Icon name="heroicons:arrow-up-right" class="ml-1 inline h-3.5 w-3.5" />
+                    {{ source.title }} <span aria-hidden="true">↗</span>
                   </a>
-                  <p class="mt-2 text-xs leading-6 text-muted-foreground">
-                    {{ source.finding }}
-                  </p>
+                  <p class="sig-source-note">{{ source.finding }}</p>
                 </article>
               </div>
             </div>
 
-            <div class="mt-6 border border-border/70 px-4 py-3">
-              <p
-                class="font-mono text-[10px] uppercase tracking-[0.16em] text-muted-foreground opacity-70"
-              >
-                {{ deepReadCaveatLabel }}
-              </p>
-              <p class="mt-2 text-xs leading-6 text-muted-foreground">
-                {{ thread.deepRead.caveat }}
-              </p>
+            <div class="sig-caveat">
+              <p class="folio-meta">{{ deepReadCaveatLabel }}</p>
+              <p class="sig-source-note">{{ thread.deepRead.caveat }}</p>
             </div>
           </section>
 
-          <div v-if="thread.matchedSignals.length > 0" class="signal-rule mt-7 border-t pt-5">
-            <p
-              class="font-mono text-[10px] uppercase tracking-[0.16em] text-muted-foreground opacity-70"
-            >
-              {{ supportingSignalsLabel }}
-            </p>
-            <div class="mt-3 flex flex-col gap-4">
-              <div
-                v-for="signal in thread.matchedSignals.slice(0, 2)"
-                :key="signal.id"
-                class="max-w-3xl"
-              >
-                <div class="flex flex-wrap items-center gap-x-3 gap-y-2">
+          <div v-if="thread.matchedSignals.length > 0" class="sig-subblock">
+            <p class="folio-meta">{{ supportingSignalsLabel }}</p>
+            <ul class="sig-supporting-list">
+              <li v-for="signal in thread.matchedSignals.slice(0, 2)" :key="signal.id">
+                <div class="sig-supporting-line">
                   <a
+                    class="sig-link sig-source-link"
                     :href="signal.url"
                     target="_blank"
                     rel="noopener noreferrer"
-                    class="group inline-flex min-w-0 items-center gap-2 text-sm text-muted-foreground outline-none transition-colors hover:text-foreground focus-visible:text-[var(--signal-accent)]"
                   >
-                    <span class="h-1.5 w-1.5 shrink-0 rounded-full bg-[var(--signal-accent)]" />
-                    <span class="line-clamp-1">{{ signal.title }}</span>
-                    <Icon name="heroicons:arrow-up-right" class="h-3.5 w-3.5 shrink-0" />
+                    {{ signal.title }} <span aria-hidden="true">↗</span>
                   </a>
-                  <span
-                    v-if="signal.readingStage"
-                    class="signal-accent rounded-full border border-[var(--signal-accent)]/25 px-2 py-0.5 font-mono text-[9px] uppercase tracking-[0.12em]"
-                  >
+                  <span v-if="signal.readingStage" class="folio-meta">
+                    ·
                     {{ signal.readingStage === 'deep-read' ? deepReadLabel : selectedSourceLabel }}
                   </span>
-                  <span
-                    v-if="!signal.isAvailable"
-                    class="rounded-full border border-border/70 px-2 py-0.5 font-mono text-[9px] uppercase tracking-[0.12em] text-muted-foreground"
-                  >
-                    {{ archivedSourceLabel }}
+                  <span v-if="!signal.isAvailable" class="folio-meta">
+                    · {{ archivedSourceLabel }}
                   </span>
                 </div>
-                <p
-                  v-if="signal.note"
-                  class="mt-2 border-l border-[var(--signal-accent)]/30 pl-4 text-xs leading-6 text-muted-foreground"
-                >
-                  <span class="font-mono text-[9px] uppercase tracking-[0.14em] opacity-65">
-                    {{ researchNoteLabel }}
-                  </span>
-                  <span class="mt-1 block">{{ signal.note }}</span>
+                <p v-if="signal.note" class="sig-supporting-note">
+                  <span class="folio-meta">{{ researchNoteLabel }} — </span>{{ signal.note }}
                 </p>
-              </div>
-            </div>
+              </li>
+            </ul>
           </div>
 
           <button
             type="button"
-            class="signal-accent group mt-7 inline-flex items-center gap-3 text-sm font-medium outline-none transition-opacity hover:opacity-75 focus-visible:ring-2 focus-visible:ring-[var(--signal-accent)]"
+            class="sig-link sig-explore-btn"
             @click="emit('exploreTopic', thread.primaryTopicSlug)"
           >
-            {{ exploreRelatedLabel }}
-            <Icon
-              name="heroicons:arrow-right"
-              class="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1 motion-reduce:transition-none"
-            />
+            {{ exploreRelatedLabel }} <span aria-hidden="true">→</span>
           </button>
         </motion.div>
       </article>
     </div>
-
-    <div class="mt-7 flex justify-end">
-      <button
-        type="button"
-        class="group inline-flex items-center gap-3 text-sm font-medium text-muted-foreground outline-none transition-colors hover:text-foreground focus-visible:ring-2 focus-visible:ring-[var(--signal-accent)]"
-        @click="emit('exploreAll')"
-      >
-        {{ exploreAllLabel }}
-        <Icon
-          name="heroicons:arrow-right"
-          class="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1 motion-reduce:transition-none"
-        />
-      </button>
-    </div>
   </section>
 </template>
+
+<style scoped>
+.sig-threads {
+  padding-block: 1.25rem 2.25rem;
+  scroll-margin-top: 4.5rem;
+}
+
+.sig-horizon-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.sig-horizon-icon {
+  width: 0.95rem;
+  height: 0.95rem;
+  flex: none;
+}
+
+.sig-thread-title {
+  margin-top: 0;
+}
+
+.sig-thread-count {
+  display: block;
+  margin-top: 0.2rem;
+}
+
+.sig-thread-grid {
+  display: grid;
+  gap: 1.25rem 2.5rem;
+  padding-left: 1rem;
+  border-left: 1px solid var(--sig-rule);
+}
+
+@media (min-width: 780px) {
+  .sig-thread-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.sig-thread-copy {
+  margin-top: 0.4rem;
+  font-size: 0.93rem;
+  line-height: 1.66;
+}
+
+.sig-thread-muted {
+  margin-top: 0.4rem;
+  color: var(--sig-soft);
+  font-size: 0.88rem;
+  line-height: 1.65;
+}
+
+.sig-subblock {
+  margin-top: 1.6rem;
+  padding-top: 1.35rem;
+  border-top: 1px solid var(--sig-rule);
+}
+
+.sig-subblock-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.4rem 1rem;
+}
+
+.sig-subblock-title {
+  margin-top: 0.3rem;
+  font-size: 1.12rem;
+  font-weight: 570;
+  letter-spacing: -0.025em;
+  color: var(--sig-ink);
+}
+
+.sig-deep-grid {
+  margin-top: 1.1rem;
+}
+
+.sig-deep-sources {
+  margin-top: 1.35rem;
+  padding-top: 1.1rem;
+  border-top: 1px solid var(--sig-rule);
+}
+
+.sig-source-grid {
+  display: grid;
+  gap: 1.1rem 1.5rem;
+  margin-top: 0.75rem;
+}
+
+@media (min-width: 780px) {
+  .sig-source-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.sig-source-grid article {
+  padding-left: 0.85rem;
+  border-left: 1px solid var(--sig-rule);
+}
+
+.sig-source-link {
+  font-size: 0.88rem;
+  font-weight: 550;
+  line-height: 1.45;
+}
+
+.sig-source-note {
+  margin-top: 0.3rem;
+  color: var(--sig-soft);
+  font-size: 0.82rem;
+  line-height: 1.6;
+}
+
+.sig-caveat {
+  margin-top: 1.25rem;
+  padding-left: 0.9rem;
+  border-left: 2px solid var(--sig-rule);
+}
+
+.sig-supporting-list {
+  display: grid;
+  gap: 0.95rem;
+  margin-top: 0.75rem;
+}
+
+.sig-supporting-line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.25rem 0.5rem;
+}
+
+.sig-supporting-note {
+  margin-top: 0.3rem;
+  padding-left: 0.85rem;
+  border-left: 1px solid var(--sig-rule);
+  color: var(--sig-soft);
+  font-size: 0.84rem;
+  line-height: 1.6;
+}
+
+.sig-explore-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  margin-top: 1.4rem;
+  font-size: 0.86rem;
+  font-weight: 550;
+}
+</style>

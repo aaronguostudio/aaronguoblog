@@ -1,7 +1,8 @@
 <script setup lang="ts">
 import { getBlogCategoryLabel, normalizeBlogCategoryId } from '~/utils/blog-taxonomy'
 
-const { locale } = useI18n()
+const { locale, t } = useI18n()
+const localePath = useLocalePath()
 
 const route = useRoute()
 
@@ -19,11 +20,10 @@ const category = computed(() => {
 </script>
 
 <template>
-  <div class="container mx-auto">
-    <div class="p-6 my-4 mx-2 rounded-md bg-gray-200 dark:bg-slate-900">
-      <h1 class="text-black dark:text-white font-semibold leading-tight text-xl md:text-2xl">
-        #{{ category }}
-      </h1>
-    </div>
-  </div>
+  <header class="folio-page-head">
+    <NuxtLink class="folio-back" :to="localePath('/categories')">
+      <span aria-hidden="true">←</span> {{ t('categories.title') }}
+    </NuxtLink>
+    <h1 class="folio-title">{{ category }}</h1>
+  </header>
 </template>

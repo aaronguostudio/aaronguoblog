@@ -23,6 +23,7 @@ const status = ref<'idle' | 'loading' | 'success' | 'error'>('idle')
 const message = ref('')
 
 const subscribe = async () => {
+  if (status.value === 'loading') return
   const trimmed = email.value.trim()
 
   // Client-side validation
@@ -88,14 +89,8 @@ const copyToClipboard = async () => {
 </script>
 
 <template>
-  <div
-    id="subscribe"
-    :class="[
-      variant === 'section' ? '' : 'rounded-lg',
-      variant === 'inline' ? 'bg-secondary p-8' : variant === 'section' ? '' : 'bg-muted p-6',
-    ]"
-  >
-    <div class="max-w-2xl mx-auto">
+  <div id="subscribe" class="folio-signup">
+    <div>
       <!-- Newsletter Header -->
       <h3
         :class="['font-bold mb-2 text-foreground', variant === 'inline' ? 'text-2xl' : 'text-xl']"
@@ -107,9 +102,15 @@ const copyToClipboard = async () => {
       </p>
 
       <!-- Email Subscription Form -->
-      <form class="flex flex-col sm:flex-row gap-3 mb-4" @submit.prevent="subscribe">
+      <form
+        class="flex flex-col sm:flex-row gap-3 mb-4"
+        :aria-busy="status === 'loading'"
+        @submit.prevent="subscribe"
+      >
         <input
           v-model="email"
+          :aria-label="t('newsletter.placeholder')"
+          autocomplete="email"
           type="email"
           :placeholder="t('newsletter.placeholder')"
           :disabled="status === 'loading'"
@@ -120,8 +121,19 @@ const copyToClipboard = async () => {
           :disabled="status === 'loading'"
           class="px-6 py-3 font-semibold text-primary-foreground bg-primary hover:bg-foreground disabled:bg-primary/50 rounded-lg transition-colors flex items-center gap-2 justify-center whitespace-nowrap"
         >
-          <Icon v-if="status === 'loading'" name="mdi:loading" class="w-5 h-5 animate-spin" />
-          <Icon v-else name="mdi:email-outline" class="w-5 h-5" />
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.6"
+            class="w-5 h-5"
+            :class="{ 'animate-spin motion-reduce:animate-none': status === 'loading' }"
+          >
+            <path
+              :d="status === 'loading' ? 'M12 3a9 9 0 1 1-9 9' : 'M3 5h18v14H3z M3 6l9 7 9-7'"
+            />
+          </svg>
           <span>{{
             status === 'loading' ? t('newsletter.subscribing') : t('newsletter.subscribe')
           }}</span>
@@ -130,9 +142,11 @@ const copyToClipboard = async () => {
 
       <!-- Status Message -->
       <p
-        v-if="message"
+        role="status"
+        aria-live="polite"
         :class="[
-          'text-sm mb-4',
+          'text-sm',
+          { 'mb-4': message },
           status === 'success'
             ? 'text-green-600 dark:text-green-400'
             : 'text-red-600 dark:text-red-400',
@@ -145,6 +159,7 @@ const copyToClipboard = async () => {
       <div class="mt-6 pt-6 border-t border-border">
         <button
           class="flex items-center gap-2 text-sm text-muted-foreground hover:text-foreground transition-colors"
+          :aria-expanded="showRss"
           @click="showRss = !showRss"
         >
           <Icon name="mdi:rss" class="w-4 h-4" />
@@ -161,6 +176,7 @@ const copyToClipboard = async () => {
           <!-- RSS Feed URL -->
           <div class="flex flex-col sm:flex-row gap-2">
             <input
+              :aria-label="t('rss.title')"
               :value="rssFeedUrl"
               readonly
               class="flex-1 px-3 py-2 rounded-lg border border-border bg-background text-foreground font-mono text-sm"
@@ -169,8 +185,7 @@ const copyToClipboard = async () => {
               class="px-4 py-2 text-sm font-medium text-foreground bg-card border border-border rounded-lg hover:bg-secondary transition-colors flex items-center gap-2 justify-center"
               @click="copyToClipboard"
             >
-              <Icon v-if="!copied" name="mdi:content-copy" class="w-4 h-4" />
-              <Icon v-else name="mdi:check" class="w-4 h-4" />
+              <Icon :name="copied ? 'mdi:check' : 'mdi:content-copy'" class="w-4 h-4" />
               <span>{{ copied ? t('rss.copied') : t('rss.copy') }}</span>
             </button>
           </div>
@@ -206,7 +221,7 @@ const copyToClipboard = async () => {
                 The Old Reader
               </a>
               <a
-                :href="rssFeedUrl"
+                href="/rss.xml"
                 target="_blank"
                 rel="noopener noreferrer"
                 class="px-3 py-1.5 text-xs font-medium text-muted-foreground bg-card border border-border rounded-lg hover:bg-secondary transition-colors text-center"
@@ -224,3 +239,29 @@ const copyToClipboard = async () => {
     </div>
   </div>
 </template>
+
+<style scoped>
+.folio-signup {
+  min-width: 0;
+}
+.folio-signup h3 {
+  font-size: clamp(1.35rem, 2.2vw, 1.8rem);
+  letter-spacing: -0.045em;
+  font-weight: 600;
+}
+.folio-signup form {
+  gap: 0.5rem;
+}
+.folio-signup input {
+  min-width: 0;
+  border-radius: 0.35rem;
+}
+.folio-signup button[type='submit'] {
+  background: var(--folio-ink);
+  color: var(--folio-bg);
+  border-radius: 0.35rem;
+}
+.folio-signup button[type='submit']:hover {
+  opacity: 0.85;
+}
+</style>

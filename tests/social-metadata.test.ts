@@ -17,7 +17,9 @@ describe('blog social metadata', () => {
 
       expect(source).toContain('const canonicalUrl = computed')
       expect(source).toContain('const socialImageUrl = computed')
-      expect(source).toContain("new URL(data.value.ogImage || data.value.image || '/blogs-img/blog.jpg', seoData.mySite)")
+      expect(source).toMatch(
+        /new URL\(\s*data\.value\.ogImage \|\| data\.value\.image \|\| '\/blogs-img\/blog\.jpg',\s*seoData\.mySite,?\s*\)/,
+      )
       expect(source).toContain('content: socialImageUrl.value')
       expect(source).not.toContain('defineOgImageComponent')
     }

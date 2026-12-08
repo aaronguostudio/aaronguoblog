@@ -413,7 +413,7 @@ function reset() {
 </script>
 
 <template>
-  <div class="idempotency-visual">
+  <div class="idempotency-visual folio-lab">
     <section class="concept-section lab-section" aria-labelledby="idempotency-lab-title">
       <div class="section-heading">
         <p class="eyebrow">{{ copy.eyebrow }}</p>

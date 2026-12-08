@@ -615,7 +615,7 @@ const reading = computed(
 </script>
 
 <template>
-  <section class="monte-lab" aria-labelledby="monte-lab-title">
+  <section class="monte-lab folio-lab" aria-labelledby="monte-lab-title">
     <header class="lab-header">
       <div>
         <p class="eyebrow">{{ copy.eyebrow }}</p>

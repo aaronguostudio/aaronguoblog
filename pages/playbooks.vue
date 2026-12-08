@@ -4,6 +4,7 @@ import { sortByDate } from '~/utils/date'
 import { extractBlogPostMeta } from '~/utils/type-guards'
 
 const { t, locale } = useI18n()
+const localePath = useLocalePath()
 
 useHead({
   title: t('playbooks.title'),
@@ -71,74 +72,78 @@ const playbooksData = computed(() => {
 </script>
 
 <template>
-  <main class="container max-w-6xl mx-auto px-4 py-12">
-    <!-- Page Header with Gradient -->
-    <div class="mb-12">
-      <div class="relative">
-        <!-- Decorative gradient background -->
-        <div
-          class="absolute inset-0 bg-foreground/[0.02] dark:bg-foreground/[0.03] rounded-3xl blur-3xl"
+  <main class="folio-page">
+    <header class="folio-page-head">
+      <h1 class="folio-title">{{ t('playbooks.title') }}</h1>
+      <p class="folio-deck">{{ t('playbooks.description') }}</p>
+    </header>
+    <div v-if="playbooksData.length" class="playbook-list">
+      <NuxtLink v-for="playbook in playbooksData" :key="playbook.path" :to="playbook.path">
+        <img
+          v-if="playbook.image"
+          :src="playbook.image"
+          alt=""
+          loading="lazy"
+          width="240"
+          height="160"
         />
-
-        <div
-          class="relative bg-card/50 backdrop-blur-sm border border-border rounded-2xl p-8 shadow-xl"
-        >
-          <h1 class="text-4xl md:text-5xl font-bold mb-4 text-foreground">
-            {{ t('playbooks.title') }}
-          </h1>
-          <p class="text-xl text-muted-foreground leading-relaxed max-w-3xl">
-            {{ t('playbooks.description') }}
-          </p>
+        <div>
+          <time class="folio-meta" :datetime="playbook.date">{{ playbook.date }}</time>
+          <h2>{{ playbook.title }}</h2>
+          <p>{{ playbook.description }}</p>
+          <small v-if="playbook.topics?.length">{{
+            playbook.topics.slice(0, 2).join(' · ')
+          }}</small>
         </div>
-      </div>
-    </div>
-
-    <!-- Playbooks Grid -->
-    <div v-if="playbooksData.length > 0" class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
-      <NuxtLink
-        v-for="playbook in playbooksData"
-        :key="playbook.path"
-        :to="playbook.path"
-        class="group p-6 border border-border rounded-lg hover:border-foreground/20 hover:shadow-lg transition-all"
-      >
-        <h2
-          class="text-2xl font-semibold mb-3 text-foreground group-hover:text-foreground/70 transition-colors"
-        >
-          {{ playbook.title }}
-        </h2>
-        <p class="text-muted-foreground mb-4 line-clamp-3">
-          {{ playbook.description }}
-        </p>
-        <div class="flex items-center gap-2 text-sm text-muted-foreground">
-          <span>{{ playbook.date }}</span>
-          <span v-if="playbook.topics && playbook.topics.length > 0">•</span>
-          <div v-if="playbook.topics" class="flex gap-2">
-            <span
-              v-for="topic in playbook.topics.slice(0, 2)"
-              :key="topic"
-              class="px-2 py-1 bg-secondary rounded text-xs"
-            >
-              {{ topic }}
-            </span>
-          </div>
-        </div>
+        <span aria-hidden="true">↗</span>
       </NuxtLink>
     </div>
-
-    <!-- Empty State -->
-    <div v-else class="flex flex-col items-center justify-center py-16 text-center">
-      <h2 class="text-2xl font-semibold mb-4 text-foreground">
-        {{ t('playbooks.comingSoon') }}
-      </h2>
-      <p class="text-muted-foreground max-w-md mb-6">
-        {{ t('playbooks.comingSoonDescription') }}
-      </p>
-      <NuxtLink
-        to="/blogs"
-        class="px-6 py-3 bg-primary text-primary-foreground hover:bg-foreground rounded-lg transition-colors"
+    <div v-else class="playbook-empty">
+      <h2 class="folio-section-title">{{ t('playbooks.comingSoon') }}</h2>
+      <p class="folio-deck">{{ t('playbooks.comingSoonDescription') }}</p>
+      <NuxtLink class="folio-text-link mt-6" :to="localePath('/blogs')"
+        >{{ t('playbooks.browseWriting') }} →</NuxtLink
       >
-        {{ t('playbooks.browseWriting') }}
-      </NuxtLink>
     </div>
   </main>
 </template>
+<style scoped>
+.playbook-list a {
+  display: flex;
+  gap: clamp(1rem, 3vw, 2.4rem);
+  align-items: center;
+  padding-block: 1.6rem;
+  border-bottom: 1px solid var(--folio-rule);
+}
+.playbook-list img {
+  width: clamp(4.5rem, 17%, 11rem);
+  aspect-ratio: 1.5;
+  object-fit: cover;
+  border-radius: 0.35rem;
+}
+.playbook-list h2 {
+  font-size: clamp(1.1rem, 2.1vw, 1.55rem);
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: -0.04em;
+  margin-block: 0.35rem;
+}
+.playbook-list p,
+.playbook-list small,
+.playbook-list a > span {
+  color: var(--folio-soft);
+}
+.playbook-list small {
+  display: block;
+  margin-top: 0.55rem;
+}
+.playbook-list a > span {
+  margin-inline-start: auto;
+}
+.playbook-list a:hover h2 {
+  color: var(--folio-highlight);
+}
+.playbook-empty {
+  padding-block: 3rem;
+}
+</style>

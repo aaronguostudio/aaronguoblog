@@ -1,0 +1,116 @@
+/* Portfolio theme for /riemann/zeros.html and /riemann/zeros-zh.html.
+   Screen only: the pages' own @media print rules keep the original palette.
+   Figures keep their own #faf8f1 plate and true colours in both themes. */
+@media screen {
+  :root {
+    --ink: var(--folio-ink);
+    --quiet: var(--folio-soft);
+    --rule: var(--folio-rule);
+    --paper: var(--folio-bg);
+    --green: var(--folio-highlight);
+    --serif: var(--folio-sans);
+    --sans: var(--folio-sans);
+  }
+  :focus-visible {
+    outline-color: var(--folio-highlight);
+  }
+  .bar,
+  .hero,
+  .layout {
+    width: min(calc(100% - 2 * var(--folio-gutter)), var(--folio-width));
+  }
+  .bar {
+    padding-block: 0.8rem;
+    border-bottom-color: var(--folio-rule);
+  }
+  .bar > a {
+    color: var(--folio-soft);
+    font-size: 0.8rem;
+    font-weight: 600;
+  }
+  .quicknav nav {
+    box-shadow: 0 6px 20px #0000001f;
+  }
+  .hero .folio-kicker {
+    display: block;
+    margin-bottom: 1.1rem;
+    letter-spacing: 0.02em;
+  }
+  h1,
+  h2,
+  h3 {
+    font-weight: 620;
+  }
+  .hero h1 {
+    letter-spacing: -0.045em;
+  }
+  aside nav {
+    top: 4.6rem;
+  }
+  main strong {
+    color: inherit;
+  }
+  .source {
+    color: var(--folio-soft);
+    text-decoration-color: var(--folio-rule);
+  }
+  .zoomable,
+  .zoomable:hover {
+    border-color: var(--folio-rule);
+    background: var(--folio-plate);
+  }
+  .zoomable:hover {
+    border-color: var(--folio-soft);
+  }
+  .experiment {
+    border-color: var(--folio-rule);
+    background: var(--folio-panel);
+  }
+  .keys i,
+  .chart .direct {
+    border-color: var(--folio-ink);
+    stroke: var(--folio-ink);
+  }
+  .keys span:last-child i,
+  .chart .approx {
+    border-color: var(--folio-warm);
+    stroke: var(--folio-warm);
+  }
+  .chart .gridline {
+    stroke: var(--folio-rule);
+  }
+  .chart text {
+    fill: var(--folio-soft);
+  }
+  .control output {
+    color: var(--folio-warm);
+  }
+  .formula {
+    border-left-color: var(--folio-rule);
+    background: var(--folio-panel);
+  }
+  dialog::backdrop {
+    background: #0b0c0cdd;
+  }
+  .tools button {
+    border-color: var(--folio-rule);
+    background: var(--folio-panel);
+  }
+  #full-image {
+    background: var(--folio-plate);
+  }
+  main.lab {
+    max-width: none;
+    padding: clamp(1.6rem, 3.4vw, 2.6rem) 0 0;
+  }
+  main.lab .folio-deck {
+    max-width: 44rem;
+    font-size: clamp(1rem, 1.3vw, 1.14rem);
+    line-height: 1.62;
+  }
+}
+@media print {
+  .hero .folio-kicker {
+    display: none;
+  }
+}

@@ -581,7 +581,7 @@ function resetRepair() {
 </script>
 
 <template>
-  <div class="learn-visual">
+  <div class="learn-visual folio-lab">
     <section class="visual-section" aria-labelledby="drift-lab-title">
       <p class="eyebrow">{{ content.labEyebrow }}</p>
       <h2 id="drift-lab-title">{{ content.labTitle }}</h2>

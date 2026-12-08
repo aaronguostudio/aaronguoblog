@@ -623,7 +623,7 @@ function collapseLayers() {
 </script>
 
 <template>
-  <div class="disclosure-visual">
+  <div class="disclosure-visual folio-lab">
     <section class="concept-section" aria-labelledby="disclosure-lab-title">
       <div class="section-heading">
         <p class="eyebrow">{{ copy.eyebrow }}</p>

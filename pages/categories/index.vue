@@ -1,8 +1,5 @@
 <script lang="ts" setup>
-import {
-  createCategoryCounts,
-  getBlogCategoryLabel,
-} from '~/utils/blog-taxonomy'
+import { createCategoryCounts, getBlogCategoryLabel } from '~/utils/blog-taxonomy'
 import { useI18n } from 'vue-i18n'
 
 const { t, locale } = useI18n()
@@ -23,12 +20,16 @@ const allCategories = computed(() => {
 
   // Get the posts for the current locale (index 0 for English, index 1 for Chinese)
   const localeIndex = locale.value === 'en' ? 0 : 1
-  const posts = data.value[localeIndex]
+  const posts = data.value[localeIndex].filter(
+    (article) => !import.meta.env.PROD || article.meta.published === true,
+  )
 
-  return createCategoryCounts(posts.map((blog) => ({
-    category: blog.meta.category,
-    categories: blog.meta.categories,
-  })))
+  return createCategoryCounts(
+    posts.map((blog) => ({
+      category: blog.meta.category,
+      categories: blog.meta.categories,
+    })),
+  )
 })
 
 const categoryCards = computed(() =>
@@ -61,9 +62,9 @@ defineOgImage({
 </script>
 
 <template>
-  <main class="container max-w-8xl mx-auto text-zinc-600">
+  <main class="folio-page wr-page">
     <CategoryHero />
-    <div class="flex flex-wrap px-4 mt-12 gap-3">
+    <nav :aria-label="t('categories.title')">
       <CategoryCard
         v-for="category in categoryCards"
         :id="category.id"
@@ -71,6 +72,9 @@ defineOgImage({
         :title="category.title"
         :count="category.count"
       />
-    </div>
+    </nav>
+    <BlogEmpty v-if="categoryCards.length === 0" />
   </main>
 </template>
+
+<style src="~/assets/css/folio-writing.css"></style>
