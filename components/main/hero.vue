@@ -274,7 +274,11 @@ onBeforeUnmount(() => {
               <p class="folio-interests">{{ t('portfolio.interests') }}</p>
               <i18n-t keypath="portfolio.current" tag="p" class="folio-current" scope="global">
                 <template #vinci>
-                  <NuxtLink :to="localePath('/build/vinci')" class="folio-inline-project">
+                  <NuxtLink
+                    prefetch-on="interaction"
+                    :to="localePath('/build/vinci')"
+                    class="folio-inline-project"
+                  >
                     <img src="/projects/vinci/avatar.webp" width="25" height="25" alt="" /> Vinci
                   </NuxtLink>
                 </template>
@@ -286,7 +290,9 @@ onBeforeUnmount(() => {
                 scope="global"
               >
                 <template #essays>
-                  <NuxtLink :to="localePath('/blogs')">{{ t('portfolio.readMyWriting') }}</NuxtLink>
+                  <NuxtLink prefetch-on="interaction" :to="localePath('/blogs')">{{
+                    t('portfolio.readMyWriting')
+                  }}</NuxtLink>
                 </template>
               </i18n-t>
             </div>

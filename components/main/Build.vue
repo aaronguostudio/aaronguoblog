@@ -32,12 +32,13 @@ function previewProject(event: PointerEvent, project: BuildProject) {
   >
     <div class="folio-section-head">
       <h2 id="folio-work-heading">{{ t('portfolio.work') }}</h2>
-      <NuxtLink class="folio-more" :to="localePath('/build')">
+      <NuxtLink prefetch-on="interaction" class="folio-more" :to="localePath('/build')">
         {{ t('portfolio.allWork') }} <span aria-hidden="true">↗</span>
       </NuxtLink>
     </div>
     <div class="folio-projects">
       <NuxtLink
+        prefetch-on="interaction"
         v-for="project in featuredProjects"
         :key="project.slug"
         :data-project="project.slug"

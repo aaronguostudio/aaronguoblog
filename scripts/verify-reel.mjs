@@ -17,8 +17,10 @@ const browser = await chromium.launch({
 try {
   const page = await browser.newPage({ viewport: { width: 1440, height: 900 } })
   const mediaRequests = new Set()
+  const unvisitedSections = new Set()
   page.on('request', (request) => {
     const path = new URL(request.url()).pathname
+    if (/^\/zh\/(signal|learn)\/_payload\.json$/.test(path)) unvisitedSections.add(path)
     if (path.startsWith('/portfolio/reel/') && path.endsWith('.mp4')) mediaRequests.add(path)
   })
   await page.addInitScript(() => localStorage.setItem('aaron-video-sound', 'true'))
@@ -75,7 +77,14 @@ try {
   assert.equal(request.status, 206, 'Safari must be able to probe just the requested bytes')
   assert.match(request.headers.get('content-range') || '', /^bytes 0-1\/\d+$/)
   assert.equal((await request.arrayBuffer()).byteLength, 2)
-  console.log('PASS cold wall, blocked sound, first-click recovery and byte ranges')
+  assert.deepEqual(
+    [...unvisitedSections],
+    [],
+    'Unvisited navigation sections should not compete with the clip',
+  )
+  console.log(
+    'PASS cold wall, on-demand navigation, blocked sound, first-click recovery and byte ranges',
+  )
 } finally {
   await browser.close()
 }

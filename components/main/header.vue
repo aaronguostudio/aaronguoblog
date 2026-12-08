@@ -74,6 +74,7 @@ watch(
     <div data-header-row class="flex items-center px-4 container max-w-8xl justify-between mx-auto">
       <!-- Logo/Site Title -->
       <NuxtLink
+        prefetch-on="interaction"
         :to="localePath('/')"
         data-header-brand
         class="flex items-center gap-2.5 hover:opacity-80 transition-opacity"
@@ -96,6 +97,7 @@ watch(
         <ul class="flex items-center space-x-4 text-sm 2xl:space-x-6 2xl:text-base">
           <li v-for="item in navItems" :key="item.path">
             <NuxtLink
+              prefetch-on="interaction"
               :to="localePath(item.path)"
               :data-current="currentSection(item.path) || undefined"
               :class="[
@@ -146,6 +148,7 @@ watch(
         <ul class="flex flex-col space-y-3">
           <li v-for="item in navItems" :key="item.path">
             <NuxtLink
+              prefetch-on="interaction"
               :to="localePath(item.path)"
               :data-current="currentSection(item.path) || undefined"
               :class="[

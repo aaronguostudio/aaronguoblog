@@ -74,7 +74,7 @@ onBeforeUnmount(() => {
     <div v-if="clip" class="reel-player-slot" aria-hidden="true"></div>
     <div class="reel-caption">
       <span class="reel-kind">{{ kind }}</span>
-      <NuxtLink :to="href" class="reel-link" :aria-label="linkLabel">
+      <NuxtLink prefetch-on="interaction" :to="href" class="reel-link" :aria-label="linkLabel">
         <span>{{ title }}</span>
         <Icon name="heroicons:arrow-up-right" aria-hidden="true" />
       </NuxtLink>
