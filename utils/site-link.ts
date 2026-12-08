@@ -21,3 +21,11 @@ export function siteContentLink(href: string, locale: string) {
   }
   return path
 }
+
+/** Markdown treats absolute URLs as external before the portfolio resolves its own links. */
+export function siteContentRel(href: string, destination: string, rel?: string) {
+  if (!rel || href === destination || !/^(?:https?:)?\/\//i.test(href)) return rel
+  const tokens = rel.split(/\s+/)
+  if (tokens.some((token) => /^(ugc|sponsored)$/i.test(token))) return rel
+  return tokens.filter((token) => token && token.toLowerCase() !== 'nofollow').join(' ') || undefined
+}
