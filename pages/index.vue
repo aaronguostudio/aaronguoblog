@@ -33,5 +33,6 @@ useHead(() => ({
     <MainBuild />
     <MainWriting />
     <MainNotes />
+    <MainSignal />
   </main>
 </template>

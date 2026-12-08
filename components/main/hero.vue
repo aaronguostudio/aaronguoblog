@@ -1,7 +1,29 @@
 <script setup lang="ts">
-const { t } = useI18n()
+const { t, locale } = useI18n()
 const localePath = useLocalePath()
+function recording(id: string, title: string, videoId: string, kind: string, portrait = false) {
+  return {
+    id,
+    tab: title,
+    title,
+    kind,
+    portrait,
+    hasAudio: true,
+    href: 'https://www.youtube.com/watch?v=' + videoId,
+    linkLabel: t('portfolio.watchRecording', { title }),
+    image: '/portfolio/reel/' + id + '.webp',
+    clip: '/portfolio/reel/' + id + '-preview.mp4',
+  }
+}
+
 const slides = computed(() => [
+  recording(
+    'out-of-tune',
+    locale.value === 'zh' ? '走音' : 'Out of Tune',
+    '51J5MFlucnE',
+    t('portfolio.films'),
+  ),
+  recording('jazz-jam', 'Jazz Jam', 'PWBrRix_EzM', t('portfolio.jazzSession'), true),
   {
     id: 'game',
     tab: t('portfolio.gameTab'),
@@ -10,7 +32,8 @@ const slides = computed(() => [
     href: 'https://orbit-courier-playtest.vercel.app/',
     linkLabel: t('portfolio.gameLink'),
     image: '/portfolio/reel/orbit.webp',
-    clip: '/portfolio/reel/orbit.mp4',
+    clip: '/portfolio/reel/orbit-preview.mp4',
+    hasAudio: true,
   },
   {
     id: 'drums',
@@ -20,9 +43,10 @@ const slides = computed(() => [
     href: 'https://www.youtube.com/watch?v=jkl_v7qkvsA',
     linkLabel: t('portfolio.drumLink'),
     image: '/portfolio/reel/black-holes.webp',
-    clip: '/portfolio/reel/black-holes.mp4',
+    clip: '/portfolio/reel/black-holes-preview.mp4',
+    portrait: true,
     hasAudio: true,
-    eager: true,
+    initialPoster: true,
   },
   { id: 'intro', tab: 'Aaron Guo' },
   {
@@ -33,9 +57,9 @@ const slides = computed(() => [
     href: 'https://www.youtube.com/watch?v=uqqumZesB4c',
     linkLabel: t('portfolio.filmLink'),
     image: '/portfolio/reel/getaway.webp',
-    clip: '/portfolio/reel/getaway.mp4',
+    clip: '/portfolio/reel/getaway-preview.mp4',
     hasAudio: true,
-    eager: true,
+    initialPoster: true,
   },
   {
     id: 'vinci',
@@ -46,12 +70,30 @@ const slides = computed(() => [
     linkLabel: t('portfolio.vinciLink'),
     image: '/projects/vinci/cover.webp',
   },
+  recording('faint', 'Faint', 'nLLQ9Sni_dA', t('portfolio.faintCover'), true),
+  recording(
+    'both-hands',
+    locale.value === 'zh' ? '双手' : 'Both Hands',
+    'UgeV_QRvKvc',
+    t('portfolio.films'),
+  ),
 ])
 
 const viewport = ref<HTMLElement | null>(null)
 const track = ref<HTMLElement | null>(null)
+const tabs = ref<HTMLElement | null>(null)
 const activeSlide = ref('intro')
-const playing = ref<string | null>(null)
+const player = useReelPlayer(track, slides)
+const initialLayout = computed(() => {
+  const intro = slides.value.findIndex((slide) => slide.id === 'intro')
+  const before = slides.value.slice(0, intro)
+  const widths = before.map((slide) => (slide.portrait ? 'var(--reel-drums)' : 'var(--reel-wide)'))
+  return {
+    '--reel-before-intro': 'calc(' + [...widths, intro + ' * var(--reel-gap)'].join(' + ') + ')',
+    '--reel-mobile-first': slides.value.findIndex((slide) => slide.id === 'drums'),
+    '--reel-mobile-columns': slides.value.length - 1,
+  }
+})
 const compact = ref(false)
 const stops = computed(() => slides.value.filter((slide) => !compact.value || slide.id !== 'intro'))
 const activeIndex = computed(() => stops.value.findIndex((slide) => slide.id === activeSlide.value))
@@ -89,7 +131,7 @@ function moveDrag(event: PointerEvent) {
     dragged = true
     rail.dataset.dragging = ''
     rail.setPointerCapture(drag.id)
-    playing.value = null
+    player.stop()
   }
   rail.scrollLeft = drag.left + distance
 }
@@ -129,7 +171,7 @@ function position(id: string) {
 function goTo(id: string, instant = false) {
   const rail = viewport.value
   if (!rail) return
-  if (id !== activeSlide.value) playing.value = null
+  if (id !== activeSlide.value) player.stop()
   activeSlide.value = id
   const smooth = !instant && !window.matchMedia('(prefers-reduced-motion: reduce)').matches
   rail.scrollTo({ left: position(id), behavior: smooth ? 'smooth' : 'instant' })
@@ -165,13 +207,27 @@ function syncSize() {
   goTo(first ? (compact.value ? 'drums' : 'intro') : activeSlide.value, true)
 }
 
-function preview(id: string, enabled: boolean) {
-  if (enabled && drag && dragged) return
-  if (enabled || playing.value === id) playing.value = enabled ? id : null
+function preview(slide: (typeof slides.value)[number], enabled: boolean) {
+  if (enabled && !(drag && dragged)) player.play(slide)
+  else if (!enabled && player.requested.value === slide.id) player.stop()
 }
 
+watch(
+  [activeSlide, compact],
+  () => {
+    const nav = tabs.value
+    const tab = nav?.querySelector<HTMLElement>(`[data-tab="${activeSlide.value}"]`)
+    if (!nav || !tab) return
+    const row = nav.getBoundingClientRect()
+    const selected = tab.getBoundingClientRect()
+    if (selected.left < row.left) nav.scrollLeft += selected.left - row.left
+    else if (selected.right > row.right) nav.scrollLeft += selected.right - row.right
+  },
+  { flush: 'post' },
+)
+
 function visibilityChanged() {
-  if (document.hidden) playing.value = null
+  if (document.hidden) player.stop()
 }
 
 onMounted(() => {
@@ -188,7 +244,12 @@ onBeforeUnmount(() => {
 </script>
 
 <template>
-  <section class="folio-hero" aria-labelledby="folio-name" @keydown.esc="playing = null">
+  <section
+    class="folio-hero"
+    aria-labelledby="folio-name"
+    :style="initialLayout"
+    @keydown.esc="player.stop()"
+  >
     <div
       ref="viewport"
       class="reel-viewport"
@@ -233,22 +294,25 @@ onBeforeUnmount(() => {
           <MainReelPanel
             v-else-if="slide.title"
             :data-panel="slide.id"
+            :data-portrait="slide.portrait || undefined"
             :title="slide.title"
             :kind="slide.kind"
             :href="slide.href"
             :link-label="slide.linkLabel"
             :image="slide.image"
             :clip="slide.clip"
-            :has-audio="slide.hasAudio"
-            :eager="slide.eager"
-            :active="playing === slide.id"
-            @preview="preview(slide.id, $event)"
+            :initial-poster="slide.initialPoster"
+            :playing="player.playing.value === slide.id"
+            :needs-gesture="
+              player.blocked.value && player.requested.value === slide.id && !!slide.hasAudio
+            "
+            @preview="preview(slide, $event)"
           />
         </template>
       </div>
     </div>
     <nav class="reel-nav folio-frame" :aria-label="t('portfolio.interestLinks')">
-      <div class="reel-tabs">
+      <div ref="tabs" class="reel-tabs">
         <button
           v-for="slide in slides"
           :key="slide.id"

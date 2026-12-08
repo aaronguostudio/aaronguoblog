@@ -8,6 +8,14 @@ const { t, locale } = useI18n()
 const localePath = useLocalePath()
 const route = useRoute()
 const videoSound = useVideoSound()
+const soundBlocked = useVideoSoundBlocked()
+const soundOn = computed(() => videoSound.value && !soundBlocked.value)
+function toggleSound() {
+  const enable = !soundOn.value
+  videoSound.value = enable
+  soundBlocked.value = false
+  if (enable) window.dispatchEvent(new Event(videoSoundGesture))
+}
 
 /**
  * Sync the i18n_redirected cookie with the current locale.
@@ -109,12 +117,12 @@ watch(
         type="button"
         class="site-sound-toggle"
         :aria-label="t('navigation.videoSound')"
-        :aria-pressed="videoSound"
-        :title="t(videoSound ? 'navigation.muteVideos' : 'navigation.enableVideoSound')"
-        @click="videoSound = !videoSound"
+        :aria-pressed="soundOn"
+        :title="t(soundOn ? 'navigation.muteVideos' : 'navigation.enableVideoSound')"
+        @click="toggleSound"
       >
         <Icon
-          :name="videoSound ? 'heroicons:speaker-wave' : 'heroicons:speaker-x-mark'"
+          :name="soundOn ? 'heroicons:speaker-wave' : 'heroicons:speaker-x-mark'"
           aria-hidden="true"
         />
       </button>

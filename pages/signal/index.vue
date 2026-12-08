@@ -472,7 +472,7 @@ async function openEvidenceWorkbench(topic = '') {
           </label>
         </div>
 
-        <div class="mt-4 flex flex-wrap items-center justify-between gap-3">
+        <div class="mt-5 flex flex-wrap items-center justify-between gap-3">
           <span class="folio-meta">
             {{ allItems.length }} / {{ totalCount }} {{ t('signal.browseableItems') }}
           </span>

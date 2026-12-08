@@ -149,7 +149,7 @@ html.dark .portfolio {
 /* Render the middle of the strip in the first HTML frame, before native scrolling takes over. */
 .reel-viewport:not([data-ready]) .reel-track {
   transform: translateX(
-    calc(var(--reel-wide) / -2 - var(--reel-drums) - var(--reel-intro) / 2 - 2 * var(--reel-gap))
+    calc((var(--reel-wide) - var(--reel-intro)) / 2 - var(--reel-before-intro))
   );
 }
 .reel-card {
@@ -161,7 +161,7 @@ html.dark .portfolio {
   scroll-snap-align: center;
   border-radius: 0.35rem;
 }
-.reel-card[data-panel='drums'] {
+.reel-card[data-portrait] {
   flex-basis: var(--reel-drums);
   width: var(--reel-drums);
 }
@@ -394,9 +394,13 @@ html.dark .portfolio {
   align-items: center;
 }
 .reel-tabs {
+  min-width: 0;
+  overflow-x: auto;
+  scrollbar-width: none;
   gap: clamp(0.8rem, 1.7vw, 1.6rem);
 }
 .reel-tabs button {
+  flex: none;
   position: relative;
   min-height: 2.75rem;
   white-space: nowrap;
@@ -417,6 +421,7 @@ html.dark .portfolio {
   background: currentColor;
 }
 .reel-arrows {
+  flex: none;
   gap: 0.15rem;
 }
 .reel-arrows button {
@@ -454,19 +459,24 @@ html.dark .portfolio {
   }
   .reel-track {
     display: grid;
-    grid-template-columns: repeat(4, var(--mobile-card));
+    grid-template-columns: repeat(var(--reel-mobile-columns), var(--mobile-card)) max(
+        0px,
+        calc(100vw - var(--mobile-card) - 2 * var(--folio-gutter) - var(--reel-gap))
+      );
     grid-template-rows: auto var(--mobile-height);
     gap: 0 var(--reel-gap);
-    padding-inline: var(--folio-gutter) calc(100vw - var(--mobile-card) - var(--folio-gutter));
+    padding-inline: var(--folio-gutter);
   }
   .reel-viewport:not([data-ready]) .reel-track {
     transform: none;
   }
   .reel-viewport:not([data-ready]) .reel-media {
-    transform: translateX(calc(0px - var(--mobile-card) - var(--reel-gap)));
+    transform: translateX(
+      calc(-1 * var(--reel-mobile-first) * (var(--mobile-card) + var(--reel-gap)))
+    );
   }
   .reel-card,
-  .reel-card[data-panel='drums'] {
+  .reel-card[data-portrait] {
     width: var(--mobile-card);
     height: var(--mobile-height);
     scroll-snap-align: start;
