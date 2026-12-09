@@ -114,7 +114,8 @@ export default defineNuxtConfig({
     prerender: {
       crawlLinks: true,
       routes: ['/rss.xml', '/zh/rss.xml', '/content-index/en.json', '/content-index/zh.json'],
-      ignore: ['/__og-image__'], // Ignore OG image generation during build
+      // Vercel serves image preload URLs at request time.
+      ignore: ['/__og-image__', '/_vercel/image'],
     },
   },
 
