@@ -57,18 +57,7 @@ const { data: posts } = await useAsyncData('portfolio-writing-' + language, asyn
           :class="{ 'has-cover': post.image }"
           :to="localePath(post.path)"
         >
-          <NuxtImg
-            v-if="post.image"
-            class="folio-essay-thumb"
-            :src="post.image"
-            width="110"
-            height="76"
-            densities="1x 2x"
-            fit="cover"
-            format="webp"
-            loading="lazy"
-            alt=""
-          />
+          <ArchiveCover v-if="post.image" :src="post.image" />
           <div>
             <time :datetime="post.date">{{ post.date }}</time>
             <h3>{{ post.title }}</h3>

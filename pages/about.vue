@@ -4,9 +4,9 @@ import { socialLinks } from '~/data'
 const { t } = useI18n()
 const localePath = useLocalePath()
 const stages = [
-  { key: 'build', path: '/build', image: '/about/aaron-about-road-hero.webp' },
+  { key: 'build', path: '/build', image: '/about/family-overlook.webp' },
   { key: 'think', path: '/blogs', image: '/blogs-img/2026-06-20-ai-os-cover.webp' },
-  { key: 'play', path: '/videos', image: '/portfolio/reel/black-holes.webp' },
+  { key: 'play', path: '/videos', image: '/about/after-practice.webp' },
 ] as const
 const stageIndex = ref(0)
 const stage = computed(() => stages[stageIndex.value])
@@ -26,7 +26,7 @@ usePortfolioIdentity('about')
 useSectionSeo(
   () => t('about.title'),
   () => t('about.description'),
-  '/about/aaron-about-road-hero.webp',
+  stages[0].image,
 )
 </script>
 
@@ -41,7 +41,13 @@ useSectionSeo(
     </header>
     <section class="about-portrait" aria-labelledby="about-stage-heading">
       <div class="about-stage-art">
-        <img :src="stage.image" alt="" width="1200" height="780" fetchpriority="high" />
+        <img
+          :src="stage.image"
+          :alt="t('about.stages.' + stage.key + '.imageAlt')"
+          width="1350"
+          height="900"
+          fetchpriority="high"
+        />
       </div>
       <div class="about-stage-copy">
         <div class="about-index" role="group" :aria-label="t('about.title')">
@@ -163,7 +169,7 @@ useSectionSeo(
   overflow: hidden;
   border-radius: 0.5rem;
   background: var(--folio-wash);
-  aspect-ratio: 1.52;
+  aspect-ratio: 3 / 2;
 }
 .about-stage-art img {
   height: 100%;

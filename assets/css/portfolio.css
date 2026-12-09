@@ -672,22 +672,18 @@ html.dark .portfolio {
 .folio-essay {
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto;
-  align-items: center;
+  align-items: start;
   gap: 1.1rem;
   padding: 1.25rem 0;
 }
 .folio-essay.has-cover {
   grid-template-columns: auto minmax(0, 1fr) auto;
 }
-.folio-essay-thumb {
-  display: block;
-  width: clamp(4.8rem, 7.4vw, 6.75rem);
-  aspect-ratio: 1.45;
-  object-fit: cover;
-  border-radius: 0.3rem;
+.folio-essay-arrow {
+  align-self: center;
 }
 .folio-essay time {
-  display: inline-block;
+  display: block;
   margin-bottom: 0.2rem;
 }
 .folio-essays li:first-child .folio-essay {
@@ -837,9 +833,6 @@ html.dark .portfolio {
     grid-template-columns: minmax(0, 1fr) auto;
     gap: 0.25rem 0.7rem;
   }
-  .folio-essay-thumb {
-    width: 4.8rem;
-  }
 }
 @media (max-width: 650px) {
   .folio-section-head {
@@ -878,6 +871,13 @@ html.dark .portfolio {
   }
   .folio-essay {
     padding: 1rem 0;
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .folio-essay.has-cover {
+    grid-template-columns: auto minmax(0, 1fr);
+  }
+  .folio-essay-arrow {
+    display: none;
   }
   .folio-note-grid {
     grid-template-columns: 1fr;

@@ -45,18 +45,7 @@ const blogPath = computed(() => localePath(props.path.replace(/\/blogs\/(en|zh)\
 <template>
   <article class="wr-row" :class="{ 'has-cover': image }">
     <NuxtLink :to="blogPath" class="wr-row-link">
-      <NuxtImg
-        v-if="image"
-        class="wr-thumb"
-        :src="image"
-        width="132"
-        height="91"
-        densities="1x 2x"
-        fit="cover"
-        format="webp"
-        loading="lazy"
-        alt=""
-      />
+      <ArchiveCover v-if="image" :src="image" />
       <div>
         <p class="folio-meta wr-meta-row">
           <time v-if="isoDate" :datetime="isoDate">{{ isoDate }}</time>

@@ -19,6 +19,7 @@ const formattedDate = computed(() =>
   formatNoteDate(props.note.date, locale.value === 'zh' ? 'zh-CN' : 'en-US'),
 )
 const noteNumber = computed(() => formatNoteNumber(props.note.number, props.index))
+const linkLabel = computed(() => t('notes.linkToNote', { title: props.note.title }))
 </script>
 
 <template>
@@ -39,10 +40,11 @@ const noteNumber = computed(() => formatNoteNumber(props.note.number, props.inde
       <span>{{ note.topics.join(' · ') }}</span>
       <NuxtLink
         :to="localePath(note.path)"
-        class="wr-quiet-link"
-        :aria-label="`${t('notes.readNote')}: ${note.title}`"
+        class="wr-note-permalink"
+        :aria-label="linkLabel"
+        :title="linkLabel"
       >
-        {{ t('notes.readNote') }} <span aria-hidden="true">↗</span>
+        <Icon name="heroicons:link" size="17" aria-hidden="true" />
       </NuxtLink>
     </footer>
   </article>

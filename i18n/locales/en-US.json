@@ -98,7 +98,7 @@
     "latest": "Latest notes",
     "latestDescription": "Ideas worth keeping before they become essays.",
     "viewAll": "View all notes",
-    "readNote": "Permalink",
+    "linkToNote": "Link to {title}",
     "back": "All notes",
     "empty": "No notes yet. The notebook is open.",
     "ongoing": "Ongoing",
@@ -205,6 +205,7 @@
       "build": {
         "label": "BUILD",
         "railLabel": "ABOUT",
+        "imageAlt": "An illustrated family sits at the back of a parked car, looking out over a winding road and sunlit water.",
         "title": "Builder with rhythm. Human by design.",
         "description": "I lead products, still write code, and use AI to make more room for the life worth living.",
         "cta": "See what I’m building"
@@ -212,6 +213,7 @@
       "think": {
         "label": "THINK",
         "railLabel": "JUDGMENT",
+        "imageAlt": "A phone inside a car on the road to California.",
         "title": "Speed still needs judgment.",
         "description": "AI can accelerate the work. Choosing what matters, asking better questions, and knowing when to stop still belong to people.",
         "cta": "Read what I’m learning"
@@ -219,6 +221,7 @@
       "play": {
         "label": "PLAY",
         "railLabel": "RHYTHM",
+        "imageAlt": "Two wooden sticks rest on the snare of a red drum kit in the afternoon light.",
         "title": "Leave room for rhythm.",
         "description": "Family, music, health, and time away from screens are not detours. They keep the work grounded and the thinking clear.",
         "cta": "Watch and listen"
