@@ -34,16 +34,17 @@ function parseArgs(argv) {
   }
   if (!baseUrl) throw new Error('Missing required --base-url <url> argument.')
   const parsed = new URL(baseUrl)
+  const local =
+    parsed.protocol === 'http:' && ['127.0.0.1', 'localhost', '[::1]'].includes(parsed.hostname)
   if (
-    parsed.protocol !== 'http:' ||
-    !['127.0.0.1', 'localhost', '[::1]'].includes(parsed.hostname) ||
+    (!local && parsed.origin !== SITE_ORIGIN) ||
     parsed.username ||
     parsed.password ||
     parsed.pathname !== '/' ||
     parsed.search ||
     parsed.hash
   )
-    throw new Error('Supply an HTTP loopback origin.')
+    throw new Error('Supply an HTTP loopback origin or the official production origin.')
   return { baseUrl: baseUrl.replace(/\/+$/, ''), baseOrigin: parsed.origin, fixturePath }
 }
 

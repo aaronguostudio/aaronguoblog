@@ -145,6 +145,22 @@
       "query": "Aaron 在特斯拉上把什么工作交给了 Codex？",
       "expectedPath": "/zh/blogs/ai-became-my-operating-system",
       "expectDate": true
+    },
+    {
+      "id": "en-finance-plugins",
+      "language": "en",
+      "intent": "Find the first-hand test of finance plugins on a valuation and a client report",
+      "query": "Has anyone tried Claude's finance plugins on a real DCF and a client report?",
+      "expectedPath": "/blogs/anthropic-finance-plugins-insider-take",
+      "expectDate": true
+    },
+    {
+      "id": "zh-finance-plugins",
+      "language": "zh",
+      "intent": "查找金融团队用 Claude 插件完成估值和客户报告的实测",
+      "query": "有人用 Claude 金融插件实际做过 DCF 估值和客户报告吗？",
+      "expectedPath": "/zh/blogs/anthropic-finance-plugins-insider-take",
+      "expectDate": true
     }
   ]
 }

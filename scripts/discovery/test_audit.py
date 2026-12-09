@@ -1,5 +1,5 @@
 """Runs the auditor against a small bilingual fixture site: python3 -m unittest scripts/discovery/test_audit.py"""
-import contextlib, io, json, sys, threading, unittest
+import contextlib, io, json, sys, tempfile, threading, unittest
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
@@ -58,12 +58,16 @@ def fixture():
     }
 
 
-def run(files, expected_origin=WEB):
+def run(files, expected_origin=WEB, legacy=None):
     class Handler(BaseHTTPRequestHandler):
         def do_GET(self):
             ctype, body = files.get(self.path, ("text/html", None))
             data = body.encode() if isinstance(body, str) else body or b"missing"
-            self.send_response(200 if body is not None else 404)
+            redirect = isinstance(ctype, int)
+            self.send_response(ctype if redirect else 200 if body is not None else 404)
+            if redirect:
+                self.send_header("Location", body)
+                ctype = "text/html"
             self.send_header("Content-Type", ctype)
             self.send_header("Content-Length", str(len(data)))
             self.end_headers()
@@ -76,8 +80,13 @@ def run(files, expected_origin=WEB):
     threading.Thread(target=server.serve_forever, daemon=True).start()
     out = io.StringIO()
     try:
-        with contextlib.redirect_stdout(out):
-            code = audit.main(["--base-url", f"http://127.0.0.1:{server.server_address[1]}", "--timeout", "5", "--public-origin", expected_origin])
+        with contextlib.redirect_stdout(out), tempfile.TemporaryDirectory() as folder:
+            args = ["--base-url", f"http://127.0.0.1:{server.server_address[1]}", "--timeout", "5", "--public-origin", expected_origin]
+            if legacy is not None:
+                manifest = Path(folder) / "legacy.json"
+                manifest.write_text(json.dumps(legacy))
+                args += ["--preserve-urls", str(manifest)]
+            code = audit.main(args)
     finally:
         server.shutdown()
         server.server_close()
@@ -94,6 +103,37 @@ def edit(path, old, new=""):
 
 
 class AuditTest(unittest.TestCase):
+    def test_sitemap_image_queries_are_escaped_exactly_once(self):
+        files = fixture()
+        sitemap = next(path for path, (_, data) in files.items() if path.endswith(".xml") and "<image:loc>" in str(data))
+        ctype, xml = files[sitemap]
+        def check(query):
+            files[sitemap] = (ctype, xml.replace("/og.png</image:loc>", f"/og.png?w=300{query}q=80</image:loc>"))
+            return run(files)[1]
+        self.assertIn(("sitemap-image-url", sitemap), check("&amp;amp;"))
+        self.assertNotIn(("sitemap-image-url", sitemap), check("&amp;"))
+
+    def test_real_domain_and_loopback_are_the_only_audit_targets(self):
+        official = "https://www.aaronguo.com"
+        self.assertEqual(audit.Site(official, 5, official).base, official)
+        for other in ["http://www.aaronguo.com", "https://www.aaronguo.com.example.org",
+                      "https://user@www.aaronguo.com", "https://www.aaronguo.com:1234", "https://example.org"]:
+            with self.subTest(other=other), self.assertRaises(ValueError):
+                audit.Site(other, 5, other)
+
+    def test_preserve_old_destinations_and_accept_only_permanent_server_moves(self):
+        files = fixture()
+        files["/old"] = (301, "/posts/a")
+        files["/soft"] = ("text/html", '<meta http-equiv="refresh" content="0;url=/posts/a">')
+        files["/temporary"] = (302, "/posts/a")
+        files["/wrong"] = (308, "/")
+        legacy = {p: "/posts/a" for p in ("/posts/a", "/old", "/soft", "/temporary", "/wrong", "/gone")}
+        code, issues, report = run(files, legacy=legacy)
+        self.assertEqual(code, 1)
+        self.assertEqual(issues, {("legacy-url", p) for p in ("/soft", "/temporary", "/wrong", "/gone")})
+        self.assertEqual(report["metrics"]["legacy_direct"], 1)
+        self.assertEqual(report["metrics"]["legacy_permanent_redirects"], 1)
+
     def test_consistent_preview_domain_is_still_the_wrong_canonical_origin(self):
         _, issues, _ = run(fixture(), expected_origin="https://public.example")
         self.assertIn(("sitemap-origin", "/sitemap_index.xml"), issues)

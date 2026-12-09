@@ -1,25 +1,30 @@
 #!/usr/bin/env python3
-"""Audit a locally served build for crawlability, language fidelity and citeable public records.
+"""Audit the portfolio for crawlability, language fidelity and citeable public records.
 
     python3 scripts/discovery/audit.py --base-url http://127.0.0.1:8801
 
 Pages come from sitemap_index.xml, its URL sets, the content catalogs, llms.txt, the feeds and every
-same-site link. Requests only go to the loopback base; the public origin named in the sitemap is mapped
-back to it. Prints one JSON object. Exit 0 clean, 1 findings, 2 the audit could not run to completion.
+same-site link. Requests go only to the chosen preview or the official production origin.
+Prints one JSON object. Exit 0 clean, 1 findings, 2 the audit could not run to completion.
 """
 import argparse, http.client, ipaddress, json, re, sys
 from concurrent.futures import ThreadPoolExecutor
 from html.parser import HTMLParser
+from pathlib import Path
 from urllib import error, request, robotparser
 from urllib.parse import quote, unquote, urljoin, urlsplit
 from xml.etree import ElementTree
 
+PRODUCTION = "https://www.aaronguo.com"
+
 ACTIONS = {  # stable issue id -> what to fix
+    "legacy-url": "Restore the original indexable URL or a permanent HTTP redirect to the matching canonical page.",
     "entry-unreadable": "Serve this entry point with status 200, its proper content type and valid content.",
     "sitemap-origin": "Use the portfolio’s production HTTPS origin in the sitemap and canonical links.",
+    "sitemap-image-url": "Decode HTML query separators in image locations before the sitemap XML is serialized.",
     "search-bot-blocked": "Allow the named search crawler to read this public URL in robots.txt.",
     "snippets-blocked": "Review the snippet directive for this public page if it should be eligible for search excerpts.",
-    "setup": "Serve the built site on the loopback --base-url with a readable /sitemap_index.xml, then rerun.",
+    "setup": "Check that the target serves its sitemap index and language sitemaps, then rerun.",
     "transport-error": "The server did not answer; make sure it is running and rerun (raise --timeout if it is slow).",
     "crawl-limit": "More pages than --max-pages were discovered; raise the limit so the whole site is audited.",
     "robots-sitemap-missing": "Add a 'Sitemap:' line to robots.txt pointing at the public /sitemap_index.xml.",
@@ -147,14 +152,16 @@ class Got:
 
 
 class Site:
-    """Fetches paths from the loopback base only; never follows a redirect by itself."""
+    """Fetch paths from the selected origin. Redirects are inspected before following them."""
 
     def __init__(self, base, timeout, expected_origin):
         u = urlsplit(base)
         host = u.hostname or ""
-        if u.scheme != "http" or not (host == "localhost" or _loopback(host)) or u.path.strip("/"):
-            raise ValueError("--base-url must be an http loopback origin such as http://127.0.0.1:8801")
-        self.base, self.timeout, self.cache = f"http://{u.netloc}", timeout, {}
+        local = u.scheme == "http" and (host == "localhost" or _loopback(host))
+        if ((not local and base.rstrip("/") != PRODUCTION) or u.username or u.password
+                or u.path not in {"", "/"} or u.query or u.fragment):
+            raise ValueError("--base-url must be an HTTP loopback origin or " + PRODUCTION)
+        self.base, self.timeout, self.cache = f"{u.scheme}://{u.netloc}", timeout, {}
         self.expected_origin = expected_origin.rstrip("/")
         self.public, self.origins = self.base, {self.base}
         no_redirect = type("NoRedirect", (request.HTTPRedirectHandler,), {"redirect_request": lambda *a, **k: None})
@@ -231,7 +238,7 @@ class Audit:
             pass
         self.flag(issue, path, f"status {got.status}, content type {got.ctype or 'none'}, or invalid XML")
 
-    def run(self):
+    def run(self, legacy=None):
         site, m = self.site, self.metrics
         index = self.xml("/sitemap_index.xml", "entry-unreadable")
         locs = [e.text or "" for e in index.findall("./{*}sitemap/{*}loc")] if index is not None else []
@@ -242,11 +249,18 @@ class Audit:
         if site.public != site.expected_origin:
             self.flag("sitemap-origin", "/sitemap_index.xml", f"expected {site.expected_origin}, found {site.public}")
         site.origins.add(site.public)
+        m["sitemap_image_entries"] = 0
         for loc in locs:
             child = site.local(loc)
             urlset = self.xml(child[0], "entry-unreadable") if child else None
             if not child:
                 self.flag("sitemap-broken", loc, "child sitemap is not on the public origin")
+            if urlset is not None:
+                images = [e.text or "" for e in urlset.findall("./{*}url/{*}image/{*}loc")]
+                m["sitemap_image_entries"] += len(images)
+                malformed = [u for u in images if re.search(r"&amp;[\w.-]+[=_]", u)]
+                if malformed:
+                    self.flag("sitemap-image-url", child[0], f"{len(malformed)} doubly escaped image entries, e.g. {malformed[0]}")
             for url in urlset.findall("./{*}url") if urlset is not None else []:
                 page = site.local(url.findtext("{*}loc") or "")
                 if not page:
@@ -263,6 +277,8 @@ class Audit:
         catalogs = {lang: self.catalog(f"/content-index/{lang}.json", lang) for lang in langs}  # one per site language
         self.crawl({i["_path"] for c in catalogs.values() for i in c if i["_path"]})
         self.classify()
+        if legacy:
+            self.check_legacy(legacy)
         self.check_robots()
         self.check_sitemap()
         for path in sorted(self.primary):
@@ -350,6 +366,21 @@ class Audit:
                 self.flag("search-bot-blocked", path, "blocked in robots.txt for " + ", ".join(blocked))
             if not rules.can_fetch("*", url):
                 self.flag("robots-disallows-sitemap-url", path, "robots.txt disallows this sitemap URL for all crawlers")
+
+    def check_legacy(self, targets):
+        direct = moved = 0
+        for path, expected in targets.items():
+            got = self.site.get(path)
+            if expected in self.primary and expected in self.sitemap:
+                if path == expected and got.status == 200:
+                    direct += 1
+                    continue
+                if got.status in (301, 308) and self.site.local(got.location or "", path) == (expected, ""):
+                    moved += 1
+                    continue
+            target = got.location or (got.page.refresh if got.page else None)
+            self.flag("legacy-url", path, f"HTTP {got.status}; destination {target or path}; expected indexable {expected}.")
+        self.metrics.update(legacy_urls=len(targets), legacy_direct=direct, legacy_permanent_redirects=moved)
 
     def check_sitemap(self):
         for path, alts in sorted(self.sitemap.items()):
@@ -524,17 +555,23 @@ class Audit:
 
 def main(argv=None):
     args = argparse.ArgumentParser(description=__doc__.split("\n")[0])
-    args.add_argument("--base-url", required=True, help="loopback origin serving the built site")
-    args.add_argument("--public-origin", default="https://www.aaronguo.com", help="Expected public canonical origin")
+    args.add_argument("--base-url", required=True, help="loopback preview or the official production site")
+    args.add_argument("--public-origin", default=PRODUCTION, help="Expected public canonical origin")
+    args.add_argument("--preserve-urls", type=Path, help="Private JSON map of historic paths to their expected canonical paths")
     args.add_argument("--timeout", type=float, default=30, help="seconds per request")
     args.add_argument("--max-pages", type=int, default=20000, help="stop (exit 2) beyond this many addresses")
     args.add_argument("--workers", type=int, default=6)
     opts = args.parse_args(argv)
     try:
         audit = Audit(Site(opts.base_url, opts.timeout, opts.public_origin), opts.max_pages, opts.workers)
-    except ValueError as e:
+        legacy = json.loads(opts.preserve_urls.read_text()) if opts.preserve_urls else None
+        if opts.preserve_urls and (not isinstance(legacy, dict) or not legacy or
+                not all(isinstance(p, str) and p.startswith("/") and not p.startswith("//")
+                        and not any(c in p for c in "?#") for pair in legacy.items() for p in pair)):
+            raise ValueError("--preserve-urls requires a nonempty map of site-relative paths")
+    except (OSError, ValueError) as e:
         args.error(str(e))  # exits 2
-    audit.run()
+    audit.run(legacy)
     issues = [audit.issues[k] for k in sorted(audit.issues)]
     report = {"version": 1, "metrics": dict(sorted({**audit.metrics, "issues": len(issues)}.items())), "issues": issues}
     print(json.dumps(report, ensure_ascii=False, indent=2))

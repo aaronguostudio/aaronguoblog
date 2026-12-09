@@ -14,6 +14,17 @@ pnpm run discovery:loop --base-url http://127.0.0.1:8801 --revision <served-comm
 
 The normal verification command builds the site and runs discovery automatically. The second command starts the existing Nitro build on a temporary loopback port and shuts it down afterwards. The third checks a preview that is already running. Supply a revision only when the server is known to serve it.
 
+### Check a released site
+
+Use a separate private history for the live site. Confirm the Git revision attached to the production domain in Vercel before passing `--revision`. The production flag targets `https://www.aaronguo.com`. The browser blocks third-party requests, including analytics.
+
+```sh
+pnpm run discovery:signals --history "$LIVE_HISTORY"
+pnpm run discovery:loop --production --history "$LIVE_HISTORY" --preserve-urls "$OLD_URLS" --revision "$LIVE_SHA"
+```
+
+Build the private `OLD_URLS` JSON map from the last production sitemaps before a migration. Each original path maps to itself or its intended replacement in the same language, for example `{"/blogs":"/blogs","/drum":"/videos"}`. A preserved address must serve the indexable canonical page or issue HTTP 301/308 directly to its specified destination. The history compares runs against the same target, test suite and URL map. Compare dated Search Console results only when a complete post-release reporting window is available.
+
 A local review worktree can also audit every ordinary `pnpm run build`. Enable it with `git config --worktree portfolio.discoveryOnBuild true` when Git's worktree configuration is enabled. It is enabled on Aaron's portfolio review checkout. Vercel builds keep their existing site build. Local verification does not contact analytics providers.
 
 ## Read the result

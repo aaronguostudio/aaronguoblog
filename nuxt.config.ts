@@ -120,6 +120,10 @@ export default defineNuxtConfig({
   },
 
   routeRules: {
+    '/drum': { redirect: { to: '/videos', statusCode: 301 }, prerender: false },
+    '/zh/drum': { redirect: { to: '/zh/videos', statusCode: 301 }, prerender: false },
+    '/start': { redirect: { to: '/about', statusCode: 301 }, prerender: false },
+    '/zh/start': { redirect: { to: '/zh/about', statusCode: 301 }, prerender: false },
     '/': { prerender: true },
     '/zh': { prerender: true },
     '/signal': { prerender: true },

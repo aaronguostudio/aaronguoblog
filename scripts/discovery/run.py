@@ -18,6 +18,7 @@ from uuid import uuid4
 
 from feedback import next_actions, signal_lines
 from bing import load_export
+from audit import PRODUCTION
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
@@ -145,7 +146,8 @@ def history_at(folder):
 
 def report_text(run):
     stages = run["stages"]
-    lines = ["# 本地搜索与引用检查", "", f"检查时间 {run['startedAt']}  ", f"受测版本 `{run['siteRevision']}`  ",
+    target = run.get("target", "local")
+    lines = ["# 搜索与引用检查", "", f"受测站点 {target}  ", f"检查时间 {run['startedAt']}  ", f"受测版本 `{run['siteRevision']}`  ",
              f"检查程序 `{run['testerRevision']}`  ", f"可比较的上一轮 `{run['previous'] or '首次建立基线'}`", ""]
     for name, result in stages.items():
         lines += [f"## {name} · {result['state']}", ""]
@@ -193,7 +195,10 @@ def capture(folder, name, snapshot):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--base-url", help="Existing HTTP loopback preview. Default starts .output locally.")
+    target = parser.add_mutually_exclusive_group()
+    target.add_argument("--base-url", help="Existing HTTP loopback preview. Default starts .output locally.")
+    target.add_argument("--production", action="store_true", help="Read the official public site over HTTPS.")
+    parser.add_argument("--preserve-urls", type=Path, help="Private map of old URLs to expected canonical destinations.")
     parser.add_argument("--revision", help="Known revision of the served preview, if independently established.")
     parser.add_argument("--just-built", action="store_true", help="Called immediately after building this checkout.")
     parser.add_argument("--history", default=os.getenv("DISCOVERY_HISTORY") or git("config", "--get", "portfolio.discoveryHistory")
@@ -204,7 +209,7 @@ def main():
     parser.add_argument("--start", help="Inclusive start date of the Bing export.")
     parser.add_argument("--end", help="Inclusive end date of the Bing export.")
     args = parser.parse_args()
-    if args.just_built and args.base_url:
+    if args.just_built and (args.base_url or args.production):
         parser.error("--just-built is only for the build started by this checkout.")
     folder = private_dir(args.history)
     if args.bing_csv:
@@ -224,19 +229,28 @@ def main():
         capture(folder, "signals", snapshot)
         return 0
     sources = ["audit.py", "browser.mjs", "questions.json"]
-    suite = hashlib.sha256(b"report-v1" + b"".join((HERE / f).read_bytes() for f in sources)).hexdigest()[:16]
+    target = PRODUCTION if args.production else "local"
+    digest = hashlib.sha256(b"report-v1" + target.encode() + b"".join((HERE / f).read_bytes() for f in sources))
+    if args.preserve_urls:
+        digest.update(args.preserve_urls.read_bytes())
+    suite = digest.hexdigest()[:16]
     started = datetime.now(timezone.utc)
     run_id = started.strftime("%Y%m%dT%H%M%S.%fZ") + "-" + uuid4().hex[:6]
     previous = previous_complete(history_at(folder), suite)
     tester = current_revision()
-    if args.base_url:
+    if args.production:
+        site = nullcontext(PRODUCTION)
+    elif args.base_url:
         site = nullcontext(local_origin(args.base_url))
     else:
         site = built_site()
     with site as base:
-        stages = {"http": evaluate([sys.executable, str(HERE / "audit.py")], base),
+        http = [sys.executable, str(HERE / "audit.py")]
+        if args.preserve_urls:
+            http += ["--preserve-urls", str(args.preserve_urls.resolve())]
+        stages = {"http": evaluate(http, base),
                   "browser": evaluate(["node", str(HERE / "browser.mjs")], base)}
-    run = {"version": 1, "id": run_id, "startedAt": started.isoformat(), "suite": suite,
+    run = {"version": 1, "id": run_id, "startedAt": started.isoformat(), "suite": suite, "target": target,
            "testerRevision": tester, "siteRevision": args.revision or (tester if args.just_built else "unspecified"),
            "previous": previous["id"] if previous else None, "stages": stages,
            "change": compare(previous["stages"] if previous else {}, stages)}
