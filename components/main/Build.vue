@@ -51,10 +51,12 @@ function previewProject(event: PointerEvent, project: BuildProject) {
         <div class="folio-project-art">
           <img
             :src="project.portfolioCover"
+            :class="{ 'folio-project-cutout': project.mediaFit === 'contain' }"
             :alt="project.portfolioCoverAlt || ''"
             width="1120"
             height="700"
             decoding="async"
+            loading="lazy"
           />
           <video
             v-if="previewing === project.slug && project.portfolioClip"

@@ -118,6 +118,7 @@ useSectionSeo(
               <img
                 :src="project.screenshots[0]"
                 :alt="getImageAlt(project)"
+                :class="{ 'folio-project-cutout': project.mediaFit === 'contain' }"
                 class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.018] motion-reduce:transition-none"
                 width="1280"
                 height="800"

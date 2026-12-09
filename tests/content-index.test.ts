@@ -230,8 +230,7 @@ describe('catalog against the repository content', () => {
     const home = locale === 'zh' ? `${site}/zh` : site
     const expected = rows
       .filter((row) => row.meta.published === true)
-      .map((row) => row.stem.split('/').at(-1)!)
-      .map((slug) => (slug === 'vinci' ? `${home}/build/vinci` : `${home}/build#${slug}`))
+      .map((row) => home + (row.meta.caseStudy || `/build#${row.stem.split('/').at(-1)}`))
       .sort()
 
     const urls = buildContentIndex(locale, { projects: rows }).items.map((entry) => entry.url)

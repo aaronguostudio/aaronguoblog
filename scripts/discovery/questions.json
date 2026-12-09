@@ -3,6 +3,22 @@
   "defaultTopK": 3,
   "cases": [
     {
+      "id": "en-aaron-skills",
+      "language": "en",
+      "intent": "Find Aaron's open-source collection of agent skills",
+      "query": "Aaron Skills open-source agent skills",
+      "expectedPath": "/build/aaron-skills",
+      "expectDate": false
+    },
+    {
+      "id": "zh-aaron-skills",
+      "language": "zh",
+      "intent": "找到 Aaron 做的开源 AI Agent 技能集",
+      "query": "Aaron Skills 开源 AI Agent 技能",
+      "expectedPath": "/zh/build/aaron-skills",
+      "expectDate": false
+    },
+    {
       "id": "en-vinci-workflow",
       "language": "en",
       "intent": "Find the enterprise AI agent workflow product (Vinci)",

@@ -67,7 +67,7 @@
     "about": "About",
     "drum": "Drum",
     "build": "Build",
-    "skills": "Skills",
+    "skills": "Aaron Skills",
     "opensInNewTab": "Opens in a new tab",
     "videos": "Videos",
     "language": "Language",
@@ -442,6 +442,22 @@
     "empty": "No projects listed yet. Check back soon.",
     "projects": {
       "clawmemory": "A clean UI for managing OpenClaw AI agent memory files. FTS5-powered search, daily filters, and real-time indexing."
+    }
+  },
+  "skillsProject": {
+    "website": "Visit the project website",
+    "choose": "Choose a skill",
+    "example": "A walkthrough of Builder Notes",
+    "exampleDescription": "I used one recording of this site's notes archive to make a reader tutorial and a walkthrough for stakeholders.",
+    "watch": "Watch the two cuts",
+    "skills": {
+      "Shape": "Turn a rough idea into a proposal someone can review.",
+      "Build": "Implement a change using the project's existing tools and patterns.",
+      "Verify": "Try the finished work, fix what fails and check it again.",
+      "Capture": "Record a real browser session and check the result along the way.",
+      "Film": "Turn a checked recording into a narrated walkthrough.",
+      "Deliver": "Write a handoff that tells the recipient what is ready and what to do next.",
+      "Share": "Package text, screenshots and video in a page the recipient can copy from."
     }
   },
   "vinciCase": {

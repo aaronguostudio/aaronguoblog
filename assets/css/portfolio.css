@@ -69,6 +69,7 @@ html.dark .portfolio {
   border-radius: 0.35rem;
 }
 .folio-header [data-header-brand] span {
+  white-space: nowrap;
   font-size: 0.93rem;
   font-weight: 650;
   letter-spacing: -0.035em;
@@ -100,7 +101,7 @@ html.dark .portfolio {
 .folio-header #mobile-site-navigation li a {
   font-size: 0.88rem;
 }
-@media (min-width: 768px) {
+@media (min-width: 54rem) {
   .folio-header [data-menu-toggle],
   .folio-header #mobile-site-navigation {
     display: none;
@@ -578,7 +579,7 @@ html.dark .portfolio {
 }
 .folio-projects {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
   gap: clamp(1.2rem, 2.5vw, 2rem);
 }
 .folio-project {
@@ -596,6 +597,11 @@ html.dark .portfolio {
   width: 100%;
   height: 100%;
   object-fit: cover;
+}
+.portfolio img.folio-project-cutout {
+  object-fit: contain;
+  padding: clamp(0.4rem, 1vw, 0.9rem);
+  background: radial-gradient(ellipse at 50% 65%, #405974, #283d54 58%, #19293b);
 }
 .folio-project-art video {
   position: absolute;

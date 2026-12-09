@@ -29,13 +29,15 @@ describe('main navigation', () => {
     expect(header).not.toContain('class="hidden md:flex items-center space-x-6"')
   })
 
-  it('makes Skills available in the mobile menu and shared footer', () => {
+  it('includes the Aaron Skills website link in both menus and the footer', () => {
     const header = readFileSync(join(root, 'components', 'main', 'header.vue'), 'utf8')
+    const footer = readFileSync(join(root, 'components', 'main', 'footer.vue'), 'utf8')
     const skillsLink = readFileSync(join(root, 'components', 'main', 'SkillsLink.vue'), 'utf8')
 
-    expect(header).toContain('<MainSkillsLink ')
-    expect(readFileSync(join(root, 'components','main','footer.vue'),'utf8')).toContain('https://skills.aaronguo.com')
-    expect(skillsLink).toContain('href="https://skills.aaronguo.com"')
+    expect(header.match(/data-desktop-nav[^>]*>([\s\S]*?)<\/nav>/)?.[1]).toContain('<MainSkillsLink')
+    expect(header.match(/id="mobile-site-navigation"[^>]*>([\s\S]*?)<\/nav>/)?.[1]).toContain('<MainSkillsLink')
+    expect(footer).toContain('<MainSkillsLink')
+    expect(skillsLink).toContain('https://skills.aaronguo.com/')
     expect(skillsLink).toContain('target="_blank"')
     expect(skillsLink).toContain('rel="noopener noreferrer"')
     expect(skillsLink).toContain("t('navigation.opensInNewTab')")

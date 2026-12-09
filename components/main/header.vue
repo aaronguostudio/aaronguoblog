@@ -110,6 +110,7 @@ watch(
               {{ item.name }}
             </NuxtLink>
           </li>
+          <li><MainSkillsLink /></li>
         </ul>
 
         <MainHeaderPreferences data-preferences />

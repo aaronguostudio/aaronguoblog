@@ -23,7 +23,7 @@ const localePath = useLocalePath()
         <NuxtLink :to="localePath('/videos')">{{ t('navigation.videos') }}</NuxtLink>
         <NuxtLink :to="localePath('/signal')">Signal</NuxtLink>
         <NuxtLink :to="localePath('/learn')">{{ t('navigation.learn') }}</NuxtLink>
-        <a href="https://skills.aaronguo.com">Skills</a>
+        <MainSkillsLink />
         <NuxtLink
           :to="localePath('/subscribe')"
           data-rybbit-event="subscribe_click"
