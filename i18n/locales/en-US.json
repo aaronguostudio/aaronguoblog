@@ -195,8 +195,8 @@
     }
   },
   "categories": {
-    "title": "All Categories",
-    "description": "Here you will find all the categories I have written & published on this site.",
+    "title": "All topics",
+    "description": "Every topic I write about, with its essays.",
     "filterDescription": "Select categories to filter blog posts. You can select multiple categories.",
     "selected": "selected",
     "clearAll": "Clear All"
