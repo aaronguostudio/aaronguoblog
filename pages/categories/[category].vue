@@ -4,6 +4,7 @@ import type { BlogPost } from '@/types/blog'
 import { buildWritingEntries, groupByYear, yearSummary } from '~/utils/writing'
 import {
   getBlogCategories,
+  getBlogCategoryDescription,
   getBlogCategoryLabel,
   normalizeBlogCategoryId,
 } from '~/utils/blog-taxonomy'
@@ -96,11 +97,7 @@ const formattedData = computed(() => {
   return groupByYear(buildWritingEntries(cards, []))
 })
 
-const description = computed(() =>
-  locale.value === 'zh'
-    ? '关于' + categoryTitle.value + '的文章'
-    : 'Writing on ' + categoryTitle.value,
-)
+const description = computed(() => getBlogCategoryDescription(categoryId.value || '', locale.value))
 useSectionSeo(
   () => categoryTitle.value,
   () => description.value,

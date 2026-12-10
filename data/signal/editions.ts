@@ -1,3 +1,5 @@
+import seoDescriptions from './seo-descriptions.json'
+
 type Copy = { en: string; zh: string }
 export type SignalCollectionItem = {
   title: Copy
@@ -26,6 +28,15 @@ const snapshots = import.meta.glob<SignalEdition>('./editions/????-??-??.json', 
   import: 'default',
 })
 export const signalEditions = Object.values(snapshots).sort((a, b) => b.date.localeCompare(a.date))
+
+/**
+ * Search and share description. Imported editions stay exactly as the importer writes them, so
+ * longer hand-written descriptions live in seo-descriptions.json; the visible intro is the fallback.
+ */
+export function editionSeoDescription(edition: SignalEdition, language: keyof Copy) {
+  const written: Record<string, Partial<Copy>> = seoDescriptions
+  return written[edition.date]?.[language] || edition.intro[language]
+}
 
 export function coverImage(edition: SignalEdition) {
   const cover = edition.cover === 'editorial' ? edition.date : edition.cover

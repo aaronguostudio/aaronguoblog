@@ -24,7 +24,7 @@ const skills = {
 
 useSectionSeo(
   () => 'Aaron Skills',
-  () => project.value?.description ?? '',
+  () => project.value?.seoDescription ?? '',
   project.value?.portfolioCover?.replace(/\.webp$/, '-social.jpg'),
 )
 useHead(() => ({
@@ -38,7 +38,7 @@ useHead(() => ({
         name: 'Aaron Skills',
         url: new URL(localePath('/build/aaron-skills'), seoData.mySite).href,
         codeRepository: project.value?.github,
-        description: project.value?.description,
+        description: project.value?.seoDescription,
         inLanguage: locale.value,
         creator: { '@id': new URL('/about#person', seoData.mySite).href },
       }),

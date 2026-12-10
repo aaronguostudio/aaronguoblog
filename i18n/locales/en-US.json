@@ -103,6 +103,7 @@
   "blogs": {
     "title": "Writing",
     "pageDescription": "Essays and notes on AI-native systems, product work and building in public.",
+    "seoDescription": "Essays and notes on AI-native systems, product execution, business strategy and creative work, written while building and testing real products with AI.",
     "description": "Here you will find all the blog posts I have written & published on this site.",
     "tableOfContent": "On this page",
     "filterByTopic": "Filter by Topic",
@@ -118,6 +119,7 @@
     "archiveLabel": "Builder Notes archive",
     "eyebrow": "Field notes · Ongoing",
     "description": "Short observations from building with AI, running small systems, and trying to stay human.",
+    "seoDescription": "Short observations from building with AI, running small systems, and trying to stay human, on slow iteration, rest, and turning ideas into working systems.",
     "latest": "Latest notes",
     "latestDescription": "Ideas worth keeping before they become essays.",
     "viewAll": "View all notes",
@@ -141,6 +143,7 @@
     "title": "Learn",
     "eyebrow": "Learn · Working vocabulary",
     "description": "A working vocabulary for the AI age. Identify the pattern behind an example, trace its neighbors, and turn generated context into usable judgment.",
+    "seoDescription": "@:learn.description",
     "archiveLabel": "Learn concept index",
     "conceptsLabel": "Concepts",
     "domainsLabel": "Domains",
@@ -197,6 +200,7 @@
   "categories": {
     "title": "All topics",
     "description": "Every topic I write about, with its essays.",
+    "seoDescription": "Browse my writing by topic: AI-native systems, product execution, business strategy, personal operating system, and creation and media, each with its essays.",
     "filterDescription": "Select categories to filter blog posts. You can select multiple categories.",
     "selected": "selected",
     "clearAll": "Clear All"
@@ -379,6 +383,7 @@
   "subscribe": {
     "title": "Subscribe",
     "description": "Get new posts delivered to your inbox. Real notes on product execution, AI-native systems, and what actually works.",
+    "seoDescription": "@:subscribe.description",
     "playbooks": "Playbooks",
     "playbooksDesc": "Step-by-step guides for product execution and AI-native systems",
     "lessons": "Lessons Learned",
@@ -506,6 +511,7 @@
     "category": "Agent harness",
     "purpose": "for enterprise automation",
     "description": "Vinci connects AI models and tools to run recurring workflows. Teams can review what each workflow can access and what each run produced.",
+    "seoDescription": "@:vinciCase.description",
     "status": "Independent product · macOS · In development",
     "sampleCaption": "Development build · Sample data",
     "openScreen": "Open the {screen} screenshot at full size",
@@ -544,6 +550,7 @@
   "playbooks": {
     "title": "Playbooks",
     "description": "Evergreen guides on product execution, AI-native systems, and building in public. Practical systems you can implement today.",
+    "seoDescription": "@:playbooks.description",
     "comingSoon": "More playbooks coming soon",
     "comingSoonDescription": "I'm working on comprehensive playbooks covering product strategy, execution systems, and AI-native workflows. Subscribe to the newsletter to get notified when they're published.",
     "browseWriting": "Browse all writing",
@@ -563,6 +570,7 @@
     "allEditions": "All editions",
     "backToSignal": "Back to Signal",
     "atlasDesk": "AI research reading desk",
+    "editionsSeoDescription": "Every past edition of Signal, my AI research reading desk. Each one reads three sources closely, states a working claim, and names what I will check next.",
     "currentReading": "Selected reading",
     "otherReadings": "Also in this issue",
     "openOriginal": "Read the source",

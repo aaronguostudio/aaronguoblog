@@ -3,6 +3,8 @@ title: "乐观并发控制"
 fullName: "Optimistic Concurrency Control · 乐观并发控制"
 shortName: "OCC"
 description: "允许并行工作，在提交时拒绝会覆盖新修改的旧版本。"
+seo:
+  description: '乐观并发控制允许多人并行编辑，在提交时检查版本，以免旧写入覆盖别人已经保存的修改。以同一份文档的标题和负责人为例，说明为什么版本检查与写入必须是一个原子操作，以及如何用 ETag 和 If-Match 表达写入条件。'
 mentalModel: "先让大家并行工作；有人提交时，再验证他开始工作时所依赖的前提是否仍然成立。"
 date: "2026-07-16"
 updated: "2026-07-16"

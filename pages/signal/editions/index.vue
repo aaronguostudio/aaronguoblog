@@ -7,7 +7,7 @@ const localePath = useLocalePath()
 const language = computed(() => (locale.value === 'zh' ? 'zh' : 'en'))
 useSectionSeo(
   () => 'Signal · ' + t('signal.coverArchive'),
-  () => t('signal.atlasDesk'),
+  () => t('signal.editionsSeoDescription'),
 )
 </script>
 

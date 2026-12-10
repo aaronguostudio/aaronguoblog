@@ -4,26 +4,46 @@ export const BLOG_CATEGORIES = [
     id: 'ai-native-systems',
     label: 'AI-native systems',
     zhLabel: 'AI 原生系统',
+    description:
+      "How AI models and agents really work: checking AI's work, reviewing AI-written code, pricing tokens, running local models and testing new models on real tasks.",
+    zhDescription:
+      '关于 AI 原生系统的文章：模型和 Agent 在实际工作里怎样运转。怎样检查 AI 的工作、审 AI 写的代码、算清 Token 和套餐的成本，在 MacBook 上运行免费模型，以及在真实任务里测试 GPT-6 Astra 这样的新模型。',
   },
   {
     id: 'product-execution',
     label: 'Product execution',
     zhLabel: '产品与执行',
+    description:
+      'Notes from shipping: building a blog in a day, learning a graph database, moving web scraping to the cloud, and turning AI enthusiasm into useful products.',
+    zhDescription:
+      '关于产品与执行的文章：把想法真正做出来。快速搭起个人博客、学习图数据库 Neo4j、把网页抓取迁移到云端，以及我为什么认同 DHH 对 AI 的热情：认真尝试，用实际结果更新判断，再把能力变成真正有用的产品。',
   },
   {
     id: 'business-strategy',
     label: 'Business strategy',
     zhLabel: '商业与战略',
+    description:
+      'Business and strategy through real cases: a Las Vegas timeshare pitch, a McKinsey forecast for 2035, AI for finance teams, SpaceX, and a school fair stall.',
+    zhDescription:
+      '关于商业与战略的文章：用真实案例看销售文化、客户需求和长期判断。从拉斯维加斯的分时度假推销、麦肯锡对 2035 年财富管理的预测、交给金融团队的 AI 技术栈，到 SpaceX 的新业务和女儿在学校的摊位。',
   },
   {
     id: 'personal-operating-system',
     label: 'Personal operating system',
     zhLabel: '个人操作系统',
+    description:
+      'How I run work and life with AI: redesigning routines around family and health, nearly burning out at 10x output, rethinking goals, and handing work to agents.',
+    zhDescription:
+      '关于个人操作系统的文章：我怎样用 AI 安排工作和生活。围绕家人和健康重新设计日常，效率提升 10 倍后差点累垮，重新审视追了 15 年的目标，读《纳瓦尔宝典》，以及在去加州的特斯拉上把工作交给 Codex。',
   },
   {
     id: 'creation-media',
     label: 'Creation and media',
     zhLabel: '创作与媒体',
+    description:
+      'Making things with AI: a studio that turns rough ideas into bilingual posts, a Mac mini running my content work, a browser game, and why taste still matters.',
+    zhDescription:
+      '关于创作与媒体的文章：用 AI 做内容和作品。一个把粗略想法变成双语文章的 AI 内容工作室、一台撑起整个内容运营的 Mac Mini、和 AI 慢慢打磨的游戏 Orbit Courier，以及为什么 AI 不会让每个人都成为创作者。',
   },
 ] as const
 
@@ -131,6 +151,14 @@ export function getBlogCategoryLabel(categoryId: string, locale = 'en') {
   if (!category) return categoryId
 
   return locale === 'zh' ? category.zhLabel : category.label
+}
+
+/** Search and share description for a category page. */
+export function getBlogCategoryDescription(categoryId: string, locale = 'en') {
+  const category = BLOG_CATEGORIES.find((item) => item.id === categoryId)
+  if (!category) return ''
+
+  return locale === 'zh' ? category.zhDescription : category.description
 }
 
 export function createCategoryCounts(posts: BlogCategoryInput[]) {

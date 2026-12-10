@@ -2,6 +2,8 @@
 title: Aaron Skills
 cardSummary: 和 AI Agent 一起做产品的七个开源技能。
 description: 我把自己和 AI Agent 一起做产品的方法写成了七个开源技能。可以用它们理清想法、开发和验收功能，也可以把一次真实操作录下来，剪成别人能跟着做的演示。
+seo:
+  description: '我把自己和 AI Agent 一起做产品的方法写成了七个开源技能。Shape、Build、Verify 用来理清想法、开发和验收功能；Capture、Film 把真实操作录下来，剪成带讲解的演示；Deliver、Share 写交接说明，做成可复制的分享页。'
 status: shipped
 tech: ['AI Agent 技能', '开源']
 published: true

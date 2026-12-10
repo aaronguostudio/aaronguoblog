@@ -20,7 +20,7 @@ const screens = [
 
 useSectionSeo(
   () => 'Vinci',
-  () => t('vinciCase.description'),
+  () => t('vinciCase.seoDescription'),
 )
 const image = new URL(assetPath + '/cover.webp', seoData.mySite).href
 const socialImage = new URL(assetPath + '/cover-social.jpg', seoData.mySite).href
@@ -42,7 +42,7 @@ useHead(() => ({
         operatingSystem: 'macOS',
         url,
         image,
-        description: t('vinciCase.description'),
+        description: t('vinciCase.seoDescription'),
         author: {
           '@type': 'Person',
           '@id': new URL('/about#person', seoData.mySite).href,

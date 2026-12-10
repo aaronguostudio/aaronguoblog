@@ -3,6 +3,7 @@ import type { PageCollectionItemBase } from '@nuxt/content'
 interface ProjectMeta {
   title?: string
   description?: string
+  seo?: { description?: string }
   tech?: string[]
   published?: boolean
   logo?: string
@@ -42,11 +43,14 @@ function toBuildProject(entry: PageCollectionItemBase) {
         ? 'copy-media'
         : 'media-copy'
   const order = Number(meta.order ?? root.order)
+  const description = entry.description ?? meta.description ?? root.description ?? ''
 
   return {
     slug: entry.stem.slice(entry.stem.lastIndexOf('/') + 1),
     name: entry.title || meta.title || root.title || 'Project',
-    description: entry.description ?? meta.description ?? root.description ?? '',
+    description,
+    // Search and share text: frontmatter `seo.description` (stored in `meta`: this is a data collection).
+    seoDescription: meta.seo?.description || root.seo?.description || description,
     tech: Array.isArray(meta.tech) ? meta.tech : Array.isArray(root.tech) ? root.tech : [],
     published: Boolean(meta.published ?? root.published ?? true),
     logo: meta.logo ?? root.logo,

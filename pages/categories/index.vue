@@ -40,7 +40,7 @@ const categoryCards = computed(() =>
   })),
 )
 
-useSectionSeo(() => t('categories.title'), () => t('categories.description'))
+useSectionSeo(() => t('categories.title'), () => t('categories.seoDescription'))
 
 </script>
 

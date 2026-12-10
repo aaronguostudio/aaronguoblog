@@ -9,7 +9,7 @@ const readers = [
   { name: 'Reeder', url: 'https://reederapp.com', platforms: 'macIos' },
 ]
 
-useSectionSeo(() => t('subscribe.title'), () => t('subscribe.description'))
+useSectionSeo(() => t('subscribe.title'), () => t('subscribe.seoDescription'))
 
 </script>
 

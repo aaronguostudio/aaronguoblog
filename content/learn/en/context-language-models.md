@@ -3,6 +3,8 @@ title: 'Context Language Models'
 fullName: 'Context Language Models'
 shortName: 'CLM'
 description: 'Keep an editable working record so the next AI call receives the requirements that still apply.'
+seo:
+  description: 'Context language models let AI edit a working record. When a Tokyo trip grows from three days to five, the next call still sees the budget and walking limit.'
 mentalModel: 'The trip gets longer. The budget and the child’s needs stay. The next call should see all three.'
 date: '2026-10-06'
 updated: '2026-10-06'

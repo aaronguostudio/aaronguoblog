@@ -123,7 +123,9 @@ const data = computed<BlogPost>(() => {
   const defaultImage = '/blogs-img/blog.jpg'
   return {
     title: smartQuotes(articles.value?.title) || 'no-title available',
-    description: articles.value?.description || 'no-description available',
+    // Search and share text: frontmatter `seo.description`, which Nuxt Content fills from `description`.
+    description:
+      articles.value?.seo?.description || articles.value?.description || 'no-description available',
     image: meta?.image || '', // Empty string instead of default - allows conditional display
     alt: meta?.alt || 'no alter data available',
     // Use defaultImage for ogImage only (for social sharing)
@@ -211,7 +213,7 @@ useArticleJsonLd(() => {
     path: route.path,
     locale: locale.value,
     headline: articles.value.title,
-    description: articles.value.description,
+    description: data.value.description,
     datePublished: typeof meta.date === 'string' ? meta.date : undefined,
     dateModified: typeof meta.updated === 'string' ? meta.updated : undefined,
     image: socialImageUrl.value,

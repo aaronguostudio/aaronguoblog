@@ -1,6 +1,11 @@
 <script setup lang="ts">
 import '~/assets/css/folio-signal.css'
-import { coverImage, coverSocialImage, signalEditions } from '~/data/signal/editions'
+import {
+  coverImage,
+  coverSocialImage,
+  editionSeoDescription,
+  signalEditions,
+} from '~/data/signal/editions'
 import { useSeo } from '~/utils/seo'
 import { useArticleJsonLd } from '~/utils/article-schema'
 
@@ -15,6 +20,7 @@ const newerEdition = editionIndex > 0 ? signalEditions[editionIndex - 1] : null
 const olderEdition =
   editionIndex < signalEditions.length - 1 ? signalEditions[editionIndex + 1] : null
 const language = computed(() => (locale.value === 'zh' ? 'zh' : 'en'))
+const seoDescription = computed(() => editionSeoDescription(edition, language.value))
 const pagerLabels = computed(() =>
   language.value === 'zh'
     ? { older: '更早一期', newer: '较新一期' }
@@ -22,7 +28,7 @@ const pagerLabels = computed(() =>
 )
 useSeo({
   title: edition.headline[language.value] + ' · Signal',
-  description: edition.intro[language.value],
+  description: seoDescription.value,
   image: coverSocialImage(edition),
   url: route.path,
   locale: language.value === 'zh' ? 'zh_CN' : 'en_US',
@@ -36,7 +42,7 @@ useArticleJsonLd(() => ({
   path: route.path,
   locale: language.value,
   headline: edition.headline[language.value],
-  description: edition.intro[language.value],
+  description: seoDescription.value,
   datePublished: edition.date,
   image: coverImage(edition),
   articleSection: 'Signal',

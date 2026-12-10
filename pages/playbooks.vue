@@ -7,7 +7,7 @@ import { extractBlogPostMeta } from '~/utils/type-guards'
 const { t, locale } = useI18n()
 const localePath = useLocalePath()
 
-useSectionSeo(() => t('playbooks.title'), () => t('playbooks.description'))
+useSectionSeo(() => t('playbooks.title'), () => t('playbooks.seoDescription'))
 
 
 /**

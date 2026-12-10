@@ -34,7 +34,7 @@ const canonicalPath = computed(() => (locale.value === 'zh' ? '/zh/notes' : '/no
 
 useSeo({
   title: t('notes.title'),
-  description: t('notes.description'),
+  description: t('notes.seoDescription'),
   url: canonicalPath.value,
   locale: locale.value === 'zh' ? 'zh_CN' : 'en_US',
 })
