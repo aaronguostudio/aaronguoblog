@@ -1,4 +1,5 @@
 <script lang="ts" setup>
+import { BLOG_LIST_FIELDS, blogCollectionFor } from '~/utils/content-fields'
 import Fuse from 'fuse.js'
 import { sortBlogPosts } from '~/utils/blog-order'
 import {
@@ -73,14 +74,12 @@ watch(
 )
 
 /**
- * Query blog posts from the collection corresponding to the current locale
- * Using a static key to ensure it's pre-rendered during build
+ * Query the current locale's posts. Only list fields are selected so the
+ * prerendered payload carries no article bodies.
  */
-const { data } = await useAsyncData('all-blog-posts-page', () =>
-  Promise.all([
-    queryCollection('en').limit(BLOG_ARCHIVE_QUERY_LIMIT).all(),
-    queryCollection('zh').limit(BLOG_ARCHIVE_QUERY_LIMIT).all(),
-  ]),
+const blogCollection = blogCollectionFor(locale.value)
+const { data } = await useAsyncData(`blog-archive-${blogCollection}`, () =>
+  queryCollection(blogCollection).select(...BLOG_LIST_FIELDS).limit(BLOG_ARCHIVE_QUERY_LIMIT).all(),
 )
 
 /**
@@ -94,9 +93,7 @@ const allCategories = computed(() => createCategoryCounts(formattedData.value))
 const formattedData = computed(() => {
   if (!data.value) return []
 
-  // Get the posts for the current locale (index 0 for English, index 1 for Chinese)
-  const localeIndex = locale.value === 'en' ? 0 : 1
-  const posts = data.value[localeIndex]
+  const posts = data.value
 
   // Map content data to BlogPost objects
   const formattedPosts = posts.map((article) => {

@@ -1,32 +1,15 @@
 <script setup lang="ts">
-const route = useRoute()
-const { locale } = useI18n()
-const { path } = route
+interface TocLink {
+  id: string
+  text: string
+  depth?: number
+  children?: TocLink[]
+}
 
-// Determine the correct collection and content path
-const collection = computed(() => locale.value)
-
-// Transform the URL path to the content path
-const contentPath = computed(() => {
-  // Extract the blog slug from the URL path
-  let blogSlug = path
-
-  // Remove language prefix if present
-  if (path.startsWith('/zh/blogs/')) {
-    blogSlug = path.replace('/zh/blogs/', '')
-  } else if (path.startsWith('/blogs/')) {
-    blogSlug = path.replace('/blogs/', '')
-  }
-
-  // Construct the content path based on the collection and slug
-  return `/blogs/${collection.value}/${blogSlug}`
-})
-
-const articles = await queryCollection(collection.value as 'en' | 'zh')
-  .path(contentPath.value)
-  .first()
-
-const links = articles?.body?.toc?.links || []
+// The article page passes the table of contents it already loaded. Querying the
+// collection here ran again in the browser and downloaded the SQLite engine.
+const props = withDefaults(defineProps<{ links?: TocLink[] }>(), { links: () => [] })
+const links = computed(() => props.links)
 const activeId = ref('')
 
 let headingElements: HTMLElement[] = []
@@ -61,7 +44,7 @@ function setActiveLink(id: string) {
 
 onMounted(async () => {
   await nextTick()
-  headingElements = links
+  headingElements = links.value
     .map((link) => document.getElementById(link.id))
     .filter((heading): heading is HTMLElement => heading !== null)
 

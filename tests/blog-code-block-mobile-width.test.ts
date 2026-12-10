@@ -3,7 +3,7 @@ import { join } from 'node:path'
 import { describe, expect, it } from 'vitest'
 
 const root = process.cwd()
-const blogPages = ['[blog].vue', '[...blog].vue']
+const blogPages = ['[blog].vue']
 
 describe('blog code blocks on mobile', () => {
   it.each(blogPages)('lets code blocks use the full article width in %s', (page) => {

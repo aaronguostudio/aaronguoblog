@@ -38,9 +38,9 @@ function previewProject(event: PointerEvent, project: BuildProject) {
     </div>
     <div class="folio-projects">
       <NuxtLink
-        prefetch-on="interaction"
         v-for="project in featuredProjects"
         :key="project.slug"
+        prefetch-on="interaction"
         :data-project="project.slug"
         :external="!project.caseStudy"
         :to="localePath(project.caseStudy || { path: '/build', hash: '#' + project.slug })"

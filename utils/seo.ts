@@ -59,7 +59,7 @@ export function useSeo(options: SeoOptions) {
   // Generate metadata
   useHead({
     title,
-    titleTemplate: `%s - ${siteConfig.name}`,
+    titleTemplate: `%s | ${siteConfig.name}`,
     meta: [
       // Basic metadata
       { name: 'description', content: description },

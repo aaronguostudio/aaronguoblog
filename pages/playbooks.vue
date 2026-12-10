@@ -1,4 +1,5 @@
 <script lang="ts" setup>
+import { BLOG_LIST_FIELDS, blogCollectionFor } from '~/utils/content-fields'
 import { useI18n } from 'vue-i18n'
 import { sortByDate } from '~/utils/date'
 import { extractBlogPostMeta } from '~/utils/type-guards'
@@ -12,8 +13,9 @@ useSectionSeo(() => t('playbooks.title'), () => t('playbooks.description'))
 /**
  * Query blog posts and filter for playbooks
  */
-const { data } = await useAsyncData('playbooks', () =>
-  Promise.all([queryCollection('en').all(), queryCollection('zh').all()]),
+const blogCollection = blogCollectionFor(locale.value)
+const { data } = await useAsyncData(`playbooks-${blogCollection}`, () =>
+  queryCollection(blogCollection).select(...BLOG_LIST_FIELDS).limit(1000).all(),
 )
 
 /**
@@ -22,8 +24,7 @@ const { data } = await useAsyncData('playbooks', () =>
 const playbooksData = computed(() => {
   if (!data.value) return []
 
-  const localeIndex = locale.value === 'en' ? 0 : 1
-  const posts = data.value[localeIndex]
+  const posts = data.value
 
   const formattedPosts = posts.map((article) => {
     const meta = extractBlogPostMeta(article)

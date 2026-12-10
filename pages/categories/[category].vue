@@ -1,4 +1,5 @@
 <script lang="ts" setup>
+import { BLOG_LIST_FIELDS, blogCollectionFor } from '~/utils/content-fields'
 import type { BlogPost } from '@/types/blog'
 import { sortBlogPosts } from '~/utils/blog-order'
 import {
@@ -44,8 +45,9 @@ const categoryTitle = computed(() =>
  * Query blog posts from the collection corresponding to the current locale
  * Using a static key to ensure it's pre-rendered during build
  */
-const { data } = await useAsyncData('all-category-posts', () =>
-  Promise.all([queryCollection('en').all(), queryCollection('zh').all()]),
+const blogCollection = blogCollectionFor(locale.value)
+const { data } = await useAsyncData(`blog-category-posts-${blogCollection}`, () =>
+  queryCollection(blogCollection).select(...BLOG_LIST_FIELDS).limit(1000).all(),
 )
 
 /**
@@ -54,9 +56,7 @@ const { data } = await useAsyncData('all-category-posts', () =>
 const formattedData = computed(() => {
   if (!data.value) return []
 
-  // Get the posts for the current locale (index 0 for English, index 1 for Chinese)
-  const localeIndex = locale.value === 'en' ? 0 : 1
-  const posts = data.value[localeIndex]
+  const posts = data.value
 
   // Filter posts by category
   const filteredPosts = posts.filter((article) => {

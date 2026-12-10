@@ -1,18 +1,20 @@
 <script setup lang="ts">
 import type { NoteCardData, NoteContentItem } from '~/utils/notes'
 import { prepareNotes } from '~/utils/notes'
+import { NOTE_LIST_FIELDS } from '~/utils/content-fields'
 import { useSeo } from '~/utils/seo'
 
 const { locale, t } = useI18n()
 
-const { data } = await useAsyncData('all-builder-notes', () =>
-  Promise.all([queryCollection('notesEn').all(), queryCollection('notesZh').all()]),
+const notesCollection = locale.value === 'zh' ? 'notesZh' : 'notesEn'
+const { data } = await useAsyncData(`builder-notes-${notesCollection}`, () =>
+  queryCollection(notesCollection).select(...NOTE_LIST_FIELDS).all(),
 )
 
 const notes = computed(() => {
   if (!data.value) return []
 
-  const items = data.value[locale.value === 'zh' ? 1 : 0] as unknown as NoteContentItem[]
+  const items = data.value as unknown as NoteContentItem[]
   return prepareNotes(items, { includeDrafts: process.env.NODE_ENV !== 'production' })
 })
 

@@ -548,3 +548,53 @@ button:is(.wr-link, .wr-quiet-link) {
 .wr-page > .folio-back {
   margin-block: clamp(1.5rem, 3vw, 2.8rem) 1.15rem;
 }
+
+/* End of an essay: subscribe, then three posts to read next. */
+.wr-article .wr-subscribe,
+.wr-article .wr-next {
+  max-width: 46rem;
+  margin-top: 3.5rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--folio-rule);
+}
+.wr-next h2 {
+  margin-bottom: 0.6rem;
+}
+.wr-next li + li {
+  border-top: 1px solid var(--folio-rule);
+}
+.wr-next-link {
+  display: grid;
+  gap: 0.25rem;
+  padding: 1.1rem 0;
+  color: var(--folio-ink);
+}
+.wr-next-link time {
+  color: var(--folio-soft);
+  font:
+    0.73rem/1.6 ui-monospace,
+    'SFMono-Regular',
+    Consolas,
+    monospace;
+}
+.wr-next-link strong {
+  font-size: 1.08rem;
+  font-weight: 550;
+  letter-spacing: -0.03em;
+  line-height: 1.45;
+  text-wrap: pretty;
+}
+.wr-next-link span {
+  color: var(--folio-soft);
+  font-size: 0.92rem;
+  line-height: 1.6;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.wr-next-link:hover strong,
+.wr-next-link:focus-visible strong {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}

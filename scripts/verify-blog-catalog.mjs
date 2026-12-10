@@ -41,10 +41,10 @@ if (queryLimit < englishPosts.length) {
   )
 }
 
-for (const locale of locales) {
-  if (!archivePage.includes(`queryCollection('${locale}').limit(BLOG_ARCHIVE_QUERY_LIMIT).all()`)) {
-    throw new Error(`Blog archive must use BLOG_ARCHIVE_QUERY_LIMIT for the ${locale} collection.`)
-  }
+// Each language's archive queries only its own collection, with list fields only.
+const archiveQuery = 'queryCollection(blogCollection).select(...BLOG_LIST_FIELDS).limit(BLOG_ARCHIVE_QUERY_LIMIT).all()'
+if (!archivePage.includes('blogCollectionFor(locale.value)') || !archivePage.includes(archiveQuery)) {
+  throw new Error(`Blog archive must query the reader's collection with ${archiveQuery}.`)
 }
 
 console.log(
