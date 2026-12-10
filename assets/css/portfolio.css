@@ -334,6 +334,12 @@ html[lang^='zh'] .folio-intro h1 {
 html[lang^='zh'] :is(.folio-interests, .folio-current, .folio-writing-invite) {
   line-height: 1.8;
 }
+/* Chinese has no spaces, so a narrow screen would split a word such as 小游戏. Break at
+   punctuation and spaces only, and inside a phrase only when it cannot fit at all. */
+html[lang^='zh'] :is(.folio-intro h1, .folio-interests, .folio-current, .folio-writing-invite) {
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
 .reel-media {
   isolation: isolate;
   overflow: hidden;

@@ -2,6 +2,7 @@ import { readFileSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
 import {
   formatListDate,
+  localVideoTitle,
   mergeWriting,
   splitVideoTitle,
   videoDay,
@@ -116,5 +117,18 @@ describe('homepage writing feed', () => {
       title: 'His AI Ships 100 Features a Day.',
       series: undefined,
     })
+  })
+
+  it('shows the Chinese title on Chinese pages and keeps the series', () => {
+    const raw = 'Knuth Pauses Errata and a 25 KB OS Boots into a Chatbot | The AI Brief, Nov 28'
+    expect(localVideoTitle(raw, 'zh', '中文标题')).toEqual({
+      title: '中文标题',
+      series: 'The AI Brief',
+    })
+    expect(localVideoTitle(raw, 'en', '中文标题').title).toBe(
+      'Knuth Pauses Errata and a 25 KB OS Boots into a Chatbot',
+    )
+    // A video synced after the last translation still shows its English title.
+    expect(localVideoTitle('New Video | The AI Brief, Dec 1', 'zh', undefined).title).toBe('New Video')
   })
 })

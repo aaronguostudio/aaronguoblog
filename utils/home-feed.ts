@@ -68,6 +68,16 @@ const trailingDate = /,\s*(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-
 // "Both Hands / 双手 — …": the English page drops the Chinese alternate title.
 const chineseAlternate = /\s+\/\s+[㐀-鿿豈-﫿][^—–|]*?(?=\s+[—–]|$)/u
 
+/** The Chinese title from data/video-titles-zh.json when the page is Chinese and one exists. */
+export function localVideoTitle(
+  raw: string,
+  locale: string,
+  zhTitle?: string,
+): SplitVideoTitle {
+  const split = splitVideoTitle(raw, locale)
+  return locale.startsWith('zh') && zhTitle ? { ...split, title: zhTitle } : split
+}
+
 export function splitVideoTitle(raw: string, locale: string): SplitVideoTitle {
   const bar = raw.lastIndexOf(' | ')
   let title = (bar === -1 ? raw : raw.slice(0, bar)).trim()

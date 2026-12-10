@@ -2,6 +2,7 @@
 import { useI18n } from 'vue-i18n'
 import { youtubeChannels } from '~/data/channels'
 import youtubeData from '~/data/youtube.json'
+import zhTitles from '~/data/video-titles-zh.json'
 import { serializeJsonLd } from '~/utils/article-schema'
 import { VIDEOS_JSONLD_KEY, buildVideoCollectionSchema } from '~/utils/video-schema'
 
@@ -36,6 +37,10 @@ const channels = youtubeChannels.map((channel) => ({
 }))
 
 const { data: premiere } = await useFetch('/api/latest-ai-brief')
+
+// YouTube titles are English; the Chinese page uses data/video-titles-zh.json when it has one.
+const titleOf = (id: string, title: string) =>
+  (locale.value.startsWith('zh') && (zhTitles as Record<string, string>)[id]) || title
 
 useSectionSeo(
   () => t('videos.title'),
@@ -178,7 +183,7 @@ useHead(() => {
         <div class="min-w-0">
           <p class="video-kicker text-xs font-semibold uppercase tracking-[0.12em]">The AI Brief</p>
           <h2 id="video-premiere-title" class="video-premiere-title mt-2 sm:mt-3">
-            {{ premiere.headline }}
+            {{ titleOf(premiere.id, premiere.headline) }}
           </h2>
           <p
             class="mt-3 flex flex-wrap items-baseline gap-x-2 text-sm text-muted-foreground sm:mt-4 sm:text-base"
@@ -331,7 +336,7 @@ useHead(() => {
                   <p
                     class="text-sm font-semibold leading-snug text-foreground underline-offset-4 group-hover:underline sm:text-base"
                   >
-                    {{ video.title }}
+                    {{ titleOf(video.id, video.title) }}
                   </p>
                   <p
                     class="mt-1 flex flex-wrap items-baseline gap-x-1.5 text-xs text-muted-foreground"
