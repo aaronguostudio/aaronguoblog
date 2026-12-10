@@ -39,7 +39,7 @@ const { data: premiere } = await useFetch('/api/latest-ai-brief')
 
 useSectionSeo(
   () => t('videos.title'),
-  () => t('videos.description'),
+  () => t('videos.seoDescription'),
   '/portfolio/reel/getaway-social.jpg',
 )
 
@@ -144,7 +144,7 @@ useHead(() => {
     path: route.path,
     locale: locale.value,
     name: t('videos.title'),
-    description: t('videos.description'),
+    description: t('videos.seoDescription'),
     channels: channels.map((channel) => channel.library ?? {}),
   })
   return {
