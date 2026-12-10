@@ -59,6 +59,19 @@
   text-underline-offset: 0.2em;
 }
 
+.issue-byline {
+  display: inline-block;
+  margin-bottom: 0.55rem;
+  margin-left: 0.45em;
+  letter-spacing: 0.04em;
+}
+
+.issue-byline a:hover {
+  color: var(--sig-ink);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
 .issue-intro {
   margin-top: 0.75rem;
 }

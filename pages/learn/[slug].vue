@@ -81,6 +81,10 @@ useArticleJsonLd(() =>
         about: concept.value.domain,
         keywords: concept.value.tags,
         sources: concept.value.sources,
+        breadcrumbs: [
+          { name: 'Aaron Guo', path: localePath('/') },
+          { name: t('navigation.learn'), path: localePath('/learn') },
+        ],
       }
     : null,
 )
@@ -106,6 +110,8 @@ useScrollDepthTracking(normalizedRoutePath.value)
             <span aria-hidden="true"> · </span>
             <span>{{ concept.maturity }}</span>
           </template>
+          <span aria-hidden="true"> · </span>
+          <NuxtLink rel="author" :to="localePath('/about')">Aaron Guo</NuxtLink>
           <span aria-hidden="true"> · </span>
           <span>
             {{ t('learn.lastUpdated') }}

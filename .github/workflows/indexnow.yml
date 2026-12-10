@@ -1,0 +1,50 @@
+name: IndexNow
+
+on:
+  deployment_status:
+
+permissions:
+  contents: read
+  deployments: read
+
+jobs:
+  notify-indexnow:
+    if: github.event.deployment_status.state == 'success' && github.event.deployment.environment == 'Production'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.deployment.sha }}
+          fetch-depth: 0
+
+      - name: Install Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - name: Resolve previous production deployment
+        id: previous
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          previous=""
+          current_id="${{ github.event.deployment.id }}"
+          for id in $(gh api "repos/${{ github.repository }}/deployments?environment=Production&per_page=100" --jq 'sort_by(.id) | reverse | .[].id'); do
+            if [ "$id" = "$current_id" ]; then
+              continue
+            fi
+            state="$(gh api "repos/${{ github.repository }}/deployments/$id/statuses" --jq '.[0].state // empty')"
+            if [ "$state" = "success" ]; then
+              previous="$(gh api "repos/${{ github.repository }}/deployments/$id" --jq '.sha')"
+              break
+            fi
+          done
+          if [ -z "$previous" ]; then
+            previous="$(git rev-parse "${{ github.event.deployment.sha }}^")"
+          fi
+          echo "Previous production deployment: $previous"
+          echo "sha=$previous" >> "$GITHUB_OUTPUT"
+
+      - name: Submit changed URLs to IndexNow
+        run: node scripts/discovery/indexnow.mjs --from "${{ steps.previous.outputs.sha }}" --to "${{ github.event.deployment.sha }}" --submit --wait 300

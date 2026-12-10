@@ -121,6 +121,10 @@ useArticleJsonLd(() =>
         datePublished: noteDate.value,
         image: note.value.socialImage || note.value.image,
         keywords: noteTopics.value,
+        breadcrumbs: [
+          { name: 'Aaron Guo', path: localePath('/') },
+          { name: t('navigation.notes'), path: localePath('/notes') },
+        ],
       }
     : null,
 )

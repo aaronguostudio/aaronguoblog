@@ -110,7 +110,7 @@ onKeyStroke('Escape', () => {
 useSectionSeo(
   () => t('build.title'),
   () => t('build.description'),
-  '/projects/vinci/cover.webp',
+  '/projects/vinci/cover-social.jpg',
 )
 </script>
 

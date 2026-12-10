@@ -2,11 +2,30 @@ import { fileURLToPath } from 'node:url'
 import { seoData } from './data'
 import rehypeFolioProse from './utils/markdown/folio-prose'
 
-const riemannTranslations = [
-  { hreflang: 'en-US', href: new URL('/riemann/zeros.html', seoData.mySite).href },
-  { hreflang: 'zh-CN', href: new URL('/riemann/zeros-zh.html', seoData.mySite).href },
-  { hreflang: 'x-default', href: new URL('/riemann/zeros.html', seoData.mySite).href },
-]
+const standaloneTranslations = [
+  ['/riemann/zeros.html', '/riemann/zeros-zh.html'],
+  ['/aaron-studio-youtube.html', '/aaron-studio-youtube-zh.html'],
+  [
+    '/learning/karpathy-understanding-ai-output/understanding-lab.html',
+    '/learning/karpathy-understanding-ai-output/understanding-lab-zh.html',
+  ],
+  [
+    '/learning/karpathy-understanding-ai-output/webb-output-lab-en.html',
+    '/learning/karpathy-understanding-ai-output/webb-output-lab.html',
+  ],
+].flatMap(([en, zh]) => {
+  const english = new URL(en, seoData.mySite).href
+  const chinese = new URL(zh, seoData.mySite).href
+  const alternatives = [
+    { hreflang: 'en-US', href: english },
+    { hreflang: 'zh-CN', href: chinese },
+    { hreflang: 'x-default', href: english },
+  ]
+  return [
+    { loc: english, _sitemap: 'en-US', alternatives },
+    { loc: chinese, _sitemap: 'zh-CN', alternatives },
+  ]
+})
 
 // https://nuxt.com/docs/api/configuration/nuxt-config
 export default defineNuxtConfig({
@@ -72,25 +91,7 @@ export default defineNuxtConfig({
   },
 
   sitemap: {
-    urls: [
-      { loc: riemannTranslations[0].href, _sitemap: 'en-US', alternatives: riemannTranslations },
-      { loc: riemannTranslations[1].href, _sitemap: 'zh-CN', alternatives: riemannTranslations },
-      { loc: new URL('/aaron-studio-youtube.html', seoData.mySite).href, _sitemap: 'en-US' },
-      {
-        loc: new URL(
-          '/learning/karpathy-understanding-ai-output/understanding-lab.html',
-          seoData.mySite,
-        ).href,
-        _sitemap: 'en-US',
-      },
-      {
-        loc: new URL(
-          '/learning/karpathy-understanding-ai-output/webb-output-lab.html',
-          seoData.mySite,
-        ).href,
-        _sitemap: 'zh-CN',
-      },
-    ],
+    urls: standaloneTranslations,
     exclude: [
       '/rss.xml',
       '/zh/rss.xml',
@@ -142,6 +143,17 @@ export default defineNuxtConfig({
     '/zh/notes': { prerender: true },
     '/learn': { prerender: true },
     '/zh/learn': { prerender: true },
+  },
+
+  hooks: {
+    // @nuxtjs/sitemap replaces any /sitemap.xml rule with a temporary (307) redirect during its
+    // setup, so the permanent hop is set here, after every module has run.
+    'nitro:config'(nitroConfig) {
+      nitroConfig.routeRules = {
+        ...nitroConfig.routeRules,
+        '/sitemap.xml': { redirect: { to: '/sitemap_index.xml', statusCode: 301 }, prerender: false },
+      }
+    },
   },
 
   ogImage: {

@@ -54,7 +54,7 @@ sources:
     url: "https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/BestPractices_OptimisticLocking.html"
 ---
 
-# Optimistic Concurrency
+## Optimistic Concurrency
 
 Optimistic Concurrency Control (OCC) solves a deceptively simple problem: two people can read the same record, make different changes, and accidentally erase each other's work.
 

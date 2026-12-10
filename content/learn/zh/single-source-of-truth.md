@@ -52,7 +52,7 @@ sources:
     url: 'https://kubernetes.io/docs/tasks/manage-kubernetes-objects/declarative-config/'
 ---
 
-# 单一事实来源
+## 单一事实来源
 
 Single Source of Truth（SSOT，单一事实来源）解决的是所有重复信息背后的同一个问题：**当多个副本互相矛盾时，谁有权决定“现在是什么”？**
 

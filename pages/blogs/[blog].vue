@@ -129,6 +129,8 @@ const data = computed<BlogPost>(() => {
     // Use defaultImage for ogImage only (for social sharing)
     ogImage: (articles?.value?.ogImage as unknown as string) || meta?.image || defaultImage,
     date: meta?.date || 'not-date-available',
+    updated: meta?.updated,
+    author: meta?.author,
     categories: getBlogCategories(meta || {}),
     tags: meta?.tags || [],
     published: meta?.published || false,
@@ -153,6 +155,10 @@ useHead(() => ({
     { property: 'og:site_name', content: navbarData.homeTitle },
     { property: 'og:type', content: 'article' },
     { property: 'article:published_time', content: toIsoDate(data.value.date) },
+    // Only a real revision: the sitemap reads this tag for <lastmod>.
+    ...(toIsoDate(data.value.updated)
+      ? [{ property: 'article:modified_time', content: toIsoDate(data.value.updated) }]
+      : []),
     {
       property: 'og:url',
       content: canonicalUrl.value,
@@ -214,6 +220,10 @@ useArticleJsonLd(() => {
       ? getBlogCategoryLabel(data.value.categories[0], locale.value)
       : undefined,
     keywords: data.value.tags,
+    breadcrumbs: [
+      { name: 'Aaron Guo', path: localePath('/') },
+      { name: t('portfolio.writing'), path: localePath('/blogs') },
+    ],
   }
 })
 </script>
@@ -228,6 +238,8 @@ useArticleJsonLd(() => {
         :alt="data.alt"
         :date="data.date"
         :categories="data.categories || []"
+        :updated="data.updated"
+        :author="data.author"
         :read-minutes="readMinutes"
         :youtube="data.youtube"
         :audio="data.audio"

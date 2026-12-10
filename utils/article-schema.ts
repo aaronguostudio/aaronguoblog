@@ -2,6 +2,7 @@ import { seoData } from '../data'
 import { toIsoDate } from './date'
 
 export const ARTICLE_JSONLD_KEY = 'article-jsonld'
+export const BREADCRUMB_JSONLD_KEY = 'breadcrumb-jsonld'
 
 export type ArticleSchemaType = 'BlogPosting' | 'Article' | 'LearningResource' | 'TechArticle'
 
@@ -22,6 +23,8 @@ export type ArticleSchemaInput = {
   keywords?: Array<string | null | undefined>
   isPartOf?: { name: string; path: string }
   sources?: Array<{ title?: string | null; url?: string | null }>
+  /** The trail above this page, home first. The page itself is appended as the last crumb. */
+  breadcrumbs?: Array<{ name: string; path: string }>
   siteUrl?: string
 }
 
@@ -156,6 +159,30 @@ export function buildArticleSchema(input: ArticleSchemaInput): Record<string, un
   return schema
 }
 
+/** BreadcrumbList for a detail page: the given trail plus the page itself, or null when incomplete. */
+export function buildBreadcrumbSchema(input: ArticleSchemaInput): Record<string, unknown> | null {
+  if (!input.breadcrumbs?.length) return null
+  const article = buildArticleSchema(input)
+  if (!article) return null
+  const siteUrl = input.siteUrl || seoData.mySite
+  const trail = input.breadcrumbs.map((crumb) => ({
+    name: cleanText(crumb.name),
+    item: resolveUrl(crumb.path, siteUrl, true),
+  }))
+  if (trail.some((crumb) => !crumb.name || !crumb.item)) return null
+  trail.push({ name: article.headline as string, item: article.url as string })
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: trail.map((crumb, index) => ({
+      '@type': 'ListItem',
+      position: index + 1,
+      name: crumb.name,
+      item: crumb.item,
+    })),
+  }
+}
+
 export function serializeJsonLd(data: unknown): string {
   return JSON.stringify(data)
     .replace(/</g, '\\u003c')
@@ -167,19 +194,21 @@ export function serializeJsonLd(data: unknown): string {
 
 export function createArticleJsonLdHead(input: ArticleSchemaInput | null) {
   const schema = input ? buildArticleSchema(input) : null
-  if (!schema)
-    return {
-      script: [] as Array<{ key: string; type: 'application/ld+json'; textContent: string }>,
-    }
-  return {
-    script: [
-      {
-        key: ARTICLE_JSONLD_KEY,
-        type: 'application/ld+json' as const,
-        textContent: serializeJsonLd(schema),
-      },
-    ],
-  }
+  const script: Array<{ key: string; type: 'application/ld+json'; textContent: string }> = []
+  if (!input || !schema) return { script }
+  script.push({
+    key: ARTICLE_JSONLD_KEY,
+    type: 'application/ld+json',
+    textContent: serializeJsonLd(schema),
+  })
+  const breadcrumbs = buildBreadcrumbSchema(input)
+  if (breadcrumbs)
+    script.push({
+      key: BREADCRUMB_JSONLD_KEY,
+      type: 'application/ld+json',
+      textContent: serializeJsonLd(breadcrumbs),
+    })
+  return { script }
 }
 
 export function useArticleJsonLd(input: () => ArticleSchemaInput | null) {

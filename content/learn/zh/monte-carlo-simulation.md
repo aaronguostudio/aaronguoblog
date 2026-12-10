@@ -54,7 +54,7 @@ sources:
     url: 'https://www.cfp.net/-/media/files/cfp-board/standards-and-ethics/compliance-resources/cfp-board-tech-guide-questionnaires-checklist.pdf'
 ---
 
-# 蒙特卡洛模拟
+## 蒙特卡洛模拟
 
 一条预测线会把不确定性伪装成确定性。Monte Carlo Simulation（蒙特卡洛模拟）把它重新展开成一个分布。
 

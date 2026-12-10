@@ -31,7 +31,7 @@ A local review worktree can also audit every ordinary `pnpm run build`. Enable i
 
 Set `DISCOVERY_HISTORY` or `git config --worktree portfolio.discoveryHistory /absolute/private/folder` to choose a directory outside the checkout. By default the runner uses `$XDG_STATE_HOME/aaron-portfolio/discovery` or `~/.local/state/aaron-portfolio/discovery`. Each completed run has a timestamped directory containing `result.json` and a readable `review.md`.
 
-- The HTTP checker discovers pages through sitemaps, ordinary links, catalogs and feeds. Findings include a route, the failed condition and a specific repair. It checks author/date evidence on cited records, local preview images, accessible canonicals, language links, search-bot access and eligibility for snippets.
+- The HTTP checker discovers pages through sitemaps, ordinary links, catalogs and feeds. Findings include a route, the failed condition and a specific repair. It checks author/date evidence on cited records (the author's name must appear inside the page's `<main>` when it has one; a name in the site header or footer is not a byline), local preview images, accessible canonicals, language links, search-bot access and eligibility for snippets.
 - The browser runner opens the actual URL returned by `search_portfolio` and calls `get_page_citation` there. The report records result paths, rank and citation validity. It also exercises ordinary JavaScript-enabled and JavaScript-disabled browsing.
 - The report lists new, persistent and resolved issues. When evidence is available, it also identifies a real search or AI landing page without a matching question. Check the source, add a reader question in each relevant language to `scripts/discovery/questions.json`, and run the same updated suite on the prior preview and candidate. An evaluator change starts a new comparison series.
 - Exit 0 means the requested checks passed, 1 indicates actionable findings, and 2 means the strict run could not finish. The general build gate records an unavailable experimental Chrome interface as incomplete and continues. Run `pnpm run discovery:loop` for strict browser acceptance.
@@ -53,3 +53,29 @@ pnpm run discovery:loop --bing-csv /private/bing-pages.csv --start YYYY-MM-DD --
 The next local report includes those observed page-level citations with their dates. Referral sessions count visits, and the Bing report counts displayed citations on its supported surfaces. Local retrieval tests measure whether the expected source is available to the browser agent. Attribution to a site revision needs a verified release date and post-release observations.
 
 See [Google’s search and AI guidance](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide), [OpenAI’s crawler descriptions](https://developers.openai.com/api/docs/bots), [Bing AI Performance](https://www.bing.com/webmasters/help/ai-performance-9f8e7d6c), and the [WebMCP draft](https://webmachinelearning.github.io/webmcp/).
+
+## IndexNow pings after each production deploy
+
+After every successful production deploy, the site submits the public URLs it changed to
+[IndexNow](https://www.indexnow.org/) so Bing, Yandex, Seznam, Naver and the other participating
+engines recrawl them within minutes instead of weeks. Google does not use IndexNow; that is
+expected.
+
+- **What runs when:** `.github/workflows/indexnow.yml` listens to the `deployment_status` event and
+  runs only for a successful `Production` deployment (Vercel's main-branch deploys). It diffs the
+  deployed commit against the previous successful production deployment (falling back to the parent
+  commit) and runs the submission script with a five-minute propagation wait.
+- **Where the key is:** the key lives in a single file, `public/<32-hex-key>.txt`, whose content is
+  exactly the key. The script finds the key from that one file, so the key is not repeated anywhere
+  else. Replace the file to rotate the key.
+- **Run it by hand** — dry run first (prints the payload and makes no network requests):
+
+  ```sh
+  node scripts/discovery/indexnow.mjs --from <previous-sha> --to <deployed-sha>
+  node scripts/discovery/indexnow.mjs --from <previous-sha> --to <deployed-sha> --submit --wait 300
+  ```
+
+- **Confirm submissions:** a `200`/`202` response from `api.indexnow.org` means the payload was
+  accepted. In Bing Webmaster Tools, open the **IndexNow** report to see submitted URLs and their
+  per-engine status; check the workflow's “Submit changed URLs to IndexNow” step for the HTTP status
+  of the latest run.

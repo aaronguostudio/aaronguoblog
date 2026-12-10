@@ -1,6 +1,7 @@
 {
   "portfolio": {
     "keepReading": "继续阅读",
+    "updated": "更新于",
     "siteLinks": "站点链接",
     "intro": "我是 {name}，{lineBreak}做 AI 原生产品。",
     "pageTitle": "Aaron Guo 的 AI 原生产品、写作与短片",
@@ -190,7 +191,7 @@
   },
   "about": {
     "title": "关于我",
-    "description": "构建者、产品负责人、工程师。",
+    "description": "我是 Aaron Guo，产品负责人，也是工程师。我做 AI 原生产品，把真实实验写成手记，也为家人和音乐留出时间。",
     "subtitle": "用 AI 构建，分享真正有效的方法。",
     "bioTitle": "我的故事",
     "bio1": "我是 Aaron——一家金融公司的产品构建者和工程师。白天我带领产品团队，晚上我写代码。我一直是那种想弄清楚事物运作原理，然后把它做得更好的人。",
@@ -309,6 +310,7 @@
   "videos": {
     "title": "视频",
     "description": "在我的 YouTube 频道上观看 AI、打鼓和实验性内容。",
+    "seoDescription": "我在 YouTube 上的三个频道：AI Native Builder 是配合博客文章的播客，Aaron - Drum 记录鼓翻奏和日常练习，Visual And Sound 是 AI 生成视频的实验。",
     "eyebrow": "创作现场",
     "channelLineup": "浏览频道",
     "fullLength": "长视频",
@@ -428,7 +430,7 @@
   "build": {
     "title": "作品",
     "subtitle": "我正在公开构建的工具、实验和 AI 原生系统。",
-    "description": "一个公开的构建实验室，记录我正在发布、测试和学习的项目。",
+    "description": "我在公开构建的项目：企业自动化 Agent Harness Vinci、七个开源 AI Agent 技能、鼓手练习 App DrumNext、浏览器游戏 Orbit Courier，以及更多正在进行的实验。",
     "eyebrow": "项目选集",
     "projectCount": "{count} 个公开项目",
     "projectLabel": "项目",

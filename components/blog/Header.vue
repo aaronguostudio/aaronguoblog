@@ -6,7 +6,8 @@ import { essayDate } from '~/utils/writing'
 // The top of an essay: a margin column with the date, topic, reading time and the
 // other-language and video links, beside the title and cover. On phones the margin
 // column folds into a line above the title and a line of links below it.
-const { locale } = useI18n()
+const { locale, t } = useI18n()
+const localePath = useLocalePath()
 
 interface Props {
   title: string
@@ -15,6 +16,8 @@ interface Props {
   image: string
   alt: string
   date: string
+  updated?: string
+  author?: string
   categories: Array<string>
   /** A kind shown after the date, such as "Note". */
   label?: string
@@ -30,6 +33,8 @@ const props = withDefaults(defineProps<Props>(), {
   image: '',
   alt: '',
   date: '',
+  updated: '',
+  author: 'Aaron Guo',
   categories: () => [],
   label: '',
   readMinutes: 0,
@@ -38,11 +43,20 @@ const props = withDefaults(defineProps<Props>(), {
   translation: null,
 })
 
-const categoryLabels = computed(() =>
-  props.categories.map((category) => getBlogCategoryLabel(category, locale.value)),
+const categoryLinks = computed(() =>
+  props.categories.map((id) => ({ id, label: getBlogCategoryLabel(id, locale.value) })),
 )
 const isoDate = computed(() => toIsoDate(props.date)?.slice(0, 10) || '')
 const displayDate = computed(() => essayDate(props.date, locale.value))
+// A later revision date, shown only when it differs from the publication date.
+const isoUpdated = computed(() => toIsoDate(props.updated)?.slice(0, 10) || '')
+const displayUpdated = computed(() =>
+  isoUpdated.value && isoUpdated.value !== isoDate.value
+    ? essayDate(props.updated, locale.value)
+    : '',
+)
+// The byline names a person; only Aaron's own posts link to the about page.
+const isAaron = computed(() => !props.author || props.author === 'Aaron Guo')
 const readTime = computed(() => {
   if (!props.readMinutes) return ''
   // A no-break space keeps the number with its unit.
@@ -58,8 +72,21 @@ const phrases = computed(() => (props.titlePhrases.length ? props.titlePhrases :
     <div class="wr-head-margin">
       <p class="wr-head-meta">
         <time v-if="displayDate" class="wr-head-date" :datetime="isoDate">{{ displayDate }}</time>
+        <span v-if="displayUpdated">
+          {{ t('portfolio.updated') }} <time :datetime="isoUpdated">{{ displayUpdated }}</time>
+        </span>
+        <NuxtLink v-if="isAaron" class="wr-quiet-link" rel="author" :to="localePath('/about')"
+          >Aaron Guo</NuxtLink
+        >
+        <span v-else>{{ author }}</span>
         <span v-if="label">{{ label }}</span>
-        <span v-for="category in categoryLabels" :key="category">{{ category }}</span>
+        <NuxtLink
+          v-for="category in categoryLinks"
+          :key="category.id"
+          class="wr-quiet-link"
+          :to="localePath(`/categories/${category.id}`)"
+          >{{ category.label }}</NuxtLink
+        >
         <span v-if="readTime">{{ readTime }}</span>
       </p>
       <BlogMediaLinks :translation="translation" :youtube="youtube" :audio="audio" />
