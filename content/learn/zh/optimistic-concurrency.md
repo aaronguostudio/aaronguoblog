@@ -54,7 +54,7 @@ sources:
     url: "https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/BestPractices_OptimisticLocking.html"
 ---
 
-# 乐观并发控制
+## 乐观并发控制
 
 Optimistic Concurrency Control（OCC，乐观并发控制）解决的是一个很容易被低估的问题：两个人读到了同一份记录、分别做了修改，然后在不知情的情况下抹掉了对方的工作。
 

@@ -2,6 +2,8 @@
 import { useI18n } from 'vue-i18n'
 import { youtubeChannels } from '~/data/channels'
 import youtubeData from '~/data/youtube.json'
+import { serializeJsonLd } from '~/utils/article-schema'
+import { VIDEOS_JSONLD_KEY, buildVideoCollectionSchema } from '~/utils/video-schema'
 
 const { t, locale } = useI18n()
 const route = useRoute()
@@ -38,7 +40,7 @@ const { data: premiere } = await useFetch('/api/latest-ai-brief')
 useSectionSeo(
   () => t('videos.title'),
   () => t('videos.description'),
-  '/portfolio/reel/getaway.webp',
+  '/portfolio/reel/getaway-social.jpg',
 )
 
 const chunkSize = 6
@@ -135,6 +137,28 @@ function formatDuration(seconds: number) {
 }
 
 const getVideoUrl = (id: string) => `https://www.youtube.com/watch?v=${id}`
+
+// Every channel's newest videos as structured data; the HTML lists only the default channel.
+useHead(() => {
+  const schema = buildVideoCollectionSchema({
+    path: route.path,
+    locale: locale.value,
+    name: t('videos.title'),
+    description: t('videos.description'),
+    channels: channels.map((channel) => channel.library ?? {}),
+  })
+  return {
+    script: schema
+      ? [
+          {
+            key: VIDEOS_JSONLD_KEY,
+            type: 'application/ld+json',
+            textContent: serializeJsonLd(schema),
+          },
+        ]
+      : [],
+  }
+})
 </script>
 
 <template>
@@ -351,7 +375,7 @@ const getVideoUrl = (id: string) => `https://www.youtube.com/watch?v=${id}`
       <a
         :href="
           locale.startsWith('zh')
-            ? '/aaron-studio-youtube.html?lang=zh'
+            ? '/aaron-studio-youtube-zh.html'
             : '/aaron-studio-youtube.html'
         "
         class="underline underline-offset-4"

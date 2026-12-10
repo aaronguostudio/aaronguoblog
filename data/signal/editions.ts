@@ -31,3 +31,7 @@ export function coverImage(edition: SignalEdition) {
   const cover = edition.cover === 'editorial' ? edition.date : edition.cover
   return '/signal/covers/' + (cover === 'fieldnotes' ? 'plate' : cover) + '.webp'
 }
+
+export function coverSocialImage(edition: SignalEdition) {
+  return coverImage(edition).replace(/\.webp$/, '-social.jpg')
+}

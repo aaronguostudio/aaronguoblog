@@ -4,6 +4,7 @@ import { describe, expect, it } from 'vitest'
 import { seoData } from '../data'
 import {
   ARTICLE_JSONLD_KEY,
+  BREADCRUMB_JSONLD_KEY,
   buildArticleSchema,
   createArticleJsonLdHead,
   serializeJsonLd,
@@ -282,6 +283,65 @@ describe('safe JSON-LD serialization and Unhead head entry', () => {
       inLanguage: 'zh-CN',
       url: 'https://www.aaronguo.com/zh/blogs/test-post',
     })
+  })
+
+  it('adds a BreadcrumbList that ends with the page itself when a trail is given', () => {
+    const head = createArticleJsonLdHead({
+      type: 'BlogPosting',
+      path: '/zh/blogs/pqc-explained/',
+      locale: 'zh',
+      headline: '后量子密码',
+      datePublished: '6th Dec 2026',
+      breadcrumbs: [
+        { name: 'Aaron Guo', path: '/zh' },
+        { name: '写作', path: '/zh/blogs' },
+      ],
+    })
+    expect(head.script.map((entry) => entry.key)).toEqual([ARTICLE_JSONLD_KEY, BREADCRUMB_JSONLD_KEY])
+    expect(JSON.parse(head.script[1].textContent)).toEqual({
+      '@context': 'https://schema.org',
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Aaron Guo', item: 'https://www.aaronguo.com/zh' },
+        { '@type': 'ListItem', position: 2, name: '写作', item: 'https://www.aaronguo.com/zh/blogs' },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: '后量子密码',
+          item: 'https://www.aaronguo.com/zh/blogs/pqc-explained',
+        },
+      ],
+    })
+  })
+
+  it('leaves breadcrumbs out when a crumb is incomplete or the article is not public', () => {
+    const base = {
+      type: 'BlogPosting' as const,
+      path: '/blogs/a',
+      locale: 'en',
+      headline: 'A',
+    }
+    expect(
+      createArticleJsonLdHead({ ...base, breadcrumbs: [{ name: '', path: '/blogs' }] }).script,
+    ).toHaveLength(1)
+    expect(
+      createArticleJsonLdHead({
+        ...base,
+        published: false,
+        breadcrumbs: [{ name: 'Writing', path: '/blogs' }],
+      }).script,
+    ).toEqual([])
+  })
+
+  it('gives every detail page a breadcrumb trail', () => {
+    for (const file of [
+      'pages/blogs/[blog].vue',
+      'pages/notes/[slug].vue',
+      'pages/learn/[slug].vue',
+      'pages/signal/editions/[date].vue',
+    ]) {
+      expect(readFileSync(join(root, file), 'utf8'), file).toMatch(/breadcrumbs: \[/)
+    }
   })
 
   it('emits an empty script array when schema input is null or draft', () => {

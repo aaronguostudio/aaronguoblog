@@ -52,8 +52,9 @@ and select exactly three distinct Notion picks for one theme by their feed IDs.
 Set `cover` to `editorial` and create a new 3:2 illustration based on this issue’s
 headline and picks. Export it as `public/signal/covers/YYYY-MM-DD.webp` for the
 edition date. Keep typography in the page so both languages can share the artwork.
-The importer expects that dated file before it writes the edition. The artwork
-appears on the issue, in the archive and in the issue’s social preview. Use the
+The importer expects that dated file before it writes the edition. It also
+writes `public/signal/covers/YYYY-MM-DD-social.jpg` for the issue’s social
+preview. The WebP artwork appears on the issue and in the archive. Use the
 source record’s primary URL or one of its attached links for `evidence`.
 
 ```sh

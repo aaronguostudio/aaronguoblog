@@ -23,10 +23,11 @@ useSectionSeo(
   () => t('vinciCase.description'),
 )
 const image = new URL(assetPath + '/cover.webp', seoData.mySite).href
+const socialImage = new URL(assetPath + '/cover-social.jpg', seoData.mySite).href
 const url = new URL(localePath('/build/vinci'), seoData.mySite).href
 useSeoMeta({
-  ogImage: image,
-  twitterImage: image,
+  ogImage: socialImage,
+  twitterImage: socialImage,
 })
 useHead(() => ({
   script: [

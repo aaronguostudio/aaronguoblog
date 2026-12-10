@@ -25,7 +25,7 @@ const skills = {
 useSectionSeo(
   () => 'Aaron Skills',
   () => project.value?.description ?? '',
-  project.value.portfolioCover,
+  project.value?.portfolioCover?.replace(/\.webp$/, '-social.jpg'),
 )
 useHead(() => ({
   script: [

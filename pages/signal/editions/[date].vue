@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import '~/assets/css/folio-signal.css'
-import { coverImage, signalEditions } from '~/data/signal/editions'
+import { coverImage, coverSocialImage, signalEditions } from '~/data/signal/editions'
 import { useSeo } from '~/utils/seo'
 import { useArticleJsonLd } from '~/utils/article-schema'
 
@@ -23,7 +23,7 @@ const pagerLabels = computed(() =>
 useSeo({
   title: edition.headline[language.value] + ' · Signal',
   description: edition.intro[language.value],
-  image: coverImage(edition),
+  image: coverSocialImage(edition),
   url: route.path,
   locale: language.value === 'zh' ? 'zh_CN' : 'en_US',
   type: 'article',
@@ -41,6 +41,10 @@ useArticleJsonLd(() => ({
   image: coverImage(edition),
   articleSection: 'Signal',
   isPartOf: { name: 'Signal', path: localePath('/signal/editions') },
+  breadcrumbs: [
+    { name: 'Aaron Guo', path: localePath('/') },
+    { name: t('navigation.signal'), path: localePath('/signal') },
+  ],
   sources: [
     ...edition.items.flatMap((item) => [
       { title: item.title[language.value], url: item.evidence },

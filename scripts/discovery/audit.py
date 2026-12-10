@@ -48,6 +48,8 @@ ACTIONS = {  # stable issue id -> what to fix
     "hreflang-not-reciprocal": "Give this page the same hreflang alternates as the translation that links to it.",
     "og-image-missing": "Add an og:image so shared links and AI citations show a card.",
     "og-image-broken": "Make this og:image URL return 200 with an image/* content type and real image bytes.",
+    "og-image-webp": "Replace this og:image with a JPG or a PNG of at most 600 KB. LinkedIn and Mastodon skip WebP link previews.",
+    "og-image-too-large": "Replace this og:image with a JPG or a PNG of at most 600 KB so preview crawlers do not time out.",
     "catalog-target-broken": "Fix the catalog item's url: it must be a same-site page that returns 200 without redirecting.",
     "catalog-target-not-canonical": "Catalog the canonical, indexable URL of this page.",
     "catalog-target-not-in-sitemap": "Add the catalogued page to the sitemap (or remove the item from the catalog).",
@@ -57,7 +59,7 @@ ACTIONS = {  # stable issue id -> what to fix
     "citation-author-missing": "Add author.name to the page's JSON-LD.",
     "citation-date-mismatch": "Make JSON-LD datePublished agree with the catalog date.",
     "citation-date-not-rendered": "Show the published or updated date on the page in a <time datetime=...> element matching the record.",
-    "citation-byline-not-rendered": "Show the author's name in the page's visible text.",
+    "citation-byline-not-rendered": "Show the author's name as a byline in the page's main content; the site header and footer do not count.",
     "rss-missing": "Advertise a feed for this language with <link rel=alternate type=application/rss+xml>.",
     "rss-self-link": "Set the feed's atom:link rel=self to its own public URL.",
     "rss-item-not-in-catalog": "Feed items must be entries of the same-language catalog; fix the link or the catalog.",
@@ -70,6 +72,21 @@ ACTIONS = {  # stable issue id -> what to fix
     "redirect-offsite": "This same-site address redirects to another site; link the destination directly or fix the redirect.",
 }
 MAGIC = (b"\xff\xd8", b"\x89PNG", b"GIF8", b"RIFF", b"<svg", b"<?xml")
+SOCIAL_IMAGE_LIMIT = 600 * 1024
+
+
+def social_image_issues(path, got):
+    """Issue ids for an og:image that link-preview crawlers skip or time out on."""
+    target = path.split("?", 1)[0].lower()
+    webp = target.endswith(".webp") or got.ctype == "image/webp" or (
+        len(got.body) >= 12 and got.body.startswith(b"RIFF") and got.body[8:12] == b"WEBP")
+    size = got.length if isinstance(got.length, int) and got.length >= 0 else len(got.body)
+    found = []
+    if webp:
+        found.append(("og-image-webp", "WebP og:image"))
+    if size > SOCIAL_IMAGE_LIMIT:
+        found.append(("og-image-too-large", f"{size} bytes is over 600 KB"))
+    return found
 
 
 class Page(HTMLParser):
@@ -79,14 +96,20 @@ class Page(HTMLParser):
         self.meta, self.alternates, self.ids = {}, {}, set()
         self.canonicals, self.og_images, self.feeds, self.links, self.times, self.ld = [], [], [], [], [], []
         self.words, self._tag, self._buf = [], None, []
+        self.main_words, self.mains, self._in_main = [], 0, 0
         self.feed(text)
         self.text = " ".join("".join(self.words).split())
+        # Text inside <main>: where a byline belongs. The site header and footer repeat the name on every page.
+        self.main_text = " ".join("".join(self.main_words).split())
 
     def handle_starttag(self, tag, attrs):
         a = {k: (v or "").strip() for k, v in attrs}
         rel = a.get("rel", "").lower().split()
         if a.get("id"):
             self.ids.add(a["id"])
+        if tag == "main":
+            self.mains += 1
+            self._in_main += 1
         if tag == "html":
             self.lang = a.get("lang")
         elif tag == "meta":
@@ -112,8 +135,12 @@ class Page(HTMLParser):
 
     def handle_data(self, data):
         (self._buf if self._tag else self.words).append(data)
+        if self._in_main and not self._tag:
+            self.main_words.append(data)
 
     def handle_endtag(self, tag):
+        if tag == "main" and self._in_main:
+            self._in_main -= 1
         if self._tag and tag in ("title", "script", "style"):
             data = "".join(self._buf).strip()
             if self._tag == "title" and self.title is None:
@@ -140,8 +167,8 @@ def directives(raw, agent):
 
 
 class Got:
-    def __init__(self, status, ctype="", body=b"", location=None, robots="", err=""):
-        self.status, self.ctype, self.body, self.location, self.err = status, ctype, body, location, err
+    def __init__(self, status, ctype="", body=b"", location=None, robots="", err="", length=None):
+        self.status, self.ctype, self.body, self.location, self.err, self.length = status, ctype, body, location, err, length
         html = status == 200 and ctype == "text/html"
         self.page = Page(body.decode("utf-8", "replace")) if html else None
         self.header_robots = robots
@@ -191,9 +218,20 @@ class Site:
                 with r:
                     ctype = r.headers.get_content_type()
                     text = ctype.startswith("text/") or "json" in ctype or "xml" in ctype
-                    return Got(r.status, ctype, r.read(16 << 20 if text else 512),
+                    try:
+                        length = int(r.headers["Content-Length"])
+                    except (KeyError, ValueError):
+                        length = None
+                    if text:
+                        body = r.read(16 << 20)
+                    else:
+                        # Read a whole modest image so the server can finish. A larger
+                        # declared size is already over the social-preview limit.
+                        cap = 2 << 20
+                        body = r.read(cap if length is None or length > cap else length)
+                    return Got(r.status, ctype, body,
                                r.headers.get("Location") if 300 <= r.status < 400 else None,
-                               r.headers.get("X-Robots-Tag", ""))
+                               r.headers.get("X-Robots-Tag", ""), length=length)
             except (OSError, http.client.HTTPException) as e:
                 failure = type(e).__name__
         return Got(0, err=failure)
@@ -437,6 +475,9 @@ class Audit:
             self.images.add(image[0])
             if got.status != 200 or not got.ctype.startswith("image/") or not (got.body.startswith(MAGIC) or b"ftyp" in got.body[:12]):
                 self.flag("og-image-broken", image[0], f"status {got.status}, content type {got.ctype or 'none'}; first used by {path}")
+            else:
+                for issue, detail in social_image_issues(image[0], got):
+                    self.flag(issue, image[0], f"{detail}; first used by {path}")
 
     def catalog(self, path, lang):
         got = self.site.get(path)
@@ -482,8 +523,9 @@ class Audit:
                 author = next((p.get("name") for p in people if isinstance(p, dict) and p.get("name")), "")
                 if not author:
                     self.flag("citation-author-missing", key, "JSON-LD has no author.name")
-                elif author not in page.text:
-                    self.flag("citation-byline-not-rendered", key, f"'{author}' does not appear in the page text")
+                elif author not in (page.main_text if page.mains else page.text):
+                    where = "inside <main>" if page.mains else "in the page text"
+                    self.flag("citation-byline-not-rendered", key, f"'{author}' does not appear {where}")
                 if date and not str(node.get("datePublished", "")).startswith(date):
                     self.flag("citation-date-mismatch", key, f"catalog {date}, JSON-LD datePublished {node.get('datePublished')}")
                 if str(node.get("inLanguage", "")).split("-")[0] != lang:

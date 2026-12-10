@@ -40,6 +40,24 @@ describe('public reading desk', () => {
     }
   })
 
+  it('writes a JPEG social image beside a dated editorial cover', async () => {
+    const { exportEditionSocialImage } = await import('../scripts/signal/import-edition.mjs')
+    const dir = await mkdtemp(join(tmpdir(), 'signal-social-'))
+    const directory = pathToFileURL(dir + sep)
+    try {
+      await writeFile(
+        new URL(edition.date + '.webp', directory),
+        await readFile(new URL('../public' + coverImage(edition), import.meta.url)),
+      )
+      await exportEditionSocialImage(edition, directory)
+      const jpg = await readFile(new URL(edition.date + '-social.jpg', directory))
+      expect(jpg.subarray(0, 2)).toEqual(Buffer.from([0xff, 0xd8]))
+      expect(jpg.length).toBeLessThanOrEqual(600 * 1024)
+    } finally {
+      await rm(dir, { recursive: true, force: true })
+    }
+  })
+
   it('ships a distinct WebP illustration for each date using the editorial cover', async () => {
     const checksums = new Set()
     for (const issue of signalEditions.filter(issue => issue.cover === 'editorial')) {

@@ -54,7 +54,7 @@ sources:
     url: 'https://www.cfp.net/-/media/files/cfp-board/standards-and-ethics/compliance-resources/cfp-board-tech-guide-questionnaires-checklist.pdf'
 ---
 
-# Monte Carlo Simulation
+## Monte Carlo Simulation
 
 A single forecast makes uncertainty look like a line. Monte Carlo simulation makes it visible as a distribution.
 

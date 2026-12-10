@@ -52,7 +52,7 @@ sources:
     url: 'https://docs.aws.amazon.com/ec2/latest/devguide/ec2-api-idempotency.html'
 ---
 
-# 幂等性
+## 幂等性
 
 Idempotency（幂等性）解决的是分布式系统里最棘手的一类失败：不是明确成功或失败，而是 **unknown outcome（结果未知）**。
 

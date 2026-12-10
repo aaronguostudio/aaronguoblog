@@ -54,7 +54,7 @@ sources:
     url: 'https://doi.org/10.1177/001872088402600402'
 ---
 
-# Progressive Disclosure
+## Progressive Disclosure
 
 Feature-rich products tend to put every capability in front of everyone at once. Each setting may be reasonable, yet the collection makes the most common task harder to begin.
 

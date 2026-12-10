@@ -114,6 +114,8 @@ published: true
 Post content goes here...
 ```
 
+When you materially revise a published post, add `updated:` in the same format as `date`. The post then shows the revision date, and search engines receive it as `dateModified`, `article:modified_time` and the sitemap `lastmod`. Leave it out for posts that have not changed.
+
 ## 📡 Radar 2.0
 
 Radar 2.0 powers `/signal`. It runs `last30days`, normalizes public signals, writes structured records to Turso, and can export an SSG-friendly static snapshot for the blog build.
