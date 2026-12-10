@@ -5,7 +5,6 @@ import { describe, expect, it } from 'vitest'
 const root = process.cwd()
 const blogDetailPages = [
   'pages/blogs/[blog].vue',
-  'pages/blogs/[...blog].vue',
 ]
 const notePage = 'pages/notes/[slug].vue'
 const learnPage = 'pages/learn/[slug].vue'

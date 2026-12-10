@@ -302,7 +302,6 @@ describe('article detail page wiring boundaries', () => {
   it('attaches article JSON-LD only to detail pages and not index pages or shared index components', () => {
     const detailPages = [
       'pages/blogs/[blog].vue',
-      'pages/blogs/[...blog].vue',
       'pages/notes/[slug].vue',
       'pages/learn/[slug].vue',
       'pages/signal/editions/[date].vue',

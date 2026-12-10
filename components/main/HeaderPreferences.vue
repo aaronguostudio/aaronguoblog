@@ -20,9 +20,9 @@ function toggleColorMode() {
     :aria-label="locale === 'zh' ? '显示设置' : 'Display settings'"
   >
     <NuxtLink
-      prefetch-on="interaction"
       v-for="language in languages"
       :key="language.code"
+      prefetch-on="interaction"
       :to="switchLocalePath(language.code)"
       :aria-label="language.name"
       :hreflang="language.code"

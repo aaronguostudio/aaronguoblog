@@ -1,4 +1,5 @@
 <script lang="ts" setup>
+import { BLOG_LIST_FIELDS, blogCollectionFor } from '~/utils/content-fields'
 import { createCategoryCounts, getBlogCategoryLabel } from '~/utils/blog-taxonomy'
 import { useI18n } from 'vue-i18n'
 
@@ -8,8 +9,9 @@ const { t, locale } = useI18n()
  * Query blog posts from the collection corresponding to the current locale
  * Using a static key to ensure it's pre-rendered during build
  */
-const { data } = await useAsyncData('all-categories-page', () =>
-  Promise.all([queryCollection('en').all(), queryCollection('zh').all()]),
+const blogCollection = blogCollectionFor(locale.value)
+const { data } = await useAsyncData(`blog-categories-${blogCollection}`, () =>
+  queryCollection(blogCollection).select(...BLOG_LIST_FIELDS).limit(1000).all(),
 )
 
 /**
@@ -18,9 +20,7 @@ const { data } = await useAsyncData('all-categories-page', () =>
 const allCategories = computed(() => {
   if (!data.value) return new Map()
 
-  // Get the posts for the current locale (index 0 for English, index 1 for Chinese)
-  const localeIndex = locale.value === 'en' ? 0 : 1
-  const posts = data.value[localeIndex].filter(
+  const posts = data.value.filter(
     (article) => !import.meta.env.PROD || article.meta.published === true,
   )
 

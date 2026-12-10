@@ -57,6 +57,16 @@ const displayDate = computed(() =>
     <h1 class="folio-title">{{ title }}</h1>
 
     <!-- Feature image, in its original colours, only when the post provides one -->
-    <img v-if="image && image !== '#'" :src="image" :alt="alt" class="wr-cover" />
+    <!-- The cover is the largest thing on first paint: load it first, resized for the column. -->
+    <NuxtImg
+      v-if="image && image !== '#'"
+      :src="image"
+      :alt="alt"
+      class="wr-cover"
+      sizes="xs:100vw md:768px"
+      loading="eager"
+      fetchpriority="high"
+      preload
+    />
   </header>
 </template>

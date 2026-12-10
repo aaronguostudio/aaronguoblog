@@ -31,7 +31,7 @@
     "newsletter:draft": "node scripts/newsletter/draft.js",
     "test": "vitest",
     "test:deployment": "node --test scripts/test-deployment-policy.mjs",
-    "verify:local": "pnpm run test:deployment && pnpm run verify:blog-catalog && python3 -B -m unittest discover -s scripts/discovery && pnpm exec vitest run --maxWorkers=2 --minWorkers=1 && pnpm run lint && pnpm run build --verify-discovery",
+    "verify:local": "pnpm run test:deployment && pnpm run verify:blog-catalog && python3 -B -m unittest discover -s scripts/discovery && pnpm exec vitest run --maxWorkers=2 --minWorkers=1 && pnpm run lint && pnpm run build --verify-discovery && node scripts/verify-page-weight.mjs",
     "verify:static": "pnpm run verify:local && pnpm run generate",
     "youtube:fetch": "node scripts/fetch-youtube-data.js",
     "discovery:loop": "python3 -B scripts/discovery/run.py",

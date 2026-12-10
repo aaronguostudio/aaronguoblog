@@ -133,7 +133,7 @@ useScrollDepthTracking(normalizedRoutePath.value)
           :alt="concept.cardImageAlt || concept.title"
           width="1080"
           height="1350"
-          sizes="(max-width: 700px) 70vw, 240px"
+          sizes="sm:70vw md:240px"
           format="webp"
           quality="80"
           loading="lazy"

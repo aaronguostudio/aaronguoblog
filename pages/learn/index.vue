@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { LEARN_LIST_FIELDS } from '~/utils/content-fields'
 import type { LearnContentItem } from '~/utils/learn'
 import { filterLearn, prepareLearn } from '~/utils/learn'
 import { useSeo } from '~/utils/seo'
@@ -10,13 +11,14 @@ const query = ref('')
 const selectedDomain = ref('all')
 const searchInput = ref<HTMLInputElement | null>(null)
 
-const { data } = await useAsyncData('all-learn-concepts', () =>
-  Promise.all([queryCollection('learnEn').all(), queryCollection('learnZh').all()]),
+const learnCollection = locale.value === 'zh' ? 'learnZh' : 'learnEn'
+const { data } = await useAsyncData(`learn-concepts-${learnCollection}`, () =>
+  queryCollection(learnCollection).select(...LEARN_LIST_FIELDS).all(),
 )
 
 const concepts = computed(() => {
   if (!data.value) return []
-  const items = data.value[locale.value === 'zh' ? 1 : 0] as unknown as LearnContentItem[]
+  const items = data.value as unknown as LearnContentItem[]
   return prepareLearn(items, { includeDrafts: process.env.NODE_ENV !== 'production' })
 })
 

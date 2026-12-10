@@ -105,8 +105,8 @@ describe('Builder Notes surface', () => {
     const detailPage = readFileSync(join(root, 'pages', 'notes', '[slug].vue'), 'utf8')
     const homePage = readFileSync(join(root, 'pages', 'index.vue'), 'utf8')
 
-    expect(indexPage).toContain("queryCollection('notesEn')")
-    expect(indexPage).toContain("queryCollection('notesZh')")
+    expect(indexPage).toContain("locale.value === 'zh' ? 'notesZh' : 'notesEn'")
+    expect(indexPage).toContain('queryCollection(notesCollection).select(...NOTE_LIST_FIELDS)')
     expect(detailPage).toContain('.path(normalizedRoutePath.value)')
     expect(detailPage).toContain('<ContentRenderer')
     expect(detailPage).toContain("type: 'article'")

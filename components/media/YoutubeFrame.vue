@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { useScriptTag } from '@vueuse/core'
+import { useIntersectionObserver, useScriptTag } from '@vueuse/core'
 
 type Player = { mute(): void; unMute(): void; destroy(): void }
 interface YouTubeAPI {
@@ -28,7 +28,20 @@ watchEffect(() => {
   else readyPlayer.value?.mute()
 })
 
-onMounted(async () => {
+// Neither the player nor YouTube's API script loads until the video is close to view.
+let connected = false
+const { stop: stopWatchingFrame } = useIntersectionObserver(
+  frame,
+  ([entry]) => {
+    if (!entry?.isIntersecting || connected) return
+    connected = true
+    stopWatchingFrame()
+    connectPlayer()
+  },
+  { rootMargin: '600px 0px' },
+)
+
+async function connectPlayer() {
   try {
     await load()
   } catch {
@@ -46,10 +59,10 @@ onMounted(async () => {
       },
     })
   })
-})
+}
 onUnmounted(() => player?.destroy())
 </script>
 
 <template>
-  <iframe ref="frame" :src="playerUrl" referrerpolicy="strict-origin-when-cross-origin" />
+  <iframe ref="frame" :src="playerUrl" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" />
 </template>

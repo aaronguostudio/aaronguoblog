@@ -126,7 +126,7 @@ useScrollDepthTracking(normalizedRoutePath.value)
             :alt="note.alt || noteTitle"
             width="1536"
             height="864"
-            sizes="(max-width: 767px) 100vw, 672px"
+            sizes="xs:100vw md:672px"
             format="webp"
             quality="82"
             preload

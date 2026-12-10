@@ -1,5 +1,6 @@
 {
   "portfolio": {
+    "keepReading": "Keep reading",
     "siteLinks": "More site links",
     "intro": "I’m {name}. {lineBreak}I build AI-native products.",
     "pageTitle": "Aaron Guo — AI-native products, writing, and films",
@@ -81,7 +82,7 @@
     "title": "Writing",
     "pageDescription": "Thoughts on AI-native systems, product execution, and building in public",
     "description": "Here you will find all the blog posts I have written & published on this site.",
-    "tableOfContent": "Table Of Content",
+    "tableOfContent": "Table of Contents",
     "filterByTopic": "Filter by Topic",
     "searchPlaceholder": "Search blogs by title, description, or tags...",
     "filterAndSearch": "Filter & search",

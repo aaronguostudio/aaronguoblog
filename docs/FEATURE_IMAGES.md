@@ -67,7 +67,6 @@ The layout will automatically adjust to show a clean, text-focused design.
 Feature images are displayed in:
 1. **Blog Detail Page** (`BlogHeader` component) - Large hero image at the top
 2. **Blog List Page** (`ArchiveCard` component) - Thumbnail on the left side
-3. **Featured/Recent Posts** (`BlogCard` component) - Top banner image
 
 ## Image Recommendations
 
@@ -104,10 +103,8 @@ Images are only shown when:
 
 ### Components Modified
 - `pages/blogs/[blog].vue` - Blog detail page data
-- `pages/blogs/[...blog].vue` - Blog detail page data (catch-all route)
 - `components/blog/Header.vue` - Blog detail header with hero image
 - `components/archive/card.vue` - Blog list card with thumbnail
-- `components/blog/card.vue` - Featured/recent post card
 
 ## Tips
 

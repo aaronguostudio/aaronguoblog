@@ -4,6 +4,8 @@ import { navbarData, seoData } from '~/data'
 import { getBlogCategories, getBlogCategoryLabel } from '~/utils/blog-taxonomy'
 import { toIsoDate } from '~/utils/date'
 import { useArticleJsonLd } from '~/utils/article-schema'
+import { BLOG_LIST_FIELDS, blogCollectionFor } from '~/utils/content-fields'
+import { pickRelatedPosts } from '~/utils/related-posts'
 
 // Define a custom page name to avoid route name conflicts
 definePageMeta({
@@ -52,6 +54,19 @@ if (error.value) throw error.value
 if (!articles.value || (import.meta.env.PROD && articles.value.meta?.published === false)) {
   throw createError({ statusCode: 404, statusMessage: 'Article not found' })
 }
+
+// Three posts to read next, chosen at build time so the payload carries only those three.
+const { data: relatedPosts } = await useAsyncData(
+  `blog-related-${route.path}`,
+  async () => {
+    const posts = await queryCollection(blogCollectionFor(locale.value))
+      .select(...BLOG_LIST_FIELDS)
+      .limit(1000)
+      .all()
+    return pickRelatedPosts(posts, contentPath.value, locale.value)
+  },
+  { watch: [() => route.path] },
+)
 
 const data = computed<BlogPost>(() => {
   const meta = articles?.value?.meta as unknown as BlogPost
@@ -182,10 +197,27 @@ useArticleJsonLd(() => {
             </template>
           </ContentRenderer>
         </div>
+
+        <div class="wr-subscribe">
+          <NewsletterSignup variant="inline" />
+        </div>
+
+        <section v-if="relatedPosts?.length" class="wr-next" aria-labelledby="wr-next-heading">
+          <h2 id="wr-next-heading" class="folio-meta">{{ t('portfolio.keepReading') }}</h2>
+          <ul>
+            <li v-for="post in relatedPosts" :key="post.path">
+              <NuxtLink class="wr-next-link" :to="post.path">
+                <time :datetime="toIsoDate(post.date)">{{ post.date }}</time>
+                <strong>{{ post.title }}</strong>
+                <span>{{ post.description }}</span>
+              </NuxtLink>
+            </li>
+          </ul>
+        </section>
       </article>
 
       <aside class="wr-rail">
-        <BlogToc />
+        <BlogToc :links="articles?.body?.toc?.links" />
         <BlogMediaLinks :youtube="data.youtube" :audio="data.audio" />
       </aside>
     </div>

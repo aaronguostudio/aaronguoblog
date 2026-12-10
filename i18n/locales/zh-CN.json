@@ -1,5 +1,6 @@
 {
   "portfolio": {
+    "keepReading": "继续阅读",
     "siteLinks": "站点链接",
     "intro": "我是 {name}，{lineBreak}做 AI 原生产品。",
     "pageTitle": "Aaron Guo 的 AI 原生产品、写作与短片",
