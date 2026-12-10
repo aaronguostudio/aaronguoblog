@@ -11,6 +11,7 @@ definePageMeta({
 
 const route = useRoute()
 const { locale, t } = useI18n()
+const localePath = useLocalePath()
 const switchLocalePath = useSwitchLocalePath()
 
 const collection = computed(() => (locale.value === 'zh' ? 'notesZh' : 'notesEn'))
