@@ -172,7 +172,7 @@ describe('Build projects content', () => {
     expect(buildPage).toContain(':id="project.slug"')
   })
 
-  it('uses a featured-first, alternating project dossier layout without status badges', () => {
+  it('uses a featured-first layout: two alternating lead features, then a project grid', () => {
     const buildPage = readFileSync(join(root, 'pages', 'build.vue'), 'utf8')
 
     expect(projectData).toContain('featured?: boolean')
@@ -182,7 +182,7 @@ describe('Build projects content', () => {
       /a\.featured !== b\.featured[\s\S]*?return a\.featured \? -1 : 1/,
     )
     expect(buildPage).toContain('build-project-list')
-    expect(buildPage).toContain('build-project-dossier')
+    expect(buildPage).toContain('const LEAD_COUNT = 2')
     expect(projectData).toContain("layout?: 'copy-media' | 'media-copy'")
     expect(buildPage).toContain('build-project-dossier--copy-media')
     expect(buildPage).toContain('build-project-dossier--media-copy')
@@ -190,9 +190,12 @@ describe('Build projects content', () => {
     expect(buildPage).toContain("project.layout === 'media-copy'")
     expect(buildPage).toContain('build-project-media')
     expect(buildPage).toContain('build-project-copy')
-    expect(buildPage).toMatch(/\.build-project-list\s*\{[\s\S]*?gap:\s*clamp\(/)
-    expect(buildPage).toMatch(/\.build-project-dossier\s*\{[\s\S]*?grid-template-columns:/)
-    expect(buildPage).toMatch(/\.build-project-dossier--media-copy\s*\.build-project-media\s*\{[\s\S]*?translateY/)
+    expect(buildPage).toMatch(
+      /\.build-project-list\s*\{[\s\S]*?grid-template-columns:\s*repeat\(auto-fit, minmax\(min\(25rem, 100%\), 1fr\)\)/,
+    )
+    expect(buildPage).toMatch(
+      /\.build-project-dossier--copy-media > \.build-project-media\s*\{[\s\S]*?order:\s*2/,
+    )
     expect(buildPage).not.toContain("t('build.shipped')")
     expect(buildPage).not.toContain("t('build.building')")
     expect(buildPage).not.toContain('animate-ping')
@@ -206,23 +209,16 @@ describe('Build projects content', () => {
     expect(buildPage).toContain('rel="noopener noreferrer"')
   })
 
-  it('keeps the Build intro compact and separates mobile project dossiers', () => {
+  it('separates Build features with rules and keeps the intro on the shared page scale', () => {
     const buildPage = readFileSync(join(root, 'pages', 'build.vue'), 'utf8')
 
-    expect(buildPage).toContain('padding-top: clamp(2.75rem, 4vw, 4.25rem);')
-    expect(buildPage).toContain('padding-bottom: clamp(1.75rem, 2.75vw, 2.75rem);')
-    expect(buildPage).not.toContain('padding-top: clamp(4rem, 7vw, 6.5rem);')
-    expect(buildPage).toContain('padding-block: clamp(2.25rem, 3.5vw, 3.25rem);')
+    expect(buildPage).toContain('<header class="folio-page-head build-intro">')
+    expect(buildPage).toMatch(/\.build-intro\s*\{[\s\S]*?border-bottom:\s*0;/)
     expect(buildPage).toMatch(
-      /@media \(max-width: 1023px\) \{[\s\S]*?\.build-project-list\s*\{[\s\S]*?gap:\s*0;[\s\S]*?padding-block:\s*0;/,
+      /\.build-lead \+ \.build-lead,\s*\.build-more-title\s*\{[\s\S]*?border-top:\s*1px solid var\(--folio-rule\);/,
     )
-    expect(buildPage).toContain('.build-project + .build-project')
-    expect(buildPage).toContain('border-top: 1px solid var(--build-line-strong);')
-    expect(buildPage).toContain('padding-block: 1.25rem 1.75rem;')
     expect(buildPage).toMatch(
-      /@media \(max-width: 1023px\) \{[\s\S]*?\.build-project-dossier\s*\{[\s\S]*?gap:\s*0\.875rem;/,
+      /@media \(max-width: 640px\) \{[\s\S]*?\.build-project-list\s*\{[\s\S]*?row-gap:\s*2\.5rem;/,
     )
-    expect(buildPage).toContain('.build-project-copy > .mt-9')
-    expect(buildPage).toContain('margin-top: 1.5rem;')
   })
 })

@@ -1,7 +1,7 @@
 <script lang="ts" setup>
 import { BLOG_LIST_FIELDS, blogCollectionFor } from '~/utils/content-fields'
 import type { BlogPost } from '@/types/blog'
-import { sortBlogPosts } from '~/utils/blog-order'
+import { buildWritingEntries, groupByYear, yearSummary } from '~/utils/writing'
 import {
   getBlogCategories,
   getBlogCategoryLabel,
@@ -47,7 +47,10 @@ const categoryTitle = computed(() =>
  */
 const blogCollection = blogCollectionFor(locale.value)
 const { data } = await useAsyncData(`blog-category-posts-${blogCollection}`, () =>
-  queryCollection(blogCollection).select(...BLOG_LIST_FIELDS).limit(1000).all(),
+  queryCollection(blogCollection)
+    .select(...BLOG_LIST_FIELDS)
+    .limit(1000)
+    .all(),
 )
 
 /**
@@ -76,25 +79,21 @@ const formattedData = computed(() => {
     const contentPath = article.path
     const blogSlug = contentPath.replace(`/blogs/${locale.value}/`, '')
 
-    // Create the localized URL path
-    const localePath = locale.value === 'en' ? `/blogs/${blogSlug}` : `/zh/blogs/${blogSlug}`
-
+    // Locale-free path: the archive row passes it through localePath.
     return {
       sourceId: article.id,
-      path: localePath,
-      title: article.title || 'no-title available',
-      description: article.description || 'no-description available',
+      path: `/blogs/${blogSlug}`,
+      title: article.title || '',
+      description: article.description || '',
       image: meta.image || '',
-      alt: meta.alt || 'no alter data available',
-      ogImage: meta.ogImage || '/blogs-img/blog.jpg',
-      date: meta.date || 'not-date-available',
+      date: meta.date || '',
       categories: getBlogCategories(meta),
       tags: meta.tags || [],
-      published: meta.published || false,
     }
   })
 
-  return sortBlogPosts(cards)
+  // Same rows, order and year groups as the Writing archive.
+  return groupByYear(buildWritingEntries(cards, []))
 })
 
 const description = computed(() =>
@@ -106,28 +105,27 @@ useSectionSeo(
   () => categoryTitle.value,
   () => description.value,
 )
-
 </script>
 
 <template>
   <main class="folio-page wr-page">
     <CategoryTopic />
-    <div v-if="formattedData.length" class="wr-list">
-      <ArchiveCard
-        v-for="post in formattedData"
-        :key="post.path"
-        :path="post.path"
-        :title="post.title"
-        :date="post.date"
-        :description="post.description"
-        :image="post.image"
-        :alt="post.alt"
-        :og-image="post.ogImage"
-        :categories="post.categories"
-        :tags="post.tags"
-        :published="post.published"
-      />
-    </div>
+    <template v-if="formattedData.length">
+      <section
+        v-for="group in formattedData"
+        :key="group.year"
+        class="wr-year-group"
+        :aria-labelledby="`wr-year-${group.year}`"
+      >
+        <div class="wr-year-head">
+          <h2 :id="`wr-year-${group.year}`">{{ group.year }}</h2>
+          <p>{{ yearSummary(group.essays, group.notes, locale) }}</p>
+        </div>
+        <ol class="wr-entries">
+          <BlogListRow v-for="entry in group.entries" :key="entry.path" :entry="entry" />
+        </ol>
+      </section>
+    </template>
     <BlogEmpty v-else />
   </main>
 </template>

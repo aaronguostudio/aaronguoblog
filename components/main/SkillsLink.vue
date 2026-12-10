@@ -12,35 +12,21 @@ const { t, locale } = useI18n()
     target="_blank"
     rel="noopener noreferrer"
     :title="t('navigation.opensInNewTab')"
-    class="skills-link inline-flex items-center justify-center rounded-full py-0.5 align-middle"
+    class="skills-link"
   >
-    <span class="skills-tag">{{ t('navigation.skills') }}</span>
+    <span lang="en">{{ t('navigation.skills') }}</span><MainExternalMark :size="11" />
     <span class="sr-only">({{ t('navigation.opensInNewTab') }})</span>
   </a>
 </template>
 
 <style scoped>
-.skills-tag {
+.skills-link {
   display: inline-flex;
   align-items: center;
-  min-height: 1.375rem;
-  padding-inline: 0.55rem;
-  border: 1px solid color-mix(in srgb, var(--folio-highlight) 20%, var(--folio-rule));
-  border-radius: inherit;
-  background-color: color-mix(in srgb, var(--folio-highlight) 5%, var(--folio-bg));
-  color: color-mix(in srgb, var(--folio-highlight) 30%, var(--folio-ink));
-  font-size: 0.75rem;
-  font-weight: 600;
-  line-height: 1;
+  gap: 0.25rem;
+  min-height: 2.75rem;
 }
-.skills-link:is(:hover, :focus-visible) .skills-tag {
-  border-color: color-mix(in srgb, var(--folio-highlight) 55%, var(--folio-rule));
-  background-color: color-mix(in srgb, var(--folio-highlight) 11%, var(--folio-bg));
-}
-@media (pointer: coarse) {
-  .skills-link {
-    min-width: 2.75rem;
-    min-height: 2.75rem;
-  }
+.skills-link :deep(.folio-external) {
+  stroke-width: 1.4;
 }
 </style>

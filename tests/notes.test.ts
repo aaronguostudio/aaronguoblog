@@ -116,7 +116,9 @@ describe('Builder Notes surface', () => {
     expect(detailPage).toContain('encodeURIComponent(xShareUrl.value)')
     expect(detailPage).toContain('navigator.clipboard.writeText(linkedInShareText.value)')
     expect(detailPage).toContain('@click="copyLinkedInCaption"')
-    expect(homePage).toContain('<MainNotes />')
+    // Notes now appear inside the home Writing list (merged by date), not in their own block.
+    expect(homePage).toContain('<MainWriting />')
+    expect(homePage).not.toContain('<MainNotes />')
   })
 
   it('keeps the archive text-first and shows the original illustration on the detail page', () => {
@@ -127,7 +129,10 @@ describe('Builder Notes surface', () => {
     expect(config).toContain('image: z.string().optional()')
     expect(config).toContain('alt: z.string().optional()')
     expect(archiveCard).not.toMatch(/<(?:NuxtImg|img)\b/i)
-    expect(detailPage).toContain('quality="82"')
-    expect(detailPage).toContain('preload')
+    // The detail page uses the essay header, which shows the illustration as an eager, preloaded cover.
+    const articleHeader = readFileSync(join(root, 'components', 'blog', 'Header.vue'), 'utf8')
+    expect(detailPage).toContain(':image="note?.image || \'\'"')
+    expect(articleHeader).toContain('class="wr-cover"')
+    expect(articleHeader).toContain('preload')
   })
 })

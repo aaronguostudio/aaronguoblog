@@ -1,5 +1,6 @@
 import { fileURLToPath } from 'node:url'
 import { seoData } from './data'
+import rehypeFolioProse from './utils/markdown/folio-prose'
 
 const standaloneTranslations = [
   ['/riemann/zeros.html', '/riemann/zeros-zh.html'],
@@ -66,7 +67,16 @@ export default defineNuxtConfig({
       viewport: 'width=device-width,initial-scale=1',
       title: seoData.title,
       titleTemplate: `%s | Aaron Guo`,
-      link: [{ rel: 'describedby', type: 'text/plain', href: '/llms.txt' }],
+      link: [
+        { rel: 'describedby', type: 'text/plain', href: '/llms.txt' },
+        // Newsreader italic sets the name signature (--folio-serif); nothing else loads a web font.
+        { rel: 'preconnect', href: 'https://fonts.googleapis.com' },
+        { rel: 'preconnect', href: 'https://fonts.gstatic.com', crossorigin: '' },
+        {
+          rel: 'stylesheet',
+          href: 'https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@1,6..72,400..600&display=swap',
+        },
+      ],
       script: [
         { type: 'module', src: '/portfolio-tools.js' },
         {
@@ -168,6 +178,15 @@ export default defineNuxtConfig({
       markdown: {
         highlight: {
           theme: 'dracula',
+        },
+        // Typographic quotes, table row headers and numeric columns, Prompt blocks.
+        // Bump `version` when the plugin changes so cached parses are rebuilt.
+        rehypePlugins: {
+          'folio-prose': {
+            instance: rehypeFolioProse,
+            src: fileURLToPath(new URL('./utils/markdown/folio-prose.ts', import.meta.url)),
+            options: { version: 3 },
+          },
         },
       },
     },

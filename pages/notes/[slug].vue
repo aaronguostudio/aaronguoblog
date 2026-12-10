@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { seoData } from '~/data'
-import { formatNoteDate, formatNoteNumber } from '~/utils/notes'
+import { smartQuotes } from '~/utils/markdown/smart-quotes'
+import { bodyText, chinesePhrases, readingMinutes } from '~/utils/writing'
 import { useSeo } from '~/utils/seo'
 import { useArticleJsonLd } from '~/utils/article-schema'
 
@@ -11,6 +12,7 @@ definePageMeta({
 const route = useRoute()
 const { locale, t } = useI18n()
 const localePath = useLocalePath()
+const switchLocalePath = useSwitchLocalePath()
 
 const collection = computed(() => (locale.value === 'zh' ? 'notesZh' : 'notesEn'))
 const normalizedRoutePath = computed(() => route.path.replace(/\/+$/, '') || '/')
@@ -32,10 +34,35 @@ const noteTitle = computed(() => note.value?.title || '')
 const noteDescription = computed(() => note.value?.description || note.value?.summary || '')
 const noteDate = computed(() => note.value?.date || '')
 const noteTopics = computed(() => note.value?.topics || [])
-const noteNumber = computed(() => formatNoteNumber(note.value?.number))
 const socialImage = computed(() => note.value?.socialImage || note.value?.image || '/social/aaron-guo-midnight-v1.jpg')
-const formattedDate = computed(() =>
-  formatNoteDate(noteDate.value, locale.value === 'zh' ? 'zh-CN' : 'en-US'),
+// Notes use the essay template: the margin column, the 36rem measure, the same end.
+const readMinutes = computed(() => readingMinutes(bodyText(note.value?.body)))
+const otherLocale = computed(() => (locale.value === 'zh' ? 'en' : 'zh'))
+const { data: translationExists } = await useAsyncData(
+  `builder-note-translation-${normalizedRoutePath.value}`,
+  async () => {
+    const slug = normalizedRoutePath.value.split('/').pop()
+    const other = await queryCollection(otherLocale.value === 'zh' ? 'notesZh' : 'notesEn')
+      .path(otherLocale.value === 'zh' ? `/zh/notes/${slug}` : `/notes/${slug}`)
+      .select('path', 'published')
+      .first()
+    return Boolean(other) && (process.env.NODE_ENV !== 'production' || other?.published === true)
+  },
+  { watch: [normalizedRoutePath] },
+)
+const translation = computed(() =>
+  translationExists.value
+    ? {
+        to: switchLocalePath(otherLocale.value),
+        lang: otherLocale.value,
+        label: otherLocale.value === 'zh' ? '中文版' : 'English',
+      }
+    : null,
+)
+const { data: titlePhrases } = await useAsyncData(
+  `builder-note-title-${normalizedRoutePath.value}`,
+  async () => (locale.value === 'zh' && note.value?.title ? chinesePhrases(note.value.title) : []),
+  { watch: [normalizedRoutePath] },
 )
 const canonicalUrl = computed(() => `${seoData.mySite}${normalizedRoutePath.value}`)
 const xShareUrl = computed(() => {
@@ -109,67 +136,55 @@ useScrollDepthTracking(normalizedRoutePath.value)
 
 <template>
   <main class="folio-page wr-page">
-    <NuxtLink class="folio-back" :to="localePath('/notes')">
-      <span aria-hidden="true">←</span> {{ t('notes.back') }}
-    </NuxtLink>
+    <article class="wr-article wr-note-article">
+      <BlogHeader
+        :title="smartQuotes(noteTitle)"
+        :title-phrases="titlePhrases || []"
+        :image="note?.image || ''"
+        :alt="note?.alt || noteTitle"
+        :date="noteDate"
+        :categories="[]"
+        :label="t('notes.noteLabel')"
+        :read-minutes="readMinutes"
+        :translation="translation"
+      />
 
-    <article class="wr-note-page">
-      <div class="folio-meta wr-note-margin">
-        <span>{{ t('notes.noteLabel') }} {{ noteNumber }}</span>
-        <NuxtLink class="wr-quiet-link" rel="author" :to="localePath('/about')">Aaron Guo</NuxtLink>
-        <time :datetime="noteDate">{{ formattedDate }}</time>
-        <span v-for="topic in noteTopics" :key="topic">{{ topic }}</span>
-      </div>
-
-      <div class="wr-note-main">
-        <h1 class="folio-title">{{ noteTitle }}</h1>
-        <p v-if="note?.hook" class="wr-note-lede">{{ note.hook }}</p>
-
-        <figure v-if="note?.image">
-          <NuxtImg
-            :src="note.image"
-            :alt="note.alt || noteTitle"
-            width="1536"
-            height="864"
-            sizes="xs:100vw md:672px"
-            format="webp"
-            quality="82"
-            preload
-          />
-        </figure>
-
-        <div class="folio-prose wr-note-body prose prose-zinc max-w-none dark:prose-invert">
-          <ContentRenderer v-if="note" :value="note" />
-        </div>
-
-        <footer class="wr-note-end">
-          <p>{{ t('notes.closing') }}</p>
-          <div class="wr-share">
-            <a
-              :href="shareOnXUrl"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="wr-link"
-              :aria-label="t('notes.shareOnX')"
-            >
-              <Icon name="simple-icons:x" aria-hidden="true" />
-              X
-            </a>
-            <a
-              :href="shareOnLinkedInUrl"
-              target="_blank"
-              rel="noopener noreferrer"
-              :title="t('notes.copyAndShareOnLinkedIn')"
-              class="wr-link"
-              :aria-label="t('notes.copyAndShareOnLinkedIn')"
-              @click="copyLinkedInCaption"
-            >
-              <Icon name="mdi:linkedin" aria-hidden="true" />
-              LinkedIn
-              <Icon name="heroicons:clipboard-document" aria-hidden="true" />
-            </a>
+      <div class="wr-article-grid">
+        <div class="wr-article-main">
+          <p v-if="note?.hook" class="wr-note-lede">{{ smartQuotes(note.hook) }}</p>
+          <div class="folio-prose wr-body prose prose-zinc max-w-none dark:prose-invert">
+            <ContentRenderer v-if="note" :value="note" />
           </div>
-        </footer>
+
+          <footer class="wr-after">
+            <p class="wr-after-name folio-signature" lang="en">Aaron Guo</p>
+            <p class="wr-after-line">{{ t('notes.closing') }}</p>
+            <div class="wr-after-actions">
+              <a
+                :href="shareOnXUrl"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="wr-after-link"
+                :aria-label="t('notes.shareOnX')"
+              >
+                <Icon name="simple-icons:x" aria-hidden="true" />
+                <span class="wr-after-link-text">X</span>
+              </a>
+              <a
+                :href="shareOnLinkedInUrl"
+                target="_blank"
+                rel="noopener noreferrer"
+                :title="t('notes.copyAndShareOnLinkedIn')"
+                class="wr-after-link"
+                :aria-label="t('notes.copyAndShareOnLinkedIn')"
+                @click="copyLinkedInCaption"
+              >
+                <Icon name="mdi:linkedin" aria-hidden="true" />
+                <span class="wr-after-link-text">LinkedIn</span>
+              </a>
+            </div>
+          </footer>
+        </div>
       </div>
     </article>
   </main>

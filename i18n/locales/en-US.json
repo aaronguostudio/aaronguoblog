@@ -5,15 +5,15 @@
     "siteLinks": "More site links",
     "intro": "I’m {name}. {lineBreak}I build AI-native products.",
     "pageTitle": "Aaron Guo — AI-native products, writing, and films",
-    "interests": "I play drums and make short films. I also built a game set above the clouds.",
-    "current": "I’m working on {vinci}, a Mac app for handing repeat tasks to AI.",
+    "interests": "I play drums and make short films. {lineBreak}I\u00a0also built a game set above the clouds.",
+    "current": "I’m working on {vinci}, a\u00a0Mac\u00a0app {lineBreak}for handing repeat tasks to AI.",
     "writingLine": "When building something changes my mind, I {essays}.",
     "readMyWriting": "write about it",
     "interestLinks": "My work and interests",
-    "drums": "Drum cover · The Blue Stones",
+    "drums": "Drum cover of The Blue Stones",
     "films": "Short film",
-    "jazzSession": "Drum session · Jazz",
-    "faintCover": "Drum cover · Linkin Park",
+    "jazzSession": "Jazz drum session",
+    "faintCover": "Drum cover of Linkin Park",
     "watchRecording": "Watch {title}",
     "playWithSound": "Play {title} with sound",
     "drumLink": "Watch my drum cover of Black Holes",
@@ -24,7 +24,7 @@
     "allWriting": "All essays",
     "notes": "Notes",
     "allNotes": "All notes",
-    "contact": "Product conversations & collaborations",
+    "contact": "Product conversations and collaborations",
     "contactText": "Have a product idea or a project in mind? {email} or find me on {linkedin}.",
     "email": "Email me",
     "meta": "I build AI-native products like Vinci, play drums, and make short films. Here are my projects and what I’ve learned building them.",
@@ -37,8 +37,24 @@
     "vinciLink": "Explore Vinci",
     "playPreview": "Play {title} preview",
     "pausePreview": "Pause {title} preview",
-    "previousPanel": "Previous panel",
-    "nextPanel": "Next panel"
+    "previousPanel": "Previous piece",
+    "nextPanel": "Next piece",
+    "introduction": "Introduction",
+    "pieceLabel": "{title}, {kind}",
+    "reelPieces": "Pieces in the reel",
+    "openSource": "Open source",
+    "iosApp": "iPhone and iPad app",
+    "allProjects": "All {count} projects",
+    "writingDeck": "Essays and notes, newest first.",
+    "writingArchives": "Writing archives",
+    "allEssays": "All {count} essays",
+    "allNotesCount": "All {count} notes",
+    "essayLabel": "Essay",
+    "noteLabel": "Note",
+    "allEditions": "All {count} editions",
+    "allVideos": "All videos",
+    "opensYouTube": "Opens YouTube",
+    "opensLinkedIn": "(opens LinkedIn)"
   },
   "home": {
     "latestBrief": "The AI Brief · Latest episode",
@@ -69,23 +85,28 @@
     "about": "About",
     "drum": "Drum",
     "build": "Build",
-    "skills": "skills",
+    "skills": "Skills",
     "opensInNewTab": "Opens in a new tab",
     "videos": "Videos",
     "language": "Language",
     "categories": "Categories",
-    "signal": "Signal"
+    "signal": "Signal",
+    "mainNav": "Main",
+    "menu": "Menu",
+    "toggleTheme": "Toggle dark mode",
+    "lightMode": "Switch to light mode",
+    "darkMode": "Switch to dark mode"
   },
   "og": {
     "homeTitle": "Aaron Guo"
   },
   "blogs": {
     "title": "Writing",
-    "pageDescription": "Thoughts on AI-native systems, product execution, and building in public",
+    "pageDescription": "Essays and notes on AI-native systems, product work and building in public.",
     "description": "Here you will find all the blog posts I have written & published on this site.",
-    "tableOfContent": "Table of Contents",
+    "tableOfContent": "On this page",
     "filterByTopic": "Filter by Topic",
-    "searchPlaceholder": "Search blogs by title, description, or tags...",
+    "searchPlaceholder": "Search essays and notes",
     "filterAndSearch": "Filter & search",
     "filterDialogTitle": "Filter writing",
     "activeFilters": "{count} active filters",
@@ -174,8 +195,8 @@
     }
   },
   "categories": {
-    "title": "All Categories",
-    "description": "Here you will find all the categories I have written & published on this site.",
+    "title": "All topics",
+    "description": "Every topic I write about, with its essays.",
     "filterDescription": "Select categories to filter blog posts. You can select multiple categories.",
     "selected": "selected",
     "clearAll": "Clear All"
@@ -185,8 +206,8 @@
     "description": "I'm Aaron Guo, a product leader and engineer. I build AI-native products, write field notes from real experiments, and make room for family and music.",
     "subtitle": "I build with AI and write about what works.",
     "bioTitle": "My Story",
-    "bio1": "I'm Aaron — a product builder and engineer at a financial firm. I lead product teams by day and write code by night. I've always been the person who wants to understand how things work, then build something better.",
-    "bio2": "Right now I'm deep in the AI-native world — building execution systems, automating workflows, and figuring out what actually works vs. what's just hype. This site is where I share those lessons.",
+    "bio1": "I’m Aaron — a product builder and engineer at a financial firm. I lead product teams by day and write code by night. I’ve always been the person who wants to understand how things work, then build something better.",
+    "bio2": "Right now I’m deep in the AI-native world — building execution systems, automating workflows, and figuring out what actually works vs. what’s just hype. This site is where I share those lessons.",
     "credibilityTitle": "What I Do",
     "roleTitle": "Day Job",
     "roleItem1": "Product Leader at a Financial Firm",
@@ -205,7 +226,7 @@
     "stillCurious": "Still curious.",
     "stages": {
       "build": {
-        "label": "BUILD",
+        "label": "Build",
         "railLabel": "ABOUT",
         "imageAlt": "An illustrated family sits at the back of a parked car, looking out over a winding road and sunlit water.",
         "title": "Builder with rhythm. Human by design.",
@@ -213,7 +234,7 @@
         "cta": "See what I’m building"
       },
       "think": {
-        "label": "THINK",
+        "label": "Think",
         "railLabel": "JUDGMENT",
         "imageAlt": "A phone inside a car on the road to California.",
         "title": "Speed still needs judgment.",
@@ -221,7 +242,7 @@
         "cta": "Read what I’m learning"
       },
       "play": {
-        "label": "PLAY",
+        "label": "Play",
         "railLabel": "RHYTHM",
         "imageAlt": "Two wooden sticks rest on the snare of a red drum kit in the afternoon light.",
         "title": "Leave room for rhythm.",
@@ -283,7 +304,8 @@
       "eyebrow": "CONNECT",
       "title": "If our paths overlap, say hello.",
       "description": "I’m always glad to compare notes with thoughtful builders, operators, and curious people.",
-      "notesCta": "Read my notes"
+      "notesCta": "Read my notes",
+      "email": "Email me"
     }
   },
   "aiNative": {
@@ -419,8 +441,8 @@
   },
   "build": {
     "title": "Build",
-    "subtitle": "Tools, experiments, and AI-native systems I'm building in public.",
-    "description": "Projects I'm building in public: the Vinci agent harness, open-source agent skills, the DrumNext practice app, the Orbit Courier browser game and more.",
+    "subtitle": "Tools, experiments, and AI-native systems I’m building in public.",
+    "description": "Projects I’m building in public: the Vinci agent harness, open-source agent skills, the DrumNext practice app, the Orbit Courier browser game and more.",
     "eyebrow": "Selected projects",
     "projectCount": "{count} public projects",
     "projectLabel": "Project",
@@ -443,6 +465,22 @@
     "viewDemo": "Demo",
     "readMore": "Read More",
     "empty": "No projects listed yet. Check back soon.",
+    "moreProjects": "More projects",
+    "kinds": {
+      "vinci": "Mac app",
+      "drumNext": "iPhone and iPad",
+      "orbitCourier": "Browser game",
+      "aaronSkills": "Open source",
+      "tesra": "Web app",
+      "assetBento": "Open source"
+    },
+    "states": {
+      "vinci": "In development",
+      "drumNext": "On the App Store"
+    },
+    "demoLabels": {
+      "orbitCourier": "Play in the browser"
+    },
     "projects": {
       "clawmemory": "A clean UI for managing OpenClaw AI agent memory files. FTS5-powered search, daily filters, and real-time indexing."
     }

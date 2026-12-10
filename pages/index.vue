@@ -32,7 +32,9 @@ useHead(() => ({
     <MainHero />
     <MainBuild />
     <MainWriting />
-    <MainNotes />
-    <MainSignal />
+    <div class="folio-updates">
+      <MainSignal />
+      <MainVideos />
+    </div>
   </main>
 </template>

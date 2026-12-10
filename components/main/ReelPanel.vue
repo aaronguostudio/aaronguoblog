@@ -14,6 +14,7 @@ const emit = defineEmits<{ preview: [enabled: boolean] }>()
 const { t } = useI18n()
 const panel = ref<HTMLElement | null>(null)
 const showPoster = ref(Boolean(props.initialPoster))
+const leavesSite = computed(() => /^https?:/.test(props.href))
 let nearby: IntersectionObserver | undefined
 let visible: IntersectionObserver | undefined
 
@@ -76,7 +77,7 @@ onBeforeUnmount(() => {
       <span class="reel-kind">{{ kind }}</span>
       <NuxtLink prefetch-on="interaction" :to="href" class="reel-link" :aria-label="linkLabel">
         <span>{{ title }}</span>
-        <Icon name="heroicons:arrow-up-right" aria-hidden="true" />
+        <MainExternalMark v-if="leavesSite" :size="16" />
       </NuxtLink>
     </div>
     <button
@@ -95,10 +96,14 @@ onBeforeUnmount(() => {
       "
       @click="emit('preview', needsGesture || !playing)"
     >
-      <Icon
-        :name="playing && !needsGesture ? 'heroicons:pause-solid' : 'heroicons:play-solid'"
-        aria-hidden="true"
-      />
+      <span class="reel-media-icon" aria-hidden="true">
+        <svg v-if="playing && !needsGesture" width="10" height="10" viewBox="0 0 10 10">
+          <path d="M2.5 1.5h1.8v7H2.5zM5.7 1.5h1.8v7H5.7z" fill="currentColor" />
+        </svg>
+        <svg v-else width="10" height="10" viewBox="0 0 10 10">
+          <path d="M2.5 1.5l6 3.5-6 3.5z" fill="currentColor" />
+        </svg>
+      </span>
     </button>
   </article>
 </template>
