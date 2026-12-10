@@ -200,7 +200,7 @@ const typeOptions = computed(() =>
 
 useSeo({
   title: t('blogs.title'),
-  description: t('blogs.pageDescription'),
+  description: t('blogs.seoDescription'),
   url: route.path,
   locale: locale.value === 'zh' ? 'zh_CN' : 'en_US',
 })

@@ -3,6 +3,8 @@ title: "文档视觉语言"
 fullName: "Document Visual Language · 文档视觉语言"
 shortName: "文档视觉语言"
 description: "一套把文档意图翻译成主题、设计 Token、组件、模式与无障碍准则的工作模型。"
+seo:
+  description: '文档视觉语言是一套工作模型，把文档目的转成可复用的主题、设计参数和组件规则。以 Granite 季度运营报告为例，从读者先看摘要、再扫指标和回查证据的顺序出发，定下字体、间距和表格样式，并用文字、符号和颜色一起标明风险。'
 mentalModel: "工作模型：主题为共享 Token 指定值；组件与模式把这些设计决策一致地应用出来。"
 date: "2026-07-18"
 updated: "2026-08-03"

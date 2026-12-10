@@ -3,6 +3,8 @@ title: "Optimistic Concurrency"
 fullName: "Optimistic Concurrency Control"
 shortName: "OCC"
 description: "Work in parallel; reject stale writes before they overwrite newer changes."
+seo:
+  description: 'Optimistic concurrency control prevents stale writes from overwriting newer edits. Atomic version checks and HTTP If-Match catch conflicts at write time.'
 mentalModel: "Let people work in parallel; when someone commits, verify that the assumptions they started from are still true."
 date: "2026-07-16"
 updated: "2026-07-16"

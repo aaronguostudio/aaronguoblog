@@ -54,9 +54,14 @@ const visualComponent = computed(() => {
   return defineAsyncComponent(async () => (await loader()).default)
 })
 
+// Search and share text: frontmatter `seo.description`; the page deck keeps the one-line definition.
+const seoDescription = computed(
+  () => rawConcept.value?.seo?.description || concept.value.description,
+)
+
 useSeo({
   title: concept.value.title,
-  description: concept.value.description,
+  description: seoDescription.value,
   url: normalizedRoutePath.value,
   type: 'article',
   publishedTime: `${concept.value.date}T00:00:00.000Z`,
@@ -74,7 +79,7 @@ useArticleJsonLd(() =>
         path: normalizedRoutePath.value,
         locale: locale.value,
         headline: concept.value.title,
-        description: concept.value.description,
+        description: seoDescription.value,
         datePublished: concept.value.date,
         dateModified: concept.value.updated,
         image: concept.value.socialImage || concept.value.cardImage,

@@ -3,6 +3,8 @@ title: 'Discounted Cash Flow'
 fullName: 'Discounted Cash Flow Valuation'
 shortName: 'DCF'
 description: 'Translate future cash flows, time, and risk into a conditional estimate of value today.'
+seo:
+  description: 'Discounted cash flow estimates what future cash flows are worth today. A vending machine example shows how risk, terminal value, and debt affect equity value.'
 mentalModel: 'A DCF is a translator: future cash flow + time + risk → value today.'
 date: '2026-07-23'
 updated: '2026-07-23'

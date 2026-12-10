@@ -32,6 +32,8 @@ if (!note.value || (process.env.NODE_ENV === 'production' && note.value.publishe
 
 const noteTitle = computed(() => note.value?.title || '')
 const noteDescription = computed(() => note.value?.description || note.value?.summary || '')
+// Search and share text: frontmatter `seo.description`, which Nuxt Content fills from `description`.
+const noteSeoDescription = computed(() => note.value?.seo?.description || noteDescription.value)
 const noteDate = computed(() => note.value?.date || '')
 const noteTopics = computed(() => note.value?.topics || [])
 const socialImage = computed(() => note.value?.socialImage || note.value?.image || '/social/aaron-guo-midnight-v1.jpg')
@@ -101,7 +103,7 @@ async function copyLinkedInCaption() {
 
 useSeo({
   title: noteTitle.value,
-  description: noteDescription.value,
+  description: noteSeoDescription.value,
   image: socialImage.value,
   imageAlt: note.value?.alt || noteTitle.value,
   url: normalizedRoutePath.value,
@@ -118,7 +120,7 @@ useArticleJsonLd(() =>
         path: normalizedRoutePath.value,
         locale: locale.value,
         headline: note.value.title,
-        description: noteDescription.value,
+        description: noteSeoDescription.value,
         datePublished: noteDate.value,
         image: note.value.socialImage || note.value.image,
         keywords: noteTopics.value,

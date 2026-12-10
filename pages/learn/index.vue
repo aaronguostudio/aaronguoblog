@@ -71,7 +71,7 @@ const canonicalPath = computed(() => (locale.value === 'zh' ? '/zh/learn' : '/le
 
 useSeo({
   title: t('learn.title'),
-  description: t('learn.description'),
+  description: t('learn.seoDescription'),
   url: canonicalPath.value,
   locale: locale.value === 'zh' ? 'zh_CN' : 'en_US',
 })

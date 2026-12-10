@@ -3,6 +3,8 @@ title: '折现现金流估值'
 fullName: 'Discounted Cash Flow Valuation · 折现现金流估值'
 shortName: 'DCF'
 description: '把未来现金流、时间与风险翻译成今天的条件式价值。'
+seo:
+  description: '折现现金流估值把未来可分配的现金按到账时间和风险折算成今天的价值。用买自动售货机的假设算一遍逐年现金流和终值的现值，再扣除剩余贷款估算股权价值。企业估值也要把折现率与现金流的归属配对，估值结果随假设而变。'
 mentalModel: 'DCF 是一台翻译器：未来现金流 + 时间 + 风险 → 今天的价值。'
 date: '2026-07-23'
 updated: '2026-07-23'
