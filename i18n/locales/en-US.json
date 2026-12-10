@@ -182,7 +182,7 @@
   },
   "about": {
     "title": "About Me",
-    "description": "Builder, product leader, engineer.",
+    "description": "I'm Aaron Guo, a product leader and engineer. I build AI-native products, write field notes from real experiments, and make room for family and music.",
     "subtitle": "I build with AI and write about what works.",
     "bioTitle": "My Story",
     "bio1": "I'm Aaron — a product builder and engineer at a financial firm. I lead product teams by day and write code by night. I've always been the person who wants to understand how things work, then build something better.",
@@ -300,6 +300,7 @@
   "videos": {
     "title": "Videos",
     "description": "Watch AI, drumming, and experimental content across my YouTube channels.",
+    "seoDescription": "Videos from my three YouTube channels: AI Native Builder podcasts that go with my posts, drum covers and practice, and AI-generated video experiments.",
     "eyebrow": "Studio",
     "channelLineup": "Browse channels",
     "fullLength": "Videos",
@@ -419,7 +420,7 @@
   "build": {
     "title": "Build",
     "subtitle": "Tools, experiments, and AI-native systems I'm building in public.",
-    "description": "A public lab for projects I'm shipping, testing, and learning from.",
+    "description": "Projects I'm building in public: the Vinci agent harness, open-source agent skills, the DrumNext practice app, the Orbit Courier browser game and more.",
     "eyebrow": "Selected projects",
     "projectCount": "{count} public projects",
     "projectLabel": "Project",
