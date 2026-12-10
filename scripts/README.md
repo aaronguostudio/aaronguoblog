@@ -87,6 +87,17 @@ Run this script whenever you want to update the Drum page with your latest video
 - Weekly/monthly to keep stats fresh
 - Before deploying updates to your site
 
+## Chinese titles
+
+Every video and short needs a Chinese title in `data/video-titles-zh.json` for the `/zh` pages.
+`tests/video-titles-zh.test.ts` fails when one is missing, and `sync-public-videos.sh` stops before
+it commits. Add titles with `--zh-title=ID=中文标题`, on either script:
+
+```bash
+scripts/sync-public-videos.sh --expect=VIDEO_ID '--zh-title=VIDEO_ID=中文标题'
+node scripts/video-titles-zh.mjs '--zh-title=VIDEO_ID=中文标题'
+```
+
 ## Notes
 
 - The script requires Node.js 18+ (for native fetch support)
