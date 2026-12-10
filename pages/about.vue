@@ -26,7 +26,7 @@ usePortfolioIdentity('about')
 useSectionSeo(
   () => t('about.title'),
   () => t('about.description'),
-  stages[0].image,
+  stages[0].image.replace(/\.webp$/, '-social.jpg'),
 )
 </script>
 

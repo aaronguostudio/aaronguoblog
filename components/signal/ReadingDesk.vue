@@ -68,6 +68,10 @@ function sourceLabel(url: string) {
             <NuxtLink :to="editionPath" class="folio-meta issue-date">
               <time :datetime="edition.date">{{ edition.date.replaceAll('-', '.') }}</time>
             </NuxtLink>
+            <span class="folio-meta issue-byline">
+              <span aria-hidden="true">· </span>
+              <NuxtLink rel="author" :to="localePath('/about')">Aaron Guo</NuxtLink>
+            </span>
             <h1 id="edition-heading" class="folio-title">{{ edition.headline[language] }}</h1>
             <p class="folio-deck issue-intro">{{ edition.intro[language] }}</p>
             <div v-if="edition.brief" class="reading-actions">

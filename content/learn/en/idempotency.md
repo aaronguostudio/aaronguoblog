@@ -52,7 +52,7 @@ sources:
     url: 'https://docs.aws.amazon.com/ec2/latest/devguide/ec2-api-idempotency.html'
 ---
 
-# Idempotency
+## Idempotency
 
 Idempotency solves the hardest kind of distributed-system failure: not a clear success or failure, but an **unknown outcome**.
 

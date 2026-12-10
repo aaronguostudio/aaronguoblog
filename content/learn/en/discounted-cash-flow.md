@@ -54,7 +54,7 @@ sources:
     url: 'https://doi.org/10.2307/1927792'
 ---
 
-# Discounted Cash Flow
+## Discounted Cash Flow
 
 Discounted Cash Flow (DCF) valuation asks a simple but demanding question: **what are future distributable cash flows worth today, after accounting for when they arrive and the return required for bearing their risk?**
 

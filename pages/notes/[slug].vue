@@ -95,6 +95,10 @@ useArticleJsonLd(() =>
         datePublished: noteDate.value,
         image: note.value.socialImage || note.value.image,
         keywords: noteTopics.value,
+        breadcrumbs: [
+          { name: 'Aaron Guo', path: localePath('/') },
+          { name: t('navigation.notes'), path: localePath('/notes') },
+        ],
       }
     : null,
 )
@@ -112,6 +116,7 @@ useScrollDepthTracking(normalizedRoutePath.value)
     <article class="wr-note-page">
       <div class="folio-meta wr-note-margin">
         <span>{{ t('notes.noteLabel') }} {{ noteNumber }}</span>
+        <NuxtLink class="wr-quiet-link" rel="author" :to="localePath('/about')">Aaron Guo</NuxtLink>
         <time :datetime="noteDate">{{ formattedDate }}</time>
         <span v-for="topic in noteTopics" :key="topic">{{ topic }}</span>
       </div>

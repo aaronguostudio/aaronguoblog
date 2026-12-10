@@ -170,6 +170,19 @@ class AuditTest(unittest.TestCase):
         _, issues, _ = run(edit("/posts/a", '"author": {"@type": "Person", "name": "Ada"}', '"author": {}'))
         self.assertEqual(issues, {("citation-author-missing", "/posts/a")})
 
+    def test_byline_must_be_in_the_main_content_when_the_page_has_one(self):
+        # A name in the site header or footer is not a byline once the page marks up its main content.
+        chrome_only = edit("/posts/a", '<time datetime="2026-01-02">Jan 2</time>',
+                           '<main><article><time datetime="2026-01-02">Jan 2</time></article></main>')
+        self.assertEqual(run(chrome_only)[1], {("citation-byline-not-rendered", "/posts/a")})
+        byline = edit("/posts/a", '<time datetime="2026-01-02">Jan 2</time>',
+                      '<main><article><p>Ada</p><time datetime="2026-01-02">Jan 2</time></article></main>')
+        self.assertEqual(run(byline)[1], set())
+        # A byline beside a nested reader <article> (one quoted item) still belongs to the page.
+        beside_reader = edit("/posts/a", '<time datetime="2026-01-02">Jan 2</time>',
+                             '<main><p>Ada</p><time datetime="2026-01-02">Jan 2</time><article>A pick</article></main>')
+        self.assertEqual(run(beside_reader)[1], set())
+
     def test_omitted_indexable_sibling_differs_from_broken_catalog_target(self):
         files = edit("/", '<a href="/posts/a">a</a>', '<a href="/posts/a">a</a><a href="/posts/b">b</a>')
         files["/posts/b"] = ("text/html", page("/posts/b", "en", "/posts/b").replace('hreflang="zh"', 'hreflang="en-GB"'))
@@ -177,6 +190,32 @@ class AuditTest(unittest.TestCase):
         _, issues, _ = run(edit("/content-index/en.json", f"{WEB}/posts/a", f"{WEB}/posts/gone"))
         self.assertIn(("catalog-target-broken", "/posts/gone"), issues)
         self.assertNotIn(("indexable-not-in-sitemap", "/posts/a"), issues)
+
+    def test_webp_og_image_is_rejected(self):
+        webp = b"RIFF\x18\x00\x00\x00WEBP" + b"\0" * 16
+        files = fixture()
+        files["/cover.webp"] = ("image/webp", webp)
+        ctype, body = files["/posts/a"]
+        files["/posts/a"] = (ctype, body.replace(f'content="{WEB}/og.png"', f'content="{WEB}/cover.webp"'))
+        _, issues, _ = run(files)
+        self.assertIn(("og-image-webp", "/cover.webp"), issues)
+
+    def test_og_image_over_600kb_is_rejected(self):
+        big = b"\xff\xd8" + b"\0" * (600 * 1024)
+        files = fixture()
+        files["/big.jpg"] = ("image/jpeg", big)
+        ctype, body = files["/posts/a"]
+        files["/posts/a"] = (ctype, body.replace(f'content="{WEB}/og.png"', f'content="{WEB}/big.jpg"'))
+        _, issues, _ = run(files)
+        self.assertIn(("og-image-too-large", "/big.jpg"), issues)
+
+    def test_small_jpeg_og_image_is_accepted(self):
+        files = fixture()
+        files["/small.jpg"] = ("image/jpeg", b"\xff\xd8" + b"\0" * 32)
+        ctype, body = files["/posts/a"]
+        files["/posts/a"] = (ctype, body.replace(f'content="{WEB}/og.png"', f'content="{WEB}/small.jpg"'))
+        _, issues, _ = run(files)
+        self.assertFalse({("og-image-webp", "/small.jpg"), ("og-image-too-large", "/small.jpg")} & issues)
 
     def test_unusable_base_exits_2(self):
         with self.assertRaises(SystemExit) as stop, contextlib.redirect_stderr(io.StringIO()):

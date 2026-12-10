@@ -4,7 +4,8 @@
 // Only editorial copy and the selected public sources are written to the site.
 import { readFile, link, writeFile, rm, stat } from 'node:fs/promises'
 import { randomUUID } from 'node:crypto'
-import { pathToFileURL } from 'node:url'
+import { fileURLToPath, pathToFileURL } from 'node:url'
+import { exportSocialJpg } from '../social-images.mjs'
 
 function bilingual(value) {
   if (['en', 'zh'].some(locale => typeof value?.[locale] !== 'string' || !value[locale].trim())) {
@@ -70,6 +71,12 @@ export async function requireEditorialCover(edition, directory = new URL('../../
   }
 }
 
+export async function exportEditionSocialImage(edition, directory = new URL('../../public/signal/covers/', import.meta.url)) {
+  const source = fileURLToPath(new URL(edition.date + '.webp', directory))
+  const destination = fileURLToPath(new URL(edition.date + '-social.jpg', directory))
+  await exportSocialJpg(source, destination)
+}
+
 // A complete, dated file becomes visible in one operation. Concurrent imports can
 // safely add separate dates or retry the same selection without replacing an issue.
 export async function saveEdition(result, directory = new URL('../../data/signal/editions/', import.meta.url)) {
@@ -97,5 +104,6 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
   const readJson = async path => JSON.parse(await readFile(path, 'utf8'))
   const result = buildEdition(await readJson(feedPath), await readJson(editionPath))
   await requireEditorialCover(result)
+  await exportEditionSocialImage(result)
   await saveEdition(result)
 }

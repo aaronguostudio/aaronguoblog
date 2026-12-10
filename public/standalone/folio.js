@@ -3,11 +3,20 @@
      <script src="/standalone/folio.js" data-en="/page.html" data-zh="/page-zh.html"></script>
    data-en / data-zh: where the EN / 中 choices lead from this page.
    data-footer="colophon": leave out the contact block (pages with their own contact section).
-   The chrome language is ?lang=en|zh when present, otherwise the document language.
+   The document language sets the chrome. Legacy ?lang=en|zh links go to the sibling page.
    Theme uses the same storage key and html class as the Nuxt color-mode module. */
 ;(() => {
   const script = document.currentScript
   const root = document.documentElement
+  const locale = /^zh/i.test(root.lang) ? 'zh' : 'en'
+  const requestedLocale = new URLSearchParams(location.search).get('lang')
+  const sibling = script.dataset[requestedLocale]
+  if ((requestedLocale === 'en' || requestedLocale === 'zh') && requestedLocale !== locale && sibling) {
+    const target = new URL(sibling, location.href)
+    if (location.hash) target.hash = location.hash
+    location.replace(target.href)
+    return
+  }
   const THEME_KEY = 'nuxt-color-mode'
 
   function storedTheme() {
@@ -92,9 +101,7 @@
   footer.className = 'folio-footer'
   script.before(header)
 
-  let current
-  function render(locale) {
-    current = locale
+  function render() {
     const zh = locale === 'zh'
     const t = TEXT[zh ? 'zh' : 'en']
     const local = (path) => (zh ? '/zh' + (path === '/' ? '' : path) : path)
@@ -168,19 +175,9 @@
     if (event.key === THEME_KEY) applyTheme(event.newValue || 'dark')
   })
 
-  const query = new URLSearchParams(location.search).get('lang')
-  const initial = query === 'en' || query === 'zh' ? query : /^zh/i.test(root.lang) ? 'zh' : 'en'
-  render(initial)
+  render()
   document.addEventListener('DOMContentLoaded', () => {
     document.body.append(footer)
-    render(current)
+    render()
   })
-  function localizeDocument(template) {
-    if (current !== 'zh') return
-    const main = document.querySelector('main.folio-page')
-    main.replaceChildren(template.content.cloneNode(true))
-    main.lang = root.lang = 'zh'
-    document.title = template.dataset.title
-  }
-  window.folioChrome = { setLocale: render, localizeDocument }
 })()

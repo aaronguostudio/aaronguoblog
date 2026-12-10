@@ -52,7 +52,7 @@ sources:
     url: 'https://kubernetes.io/docs/tasks/manage-kubernetes-objects/declarative-config/'
 ---
 
-# Single Source of Truth
+## Single Source of Truth
 
 A Single Source of Truth (SSOT) solves the question hidden inside every duplicated fact: **when copies disagree, which one has the authority to decide what is true now?**
 
