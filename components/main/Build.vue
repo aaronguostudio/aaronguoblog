@@ -5,11 +5,17 @@ const { t, locale } = useI18n()
 const localePath = useLocalePath()
 const sound = useVideoSound()
 const { data } = await useBuildProjects()
+const projects = computed(() => data.value?.[locale.value === 'zh' ? 'zh' : 'en'] ?? [])
 const featuredProjects = computed(() =>
-  (data.value?.[locale.value === 'zh' ? 'zh' : 'en'] ?? []).filter(
-    (project) => project.featured && project.portfolioCover,
-  ),
+  projects.value.filter((project) => project.featured && project.portfolioCover),
 )
+// What each card says it is, beside its name.
+const projectKinds: Record<string, string> = {
+  vinci: 'portfolio.macApp',
+  'orbit-courier': 'portfolio.browserGame',
+  'aaron-skills': 'portfolio.openSource',
+  'drum-next': 'portfolio.iosApp',
+}
 const previewing = ref<string | null>(null)
 
 function previewProject(event: PointerEvent, project: BuildProject) {
@@ -33,7 +39,7 @@ function previewProject(event: PointerEvent, project: BuildProject) {
     <div class="folio-section-head">
       <h2 id="folio-work-heading">{{ t('portfolio.work') }}</h2>
       <NuxtLink prefetch-on="interaction" class="folio-more" :to="localePath('/build')">
-        {{ t('portfolio.allWork') }} <span aria-hidden="true">↗</span>
+        {{ t('portfolio.allProjects', { count: projects.length }) }}
       </NuxtLink>
     </div>
     <div class="folio-projects">
@@ -72,7 +78,7 @@ function previewProject(event: PointerEvent, project: BuildProject) {
         </div>
         <div class="folio-project-caption">
           <h3>{{ project.name }}</h3>
-          <span aria-hidden="true">↗</span>
+          <span v-if="projectKinds[project.slug]">{{ t(projectKinds[project.slug]!) }}</span>
         </div>
         <p>{{ project.cardSummary || project.description }}</p>
       </NuxtLink>

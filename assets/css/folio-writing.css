@@ -104,251 +104,6 @@ button:is(.wr-link, .wr-quiet-link) {
   margin-top: 0.5rem;
 }
 
-/* Search and category filter. */
-.wr-search {
-  position: relative;
-  display: flex;
-  align-items: center;
-  border-bottom: 1px solid var(--folio-rule);
-  color: var(--folio-soft);
-}
-.wr-search:focus-within {
-  border-color: var(--folio-ink);
-  color: var(--folio-ink);
-}
-.wr-search input {
-  flex: 1;
-  min-width: 0;
-  min-height: 2.9rem;
-  padding: 0 0 0 0.7rem;
-  border: 0;
-  background: transparent;
-  box-shadow: none;
-  color: var(--folio-ink);
-  font-size: 1rem;
-}
-.wr-search input::placeholder {
-  color: var(--folio-soft);
-}
-.wr-search input:focus-visible {
-  outline-offset: 2px;
-}
-.wr-filter-hint {
-  margin: 0.2rem 0 0.7rem;
-  color: var(--folio-soft);
-  font-size: 0.8rem;
-  line-height: 1.6;
-}
-.wr-filter-list {
-  border-top: 1px solid var(--folio-rule);
-}
-.wr-filter-list li {
-  border-bottom: 1px solid var(--folio-rule);
-}
-.wr-filter-option {
-  display: grid;
-  grid-template-columns: auto minmax(0, 1fr) auto;
-  align-items: center;
-  gap: 0.65rem;
-  width: 100%;
-  min-height: 2.75rem;
-  padding: 0.35rem 0;
-  color: var(--folio-soft);
-  font-size: 0.9rem;
-  line-height: 1.4;
-  text-align: left;
-}
-.wr-filter-option::before {
-  content: '';
-  width: 0.72rem;
-  height: 0.72rem;
-  border: 1px solid var(--folio-soft);
-  border-radius: 2px;
-}
-.wr-filter-option:hover,
-.wr-filter-option[aria-pressed='true'] {
-  color: var(--folio-ink);
-}
-.wr-filter-option[aria-pressed='true'] {
-  font-weight: 600;
-}
-.wr-filter-option[aria-pressed='true']::before {
-  border-color: var(--folio-ink);
-  background: var(--folio-ink);
-}
-.wr-filter-count {
-  font-size: 0.75rem;
-  font-weight: 400;
-  font-variant-numeric: tabular-nums;
-}
-.wr-filter-status {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
-  color: var(--folio-soft);
-  font-size: 0.8rem;
-}
-.wr-filter-trigger {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
-  width: 100%;
-  min-height: 3rem;
-  border-block: 1px solid var(--folio-rule);
-  color: var(--folio-ink);
-  font-size: 0.92rem;
-  font-weight: 550;
-}
-.wr-filter-trigger > span {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.5rem;
-}
-.wr-filter-trigger > span:last-child {
-  color: var(--folio-soft);
-  font-size: 0.8rem;
-  font-weight: 400;
-}
-.wr-sheet {
-  position: absolute;
-  inset: auto 0 0;
-  display: flex;
-  flex-direction: column;
-  max-height: 86dvh;
-  padding: 0.6rem var(--folio-gutter, 1.35rem) calc(env(safe-area-inset-bottom) + 1rem);
-  border-top: 1px solid var(--folio-rule);
-  background: var(--folio-bg);
-  color: var(--folio-ink);
-}
-.wr-sheet-head {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  margin-bottom: 0.4rem;
-}
-.wr-icon-button {
-  display: grid;
-  place-items: center;
-  width: 2.75rem;
-  height: 2.75rem;
-  border: 1px solid var(--folio-rule);
-  border-radius: 50%;
-  color: var(--folio-ink);
-}
-.wr-icon-button:enabled:hover {
-  border-color: var(--folio-ink);
-}
-.wr-icon-button:disabled {
-  opacity: 0.35;
-}
-.wr-sheet-apply {
-  flex: none;
-  min-height: 3rem;
-  margin-top: 1rem;
-  border-radius: 0.3rem;
-  background: var(--folio-ink);
-  color: var(--folio-bg);
-  font-size: 0.92rem;
-  font-weight: 600;
-}
-.wr-pagination {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
-  margin-top: 1.2rem;
-  padding-top: 1.2rem;
-  border-top: 1px solid var(--folio-rule);
-  color: var(--folio-soft);
-  font-size: 0.8rem;
-  font-variant-numeric: tabular-nums;
-}
-.wr-pagination > div {
-  display: flex;
-  gap: 0.3rem;
-}
-
-/* Article reader. */
-.wr-article {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  gap: 3rem;
-}
-.wr-article-head {
-  padding-bottom: 1.6rem;
-  border-bottom: 1px solid var(--folio-rule);
-}
-.wr-article-head .folio-title {
-  max-width: 22em;
-  margin-top: 0.7rem;
-  text-wrap: balance;
-}
-.wr-cover {
-  display: block;
-  width: 100%;
-  margin-top: 1.7rem;
-  border-radius: 0.45rem;
-}
-.wr-article .wr-body {
-  max-width: 46rem;
-  padding-top: 1.6rem;
-}
-.wr-rail {
-  display: none;
-}
-.wr-toc ul {
-  margin-top: 0.5rem;
-  border-left: 1px solid var(--folio-rule);
-}
-.wr-toc a {
-  display: block;
-  margin-left: -1px;
-  padding: 0.3rem 0 0.3rem 0.85rem;
-  border-left: 1px solid transparent;
-  color: var(--folio-soft);
-  font-size: 0.82rem;
-  line-height: 1.45;
-}
-.wr-toc a:hover,
-.wr-toc a[aria-current] {
-  color: var(--folio-ink);
-}
-.wr-toc a[aria-current] {
-  border-left-color: var(--folio-ink);
-  font-weight: 550;
-}
-.wr-media {
-  display: grid;
-  gap: 0.2rem;
-  margin-top: 1.2rem;
-  font-size: 0.85rem;
-}
-.wr-media a {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.5rem;
-  min-height: 2.75rem;
-  width: fit-content;
-}
-@media (min-width: 1024px) {
-  .wr-article {
-    grid-template-columns: minmax(0, 1fr) 14rem;
-  }
-  .wr-rail {
-    position: sticky;
-    top: 5.5rem;
-    display: block;
-    align-self: start;
-    max-height: calc(100dvh - 7rem);
-    overflow-y: auto;
-  }
-  .wr-inline-media {
-    display: none;
-  }
-}
-
 /* Notes: a margin column for the date, text first. */
 .wr-year,
 .wr-note-page {
@@ -549,52 +304,1008 @@ button:is(.wr-link, .wr-quiet-link) {
   margin-block: clamp(1.5rem, 3vw, 2.8rem) 1.15rem;
 }
 
-/* End of an essay: subscribe, then three posts to read next. */
-.wr-article .wr-subscribe,
-.wr-article .wr-next {
-  max-width: 46rem;
+
+/* ------------------------------------------------------------------------------------------
+ * Writing archive (/blogs): essays and notes by date, grouped by year.
+ * ---------------------------------------------------------------------------------------- */
+.wr-archive-head {
+  padding-top: 3.5rem;
+}
+.wr-archive-title {
+  margin: 0;
+  color: var(--folio-ink);
+  font-size: var(--folio-fs-hero);
+  font-weight: 600;
+  line-height: 1.14;
+  letter-spacing: var(--folio-track-hero);
+}
+.wr-archive-deck {
+  max-width: 40rem;
+  margin-top: 0.75rem;
+  color: var(--folio-body);
+  font-size: var(--folio-fs-card);
+  line-height: 1.5;
+}
+.wr-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 2.5rem;
+}
+.wr-segment {
+  display: inline-flex;
+  padding: 1px;
+  border: 1px solid var(--folio-rule);
+  border-radius: var(--folio-radius-pill);
+}
+.wr-segment button,
+.wr-topics button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 2.75rem;
+  padding: 0 1.125rem;
+  border-radius: var(--folio-radius-pill);
+  background: none;
+  color: var(--folio-body);
+  font-size: var(--folio-fs-ui);
+  line-height: 1.2;
+  white-space: nowrap;
+}
+.wr-segment button[aria-pressed='true'] {
+  background: var(--folio-rule);
+  color: var(--folio-ink);
+}
+.wr-topics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+}
+.wr-topics button {
+  padding: 0 1rem;
+  border: 1px solid var(--folio-rule);
+}
+.wr-topics button[aria-pressed='true'] {
+  border-color: var(--folio-ink);
+  background: var(--folio-rule);
+  color: var(--folio-ink);
+}
+:is(.wr-segment, .wr-topics) button:hover {
+  color: var(--folio-ink);
+}
+.wr-count {
+  color: var(--folio-soft);
+  font-size: var(--folio-fs-meta);
+  letter-spacing: var(--folio-track-meta);
+  font-variant-numeric: tabular-nums;
+}
+.wr-search {
+  position: relative;
+  display: block;
+  width: 18.75rem;
+  max-width: 100%;
+  color: var(--folio-soft);
+}
+.wr-search svg {
+  position: absolute;
+  top: 50%;
+  left: 1rem;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+.wr-search input {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  height: 2.75rem;
+  padding: 0 1rem 0 2.625rem;
+  border: 1px solid var(--folio-rule);
+  border-radius: var(--folio-radius-pill);
+  background: none;
+  color: var(--folio-ink);
+  font-size: var(--folio-fs-ui);
+  box-shadow: none;
+}
+.wr-search input::placeholder {
+  color: var(--folio-soft);
+  opacity: 1;
+}
+.wr-search input:focus {
+  border-color: var(--folio-soft);
+  box-shadow: none;
+}
+.wr-year-group {
   margin-top: 3.5rem;
-  padding-top: 2rem;
+}
+.wr-year-group + .wr-year-group {
+  margin-top: 4rem;
+}
+.wr-year-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-bottom: 0.75rem;
+}
+.wr-year-head h2 {
+  color: var(--folio-ink);
+  font-size: var(--folio-fs-h2);
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: var(--folio-track-h2);
+}
+.wr-year-head p {
+  color: var(--folio-soft);
+  font-size: var(--folio-fs-meta);
+  line-height: 1.5;
+  letter-spacing: var(--folio-track-meta);
+}
+.wr-entries {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.wr-entry-link {
+  display: grid;
+  grid-template-columns: 4.5rem minmax(0, 1fr) 10rem;
+  align-items: start;
+  gap: 1.5rem;
+  padding: 1.25rem 0;
+  border-top: 1px solid var(--folio-rule);
+  color: var(--folio-ink);
+  text-decoration: none;
+}
+.wr-entry-date,
+.wr-entry-meta {
+  color: var(--folio-soft);
+  font-size: var(--folio-fs-meta);
+  line-height: 1.5;
+  letter-spacing: var(--folio-track-meta);
+  font-variant-numeric: tabular-nums;
+}
+.wr-entry-date {
+  padding-top: 1px;
+}
+.wr-entry-main {
+  display: block;
+  min-width: 0;
+}
+.wr-entry-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 0.875rem;
+}
+.wr-entry-date-inline {
+  display: none;
+}
+.wr-entry-kind {
+  color: var(--folio-body);
+}
+.wr-entry-title {
+  margin-top: 0.25rem;
+  color: var(--folio-ink);
+  font-size: var(--folio-fs-card);
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: var(--folio-track-card);
+  text-wrap: balance;
+}
+.wr-entry-link:hover .wr-entry-title {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+}
+.wr-entry-excerpt {
+  display: block;
+  max-width: 37.5rem;
+  margin-top: 0.375rem;
+  color: var(--folio-soft);
+  font-size: var(--folio-fs-ui);
+  line-height: 1.6;
+}
+.wr-entry-thumb img {
+  display: block;
+  width: 10rem;
+  height: 6.25rem;
+  border-radius: var(--folio-radius-s);
+  background: var(--folio-surface);
+  object-fit: cover;
+}
+.wr-archive .wr-empty h2 {
+  color: var(--folio-ink);
+  font-size: var(--folio-fs-h2);
+  font-weight: 600;
+  line-height: 1.25;
+}
+.wr-archive .wr-empty {
+  margin-top: 3.5rem;
+}
+.wr-archive .wr-empty .wr-link {
+  min-height: 2.75rem;
+  font-size: var(--folio-fs-ui);
+}
+@media (max-width: 47.99rem) {
+  .wr-archive-head {
+    padding-top: 2.5rem;
+  }
+  .wr-archive-title {
+    font-size: var(--folio-fs-h2);
+    letter-spacing: var(--folio-track-h2);
+  }
+  .wr-archive-deck {
+    font-size: var(--folio-fs-list);
+  }
+  .wr-controls {
+    margin-top: 1.75rem;
+  }
+  .wr-segment,
+  .wr-search {
+    width: 100%;
+  }
+  .wr-segment button {
+    flex: 1;
+    padding: 0 0.75rem;
+  }
+  /* The topics scroll sideways, edge to edge. */
+  .wr-topics {
+    flex-wrap: nowrap;
+    box-sizing: border-box;
+    width: calc(100% + 2 * var(--folio-gutter));
+    max-width: none;
+    margin-inline: calc(-1 * var(--folio-gutter));
+    padding-inline: var(--folio-gutter);
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  .wr-year-group {
+    margin-top: 2.5rem;
+  }
+
+  .wr-entry-link {
+    grid-template-columns: minmax(0, 1fr) 6rem;
+    gap: 1rem;
+  }
+  .wr-entry-date {
+    display: none;
+  }
+  .wr-entry-date-inline {
+    display: inline;
+  }
+  .wr-entry-title {
+    font-size: var(--folio-fs-list);
+    line-height: 1.35;
+  }
+  .wr-entry-thumb img {
+    width: 6rem;
+    height: 3.75rem;
+  }
+}
+
+/* ------------------------------------------------------------------------------------------
+ * Essay page: a margin column (date, topic, reading time, links), a 36rem measure,
+ * and "On this page" on the right. Phones fold the margin column around the title.
+ * ---------------------------------------------------------------------------------------- */
+.wr-article {
+  padding-top: 1.5rem;
+}
+.wr-head {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-areas: 'meta' 'title' 'links' 'cover';
+}
+.wr-head-margin {
+  display: contents;
+}
+.wr-head-meta {
+  grid-area: meta;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.125rem 0.875rem;
+  color: var(--folio-soft);
+  font-size: var(--folio-fs-meta);
+  line-height: 1.6;
+  letter-spacing: var(--folio-track-meta);
+}
+.wr-head-date {
+  color: var(--folio-body);
+  font-variant-numeric: tabular-nums;
+}
+.wr-head .wr-media {
+  grid-area: links;
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 1.25rem;
+  margin: 0.5rem 0 -0.75rem;
+  font-size: var(--folio-fs-meta);
+  letter-spacing: var(--folio-track-meta);
+}
+.wr-media-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  min-height: 2.75rem;
+  color: var(--folio-soft);
+  text-decoration: none;
+}
+.wr-media-link:hover {
+  color: var(--folio-ink);
+}
+.wr-head-title {
+  grid-area: title;
+  margin: 0.875rem 0 0;
+  color: var(--folio-ink);
+  font-size: var(--folio-fs-h2);
+  font-weight: 600;
+  line-height: 1.15;
+  letter-spacing: var(--folio-track-h2);
+  text-wrap: balance;
+  overflow-wrap: break-word;
+}
+.wr-head-title.is-phrased,
+.wr-entry-title.is-phrased {
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+.wr-cover {
+  grid-area: cover;
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-top: 1.25rem;
+  aspect-ratio: 16 / 9;
+  border-radius: var(--folio-radius-m);
+  background: var(--folio-surface);
+  object-fit: cover;
+}
+.wr-article-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+}
+.wr-article-main {
+  min-width: 0;
+}
+.wr-rail {
+  display: none;
+}
+
+/* "On this page" as one line that opens. */
+.wr-toc-fold {
+  margin-top: 1.25rem;
+}
+.wr-toc-fold summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 3rem;
+  padding: 0 1rem;
+  border: 1px solid var(--folio-rule);
+  border-radius: var(--folio-radius-m);
+  background: var(--folio-surface);
+  color: var(--folio-ink);
+  font-size: var(--folio-fs-ui);
+  list-style: none;
+  cursor: pointer;
+}
+.wr-toc-fold summary::-webkit-details-marker {
+  display: none;
+}
+.wr-toc-fold summary svg {
+  color: var(--folio-soft);
+  transition: transform 160ms ease;
+}
+.wr-toc-fold[open] summary svg {
+  transform: rotate(180deg);
+}
+.wr-toc-fold ul {
+  margin: 0.25rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+.wr-toc-fold a {
+  display: flex;
+  align-items: center;
+  min-height: 2.75rem;
+  padding: 0.375rem 1rem;
+  color: var(--folio-soft);
+  font-size: var(--folio-fs-ui);
+  line-height: 1.4;
+  text-decoration: none;
+}
+.wr-toc-fold a:hover {
+  color: var(--folio-ink);
+}
+
+/* "On this page" in the right column. */
+.wr-toc-label {
+  margin: 0 0 0.375rem;
+  color: var(--folio-ink);
+  font-size: var(--folio-fs-meta);
+  font-weight: 500;
+  line-height: 1.5;
+  letter-spacing: var(--folio-track-meta);
+}
+.wr-toc ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.wr-toc a {
+  display: flex;
+  align-items: center;
+  min-height: 2.75rem;
+  padding: 0.25rem 0 0.25rem 0.875rem;
+  border-left: 1px solid var(--folio-rule);
+  color: var(--folio-soft);
+  font-size: var(--folio-fs-meta);
+  line-height: 1.4;
+  letter-spacing: var(--folio-track-meta);
+  text-decoration: none;
+}
+.wr-toc a:hover {
+  color: var(--folio-ink);
+}
+.wr-toc a[aria-current] {
+  padding-left: calc(0.875rem - 1px);
+  border-left: 2px solid var(--folio-ink);
+  color: var(--folio-ink);
+}
+
+/* The essay text. Tailwind's prose classes stay for lists and other defaults; sizes,
+   colours and spacing follow the folio scale. */
+.wr-article .wr-body {
+  max-width: var(--folio-measure);
+  margin-top: 1.5rem;
+  color: var(--folio-body);
+  font-size: var(--folio-fs-list);
+  line-height: 1.7;
+}
+.wr-article .wr-body :is(p, ul, ol) {
+  margin: 0 0 1.25rem;
+  color: var(--folio-body);
+}
+.wr-article .wr-body li {
+  margin-block: 0.375rem;
+  color: var(--folio-body);
+}
+.wr-article .wr-body li::marker {
+  color: var(--folio-soft);
+}
+.wr-article .wr-body :is(strong, b) {
+  color: var(--folio-ink);
+  font-weight: 600;
+}
+.wr-article .wr-body :is(h2, h3, h4) {
+  color: var(--folio-ink);
+  font-weight: 600;
+  scroll-margin-top: 5rem;
+  text-wrap: balance;
+}
+.wr-article .wr-body h2 {
+  margin: 3rem 0 1rem;
+  font-size: var(--folio-fs-h2);
+  line-height: 1.25;
+  letter-spacing: var(--folio-track-h2);
+}
+.wr-article .wr-body h3 {
+  margin: 2.25rem 0 0.75rem;
+  font-size: var(--folio-fs-card);
+  line-height: 1.3;
+  letter-spacing: var(--folio-track-card);
+}
+.wr-article .wr-body h4 {
+  margin: 1.75rem 0 0.5rem;
+  font-size: var(--folio-fs-list);
+  line-height: 1.4;
+}
+.wr-article .wr-body :is(h2, h3, h4) a {
+  color: inherit;
+  text-decoration: none;
+}
+.wr-article .wr-body :is(p, li, td, th, figcaption) a {
+  color: var(--folio-ink);
+  font-weight: inherit;
+  text-decoration: underline;
+  text-decoration-color: var(--folio-soft);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.22em;
+}
+.wr-article .wr-body :is(p, li, td, th, figcaption) a:hover {
+  color: var(--folio-highlight);
+  text-decoration-color: var(--folio-highlight);
+}
+.wr-article .wr-body :not(pre) > code {
+  /* One chip per code span: it moves to the next line whole instead of leaving its edge
+     behind, and wraps inside only when it is wider than the column. */
+  display: inline-block;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  line-height: 1.45;
+  padding: 0.06em 0.34em;
+  border: 1px solid var(--folio-rule);
+  border-radius: var(--folio-radius-s);
+  background: var(--folio-surface);
+  color: var(--folio-ink);
+  font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
+  font-size: 0.86em;
+  font-weight: 400;
+}
+.wr-article .wr-body :not(pre) > code::before,
+.wr-article .wr-body :not(pre) > code::after {
+  content: none;
+}
+.wr-article .wr-body :is(h2, h3) code {
+  font-size: 0.8em;
+}
+.wr-article .wr-body pre {
+  margin: 0 0 2rem;
+  border-radius: var(--folio-radius-m);
+  font-size: 0.875rem;
+}
+.wr-article .wr-body img {
+  border-radius: var(--folio-radius-m);
+}
+.wr-article .wr-body hr {
+  margin: 3rem 0;
+  border-color: var(--folio-rule);
+}
+
+/* A quote that is a single italic line. */
+.wr-article .wr-body blockquote:not(.wr-prompt-body) {
+  margin: 2rem 0;
+  padding: 0 0 0 1.25rem;
+  border-left: 2px solid var(--folio-rule);
+  border-radius: 0;
+  background: none;
+  color: var(--folio-ink);
+  font-style: normal;
+  quotes: none;
+}
+.wr-article .wr-body blockquote:not(.wr-prompt-body) p::before,
+.wr-article .wr-body blockquote:not(.wr-prompt-body) p::after {
+  content: none;
+}
+
+/* Prompt block: the exact words a model was given, with a Copy button. */
+.wr-prompt {
+  margin: 0 0 2rem;
+  padding: 0.375rem 0.5rem 1.375rem 1.5rem;
+  border: 1px solid var(--folio-rule);
+  border-radius: var(--folio-radius-m);
+  background: var(--folio-surface);
+}
+.wr-prompt-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  color: var(--folio-soft);
+  font-size: var(--folio-fs-meta);
+  font-weight: 500;
+  line-height: 1.5;
+  letter-spacing: var(--folio-track-meta);
+}
+.wr-prompt-head button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  min-height: 2.75rem;
+  padding: 0 0.75rem;
+  border-radius: var(--folio-radius-pill);
+  background: none;
+  color: var(--folio-soft);
+  font: inherit;
+  font-weight: 400;
+}
+.wr-prompt-head button:hover {
+  color: var(--folio-ink);
+}
+.wr-article .wr-body .wr-prompt-body {
+  margin: 0.125rem 1rem 0 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  color: var(--folio-ink);
+  font-size: var(--folio-fs-list);
+  font-style: normal;
+  line-height: 1.65;
+}
+.wr-article .wr-body .wr-prompt-body p {
+  margin: 0;
+  color: var(--folio-ink);
+}
+.wr-article .wr-body .wr-prompt-body p + p {
+  margin-top: 0.75rem;
+}
+html:not(.dark) .wr-prompt :not(pre) > code {
+  background: var(--folio-bg);
+}
+
+/* Tables: rules between rows only, numbers right-aligned in tabular figures. A row whose
+   label is bold is the one the essay is about and gets the surface colour. */
+.wr-article .wr-body .wr-table {
+  margin: 0 0 2rem;
+  overflow-x: auto;
+}
+.wr-article .wr-body .wr-table table {
+  display: table;
+  width: 100%;
+  margin: 0;
+  border-collapse: separate;
+  border-spacing: 0;
+  color: var(--folio-body);
+  font-size: var(--folio-fs-ui);
+  line-height: 1.5;
+  font-variant-numeric: tabular-nums;
+}
+.wr-article .wr-body .wr-table tr {
+  border: 0;
+  background: none;
+}
+.wr-article .wr-body .wr-table :is(th, td) {
+  padding: 0.625rem 0.5rem;
+  border: 0;
+  background: none;
+  border-bottom: 1px solid var(--folio-rule);
+  text-align: left;
+  vertical-align: top;
+}
+.wr-article .wr-body .wr-table thead th {
+  vertical-align: bottom;
+  color: var(--folio-soft);
+  font-size: var(--folio-fs-meta);
+  font-weight: 500;
+  letter-spacing: var(--folio-track-meta);
+}
+.wr-article .wr-body .wr-table :is(th, td):first-child {
+  padding-left: 0;
+}
+.wr-article .wr-body .wr-table :is(th, td):last-child {
+  padding-right: 0;
+}
+.wr-article .wr-body .wr-table tbody th {
+  color: var(--folio-ink);
+  font-weight: 500;
+}
+.wr-article .wr-body .wr-table tbody tr:last-child :is(th, td) {
+  border-bottom: 0;
+}
+.wr-article .wr-body .wr-table .num {
+  text-align: right;
+}
+.wr-article .wr-body .wr-table td strong {
+  color: var(--folio-ink);
+  font-weight: 600;
+}
+.wr-article .wr-body .wr-table tbody tr:has(> th > strong:only-child) :is(th, td) {
+  background: var(--folio-surface);
+  color: var(--folio-ink);
+}
+.wr-article .wr-body .wr-table thead code {
+  font-size: 0.92em;
+}
+
+/* Video: the cover first; YouTube loads on play. */
+.wr-video {
+  margin: 2.5rem 0;
+}
+.wr-video-frame {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 16 / 9;
+  border-radius: var(--folio-radius-m);
+  background: var(--folio-surface);
+}
+.wr-video-frame iframe,
+.wr-video-play {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+.wr-video-play {
+  display: block;
+  padding: 0;
+  background: none;
+  cursor: pointer;
+}
+.wr-video-play img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  border-radius: 0;
+  object-fit: cover;
+}
+.wr-video-shade {
+  position: absolute;
+  inset: 0;
+  background: rgb(0 0 0 / 0.28);
+  transition: background-color 160ms ease;
+}
+.wr-video-icon {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  display: grid;
+  place-items: center;
+  width: 4rem;
+  height: 4rem;
+  margin: -2rem 0 0 -2rem;
+  border: 1px solid rgb(255 255 255 / 0.35);
+  border-radius: var(--folio-radius-pill);
+  background: rgb(18 19 20 / 0.72);
+  transition: transform 160ms ease;
+}
+.wr-video-play:hover .wr-video-shade {
+  background: rgb(0 0 0 / 0.18);
+}
+.wr-video-play:hover .wr-video-icon {
+  transform: scale(1.06);
+}
+.wr-video-play:focus-visible {
+  outline: 2px solid var(--folio-highlight);
+  outline-offset: -2px;
+}
+.wr-video figcaption {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.25rem 1rem;
+  margin-top: 0.625rem;
+  color: var(--folio-soft);
+  font-size: var(--folio-fs-meta);
+  line-height: 1.5;
+  letter-spacing: var(--folio-track-meta);
+}
+.wr-video-source {
+  white-space: nowrap;
+}
+@media (prefers-reduced-motion: reduce) {
+  .wr-video-icon,
+  .wr-video-shade,
+  .wr-toc-fold summary svg {
+    transition: none;
+  }
+}
+
+/* After the essay: the name, subscribe, RSS, the other language, then three to read next. */
+.wr-after {
+  max-width: var(--folio-measure);
+  margin-top: 3.5rem;
+  padding-top: 2.5rem;
   border-top: 1px solid var(--folio-rule);
 }
-.wr-next h2 {
-  margin-bottom: 0.6rem;
+.wr-after-name {
+  color: var(--folio-ink);
+  font-size: var(--folio-fs-h2);
+  font-weight: 400;
+  line-height: 1.3;
 }
-.wr-next li + li {
-  border-top: 1px solid var(--folio-rule);
+.wr-after-line {
+  margin-top: 0.375rem;
+  color: var(--folio-body);
+  font-size: var(--folio-fs-list);
+  line-height: 1.6;
+}
+.wr-after-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1.5rem;
+  margin-top: 1.25rem;
+}
+.wr-after-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-height: 2.75rem;
+  color: var(--folio-soft);
+  font-size: var(--folio-fs-ui);
+  text-decoration: none;
+}
+.wr-after-link:hover {
+  color: var(--folio-ink);
+}
+.wr-after-heading {
+  margin: 3rem 0 0.5rem;
+  color: var(--folio-ink);
+  font-size: var(--folio-fs-list);
+  font-weight: 600;
+  line-height: 1.5;
+}
+.wr-next {
+  margin: 0;
+  padding: 0;
+  list-style: none;
 }
 .wr-next-link {
   display: grid;
-  gap: 0.25rem;
-  padding: 1.1rem 0;
+  grid-template-columns: 3.5rem minmax(0, 1fr);
+  align-items: baseline;
+  gap: 1rem;
+  padding: 0.875rem 0;
+  border-top: 1px solid var(--folio-rule);
   color: var(--folio-ink);
+  text-decoration: none;
 }
 .wr-next-link time {
   color: var(--folio-soft);
-  font:
-    0.73rem/1.6 ui-monospace,
-    'SFMono-Regular',
-    Consolas,
-    monospace;
-}
-.wr-next-link strong {
-  font-size: 1.08rem;
-  font-weight: 550;
-  letter-spacing: -0.03em;
-  line-height: 1.45;
-  text-wrap: pretty;
+  font-size: var(--folio-fs-meta);
+  letter-spacing: var(--folio-track-meta);
+  font-variant-numeric: tabular-nums;
 }
 .wr-next-link span {
-  color: var(--folio-soft);
-  font-size: 0.92rem;
-  line-height: 1.6;
-  display: -webkit-box;
-  -webkit-line-clamp: 2;
-  -webkit-box-orient: vertical;
-  overflow: hidden;
+  font-size: var(--folio-fs-list);
+  font-weight: 500;
+  line-height: 1.45;
 }
-.wr-next-link:hover strong,
-.wr-next-link:focus-visible strong {
+.wr-next-link:hover span {
   text-decoration: underline;
+  text-decoration-thickness: 1px;
   text-underline-offset: 0.2em;
+}
+
+/* Tablet and up: the margin column sits beside the title and the essay. */
+@media (min-width: 48rem) {
+  .wr-article {
+    padding-top: 3.5rem;
+  }
+  .wr-head,
+  .wr-article-grid {
+    grid-template-columns: 10rem minmax(0, var(--folio-measure));
+    column-gap: 2.5rem;
+  }
+  .wr-head {
+    grid-template-columns: 10rem minmax(0, 51rem);
+    grid-template-areas: 'margin title' 'margin cover';
+    grid-template-rows: auto 1fr;
+  }
+  .wr-head-margin {
+    grid-area: margin;
+    display: block;
+    padding-top: 0.75rem;
+  }
+  .wr-head-meta {
+    display: grid;
+    gap: 0.125rem;
+  }
+  .wr-head .wr-media {
+    flex-direction: column;
+    align-items: flex-start;
+    margin: 0.625rem 0 0;
+  }
+  .wr-head-title {
+    margin: 0;
+    font-size: clamp(2.25rem, 4.6vw, var(--folio-fs-article));
+    line-height: 1.08;
+    letter-spacing: var(--folio-track-article);
+  }
+  .wr-cover {
+    align-self: start;
+    margin-top: 2.5rem;
+  }
+  .wr-article-grid {
+    margin-top: 3.5rem;
+  }
+  .wr-article-main {
+    grid-column: 2;
+  }
+  .wr-toc-inline {
+    margin: 0 0 2rem;
+  }
+  .wr-article .wr-body {
+    margin-top: 0;
+    font-size: var(--folio-fs-body);
+    line-height: 1.75;
+  }
+  .wr-article .wr-body :is(p, ul, ol) {
+    margin-bottom: 1.5rem;
+  }
+  .wr-article .wr-body h2 {
+    margin-top: 3.5rem;
+  }
+  .wr-article .wr-body .wr-table :is(th, td) {
+    padding: 0.75rem;
+  }
+  .wr-article .wr-body .wr-table thead th {
+    padding-block: 0.625rem;
+  }
+  .wr-article .wr-body .wr-table :is(th, td):first-child {
+    padding-left: 0.75rem;
+  }
+  .wr-article .wr-body .wr-table :is(th, td):last-child {
+    padding-right: 0.75rem;
+  }
+}
+
+/* Wide screens: "On this page" moves to its own column on the right. */
+@media (min-width: 68rem) {
+  .wr-head,
+  .wr-article-grid {
+    grid-template-columns:
+      minmax(10rem, 12.5rem) minmax(0, var(--folio-measure))
+      minmax(10rem, 1fr);
+  }
+  .wr-head {
+    grid-template-areas: 'margin title title' 'margin cover cover';
+  }
+  .wr-head-title,
+  .wr-cover {
+    max-width: 51rem;
+  }
+  .wr-toc-inline {
+    display: none;
+  }
+  .wr-rail {
+    position: sticky;
+    top: 5.5rem;
+    display: block;
+    grid-column: 3;
+    grid-row: 1;
+    align-self: start;
+    max-height: calc(100dvh - 7rem);
+    overflow-y: auto;
+  }
+}
+
+/* Chinese: no negative tracking (the tokens set it to 0), roomier lines, 14px small text. */
+html[lang^='zh'] .wr-head-title,
+html[lang^='zh'] .wr-archive-title,
+html[lang^='zh'] .wr-article .wr-body :is(h2, h3, h4),
+html[lang^='zh'] .wr-year-head h2 {
+  line-height: 1.35;
+}
+html[lang^='zh'] .wr-entry-title {
+  line-height: 1.45;
+}
+html[lang^='zh'] .wr-article .wr-body {
+  line-height: 1.85;
+}
+html[lang^='zh'] .wr-entry-link {
+  grid-template-columns: 5rem minmax(0, 1fr) 10rem;
+}
+html[lang^='zh'] .wr-next-link {
+  grid-template-columns: 4.5rem minmax(0, 1fr);
+}
+@media (min-width: 48rem) {
+  html[lang^='zh'] .wr-head-margin {
+    padding-top: 1rem;
+  }
+  html[lang^='zh'] .wr-article .wr-body {
+    line-height: 1.9;
+  }
+}
+@media (max-width: 47.99rem) {
+  html[lang^='zh'] .wr-entry-link {
+    grid-template-columns: minmax(0, 1fr) 6rem;
+  }
+}
+
+/* Phones: a tighter Prompt block. */
+@media (max-width: 47.99rem) {
+  .wr-prompt {
+    padding: 0.375rem 0.5rem 1.125rem 1.25rem;
+  }
+  .wr-article .wr-body .wr-prompt-body {
+    margin-right: 0.75rem;
+  }
+}
+
+/* Notes share the essay template; the hook reads as a lede above the body. */
+.wr-note-article .wr-note-lede {
+  margin: 0 0 1.5rem;
+  font-size: 1.25rem;
+  line-height: 1.55;
+  letter-spacing: var(--folio-track-card);
+}
+html[lang^='zh'] .wr-note-article .wr-note-lede {
+  line-height: 1.75;
+  letter-spacing: 0;
 }

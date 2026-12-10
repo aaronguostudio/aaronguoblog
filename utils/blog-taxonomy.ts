@@ -1,27 +1,28 @@
+// English labels are sentence case: "AI-native systems", not "AI Native Systems".
 export const BLOG_CATEGORIES = [
   {
     id: 'ai-native-systems',
-    label: 'AI Native Systems',
+    label: 'AI-native systems',
     zhLabel: 'AI 原生系统',
   },
   {
     id: 'product-execution',
-    label: 'Product Execution',
+    label: 'Product execution',
     zhLabel: '产品与执行',
   },
   {
     id: 'business-strategy',
-    label: 'Business Strategy',
+    label: 'Business strategy',
     zhLabel: '商业与战略',
   },
   {
     id: 'personal-operating-system',
-    label: 'Personal Operating System',
+    label: 'Personal operating system',
     zhLabel: '个人操作系统',
   },
   {
     id: 'creation-media',
-    label: 'Creation & Media',
+    label: 'Creation and media',
     zhLabel: '创作与媒体',
   },
 ] as const
@@ -69,6 +70,7 @@ const CATEGORY_ALIASES: Record<string, BlogCategoryId> = {
   'personal-systems': 'personal-operating-system',
   'system-thinking': 'personal-operating-system',
 
+  'creation-and-media': 'creation-media',
   'content-creation': 'creation-media',
   creativity: 'creation-media',
   media: 'creation-media',

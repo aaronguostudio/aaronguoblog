@@ -63,7 +63,8 @@ describe('blog taxonomy', () => {
   })
 
   it('returns localized labels for display', () => {
-    expect(getBlogCategoryLabel('business-strategy', 'en')).toBe('Business Strategy')
+    expect(getBlogCategoryLabel('business-strategy', 'en')).toBe('Business strategy')
+    expect(getBlogCategoryLabel('ai-native-systems', 'en')).toBe('AI-native systems')
     expect(getBlogCategoryLabel('business-strategy', 'zh')).toBe('商业与战略')
   })
 })

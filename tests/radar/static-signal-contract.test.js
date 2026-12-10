@@ -41,12 +41,10 @@ describe('static Signal contract', () => {
     expect(SIGNAL_PAGE).not.toContain("'/api/signal'")
   })
 
-  it('features the current dated Signal edition and links to the archive', () => {
-    expect(MAIN_SIGNAL).toContain("import { coverImage, signalEditions } from '~/data/signal/editions'")
-    expect(MAIN_SIGNAL).toContain('const latestEdition = signalEditions[0]')
-    expect(MAIN_SIGNAL).not.toContain('previousEditions')
-    expect(MAIN_SIGNAL).toContain("localePath('/signal/editions/' + latestEdition.date)")
-    expect(MAIN_SIGNAL).toContain(':src="coverImage(latestEdition)"')
+  it('lists the latest dated Signal editions and links to the archive', () => {
+    expect(MAIN_SIGNAL).toContain("import { signalEditions } from '~/data/signal/editions'")
+    expect(MAIN_SIGNAL).toContain('const latest = signalEditions.slice(0, 3)')
+    expect(MAIN_SIGNAL).toContain("localePath('/signal/editions/' + edition.date)")
     expect(MAIN_SIGNAL).toContain("localePath('/signal/editions')")
     expect(HOME_PAGE + MAIN_SIGNAL).not.toContain('useStaticRadarSnapshot')
   })

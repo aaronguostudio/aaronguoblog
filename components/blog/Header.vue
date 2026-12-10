@@ -1,69 +1,84 @@
 <script setup lang="ts">
 import { getBlogCategoryLabel } from '~/utils/blog-taxonomy'
-import { formatDate, formatISODate } from '~/utils/date'
+import { toIsoDate } from '~/utils/date'
+import { essayDate } from '~/utils/writing'
 
-const localePath = useLocalePath()
+// The top of an essay: a margin column with the date, topic, reading time and the
+// other-language and video links, beside the title and cover. On phones the margin
+// column folds into a line above the title and a line of links below it.
 const { locale } = useI18n()
 
 interface Props {
   title: string
+  /** Chinese titles arrive split at word boundaries so a line never breaks inside a word. */
+  titlePhrases?: string[]
   image: string
   alt: string
-  description: string
   date: string
   categories: Array<string>
-  tags: Array<string>
+  /** A kind shown after the date, such as "Note". */
+  label?: string
+  readMinutes?: number
+  youtube?: string
+  audio?: string
+  translation?: { to: string; label: string; lang: string } | null
 }
 
 const props = withDefaults(defineProps<Props>(), {
   title: 'no-title',
-  image: '#',
-  alt: 'no-img',
-  description: 'no description',
-  date: 'no-date',
+  titlePhrases: () => [],
+  image: '',
+  alt: '',
+  date: '',
   categories: () => [],
-  tags: () => [],
+  label: '',
+  readMinutes: 0,
+  youtube: undefined,
+  audio: undefined,
+  translation: null,
 })
 
-const categoryLinks = computed(() =>
-  props.categories.map((category) => ({
-    id: category,
-    label: getBlogCategoryLabel(category, locale.value),
-  })),
+const categoryLabels = computed(() =>
+  props.categories.map((category) => getBlogCategoryLabel(category, locale.value)),
 )
-
-// Frontmatter placeholders such as "not-date-available" carry no year and are not shown.
-const hasDate = computed(() => /\d{4}/.test(props.date))
-const isoDate = computed(() => (hasDate.value ? formatISODate(props.date) : ''))
-const displayDate = computed(() =>
-  hasDate.value ? formatDate(props.date, locale.value === 'zh' ? 'zh-CN' : 'en-US') : '',
-)
+const isoDate = computed(() => toIsoDate(props.date)?.slice(0, 10) || '')
+const displayDate = computed(() => essayDate(props.date, locale.value))
+const readTime = computed(() => {
+  if (!props.readMinutes) return ''
+  // A no-break space keeps the number with its unit.
+  return locale.value === 'zh'
+    ? `阅读约 ${props.readMinutes}\u00A0分钟`
+    : `${props.readMinutes}\u00A0min read`
+})
+const phrases = computed(() => (props.titlePhrases.length ? props.titlePhrases : [props.title]))
 </script>
 
 <template>
-  <header class="wr-article-head">
-    <p class="folio-meta wr-meta-row">
-      <time v-if="hasDate" :datetime="isoDate">{{ displayDate }}</time>
-      <NuxtLink
-        v-for="category in categoryLinks"
-        :key="category.id"
-        class="wr-quiet-link"
-        :to="localePath({ path: '/blogs', query: { categories: category.id } })"
+  <header class="wr-head">
+    <div class="wr-head-margin">
+      <p class="wr-head-meta">
+        <time v-if="displayDate" class="wr-head-date" :datetime="isoDate">{{ displayDate }}</time>
+        <span v-if="label">{{ label }}</span>
+        <span v-for="category in categoryLabels" :key="category">{{ category }}</span>
+        <span v-if="readTime">{{ readTime }}</span>
+      </p>
+      <BlogMediaLinks :translation="translation" :youtube="youtube" :audio="audio" />
+    </div>
+
+    <h1 class="wr-head-title" :class="{ 'is-phrased': phrases.length > 1 }">
+      <template v-for="(phrase, index) in phrases" :key="index"
+        ><wbr v-if="index" />{{ phrase }}</template
       >
-        {{ category.label }}
-      </NuxtLink>
-    </p>
+    </h1>
 
-    <h1 class="folio-title">{{ title }}</h1>
-
-    <!-- Feature image, in its original colours, only when the post provides one -->
     <!-- The cover is the largest thing on first paint: load it first, resized for the column. -->
+    <!-- verify-page-weight.mjs finds it by the wr-cover class. -->
     <NuxtImg
       v-if="image && image !== '#'"
       :src="image"
       :alt="alt"
       class="wr-cover"
-      sizes="xs:100vw md:768px"
+      sizes="xs:100vw md:816px"
       loading="eager"
       fetchpriority="high"
       preload

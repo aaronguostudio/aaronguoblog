@@ -1,10 +1,18 @@
 <script setup lang="ts">
 const { t, locale } = useI18n()
 const localePath = useLocalePath()
+const videoSound = useVideoSound()
+const soundBlocked = useVideoSoundBlocked()
+const soundOn = computed(() => videoSound.value && !soundBlocked.value)
+function toggleSound() {
+  const enable = !soundOn.value
+  videoSound.value = enable
+  soundBlocked.value = false
+  if (enable) window.dispatchEvent(new Event(videoSoundGesture))
+}
 function recording(id: string, title: string, videoId: string, kind: string, portrait = false) {
   return {
     id,
-    tab: title,
     title,
     kind,
     portrait,
@@ -16,7 +24,7 @@ function recording(id: string, title: string, videoId: string, kind: string, por
   }
 }
 
-const slides = computed(() => [
+const pieces = computed(() => [
   recording(
     'out-of-tune',
     locale.value === 'zh' ? '走音' : 'Out of Tune',
@@ -26,7 +34,6 @@ const slides = computed(() => [
   recording('jazz-jam', 'Jazz Jam', 'PWBrRix_EzM', t('portfolio.jazzSession'), true),
   {
     id: 'game',
-    tab: t('portfolio.gameTab'),
     title: 'Orbit Courier',
     kind: t('portfolio.browserGame'),
     href: 'https://orbit-courier-playtest.vercel.app/',
@@ -37,7 +44,6 @@ const slides = computed(() => [
   },
   {
     id: 'drums',
-    tab: t('portfolio.drumsTab'),
     title: 'Black Holes',
     kind: t('portfolio.drums'),
     href: 'https://www.youtube.com/watch?v=jkl_v7qkvsA',
@@ -48,10 +54,9 @@ const slides = computed(() => [
     hasAudio: true,
     initialPoster: true,
   },
-  { id: 'intro', tab: 'Aaron Guo' },
+  { id: 'intro' },
   {
     id: 'film',
-    tab: t('portfolio.filmTab'),
     title: 'Getaway',
     kind: t('portfolio.films'),
     href: 'https://www.youtube.com/watch?v=uqqumZesB4c',
@@ -63,12 +68,11 @@ const slides = computed(() => [
   },
   {
     id: 'vinci',
-    tab: 'Vinci',
     title: 'Vinci',
     kind: t('portfolio.macApp'),
     href: localePath('/build/vinci'),
     linkLabel: t('portfolio.vinciLink'),
-    image: '/projects/vinci/cover.webp',
+    image: '/portfolio/vinci.webp',
   },
   recording('faint', 'Faint', 'nLLQ9Sni_dA', t('portfolio.faintCover'), true),
   recording(
@@ -78,6 +82,16 @@ const slides = computed(() => [
     t('portfolio.films'),
   ),
 ])
+// Each piece is named once: its title for the counter, title and kind for its thumbnail.
+const slides = computed(() =>
+  pieces.value.map((slide) => ({
+    ...slide,
+    label: slide.title
+      ? t('portfolio.pieceLabel', { title: slide.title, kind: slide.kind })
+      : t('portfolio.introduction'),
+    counterLabel: slide.title ?? t('portfolio.introduction'),
+  })),
+)
 
 const viewport = ref<HTMLElement | null>(null)
 const track = ref<HTMLElement | null>(null)
@@ -97,9 +111,13 @@ const initialLayout = computed(() => {
 const compact = ref(false)
 const stops = computed(() => slides.value.filter((slide) => !compact.value || slide.id !== 'intro'))
 const activeIndex = computed(() => stops.value.findIndex((slide) => slide.id === activeSlide.value))
+const activePiece = computed(() => stops.value[activeIndex.value])
+const ready = ref(false)
+const pad = (value: number) => String(value).padStart(2, '0')
 let observer: ResizeObserver | undefined
 let scrollFrame = 0
 let lastWidth = 0
+let collapsedOn: string | null = null
 let drag: { x: number; left: number; id: number; index: number } | null = null
 let dragged = false
 
@@ -189,22 +207,41 @@ function nearestStop(left: number) {
 }
 
 function syncScroll() {
-  if (scrollFrame) return
+  if (scrollFrame || collapsedOn) return
   scrollFrame = requestAnimationFrame(() => {
     scrollFrame = 0
-    activeSlide.value = nearestStop(viewport.value?.scrollLeft ?? 0).id
+    const rail = viewport.value
+    if (rail && rail.clientWidth >= 160 && !collapsedOn)
+      activeSlide.value = nearestStop(rail.scrollLeft).id
   })
 }
 
 function syncSize() {
   const rail = viewport.value
-  if (!rail || !rail.clientWidth || lastWidth === rail.clientWidth) return
+  if (!rail) return
+  // A collapsed rail (a capture tool, a squeezed window) says nothing about where the reader was.
+  if (rail.clientWidth < 160) {
+    collapsedOn ??= activeSlide.value
+    return
+  }
+  if (lastWidth === rail.clientWidth && !collapsedOn) return
   const wasCompact = compact.value
   compact.value = window.matchMedia('(max-width: 700px)').matches
   const first = lastWidth === 0 || wasCompact !== compact.value
   lastWidth = rail.clientWidth
   rail.dataset.ready = ''
-  goTo(first ? (compact.value ? 'drums' : 'intro') : activeSlide.value, true)
+  ready.value = true
+  if (first) {
+    collapsedOn = null
+    goTo(compact.value ? 'drums' : 'intro', true)
+    return
+  }
+  // Let the browser re-snap to the new layout first, then return to the same piece.
+  const resume = collapsedOn ?? activeSlide.value
+  requestAnimationFrame(() => {
+    collapsedOn = null
+    goTo(resume, true)
+  })
 }
 
 function preview(slide: (typeof slides.value)[number], enabled: boolean) {
@@ -268,20 +305,23 @@ onBeforeUnmount(() => {
           <div v-if="slide.id === 'intro'" class="reel-card folio-intro" data-panel="intro">
             <div class="folio-intro-copy">
               <i18n-t id="folio-name" keypath="portfolio.intro" tag="h1" scope="global">
-                <template #name><em>Aaron Guo</em></template>
+                <template #name><em class="folio-signature" lang="en">Aaron Guo</em></template>
                 <template #lineBreak><br /></template>
               </i18n-t>
-              <p class="folio-interests">{{ t('portfolio.interests') }}</p>
+              <i18n-t keypath="portfolio.interests" tag="p" class="folio-interests" scope="global">
+                <template #lineBreak><br class="folio-wide-break" /></template>
+              </i18n-t>
               <i18n-t keypath="portfolio.current" tag="p" class="folio-current" scope="global">
-                <template #vinci>
-                  <NuxtLink
+                <template #vinci
+                  ><NuxtLink
                     prefetch-on="interaction"
                     :to="localePath('/build/vinci')"
                     class="folio-inline-project"
-                  >
-                    <img src="/projects/vinci/avatar.webp" width="25" height="25" alt="" /> Vinci
-                  </NuxtLink>
-                </template>
+                    lang="en"
+                    ><img src="/projects/vinci/avatar.webp" width="20" height="20" alt="" />Vinci</NuxtLink
+                  ></template
+                >
+                <template #lineBreak><br class="folio-wide-break" /></template>
               </i18n-t>
               <i18n-t
                 keypath="portfolio.writingLine"
@@ -317,27 +357,85 @@ onBeforeUnmount(() => {
         </template>
       </div>
     </div>
-    <nav class="reel-nav folio-frame" :aria-label="t('portfolio.interestLinks')">
-      <div ref="tabs" class="reel-tabs">
-        <button
-          v-for="slide in slides"
-          :key="slide.id"
-          type="button"
-          :data-tab="slide.id"
-          :aria-current="activeSlide === slide.id ? 'true' : undefined"
-          @click="goTo(slide.id)"
-        >
-          {{ slide.tab }}
-        </button>
+    <div class="reel-nav folio-frame">
+      <div class="reel-index">
+        <div ref="tabs" class="reel-thumbs" role="group" :aria-label="t('portfolio.reelPieces')">
+          <button
+            v-for="slide in slides"
+            :key="slide.id"
+            type="button"
+            :data-tab="slide.id"
+            :aria-label="slide.label"
+            :aria-current="activeSlide === slide.id ? 'true' : undefined"
+            @click="goTo(slide.id)"
+          >
+            <span v-if="slide.id === 'intro'" class="reel-thumb">
+              <img src="/android-chrome-192x192.png" width="16" height="16" alt="" />
+            </span>
+            <NuxtImg
+              v-else-if="slide.image"
+              class="reel-thumb"
+              :src="slide.image"
+              width="52"
+              height="34"
+              densities="1x 2x"
+              format="webp"
+              loading="lazy"
+              alt=""
+            />
+          </button>
+        </div>
+        <p class="reel-count" :data-ready="ready || undefined">
+          <span class="reel-count-current">{{ pad(activeIndex + 1) }}</span> /
+          {{ pad(stops.length) }}<span class="reel-count-title">{{
+            activePiece?.counterLabel
+          }}</span>
+        </p>
       </div>
-      <div class="reel-arrows">
+      <div class="reel-controls">
+        <button
+          type="button"
+          class="reel-sound"
+          :aria-label="t('navigation.videoSound')"
+          :aria-pressed="soundOn"
+          :title="t(soundOn ? 'navigation.muteVideos' : 'navigation.enableVideoSound')"
+          @click="toggleSound"
+        >
+          <svg
+            aria-hidden="true"
+            width="16"
+            height="16"
+            viewBox="0 0 16 16"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.3"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M2.5 6h2.5l3.5-3v10l-3.5-3H2.5z" />
+            <path v-if="soundOn" d="M11 5.5a3.5 3.5 0 0 1 0 5M12.8 3.8a6 6 0 0 1 0 8.4" />
+            <path v-else d="M11 6.5l3 3M14 6.5l-3 3" />
+          </svg>
+        </button>
         <button
           type="button"
           :disabled="activeIndex <= 0"
           :aria-label="t('portfolio.previousPanel')"
           @click="step(-1)"
         >
-          <Icon name="heroicons:arrow-left" aria-hidden="true" />
+          <svg
+            aria-hidden="true"
+            width="16"
+            height="16"
+            viewBox="0 0 16 16"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.4"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M13 8H3M7 4L3 8l4 4" />
+          </svg>
         </button>
         <button
           type="button"
@@ -345,9 +443,21 @@ onBeforeUnmount(() => {
           :aria-label="t('portfolio.nextPanel')"
           @click="step(1)"
         >
-          <Icon name="heroicons:arrow-right" aria-hidden="true" />
+          <svg
+            aria-hidden="true"
+            width="16"
+            height="16"
+            viewBox="0 0 16 16"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.4"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M3 8h10M9 4l4 4-4 4" />
+          </svg>
         </button>
       </div>
-    </nav>
+    </div>
   </section>
 </template>

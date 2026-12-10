@@ -4,20 +4,20 @@
     "siteLinks": "站点链接",
     "intro": "我是 {name}，{lineBreak}做 AI 原生产品。",
     "pageTitle": "Aaron Guo 的 AI 原生产品、写作与短片",
-    "interests": "我打鼓，做短片，还做了个在云上开车的小游戏。",
-    "current": "最近在打磨 {vinci}，把重复的工作交给 AI。",
+    "interests": "我打鼓，做短片，{lineBreak}还做了个在云上开车的小游戏。",
+    "current": "最近在打磨 {vinci}，{lineBreak}把重复的工作交给 AI。",
     "writingLine": "有些事是做完才想明白的，我会{essays}。",
     "readMyWriting": "写下来",
     "interestLinks": "我的作品与兴趣",
-    "drums": "架子鼓翻奏 · The Blue Stones",
+    "drums": "架子鼓翻奏 The Blue Stones",
     "films": "原创短片",
-    "jazzSession": "架子鼓 · 爵士即兴",
-    "faintCover": "架子鼓翻奏 · Linkin Park",
+    "jazzSession": "架子鼓爵士即兴",
+    "faintCover": "架子鼓翻奏 Linkin Park",
     "watchRecording": "观看《{title}》",
     "playWithSound": "有声播放《{title}》",
     "drumLink": "看我翻奏 Black Holes",
     "filmLink": "看我的短片 Getaway",
-    "work": "Build",
+    "work": "作品",
     "allWork": "全部作品",
     "writing": "写作",
     "allWriting": "全部文章",
@@ -37,7 +37,23 @@
     "playPreview": "播放《{title}》片段",
     "pausePreview": "暂停《{title}》片段",
     "previousPanel": "上一个格子",
-    "nextPanel": "下一个格子"
+    "nextPanel": "下一个格子",
+    "introduction": "介绍",
+    "pieceLabel": "{title}，{kind}",
+    "reelPieces": "轮播里的作品",
+    "openSource": "开源",
+    "iosApp": "iPhone 与 iPad 应用",
+    "allProjects": "全部 {count} 个作品",
+    "writingDeck": "文章和手记，按时间从新到旧。",
+    "writingArchives": "文章存档",
+    "allEssays": "全部 {count} 篇文章",
+    "allNotesCount": "全部 {count} 篇手记",
+    "essayLabel": "文章",
+    "noteLabel": "手记",
+    "allEditions": "全部 {count} 期",
+    "allVideos": "全部视频",
+    "opensYouTube": "在 YouTube 打开",
+    "opensLinkedIn": "（打开 LinkedIn）"
   },
   "home": {
     "latestBrief": "The AI Brief · 最新一期",
@@ -67,24 +83,29 @@
     "aiNative": "AI 原生",
     "about": "关于",
     "drum": "鼓",
-    "build": "构建",
-    "skills": "skills",
+    "build": "作品",
+    "skills": "Skills",
     "opensInNewTab": "在新标签页打开",
     "videos": "视频",
     "language": "语言",
     "categories": "分类",
-    "signal": "信号"
+    "signal": "信号",
+    "mainNav": "主导航",
+    "menu": "菜单",
+    "toggleTheme": "切换深浅模式",
+    "lightMode": "切换到浅色模式",
+    "darkMode": "切换到深色模式"
   },
   "og": {
     "homeTitle": "Aaron Guo"
   },
   "blogs": {
     "title": "文章",
-    "pageDescription": "关于 AI 原生系统、产品执行和公开构建的思考",
+    "pageDescription": "关于 AI 原生系统、产品工作和公开构建的文章与手记。",
     "description": "在这里，您将找到我在此网站上撰写的所有博客文章。",
     "tableOfContent": "目录",
     "filterByTopic": "按主题筛选",
-    "searchPlaceholder": "按标题、描述或标签搜索文章...",
+    "searchPlaceholder": "搜索文章和手记",
     "filterAndSearch": "筛选与搜索",
     "filterDialogTitle": "筛选文章",
     "activeFilters": "已启用 {count} 项筛选",
@@ -270,7 +291,8 @@
       "eyebrow": "联系",
       "title": "如果我们的路有交集，欢迎来打个招呼。",
       "description": "我很乐意和认真构建、持续行动、保持好奇的人交换经验。",
-      "notesCta": "看看我的手记"
+      "notesCta": "看看我的手记",
+      "email": "给我写信"
     }
   },
   "aiNative": {
@@ -404,7 +426,7 @@
     "recommendedTitle": "从这些开始"
   },
   "build": {
-    "title": "构建",
+    "title": "作品",
     "subtitle": "我正在公开构建的工具、实验和 AI 原生系统。",
     "description": "一个公开的构建实验室，记录我正在发布、测试和学习的项目。",
     "eyebrow": "项目选集",
@@ -429,6 +451,22 @@
     "viewDemo": "演示",
     "readMore": "阅读更多",
     "empty": "暂无项目，敬请期待。",
+    "moreProjects": "更多作品",
+    "kinds": {
+      "vinci": "Mac 应用",
+      "drumNext": "iPhone 和 iPad",
+      "orbitCourier": "浏览器游戏",
+      "aaronSkills": "开源",
+      "tesra": "网页应用",
+      "assetBento": "开源"
+    },
+    "states": {
+      "vinci": "开发中",
+      "drumNext": "已在 App Store 上架"
+    },
+    "demoLabels": {
+      "orbitCourier": "在浏览器里玩"
+    },
     "projects": {
       "clawmemory": "一个简洁的 UI，用于管理 OpenClaw AI 代理的记忆文件。支持 FTS5 全文搜索、每日筛选和实时索引。"
     }

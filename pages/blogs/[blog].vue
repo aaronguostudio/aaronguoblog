@@ -6,6 +6,8 @@ import { toIsoDate } from '~/utils/date'
 import { useArticleJsonLd } from '~/utils/article-schema'
 import { BLOG_LIST_FIELDS, blogCollectionFor } from '~/utils/content-fields'
 import { pickRelatedPosts } from '~/utils/related-posts'
+import { smartQuotes } from '~/utils/markdown/smart-quotes'
+import { bodyText, chinesePhrases, readingMinutes, writingListDate } from '~/utils/writing'
 
 // Define a custom page name to avoid route name conflicts
 definePageMeta({
@@ -15,6 +17,7 @@ definePageMeta({
 const route = useRoute()
 const { locale, t } = useI18n()
 const localePath = useLocalePath()
+const switchLocalePath = useSwitchLocalePath()
 
 // Track scroll depth milestones (25%, 50%, 75%, 100%)
 const { useScrollDepthTracking } = useRybbitAnalytics()
@@ -68,11 +71,58 @@ const { data: relatedPosts } = await useAsyncData(
   { watch: [() => route.path] },
 )
 
+// The same essay in the other language, when it is published.
+const otherLocale = computed(() => (locale.value === 'zh' ? 'en' : 'zh'))
+const { data: translationExists } = await useAsyncData(
+  `blog-translation-${route.path}`,
+  async () => {
+    const slug = contentPath.value.split('/').pop()
+    const other = await queryCollection(otherLocale.value as 'en' | 'zh')
+      .path(`/blogs/${otherLocale.value}/${slug}`)
+      .select('path', 'meta')
+      .first()
+    const meta = other?.meta as Record<string, unknown> | undefined
+    return Boolean(other) && (!import.meta.env.PROD || meta?.published !== false)
+  },
+  { watch: [() => route.path] },
+)
+const translation = computed(() => {
+  if (!translationExists.value) return null
+  const zh = otherLocale.value === 'zh'
+  return {
+    to: switchLocalePath(otherLocale.value),
+    lang: otherLocale.value,
+    label: zh ? '中文版' : 'English',
+    read: zh ? '读中文版' : 'Read in English',
+  }
+})
+
+// Chinese titles break between phrases, never inside a word. Worked out once on the server
+// and carried in the payload, so the browser shows the same breaks.
+const { data: titlePhrases } = await useAsyncData(
+  `blog-title-phrases-${route.path}`,
+  async () =>
+    locale.value === 'zh' && articles.value?.title ? chinesePhrases(articles.value.title) : [],
+  { watch: [() => route.path] },
+)
+
+const readMinutes = computed(() => readingMinutes(bodyText(articles.value?.body)))
+
+const relatedRows = computed(() =>
+  (relatedPosts.value || []).map((post) => ({
+    path: post.path,
+    title: smartQuotes(post.title),
+    date: toIsoDate(post.date)?.slice(0, 10) || '',
+    listDate: writingListDate(post.date, locale.value),
+  })),
+)
+const rssPath = computed(() => (locale.value === 'zh' ? '/zh/rss.xml' : '/rss.xml'))
+
 const data = computed<BlogPost>(() => {
   const meta = articles?.value?.meta as unknown as BlogPost
   const defaultImage = '/blogs-img/blog.jpg'
   return {
-    title: articles.value?.title || 'no-title available',
+    title: smartQuotes(articles.value?.title) || 'no-title available',
     description: articles.value?.description || 'no-description available',
     image: meta?.image || '', // Empty string instead of default - allows conditional display
     alt: meta?.alt || 'no alter data available',
@@ -170,57 +220,72 @@ useArticleJsonLd(() => {
 
 <template>
   <main class="folio-page wr-page">
-    <NuxtLink class="folio-back" :to="localePath('/blogs')">
-      <span aria-hidden="true">←</span> {{ t('portfolio.writing') }}
-    </NuxtLink>
+    <article class="wr-article">
+      <BlogHeader
+        :title="data.title"
+        :title-phrases="titlePhrases || []"
+        :image="data.image"
+        :alt="data.alt"
+        :date="data.date"
+        :categories="data.categories || []"
+        :read-minutes="readMinutes"
+        :youtube="data.youtube"
+        :audio="data.audio"
+        :translation="translation"
+      />
 
-    <div class="wr-article">
-      <article class="min-w-0">
-        <BlogHeader
-          :title="data.title"
-          :image="data.image"
-          :alt="data.alt"
-          :date="data.date"
-          :description="data.description"
-          :categories="data.categories || []"
-          :tags="data.tags"
-        />
-        <div class="wr-inline-media">
-          <BlogMediaLinks :youtube="data.youtube" :audio="data.audio" />
-        </div>
-        <div
-          class="folio-prose wr-body prose prose-pre:max-w-full prose-sm sm:prose-base md:prose-lg prose-h1:hidden prose-zinc dark:prose-invert prose-img:rounded-lg"
-        >
-          <ContentRenderer v-if="articles" :value="articles">
-            <template #empty>
-              <p>No content found.</p>
-            </template>
-          </ContentRenderer>
-        </div>
+      <div class="wr-article-grid">
+        <div class="wr-article-main">
+          <BlogToc class="wr-toc-inline" variant="fold" :links="articles?.body?.toc?.links" />
+          <div
+            class="folio-prose wr-body prose prose-pre:max-w-full prose-h1:hidden prose-zinc dark:prose-invert"
+          >
+            <ContentRenderer v-if="articles" :value="articles">
+              <template #empty>
+                <p>No content found.</p>
+              </template>
+            </ContentRenderer>
+          </div>
 
-        <div class="wr-subscribe">
-          <NewsletterSignup variant="inline" />
-        </div>
-
-        <section v-if="relatedPosts?.length" class="wr-next" aria-labelledby="wr-next-heading">
-          <h2 id="wr-next-heading" class="folio-meta">{{ t('portfolio.keepReading') }}</h2>
-          <ul>
-            <li v-for="post in relatedPosts" :key="post.path">
-              <NuxtLink class="wr-next-link" :to="post.path">
-                <time :datetime="toIsoDate(post.date)">{{ post.date }}</time>
-                <strong>{{ post.title }}</strong>
-                <span>{{ post.description }}</span>
+          <section class="wr-after" :aria-label="locale === 'zh' ? '文末' : 'After the essay'">
+            <p class="wr-after-name folio-signature" lang="en">Aaron Guo</p>
+            <p class="wr-after-line">
+              {{ t('portfolio.writingLine', { essays: t('portfolio.readMyWriting') }) }}
+            </p>
+            <div class="wr-after-actions">
+              <NuxtLink class="folio-button" :to="localePath('/subscribe')">
+                {{ t('newsletter.subscribe') }}
               </NuxtLink>
-            </li>
-          </ul>
-        </section>
-      </article>
+              <a class="wr-after-link" :href="rssPath">RSS</a>
+              <NuxtLink
+                v-if="translation"
+                class="wr-after-link"
+                :to="translation.to"
+                :lang="translation.lang"
+              >
+                {{ translation.read }}
+              </NuxtLink>
+            </div>
 
-      <aside class="wr-rail">
-        <BlogToc :links="articles?.body?.toc?.links" />
-        <BlogMediaLinks :youtube="data.youtube" :audio="data.audio" />
-      </aside>
-    </div>
+            <template v-if="relatedRows.length">
+              <h2 class="wr-after-heading">{{ t('portfolio.keepReading') }}</h2>
+              <ul class="wr-next">
+                <li v-for="post in relatedRows" :key="post.path">
+                  <NuxtLink class="wr-next-link" :to="post.path">
+                    <time v-if="post.listDate" :datetime="post.date">{{ post.listDate }}</time>
+                    <span>{{ post.title }}</span>
+                  </NuxtLink>
+                </li>
+              </ul>
+            </template>
+          </section>
+        </div>
+
+        <aside class="wr-rail">
+          <BlogToc :links="articles?.body?.toc?.links" />
+        </aside>
+      </div>
+    </article>
   </main>
 </template>
 
