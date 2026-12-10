@@ -74,6 +74,10 @@ const textOf = (node: HastNode): string =>
     : ((node as HastElement).children || []).map(textOf).join('')
 
 const NUMBER = /^[-−+~≈]?[$€£¥]?\d[\d,.:]*\s*(%|s|ms|min|h|x|×|GB|MB|KB|TB|B|k|K|M)?$/
+// Chinese durations: "54 秒", "5 分 25 秒", "30 分钟".
+const CHINESE_DURATION = /^(\d[\d.]*\s*(小时|分钟|分)\s*)?(\d[\d.]*\s*秒)?$/
+const isNumber = (value: string) =>
+  NUMBER.test(value) || (/\d/.test(value) && CHINESE_DURATION.test(value))
 
 function classes(node: HastElement): string[] {
   const value = node.properties?.className
@@ -106,7 +110,7 @@ function shapeTable(table: HastElement) {
       .map((row) => childElements(row)[column])
       .map((cell) => (cell ? textOf(cell).trim() : ''))
       .filter(Boolean)
-    if (values.length && values.every((value) => NUMBER.test(value))) {
+    if (values.length && values.every(isNumber)) {
       cells.forEach((cell) => addClass(cell, 'num'))
     }
   }

@@ -156,4 +156,31 @@ describe('Prose typography', () => {
     expect(rowHeader.properties).toMatchObject({ scope: 'row' })
     expect((time.properties as { className?: string[] }).className).toContain('num')
   })
+
+  it('right-aligns Chinese durations but not prose cells', () => {
+    const text = (value: string) => ({ type: 'text', value })
+    const el = (tagName: string, children: unknown[], properties = {}) => ({
+      type: 'element',
+      tagName,
+      properties,
+      children,
+    })
+    const table = el('table', [
+      el('thead', [el('tr', [el('th', [text('模型')]), el('th', [text('用时')]), el('th', [text('结果')])])]),
+      el('tbody', [
+        el('tr', [el('td', [text('Claude')]), el('td', [text('54 秒')]), el('td', [text('全部一致')])]),
+        el('tr', [el('td', [text('Qwen')]), el('td', [text('5 分 25 秒')]), el('td', [text('全部一致')])]),
+        el('tr', [el('td', [text('Grok')]), el('td', [text('30 分钟')]), el('td', [text('3 个不一致')])]),
+      ]),
+    ])
+    const tree = { type: 'root', children: [table] }
+    rehypeFolioProse()(tree as never)
+    const rows = ((tree.children[0] as ReturnType<typeof el>).children[0] as ReturnType<typeof el>)
+      .children[1] as ReturnType<typeof el>
+    for (const row of rows.children as Array<ReturnType<typeof el>>) {
+      const [, time, result] = row.children as Array<ReturnType<typeof el>>
+      expect((time.properties as { className?: string[] }).className).toContain('num')
+      expect((result.properties as { className?: string[] }).className || []).not.toContain('num')
+    }
+  })
 })

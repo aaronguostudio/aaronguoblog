@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-import { formatListDate, splitVideoTitle, videoDay } from '~/utils/home-feed'
+import { formatListDate, localVideoTitle, videoDay } from '~/utils/home-feed'
 
 const { t, locale } = useI18n()
 const localePath = useLocalePath()
@@ -7,18 +7,24 @@ const localePath = useLocalePath()
 // The three newest full-length uploads across the channels. Only these three reach the page payload.
 const { data: videos } = await useAsyncData('portfolio-videos', async () => {
   const { default: youtube } = await import('~/data/youtube.json')
+  const { default: zhTitles } = await import('~/data/video-titles-zh.json')
   return Object.values(youtube.channels)
     .flatMap((library) => library.videos)
     .sort((a, b) => b.publishedAt.localeCompare(a.publishedAt))
     .slice(0, 3)
-    .map(({ id, title, publishedAt }) => ({ id, title, date: videoDay(publishedAt) }))
+    .map(({ id, title, publishedAt }) => ({
+      id,
+      title,
+      zhTitle: (zhTitles as Record<string, string>)[id],
+      date: videoDay(publishedAt),
+    }))
 })
 
 const rows = computed(() => {
   const list = videos.value ?? []
   const year = Number(list[0]?.date.slice(0, 4)) || undefined
   return list.map((video) => {
-    const { title, series } = splitVideoTitle(video.title, locale.value)
+    const { title, series } = localVideoTitle(video.title, locale.value, video.zhTitle)
     return {
       ...video,
       title,
