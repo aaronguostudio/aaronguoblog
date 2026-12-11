@@ -43,6 +43,6 @@ const isAnimated = computed(() => {
     :width="width"
     :height="height"
     loading="lazy"
-    sizes="xs:100vw sm:90vw md:80vw lg:768px"
+    sizes="xs:100vw sm:90vw md:80vw lg:896px"
   />
 </template>

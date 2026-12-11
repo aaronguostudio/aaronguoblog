@@ -1,10 +1,9 @@
 <script setup lang="ts">
-// The links beside an essay: its other-language version, then video and audio.
-// Only links that leave the site carry the ↗ mark.
+// The links beside an essay: its video as a button with the YouTube mark, then audio.
+// The language switch in the site header already leads to the other-language version.
 defineProps<{
   youtube?: string
   audio?: string
-  translation?: { to: string; label: string; lang: string } | null
 }>()
 
 const { locale } = useI18n()
@@ -26,30 +25,14 @@ const copy = computed(() =>
 </script>
 
 <template>
-  <div v-if="youtube || audio || translation" class="wr-media">
-    <NuxtLink v-if="translation" :to="translation.to" :lang="translation.lang" class="wr-media-link">
-      {{ translation.label }}
-    </NuxtLink>
-    <a
-      v-if="youtube"
-      :href="youtube"
-      target="_blank"
-      rel="noopener noreferrer"
-      class="wr-media-link"
-    >
-      {{ copy.youtube }}
-      <svg
-        role="img"
-        :aria-label="copy.opensYoutube"
-        width="10"
-        height="10"
-        viewBox="0 0 12 12"
-        fill="none"
-        stroke="currentColor"
-        stroke-width="1.4"
-      >
-        <path d="M3.5 8.5l5-5M4.5 3.5h4v4" />
+  <div v-if="youtube || audio" class="wr-media">
+    <a v-if="youtube" :href="youtube" target="_blank" rel="noopener noreferrer" class="wr-watch">
+      <svg class="wr-watch-mark" width="22" height="16" viewBox="0 0 22 16" aria-hidden="true">
+        <rect width="22" height="16" rx="4.5" fill="#ff0033" />
+        <path d="M9 4.75v6.5L14.5 8z" fill="#fff" />
       </svg>
+      <span>{{ copy.youtube }}</span>
+      <span class="sr-only">{{ copy.opensYoutube }}</span>
     </a>
     <a v-if="audio" :href="audio" target="_blank" rel="noopener noreferrer" class="wr-media-link">
       {{ copy.audio }}

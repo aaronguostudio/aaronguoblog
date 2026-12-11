@@ -92,7 +92,6 @@ const translation = computed(() => {
   return {
     to: switchLocalePath(otherLocale.value),
     lang: otherLocale.value,
-    label: zh ? '中文版' : 'English',
     read: zh ? '读中文版' : 'Read in English',
   }
 })
@@ -245,7 +244,6 @@ useArticleJsonLd(() => {
         :read-minutes="readMinutes"
         :youtube="data.youtube"
         :audio="data.audio"
-        :translation="translation"
       />
 
       <div class="wr-article-grid">
