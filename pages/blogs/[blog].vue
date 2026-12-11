@@ -17,7 +17,6 @@ definePageMeta({
 const route = useRoute()
 const { locale, t } = useI18n()
 const localePath = useLocalePath()
-const switchLocalePath = useSwitchLocalePath()
 
 // Track scroll depth milestones (25%, 50%, 75%, 100%)
 const { useScrollDepthTracking } = useRybbitAnalytics()
@@ -70,31 +69,6 @@ const { data: relatedPosts } = await useAsyncData(
   },
   { watch: [() => route.path] },
 )
-
-// The same essay in the other language, when it is published.
-const otherLocale = computed(() => (locale.value === 'zh' ? 'en' : 'zh'))
-const { data: translationExists } = await useAsyncData(
-  `blog-translation-${route.path}`,
-  async () => {
-    const slug = contentPath.value.split('/').pop()
-    const other = await queryCollection(otherLocale.value as 'en' | 'zh')
-      .path(`/blogs/${otherLocale.value}/${slug}`)
-      .select('path', 'meta')
-      .first()
-    const meta = other?.meta as Record<string, unknown> | undefined
-    return Boolean(other) && (!import.meta.env.PROD || meta?.published !== false)
-  },
-  { watch: [() => route.path] },
-)
-const translation = computed(() => {
-  if (!translationExists.value) return null
-  const zh = otherLocale.value === 'zh'
-  return {
-    to: switchLocalePath(otherLocale.value),
-    lang: otherLocale.value,
-    read: zh ? '读中文版' : 'Read in English',
-  }
-})
 
 // Chinese titles break between phrases, never inside a word. Worked out once on the server
 // and carried in the payload, so the browser shows the same breaks.
@@ -269,14 +243,6 @@ useArticleJsonLd(() => {
                 {{ t('newsletter.subscribe') }}
               </NuxtLink>
               <a class="wr-after-link" :href="rssPath">RSS</a>
-              <NuxtLink
-                v-if="translation"
-                class="wr-after-link"
-                :to="translation.to"
-                :lang="translation.lang"
-              >
-                {{ translation.read }}
-              </NuxtLink>
             </div>
 
             <template v-if="relatedRows.length">
