@@ -586,10 +586,12 @@ button:is(.wr-link, .wr-quiet-link) {
 }
 
 /* ------------------------------------------------------------------------------------------
- * Essay page: a margin column (date, topic, reading time, links), a 36rem measure,
+ * Essay page: a margin column (date, topic, reading time, video), a 42rem measure,
  * and "On this page" on the right. Phones fold the margin column around the title.
  * ---------------------------------------------------------------------------------------- */
 .wr-article {
+  /* Wider than --folio-measure so figures in the essay are big enough to read. */
+  --wr-measure: 42rem;
   padding-top: 1.5rem;
 }
 .wr-head {
@@ -618,10 +620,43 @@ button:is(.wr-link, .wr-quiet-link) {
   grid-area: links;
   display: flex;
   flex-wrap: wrap;
+  align-items: center;
   column-gap: 1.25rem;
-  margin: 0.5rem 0 -0.75rem;
+  margin: 1.25rem 0 0;
   font-size: var(--folio-fs-meta);
   letter-spacing: var(--folio-track-meta);
+}
+/* The essay's video: the one button in the margin column, with the YouTube mark. */
+.wr-watch {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4375rem;
+  min-height: 2.75rem;
+  padding: 0 0.875rem 0 0.6875rem;
+  border: 1px solid var(--folio-rule);
+  border-radius: var(--folio-radius-pill);
+  background: var(--folio-bg);
+  color: var(--folio-ink);
+  font-size: 0.875rem;
+  font-weight: 500;
+  letter-spacing: 0;
+  line-height: 1.2;
+  text-decoration: none;
+  white-space: nowrap;
+  transition:
+    border-color 160ms ease,
+    background-color 160ms ease,
+    transform 160ms ease-out;
+}
+.wr-watch:hover {
+  border-color: var(--folio-soft);
+  background: var(--folio-surface);
+}
+.wr-watch:active {
+  transform: scale(0.97);
+}
+.wr-watch-mark {
+  flex: none;
 }
 .wr-media-link {
   display: inline-flex;
@@ -757,7 +792,7 @@ button:is(.wr-link, .wr-quiet-link) {
 /* The essay text. Tailwind's prose classes stay for lists and other defaults; sizes,
    colours and spacing follow the folio scale. */
 .wr-article .wr-body {
-  max-width: var(--folio-measure);
+  max-width: var(--wr-measure);
   margin-top: 1.5rem;
   color: var(--folio-body);
   font-size: var(--folio-fs-list);
@@ -1068,6 +1103,7 @@ html:not(.dark) .wr-prompt :not(pre) > code {
   white-space: nowrap;
 }
 @media (prefers-reduced-motion: reduce) {
+  .wr-watch,
   .wr-video-icon,
   .wr-video-shade,
   .wr-toc-fold summary svg {
@@ -1077,7 +1113,7 @@ html:not(.dark) .wr-prompt :not(pre) > code {
 
 /* After the essay: the name, subscribe, RSS, the other language, then three to read next. */
 .wr-after {
-  max-width: var(--folio-measure);
+  max-width: var(--wr-measure);
   margin-top: 3.5rem;
   padding-top: 2.5rem;
   border-top: 1px solid var(--folio-rule);
@@ -1159,11 +1195,11 @@ html:not(.dark) .wr-prompt :not(pre) > code {
   }
   .wr-head,
   .wr-article-grid {
-    grid-template-columns: 10rem minmax(0, var(--folio-measure));
+    grid-template-columns: 11.5rem minmax(0, var(--wr-measure));
     column-gap: 2.5rem;
   }
   .wr-head {
-    grid-template-columns: 10rem minmax(0, 51rem);
+    grid-template-columns: 11.5rem minmax(0, 51rem);
     grid-template-areas: 'margin title' 'margin cover';
     grid-template-rows: auto 1fr;
   }
@@ -1179,7 +1215,8 @@ html:not(.dark) .wr-prompt :not(pre) > code {
   .wr-head .wr-media {
     flex-direction: column;
     align-items: flex-start;
-    margin: 0.625rem 0 0;
+    row-gap: 0.25rem;
+    margin: 1.5rem 0 0;
   }
   .wr-head-title {
     margin: 0;
@@ -1204,6 +1241,14 @@ html:not(.dark) .wr-prompt :not(pre) > code {
     margin-top: 0;
     font-size: var(--folio-fs-body);
     line-height: 1.75;
+  }
+  /* Figures and videos hang into the empty margin column, so the text inside them can be
+     read: 56rem wide beside a 42rem measure. */
+  .wr-article .wr-body p > img:only-child,
+  .wr-article .wr-body .wr-video {
+    width: calc(100% + 14rem);
+    max-width: none;
+    margin-left: -14rem;
   }
   .wr-article .wr-body :is(p, ul, ol) {
     margin-bottom: 1.5rem;
@@ -1230,7 +1275,7 @@ html:not(.dark) .wr-prompt :not(pre) > code {
   .wr-head,
   .wr-article-grid {
     grid-template-columns:
-      minmax(10rem, 12.5rem) minmax(0, var(--folio-measure))
+      11.5rem minmax(0, var(--wr-measure))
       minmax(10rem, 1fr);
   }
   .wr-head {

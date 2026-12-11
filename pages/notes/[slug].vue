@@ -12,7 +12,6 @@ definePageMeta({
 const route = useRoute()
 const { locale, t } = useI18n()
 const localePath = useLocalePath()
-const switchLocalePath = useSwitchLocalePath()
 
 const collection = computed(() => (locale.value === 'zh' ? 'notesZh' : 'notesEn'))
 const normalizedRoutePath = computed(() => route.path.replace(/\/+$/, '') || '/')
@@ -37,30 +36,8 @@ const noteSeoDescription = computed(() => note.value?.seo?.description || noteDe
 const noteDate = computed(() => note.value?.date || '')
 const noteTopics = computed(() => note.value?.topics || [])
 const socialImage = computed(() => note.value?.socialImage || note.value?.image || '/social/aaron-guo-midnight-v1.jpg')
-// Notes use the essay template: the margin column, the 36rem measure, the same end.
+// Notes use the essay template: the margin column, the 42rem measure, the same end.
 const readMinutes = computed(() => readingMinutes(bodyText(note.value?.body)))
-const otherLocale = computed(() => (locale.value === 'zh' ? 'en' : 'zh'))
-const { data: translationExists } = await useAsyncData(
-  `builder-note-translation-${normalizedRoutePath.value}`,
-  async () => {
-    const slug = normalizedRoutePath.value.split('/').pop()
-    const other = await queryCollection(otherLocale.value === 'zh' ? 'notesZh' : 'notesEn')
-      .path(otherLocale.value === 'zh' ? `/zh/notes/${slug}` : `/notes/${slug}`)
-      .select('path', 'published')
-      .first()
-    return Boolean(other) && (process.env.NODE_ENV !== 'production' || other?.published === true)
-  },
-  { watch: [normalizedRoutePath] },
-)
-const translation = computed(() =>
-  translationExists.value
-    ? {
-        to: switchLocalePath(otherLocale.value),
-        lang: otherLocale.value,
-        label: otherLocale.value === 'zh' ? '中文版' : 'English',
-      }
-    : null,
-)
 const { data: titlePhrases } = await useAsyncData(
   `builder-note-title-${normalizedRoutePath.value}`,
   async () => (locale.value === 'zh' && note.value?.title ? chinesePhrases(note.value.title) : []),
@@ -148,7 +125,6 @@ useScrollDepthTracking(normalizedRoutePath.value)
         :categories="[]"
         :label="t('notes.noteLabel')"
         :read-minutes="readMinutes"
-        :translation="translation"
       />
 
       <div class="wr-article-grid">

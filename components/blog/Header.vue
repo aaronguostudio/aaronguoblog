@@ -4,7 +4,7 @@ import { toIsoDate } from '~/utils/date'
 import { essayDate } from '~/utils/writing'
 
 // The top of an essay: a margin column with the date, topic, reading time and the
-// other-language and video links, beside the title and cover. On phones the margin
+// video and audio links, beside the title and cover. On phones the margin
 // column folds into a line above the title and a line of links below it.
 const { locale, t } = useI18n()
 const localePath = useLocalePath()
@@ -24,7 +24,6 @@ interface Props {
   readMinutes?: number
   youtube?: string
   audio?: string
-  translation?: { to: string; label: string; lang: string } | null
 }
 
 const props = withDefaults(defineProps<Props>(), {
@@ -40,7 +39,6 @@ const props = withDefaults(defineProps<Props>(), {
   readMinutes: 0,
   youtube: undefined,
   audio: undefined,
-  translation: null,
 })
 
 const categoryLinks = computed(() =>
@@ -89,7 +87,7 @@ const phrases = computed(() => (props.titlePhrases.length ? props.titlePhrases :
         >
         <span v-if="readTime">{{ readTime }}</span>
       </p>
-      <BlogMediaLinks :translation="translation" :youtube="youtube" :audio="audio" />
+      <BlogMediaLinks :youtube="youtube" :audio="audio" />
     </div>
 
     <h1 class="wr-head-title" :class="{ 'is-phrased': phrases.length > 1 }">
