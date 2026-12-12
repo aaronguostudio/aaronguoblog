@@ -7,12 +7,28 @@
         "description": "Code & Rhythm explores the harmony between logic and creativity.\n\nI’m Aaron — a product engineer, designer, and drummer.\nHere, we dive into AI systems, product strategy, and the rhythms that drive great work.\n\nCode builds the structure. Rhythm gives it soul.\n",
         "customUrl": "@drumnext",
         "thumbnail": "https://yt3.ggpht.com/SWdh-WpG7y2zncoqDb4WKIyph24NRRz8ep6XxJdAdU08zGSegMMfPuLvEo1zCVpGvVlsqVIgmw=s800-c-k-c0x00ffffff-no-rj",
-        "subscriberCount": 218,
-        "videoCount": 126,
-        "viewCount": 100276,
+        "subscriberCount": 222,
+        "videoCount": 127,
+        "viewCount": 100535,
         "bannerUrl": null
       },
       "videos": [
+        {
+          "id": "8PHBtzsV7kI",
+          "title": "Cassandra vs. Everyone Who Didn't Listen | My First AI Music Video",
+          "description": "Cassandra could see the future and was cursed never to be believed. On Troy's last night she takes the mic at the victory feast and roasts every god, king and hero who ignored her. Then the wooden horse opens.\n\nThis is my first AI music video. Every picture and the song were made with AI: the song with Eleven Music, every shot on my own Mac with local models (Qwen-Image for the stills, LTX-2.5 for motion and lip-sync), cut together by a pipeline I wrote. About 100 shots and roughly 19 GPU hours.\n这是我的第一支 AI MV：歌用 Eleven Music 生成，所有画面都是在自己的 Mac 上用本地模型生成，再用自己写的流程剪出来。\n\nNote: the \"today\" photographs of Delphi, the gold mask and the Troy horse are AI-generated images, labelled on screen, not real photographs.\n\n0:00 Is this on?\n0:11 Apollo\n0:22 Paris\n0:33 King Priam\n0:44 Helenus\n0:55 Call me crazy\n1:06 The horse\n1:16 Odysseus\n1:27 The priest\n1:50 The hatch\n2:05 What it cost\n2:27 The fall\n2:50 Mycenae\n3:07 Three thousand years later\n3:29 I told you so\n\n#AIMusicVideo #Cassandra #GreekMythology",
+          "thumbnail": "https://i.ytimg.com/vi/8PHBtzsV7kI/maxresdefault.jpg",
+          "thumbnailWidth": 1280,
+          "thumbnailHeight": 720,
+          "thumbnailQuality": "maxres",
+          "publishedAt": "2026-12-03T05:28:06Z",
+          "duration": "PT3M48S",
+          "durationSeconds": 228,
+          "isShort": false,
+          "viewCount": 142,
+          "likeCount": 8,
+          "commentCount": 0
+        },
         {
           "id": "L5XtYa1iBbk",
           "title": "DrumNext Live Stream",
@@ -41,7 +57,7 @@
           "duration": "PT8M52S",
           "durationSeconds": 532,
           "isShort": false,
-          "viewCount": 78,
+          "viewCount": 79,
           "likeCount": 8,
           "commentCount": 0
         }
@@ -59,7 +75,7 @@
           "duration": "PT31S",
           "durationSeconds": 31,
           "isShort": true,
-          "viewCount": 285,
+          "viewCount": 286,
           "likeCount": 4,
           "commentCount": 0
         },
@@ -75,8 +91,8 @@
           "duration": "PT13S",
           "durationSeconds": 13,
           "isShort": true,
-          "viewCount": 1970,
-          "likeCount": 16,
+          "viewCount": 1978,
+          "likeCount": 17,
           "commentCount": 0
         },
         {
@@ -91,7 +107,7 @@
           "duration": "PT33S",
           "durationSeconds": 33,
           "isShort": true,
-          "viewCount": 1167,
+          "viewCount": 1171,
           "likeCount": 17,
           "commentCount": 1
         },
@@ -107,7 +123,7 @@
           "duration": "PT24S",
           "durationSeconds": 24,
           "isShort": true,
-          "viewCount": 423,
+          "viewCount": 427,
           "likeCount": 15,
           "commentCount": 2
         },
@@ -315,7 +331,7 @@
           "duration": "PT53S",
           "durationSeconds": 53,
           "isShort": true,
-          "viewCount": 590,
+          "viewCount": 591,
           "likeCount": 9,
           "commentCount": 0
         },
@@ -331,7 +347,7 @@
           "duration": "PT41S",
           "durationSeconds": 41,
           "isShort": true,
-          "viewCount": 1173,
+          "viewCount": 1175,
           "likeCount": 33,
           "commentCount": 0
         },
@@ -347,7 +363,7 @@
           "duration": "PT15S",
           "durationSeconds": 15,
           "isShort": true,
-          "viewCount": 1047,
+          "viewCount": 1048,
           "likeCount": 18,
           "commentCount": 0
         },
@@ -395,7 +411,7 @@
           "duration": "PT33S",
           "durationSeconds": 33,
           "isShort": true,
-          "viewCount": 750,
+          "viewCount": 753,
           "likeCount": 15,
           "commentCount": 4
         },
@@ -411,7 +427,7 @@
           "duration": "PT51S",
           "durationSeconds": 51,
           "isShort": true,
-          "viewCount": 733,
+          "viewCount": 736,
           "likeCount": 9,
           "commentCount": 4
         },
@@ -427,7 +443,7 @@
           "duration": "PT35S",
           "durationSeconds": 35,
           "isShort": true,
-          "viewCount": 1062,
+          "viewCount": 1064,
           "likeCount": 13,
           "commentCount": 2
         },
@@ -475,7 +491,7 @@
           "duration": "PT41S",
           "durationSeconds": 41,
           "isShort": true,
-          "viewCount": 812,
+          "viewCount": 813,
           "likeCount": 16,
           "commentCount": 5
         },
@@ -507,7 +523,7 @@
           "duration": "PT29S",
           "durationSeconds": 29,
           "isShort": true,
-          "viewCount": 989,
+          "viewCount": 990,
           "likeCount": 18,
           "commentCount": 1
         },
@@ -571,7 +587,7 @@
           "duration": "PT30S",
           "durationSeconds": 30,
           "isShort": true,
-          "viewCount": 844,
+          "viewCount": 845,
           "likeCount": 14,
           "commentCount": 2
         },
@@ -603,7 +619,7 @@
           "duration": "PT21S",
           "durationSeconds": 21,
           "isShort": true,
-          "viewCount": 425,
+          "viewCount": 426,
           "likeCount": 6,
           "commentCount": 1
         },
@@ -619,7 +635,7 @@
           "duration": "PT42S",
           "durationSeconds": 42,
           "isShort": true,
-          "viewCount": 1218,
+          "viewCount": 1219,
           "likeCount": 19,
           "commentCount": 0
         },
@@ -635,7 +651,7 @@
           "duration": "PT25S",
           "durationSeconds": 25,
           "isShort": true,
-          "viewCount": 1507,
+          "viewCount": 1509,
           "likeCount": 20,
           "commentCount": 0
         },
@@ -651,7 +667,7 @@
           "duration": "PT43S",
           "durationSeconds": 43,
           "isShort": true,
-          "viewCount": 1890,
+          "viewCount": 1892,
           "likeCount": 33,
           "commentCount": 0
         },
@@ -779,7 +795,7 @@
           "duration": "PT20S",
           "durationSeconds": 20,
           "isShort": true,
-          "viewCount": 551,
+          "viewCount": 554,
           "likeCount": 11,
           "commentCount": 0
         },
@@ -798,28 +814,12 @@
           "viewCount": 70,
           "likeCount": 7,
           "commentCount": 2
-        },
-        {
-          "id": "iqJn65gkeVU",
-          "title": "Selectum Family Resort in Varadero, Cuba 🇨🇺 #cuba #varadero #viralvideo",
-          "description": "",
-          "thumbnail": "https://i.ytimg.com/vi/iqJn65gkeVU/maxresdefault.jpg",
-          "thumbnailWidth": 1280,
-          "thumbnailHeight": 720,
-          "thumbnailQuality": "maxres",
-          "publishedAt": "2026-01-03T05:40:09Z",
-          "duration": "PT7S",
-          "durationSeconds": 7,
-          "isShort": true,
-          "viewCount": 3833,
-          "likeCount": 35,
-          "commentCount": 3
         }
       ],
       "stats": {
         "totalVideos": 50,
-        "regularVideosCount": 2,
-        "shortsCount": 48
+        "regularVideosCount": 3,
+        "shortsCount": 47
       }
     },
     "ai-native-builder": {
@@ -829,12 +829,60 @@
         "description": "AI-native builder. Human-first thinker. Product thinking, AI-native systems, and lessons from the trenches. Real notes from a builder who ships daily.\n\nWebsite: aaronguo.com\n",
         "customUrl": "@ai-native-builder",
         "thumbnail": "https://yt3.ggpht.com/-Ysz0GWR4v56xMiXznz2_2buYJnkeTdXUGM643yrBm8xi2Ix9EC2J3S-LTr_HAHoMjrGTkLj=s800-c-k-c0x00ffffff-no-rj",
-        "subscriberCount": 200,
-        "videoCount": 33,
-        "viewCount": 17306,
+        "subscriberCount": 201,
+        "videoCount": 36,
+        "viewCount": 19068,
         "bannerUrl": null
       },
       "videos": [
+        {
+          "id": "7wEkDICgYVw",
+          "title": "I Tested a Free AI on a MacBook Against Claude, GPT, Gemini and Grok",
+          "description": "Alibaba just released Qwen4 35B, a free model that runs on a laptop. We ran it on a MacBook Pro (Apple M5 Max, 40-core GPU, 128 GB) and gave it the same two coding tests as Claude, GPT, Gemini and Grok. How far behind is a free model on your own machine, and where does it hold its own?\n\nFull write-up: https://www.aaronguo.com/blogs/qwen4-macbook?utm_source=youtube&utm_medium=video&utm_campaign=qwen4-macbook&utm_content=description\n\nWhat we found\n- Artificial Analysis Intelligence Index: Qwen4 35B scores 25 (measured only at xhigh, its top setting), the paid models 35 to 62.\n- Terminal-Bench 4.1, the agentic coding test inside that index: Qwen4 35B 21%, GPT and Gemini 65%, Claude 59%, Grok 24%.\n- Plotly's data-analysis exam: Qwen4 35B passed 34 of 43 questions, the paid models 41 to 43. A full run through OpenRouter's cloud API cost $0.15 against $4.11 to $17.03.\n- Speed on the laptop: 92.8 tokens a second, the median of five runs (84.1 to 103.3).\n- Test one, a self-running intersection in one file: Qwen thought for about 18 minutes, finished in about 23, and one wrong line means night never comes.\n- Test two, removing 23 \"any\" types from a public stand-in for a chore from my own work: all five passed, and on 227 edge cases the tests don't cover, only Gemini's answers differed (3 cases).\n\nWhere I land\nWell behind on the public tests, the slowest of the four that finished test one, and short of its brief. But on a small, mechanical job it was as correct as the best paid models, just slower than most. I'd use it for well-defined jobs with a test when the answer can wait; open-ended or urgent work still goes to the paid models. Overall, I think it did pretty well and is getting closer: two years ago, Qwen's model got half as many of Plotly's questions right as GPT-4o. And it keeps my code on my machine.\n\nScoreboard (intersection / the job / 227 hidden cases)\n- GPT in Codex: 6:21 / 0:59 / 227 match\n- Claude in Claude Code: 11:41 / 0:54 / 227 match\n- Gemini in Antigravity: 12:49 / 2:15 / 224 match\n- Grok in Grok CLI: did not finish (saved file runs) / 6:52 / 227 match\n- Qwen4 35B in Qwen Code, on the laptop: 22:54, no night / 5:25 / 227 match\nEvery test had a 30-minute cap. The paid models ran on December 5, 2026, one attempt each; Qwen on December 6, with all its runs below.\n\nHow we ran it\n- MacBook Pro, Apple M5 Max (18-core CPU, 40-core GPU), 128 GB, macOS 26.6, on AC power.\n- Ollama 0.40.21 with qwen4:latest (NVFP4, MLX runner, digest 8669a5d169d3), 25 to 34 GB in memory. Qwen Code 0.29.4.\n- Speed runs: the model alone and warm, thinking off, temperature 0, five runs of 1,024 tokens.\n- Each model ran in its maker's agent at its defaults, except Qwen's two limits below. In the tests, Qwen4's thinking stayed at its default, high. The public stand-in for test two is smaller than the real code.\n\nQwen's runs, all of them\n- An earlier attempt in Codex sent Qwen4 about 370,000 tokens of tool definitions, and it never started: our setup problem, so we moved it to Qwen Code, Alibaba's agent.\n- Test one at Qwen Code's defaults: replies from models named qwen are capped at 32,768 tokens. Qwen4 thought for the whole reply three times and wrote no file in 30 minutes.\n- Test one, run 2: 131,072 tokens per reply (the model card's figure), the same weights served under a second name to get past the cap. Qwen Code's 15-minute limit on one reply restarted its first reply. It wrote the file at 28:54 and was checking it when time ran out.\n- Test one, run 3, the one reported, chosen before it ran: run 2's settings with the per-reply limit raised to 33 minutes, so only the test's 30-minute cap applied. It thought until 18:23, wrote the file at 20:59 and finished at 22:54. Its day-night formula applies % 60 after multiplying by 2π, so it never gets dark enough for the headlights.\n- Test two at Qwen Code's defaults: longest reply 9,664 tokens; the run took 5:25.\n\nVersions: Claude Code 2.1.337 (Claude Opus 5.5), Codex 0.174.0-alpha.17 (GPT-6.2 Astra, reasoning high), Antigravity 1.5.25 (Gemini 4 Neon High), Grok CLI 1.0.100 (Grok 4.7).\n\nSources\n- Artificial Analysis: https://artificialanalysis.ai/models/qwen4-35b-a3b\n- Plotly DataAnalyticsBench: https://plotly.com/blog/qwen4-35b-a3b-plotly-data-analytics-bench/ https://plotly.com/blog/llm-progress-data-analysis-2024-2026/\n- Yo Motherboard: https://yomotherboard.com/qwen-4-35b-a3b-benchmark-on-an-m5-max-macbook-pro/\n- Other Mac speed reports: https://omlx.ai/benchmarks/performance/x3rfczm8 https://note.com/shugo/n/ned22928ce3d4\n- Qwen4 model card: https://huggingface.co/Qwen/Qwen4-35B-A3B\n\nMusic: an original score made with ElevenLabs Eleven Music.\n\nChapters\n0:00 The MacBook and the five contestants\n0:24 What Qwen4 35B is\n0:54 How fast it runs\n1:20 Public benchmarks\n2:09 How we ran our tests\n2:36 Test one: The intersection\n3:27 Test two: The TypeScript job\n4:12 Scoreboard\n4:27 Where I land\n4:56 Summary",
+          "thumbnail": "https://i.ytimg.com/vi/7wEkDICgYVw/maxresdefault.jpg",
+          "thumbnailWidth": 1280,
+          "thumbnailHeight": 720,
+          "thumbnailQuality": "maxres",
+          "publishedAt": "2026-12-09T14:00:06Z",
+          "duration": "PT5M26S",
+          "durationSeconds": 326,
+          "isShort": false,
+          "viewCount": 94,
+          "likeCount": 4,
+          "commentCount": 0
+        },
+        {
+          "id": "ne2MSj3vtMc",
+          "title": "Post-Quantum Cryptography, Explained: Why the NSA and Big Tech Say Switch Now",
+          "description": "On December 2, the NSA urged the people who run America’s national security systems to accelerate the switch to post-quantum cryptography. Eight technology companies backed the migration in a joint statement. What does that change for the connection between your phone and your bank? I checked what Google, Cloudflare and GitHub negotiated with my laptop.\n\nHow can a quantum computer find the factors of 3,233? Why does adding a little noise let a key holder read a message while an outsider gets the wrong bit? I work through both examples, then look at the signatures my team still needs to verify ten years from now.\n\nRead the article, check the arithmetic and try the lock yourself.\nhttps://www.aaronguo.com/blogs/pqc-explained?utm_source=youtube&utm_medium=video&utm_campaign=pqc-explained&utm_content=description\n\nResearch for this video was done with Claude, Anthropic's model; where Anthropic comes up, please check the sources linked below.\n\nNSA advisory, December 2\nhttps://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/\n\nIndustry statement, December 2\nhttps://www.anthropic.com/news/joint-statement-post-quantum-cryptography\n\nDecember 3 archive of the original eight signers\nhttps://web.archive.org/web/20261203044747/https://openai.com/index/joint-statement-post-quantum-cryptography/\n\nAnthropic's November 30 finding and the independent cryptographers' assessment\nhttps://x.com/AnthropicAI/status/2127538548119339339\nhttps://github.com/anthropics/formal-math/tree/main/lattices\nhttps://cirg.org/statements/1/\n\nOpenAI and Anthropic, December 5\nhttps://openai.com/index/joint-statement-recent-advances-cryptography/\n\nDario Amodei, “We Must Pace the Frontier,” September 2026\nhttps://darioamodei.com/post/we-must-pace-the-frontier\n\nChapters\n0:00 Why the NSA and big tech say switch now\n0:57 Not quantum hardware\n1:44 Two stages\n2:08 Finding the period\n2:58 Listening for the beat\n3:30 How far away\n4:02 The new lock\n4:30 Locking a bit\n4:48 Opening it\n5:18 The outsider\n5:48 Try it\n6:04 No rhythm, no proof\n6:40 What already switched\n7:19 The other half: signatures\n8:21 My team's code\n8:52 Where to look first\n\nMedia credits\nGoogle's “Demonstrating Quantum Supremacy” and IBM Research's “Unveiling IBM Quantum System Two” appear in excerpts with source audio removed. Both are licensed under CC BY 3.0.\nhttps://commons.wikimedia.org/wiki/File:Demonstrating_Quantum_Supremacy.webm\nhttps://commons.wikimedia.org/wiki/File:Unveiling_IBM_Quantum_System_Two.webm\nhttps://creativecommons.org/licenses/by/3.0/\n\n“ASUS Wi-Fi Router” by Daniel Aleksandersen appears as a cropped photograph. The crop is licensed under CC BY-SA 2.0.\nhttps://commons.wikimedia.org/wiki/File:ASUS_Wi-Fi_Router_(48767215803).jpg\nhttps://creativecommons.org/licenses/by-sa/2.0/",
+          "thumbnail": "https://i.ytimg.com/vi/ne2MSj3vtMc/maxresdefault.jpg",
+          "thumbnailWidth": 1280,
+          "thumbnailHeight": 720,
+          "thumbnailQuality": "maxres",
+          "publishedAt": "2026-12-06T23:09:47Z",
+          "duration": "PT9M12S",
+          "durationSeconds": 552,
+          "isShort": false,
+          "viewCount": 186,
+          "likeCount": 5,
+          "commentCount": 0
+        },
+        {
+          "id": "CsGDb7Mj2to",
+          "title": "Nobody Ever Proved Encryption Is Safe. Now AI Is Testing It.",
+          "description": "The NSA told the people who run U.S. national security systems on December 2 to replace old encryption faster, because AI companies had disclosed findings that affect some systems in use. The findings are unpublished. A week earlier, posts on X had claimed an AI company broke RSA, with no evidence, and Anthropic had published four cryptography papers whose attacks cryptographers say can't run in the real world.\n\nThis video is about what that encryption stands on. Nobody has ever proven it's hard to break. We trust it because people attacked it in public for decades and failed. I build products and run an engineering team; I'm not a cryptographer. The video starts from numbers you can check on a calculator.\n\nThe video covers an RSA lock built from 61 and 53, why a 617-digit number is different, the new post-quantum lock as equations with noise, the two locks my own blog already negotiates, the only encryption ever proven secure, the public record from a $100 challenge in 1977 to an 896-bit record in September 2026, attacks moving inside AI companies, the disclosure rule I think cryptography needs, and Mosca's inequality.\n\nRead the full essay:\nhttps://www.aaronguo.com/blogs/did-ai-break-encryption?utm_source=youtube&utm_medium=video&utm_campaign=did-ai-break-encryption&utm_content=description\n\nChapters\n0:00 Did AI break encryption?\n0:34 What is it standing on?\n0:51 A lock anyone can close\n2:35 The quantum problem and the new lock\n3:29 Two locks on my blog\n4:14 Nobody has proved it\n4:46 The public record\n5:46 Attacks move inside companies\n6:32 A disclosure rule\n6:58 Mosca's clock\n7:43 Who runs the monitoring\n\nSources\n- NSA press release, 2 Dec 2026: https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/\n- U.S. joint statement, 2 Dec 2026: https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities\n- Cryptographers' review group, statement 1: https://cirg.org/statements/1/\n- Filippo Valsorda on the NSA advisory (his curve guess is an inference, unconfirmed): https://words.filippo.io/nsa-advisory/\n- RSA textbook example (61, 53, 3233): https://en.wikipedia.org/wiki/RSA_cryptosystem\n- RSA factoring records: https://en.wikipedia.org/wiki/RSA_numbers\n- Eric Lu, Cognition, RSA-260: https://cognition.com/blog/factoring-rsa-260\n- Stephen Weis, RSA-896: https://saweis.net/posts/rsa-896.html\n- Google Project Zero disclosure policy: https://projectzero.google/vulnerability-disclosure-policy.html\n- Mosca's inequality: https://en.wikipedia.org/wiki/Mosca%27s_theorem\n- Cloudflare Radar, post-quantum share of HTTPS requests (read 3 Dec 2026): https://radar.cloudflare.com/post-quantum\n- Vercel changelog, post-quantum key exchange by default (Nov 2025): https://vercel.com/changelog/post-quantum-crypto\n\nNotes\n- I researched this with Claude, Anthropic's model. Wherever Anthropic comes up, please check the originals.\n- The terminal lines for my blog are from a check run on 3 Dec 2026, re-set for legibility.\n- The animations and the star field are drawn in code as explanatory pictures, not footage. The atom count for the universe is the common estimate of about 10^80.\n- The cover art is AI-generated. Narration uses my own cloned voice.\n- Wikipedia excerpts shown on screen are licensed CC BY-SA 4.0; other pages are shown briefly as credited excerpts for commentary.",
+          "thumbnail": "https://i.ytimg.com/vi/CsGDb7Mj2to/maxresdefault.jpg",
+          "thumbnailWidth": 1280,
+          "thumbnailHeight": 720,
+          "thumbnailQuality": "maxres",
+          "publishedAt": "2026-12-03T21:51:21Z",
+          "duration": "PT8M35S",
+          "durationSeconds": 515,
+          "isShort": false,
+          "viewCount": 214,
+          "likeCount": 6,
+          "commentCount": 0
+        },
         {
           "id": "9MMUN1-mn-4",
           "title": "Knuth Pauses Errata and a 25 KB OS Boots into a Chatbot | The AI Brief, Nov 28",
@@ -847,8 +895,8 @@
           "duration": "PT8M1S",
           "durationSeconds": 481,
           "isShort": false,
-          "viewCount": 1,
-          "likeCount": 1,
+          "viewCount": 239,
+          "likeCount": 7,
           "commentCount": 0
         },
         {
@@ -863,8 +911,8 @@
           "duration": "PT5M59S",
           "durationSeconds": 359,
           "isShort": false,
-          "viewCount": 32,
-          "likeCount": 7,
+          "viewCount": 830,
+          "likeCount": 10,
           "commentCount": 0
         },
         {
@@ -879,8 +927,8 @@
           "duration": "PT7M23S",
           "durationSeconds": 443,
           "isShort": false,
-          "viewCount": 204,
-          "likeCount": 5,
+          "viewCount": 309,
+          "likeCount": 6,
           "commentCount": 0
         },
         {
@@ -895,7 +943,7 @@
           "duration": "PT7M36S",
           "durationSeconds": 456,
           "isShort": false,
-          "viewCount": 154,
+          "viewCount": 170,
           "likeCount": 4,
           "commentCount": 0
         },
@@ -911,7 +959,7 @@
           "duration": "PT6M32S",
           "durationSeconds": 392,
           "isShort": false,
-          "viewCount": 713,
+          "viewCount": 717,
           "likeCount": 5,
           "commentCount": 0
         },
@@ -927,8 +975,8 @@
           "duration": "PT5M59S",
           "durationSeconds": 359,
           "isShort": false,
-          "viewCount": 289,
-          "likeCount": 4,
+          "viewCount": 335,
+          "likeCount": 5,
           "commentCount": 0
         },
         {
@@ -943,7 +991,7 @@
           "duration": "PT7M35S",
           "durationSeconds": 455,
           "isShort": false,
-          "viewCount": 492,
+          "viewCount": 509,
           "likeCount": 8,
           "commentCount": 2
         },
@@ -1023,7 +1071,7 @@
           "duration": "PT7M8S",
           "durationSeconds": 428,
           "isShort": false,
-          "viewCount": 98,
+          "viewCount": 101,
           "likeCount": 5,
           "commentCount": 0
         },
@@ -1039,7 +1087,7 @@
           "duration": "PT8M33S",
           "durationSeconds": 513,
           "isShort": false,
-          "viewCount": 483,
+          "viewCount": 486,
           "likeCount": 10,
           "commentCount": 0
         },
@@ -1103,7 +1151,7 @@
           "duration": "PT10M7S",
           "durationSeconds": 607,
           "isShort": false,
-          "viewCount": 11685,
+          "viewCount": 11702,
           "likeCount": 226,
           "commentCount": 15
         },
@@ -1119,7 +1167,7 @@
           "duration": "PT9M48S",
           "durationSeconds": 588,
           "isShort": false,
-          "viewCount": 155,
+          "viewCount": 165,
           "likeCount": 8,
           "commentCount": 1
         },
@@ -1135,7 +1183,7 @@
           "duration": "PT7M36S",
           "durationSeconds": 456,
           "isShort": false,
-          "viewCount": 102,
+          "viewCount": 101,
           "likeCount": 6,
           "commentCount": 0
         },
@@ -1367,8 +1415,8 @@
         }
       ],
       "stats": {
-        "totalVideos": 33,
-        "regularVideosCount": 28,
+        "totalVideos": 36,
+        "regularVideosCount": 31,
         "shortsCount": 5
       }
     },
@@ -1379,9 +1427,9 @@
         "description": "Curiosity made visible.\n\nOriginal films about surprising ideas, imagined worlds and the strange things around us — from scientific what-ifs and visual experiments to cinematic stories.\n\nAnd when you want to stay a while: original music and immersive worlds for focus, reading and quiet work.\n\nVisual And Sound is a place to discover something unexpected. Subscribe for new films, Shorts and original music.",
         "customUrl": "@visual-and-sound",
         "thumbnail": "https://yt3.ggpht.com/v8UM-QMMgWUGiVzdg3H4fw6TJcqcPdX11HaU1UkpnJIrfJgTsxCmGVQNBSYeCsCS43W_DZJepg=s800-c-k-c0x00ffffff-no-rj",
-        "subscriberCount": 56,
-        "videoCount": 104,
-        "viewCount": 26101,
+        "subscriberCount": 58,
+        "videoCount": 106,
+        "viewCount": 26671,
         "bannerUrl": null
       },
       "videos": [
@@ -1397,7 +1445,7 @@
           "duration": "PT2M24S",
           "durationSeconds": 144,
           "isShort": false,
-          "viewCount": 17,
+          "viewCount": 273,
           "likeCount": 5,
           "commentCount": 1
         },
@@ -1413,8 +1461,8 @@
           "duration": "PT2M46S",
           "durationSeconds": 166,
           "isShort": false,
-          "viewCount": 40,
-          "likeCount": 5,
+          "viewCount": 58,
+          "likeCount": 6,
           "commentCount": 1
         },
         {
@@ -1429,7 +1477,7 @@
           "duration": "PT1M2S",
           "durationSeconds": 62,
           "isShort": false,
-          "viewCount": 5,
+          "viewCount": 9,
           "likeCount": 3,
           "commentCount": 0
         },
@@ -1445,8 +1493,8 @@
           "duration": "PT2M57S",
           "durationSeconds": 177,
           "isShort": false,
-          "viewCount": 166,
-          "likeCount": 7,
+          "viewCount": 246,
+          "likeCount": 9,
           "commentCount": 0
         },
         {
@@ -1477,7 +1525,7 @@
           "duration": "PT1M12S",
           "durationSeconds": 72,
           "isShort": false,
-          "viewCount": 12,
+          "viewCount": 13,
           "likeCount": 1,
           "commentCount": 0
         },
@@ -1493,7 +1541,7 @@
           "duration": "PT1M27S",
           "durationSeconds": 87,
           "isShort": false,
-          "viewCount": 26,
+          "viewCount": 33,
           "likeCount": 2,
           "commentCount": 0
         },
@@ -1509,7 +1557,7 @@
           "duration": "PT1M38S",
           "durationSeconds": 98,
           "isShort": false,
-          "viewCount": 14,
+          "viewCount": 16,
           "likeCount": 0,
           "commentCount": 0
         },
@@ -1525,7 +1573,7 @@
           "duration": "PT1M42S",
           "durationSeconds": 102,
           "isShort": false,
-          "viewCount": 9,
+          "viewCount": 10,
           "likeCount": 1,
           "commentCount": 0
         },
@@ -1541,7 +1589,7 @@
           "duration": "PT2M45S",
           "durationSeconds": 165,
           "isShort": false,
-          "viewCount": 8,
+          "viewCount": 10,
           "likeCount": 1,
           "commentCount": 0
         },
@@ -1557,7 +1605,7 @@
           "duration": "PT6M8S",
           "durationSeconds": 368,
           "isShort": false,
-          "viewCount": 11,
+          "viewCount": 12,
           "likeCount": 1,
           "commentCount": 0
         },
@@ -1573,7 +1621,7 @@
           "duration": "PT6M54S",
           "durationSeconds": 414,
           "isShort": false,
-          "viewCount": 55,
+          "viewCount": 58,
           "likeCount": 3,
           "commentCount": 0
         },
@@ -1589,7 +1637,7 @@
           "duration": "PT10M1S",
           "durationSeconds": 601,
           "isShort": false,
-          "viewCount": 150,
+          "viewCount": 158,
           "likeCount": 3,
           "commentCount": 0
         },
@@ -1621,7 +1669,7 @@
           "duration": "PT10M1S",
           "durationSeconds": 601,
           "isShort": false,
-          "viewCount": 66,
+          "viewCount": 67,
           "likeCount": 2,
           "commentCount": 0
         },
@@ -1637,7 +1685,7 @@
           "duration": "PT1H1S",
           "durationSeconds": 3601,
           "isShort": false,
-          "viewCount": 10,
+          "viewCount": 12,
           "likeCount": 3,
           "commentCount": 0
         },
@@ -1653,28 +1701,44 @@
           "duration": "PT1H1S",
           "durationSeconds": 3601,
           "isShort": false,
-          "viewCount": 60,
+          "viewCount": 61,
           "likeCount": 5,
-          "commentCount": 0
-        },
-        {
-          "id": "RqO3NAYIzG0",
-          "title": "Nocturne Glasshouse — 10 Minutes of Late-Night Focus Music",
-          "description": "An original 10-minute late-night focus session for reading, programming, writing, and winding down after work.",
-          "thumbnail": "https://i.ytimg.com/vi/RqO3NAYIzG0/maxresdefault.jpg",
-          "thumbnailWidth": 1280,
-          "thumbnailHeight": 720,
-          "thumbnailQuality": "maxres",
-          "publishedAt": "2026-10-07T15:00:22Z",
-          "duration": "PT10M1S",
-          "durationSeconds": 601,
-          "isShort": false,
-          "viewCount": 126,
-          "likeCount": 2,
           "commentCount": 0
         }
       ],
       "shorts": [
+        {
+          "id": "1JxabtLOYZo",
+          "title": "SHAKE — The Snow Won’t Stop | Short Film",
+          "description": "A street sweeper clears the cobbles. Then the sky turns red, the ground jolts, and the snow starts all over again.\n\nSHAKE is a dialogue-free miniature fable from Visual And Sound.\n\n#ShortFilm #SHAKE",
+          "thumbnail": "https://i.ytimg.com/vi/1JxabtLOYZo/maxresdefault.jpg",
+          "thumbnailWidth": 1280,
+          "thumbnailHeight": 720,
+          "thumbnailQuality": "maxres",
+          "publishedAt": "2026-12-06T14:54:25Z",
+          "duration": "PT51S",
+          "durationSeconds": 51,
+          "isShort": true,
+          "viewCount": 8,
+          "likeCount": 3,
+          "commentCount": 0
+        },
+        {
+          "id": "uqqumZesB4c",
+          "title": "GETAWAY — The Getaway Car Installed an Update | AI Short Film",
+          "description": "Two robbers in rabbit and bear masks run out of a bank, throw the money in the back and floor it. Then the dashboard asks a question, and one of them taps \"Install now\" without reading the small print.\n\nA 40-second comedy. The only voice is the car's.\n\nStory, edit and sound design: original work for Visual And Sound.\nVISUALS: AI-generated images and motion, created with models running locally. The characters and places are invented; no real person, bank or brand is depicted.\nSOUND: Original hold music, sound effects and the car's voice, all generated locally for this film.\n\nSubscribe for surprising ideas, imagined worlds, original stories and music:\nhttps://www.youtube.com/@visual-and-sound?sub_confirmation=1\n\n#ShortFilm #AIFilm #Getaway",
+          "thumbnail": "https://i.ytimg.com/vi/uqqumZesB4c/maxresdefault.jpg",
+          "thumbnailWidth": 1280,
+          "thumbnailHeight": 720,
+          "thumbnailQuality": "maxres",
+          "publishedAt": "2026-12-05T15:00:27Z",
+          "duration": "PT40S",
+          "durationSeconds": 40,
+          "isShort": true,
+          "viewCount": 17,
+          "likeCount": 4,
+          "commentCount": 0
+        },
         {
           "id": "4rmXDJOj6xI",
           "title": "Why a Tape Measure Stays Straight, Then Suddenly Folds",
@@ -1719,7 +1783,7 @@
           "duration": "PT32S",
           "durationSeconds": 32,
           "isShort": true,
-          "viewCount": 16,
+          "viewCount": 20,
           "likeCount": 2,
           "commentCount": 0
         },
@@ -1735,7 +1799,7 @@
           "duration": "PT33S",
           "durationSeconds": 33,
           "isShort": true,
-          "viewCount": 92,
+          "viewCount": 95,
           "likeCount": 2,
           "commentCount": 0
         },
@@ -1783,7 +1847,7 @@
           "duration": "PT33S",
           "durationSeconds": 33,
           "isShort": true,
-          "viewCount": 109,
+          "viewCount": 110,
           "likeCount": 1,
           "commentCount": 0
         },
@@ -1847,7 +1911,7 @@
           "duration": "PT36S",
           "durationSeconds": 36,
           "isShort": true,
-          "viewCount": 40,
+          "viewCount": 41,
           "likeCount": 1,
           "commentCount": 0
         },
@@ -1863,7 +1927,7 @@
           "duration": "PT30S",
           "durationSeconds": 30,
           "isShort": true,
-          "viewCount": 72,
+          "viewCount": 74,
           "likeCount": 0,
           "commentCount": 0
         },
@@ -2071,7 +2135,7 @@
           "duration": "PT45S",
           "durationSeconds": 45,
           "isShort": true,
-          "viewCount": 540,
+          "viewCount": 552,
           "likeCount": 8,
           "commentCount": 0
         },
@@ -2151,7 +2215,7 @@
           "duration": "PT26S",
           "durationSeconds": 26,
           "isShort": true,
-          "viewCount": 23,
+          "viewCount": 24,
           "likeCount": 1,
           "commentCount": 0
         },
@@ -2170,32 +2234,16 @@
           "viewCount": 14,
           "likeCount": 1,
           "commentCount": 0
-        },
-        {
-          "id": "_6B7hiZv4kw",
-          "title": "Snowlight Library · 1 Hour of Deep Focus",
-          "description": "Snow past tall library windows, warm brass lamps and one quiet hour of original felt-piano focus music.\nFull session on Visual And Sound.\n#studymusic #readingmusic #pianomusic",
-          "thumbnail": "https://i.ytimg.com/vi/_6B7hiZv4kw/maxresdefault.jpg",
-          "thumbnailWidth": 1280,
-          "thumbnailHeight": 720,
-          "thumbnailQuality": "maxres",
-          "publishedAt": "2026-10-05T18:00:36Z",
-          "duration": "PT26S",
-          "durationSeconds": 26,
-          "isShort": true,
-          "viewCount": 16,
-          "likeCount": 3,
-          "commentCount": 0
         }
       ],
       "stats": {
         "totalVideos": 50,
-        "regularVideosCount": 18,
-        "shortsCount": 32
+        "regularVideosCount": 17,
+        "shortsCount": 33
       }
     }
   },
   "metadata": {
-    "fetchedAt": "2026-11-30T04:20:48.309Z"
+    "fetchedAt": "2026-12-12T14:56:29.558Z"
   }
 }
