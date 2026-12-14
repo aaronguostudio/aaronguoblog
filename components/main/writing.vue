@@ -126,5 +126,12 @@ const shortDate = (item: HomeWritingItem) => formatListDate(item.date, locale.va
         </li>
       </ul>
     </div>
+    <div class="folio-reading-signup">
+      <div>
+        <h3>{{ t('newsletter.name') }}</h3>
+        <p>{{ t('newsletter.invite') }}</p>
+      </div>
+      <NewsletterSignup location="home_writing" />
+    </div>
   </section>
 </template>

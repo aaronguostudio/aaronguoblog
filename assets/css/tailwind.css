@@ -46,9 +46,9 @@ body {
 }
 /* Mobile-friendly styles */
 @media screen and (max-width: 767px) {
-  html,
-  body {
-    overflow-x: hidden; /* Prevent horizontal scrolling */
+  html {
+    /* Keep the viewport as the sticky header’s scroll container. */
+    overflow-x: hidden;
   }
 
   * {

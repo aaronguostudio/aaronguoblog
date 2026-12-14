@@ -117,11 +117,11 @@
   transition: background-color 160ms ease;
 }
 .folio-button:hover {
-  background: color-mix(in srgb, var(--folio-ink) 82%, var(--folio-bg));
+  background-color: color-mix(in srgb, var(--folio-ink) 82%, var(--folio-bg));
   color: var(--folio-bg);
 }
 html.dark .folio-button:hover {
-  background: #fff;
+  background-color: #fff;
 }
 .folio-button:focus-visible {
   outline: 2px solid var(--folio-highlight);

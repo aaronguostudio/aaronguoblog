@@ -361,9 +361,9 @@
     "lastUpdated": "Last updated"
   },
   "newsletter": {
-    "title": "Subscribe to my newsletter",
-    "description": "I build with AI and write about what works. Subscribe to get new posts delivered.",
-    "placeholder": "Enter your email",
+    "name": "Newsletter",
+    "invite": "Get my next essay by email.",
+    "placeholder": "Email address",
     "subscribe": "Subscribe",
     "subscribing": "Subscribing...",
     "success": "You're subscribed! Check your email for a welcome message.",
@@ -381,8 +381,8 @@
     "privacy": "No tracking. No spam. Pure content."
   },
   "subscribe": {
-    "title": "Subscribe",
-    "description": "Get new posts delivered to your inbox. Real notes on product execution, AI-native systems, and what actually works.",
+    "title": "My newsletter",
+    "description": "I write about the AI tools I test and the products I build. When I publish a new essay, I’ll email you the link.",
     "seoDescription": "@:subscribe.description",
     "playbooks": "Playbooks",
     "playbooksDesc": "Step-by-step guides for product execution and AI-native systems",
@@ -416,9 +416,6 @@
     },
     "watchOnYouTube": "Watch on YouTube",
     "explore": "Explore"
-  },
-  "footer": {
-    "subscribe": "Subscribe"
   },
   "start": {
     "title": "About Me",

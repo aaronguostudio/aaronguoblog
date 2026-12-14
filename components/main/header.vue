@@ -81,6 +81,29 @@ watch(
         <MainHeaderPreferences data-preferences />
       </nav>
 
+      <NuxtLink
+        class="folio-button folio-newsletter"
+        prefetch-on="interaction"
+        :to="section === 'subscribe' ? '#newsletter-email' : localePath('/subscribe')"
+        data-rybbit-event="subscribe_click"
+        data-rybbit-prop-location="header"
+        @click="isMobileMenuOpen = false"
+      >
+        <svg
+          aria-hidden="true"
+          width="16"
+          height="16"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.7"
+          stroke-linejoin="round"
+        >
+          <path d="M3 5h18v14H3z M3 6l9 7 9-7" />
+        </svg>
+        {{ t('newsletter.name') }}
+      </NuxtLink>
+
       <button
         type="button"
         data-menu-toggle

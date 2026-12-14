@@ -1137,6 +1137,9 @@ html:not(.dark) .wr-prompt :not(pre) > code {
   gap: 0.5rem 1.5rem;
   margin-top: 1.25rem;
 }
+.wr-after-actions form {
+  flex: 1 1 20rem;
+}
 .wr-after-link {
   display: inline-flex;
   align-items: center;
