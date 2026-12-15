@@ -81,12 +81,19 @@ export function useStaticRadarSnapshot(
   key = 'radar-latest',
   options: { immediate?: boolean } = {},
 ) {
+  let refreshedOnClient = false
   const asyncData = useAsyncData<StaticRadarSnapshot | null>(
     key,
     async () => {
-      const fileSnapshot = await readStaticRadarSnapshotFile()
-      if (fileSnapshot) return fileSnapshot
-      return await fetchStaticRadarSnapshot()
+      // Nuxt hydrates prerendered pages with this data. Keep the JSON import
+      // server-only so the browser does not preload a second copy as a script.
+      if (import.meta.server) {
+        const fileSnapshot = readStaticRadarSnapshotFile()
+        if (fileSnapshot) return fileSnapshot
+      }
+      const snapshot = await fetchStaticRadarSnapshot({ cacheBust: import.meta.client })
+      refreshedOnClient = import.meta.client && Boolean(snapshot?.items?.length)
+      return snapshot
     },
     {
       default: () => null,
@@ -97,6 +104,7 @@ export function useStaticRadarSnapshot(
 
   if (import.meta.client) {
     onMounted(async () => {
+      if (refreshedOnClient) return
       const fetchedSnapshot = await fetchStaticRadarSnapshot({ cacheBust: true })
       if (isNewerRadarSnapshot(fetchedSnapshot, asyncData.data.value)) {
         asyncData.data.value = fetchedSnapshot

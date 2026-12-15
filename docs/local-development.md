@@ -87,7 +87,7 @@ deployment SHA. Resume a pending release from its existing commit and date.
 
 | Event | Work |
 | --- | --- |
-| PR or main push | Small dependency-free deployment-policy regression job |
+| PR or main push | No automatic GitHub tests. Run `pnpm run verify:local` before merging. |
 | Manual Node.js CI dispatch | Same complete `verify:local` command |
 | Manual dispatch with static_export | Also run static generation |
 | Feature branch push | No automatic Vercel Git Preview |

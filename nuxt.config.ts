@@ -124,6 +124,8 @@ export default defineNuxtConfig({
     ],
     prerender: {
       crawlLinks: true,
+      // Overlap route I/O with one other page on Standard build machines.
+      concurrency: 2,
       routes: ['/rss.xml', '/zh/rss.xml', '/content-index/en.json', '/content-index/zh.json'],
       // Vercel serves image preload URLs at request time.
       ignore: ['/__og-image__', '/_vercel/image'],
