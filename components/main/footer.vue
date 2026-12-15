@@ -34,7 +34,7 @@ const year = new Date().getFullYear()
           :to="localePath('/subscribe')"
           data-rybbit-event="subscribe_click"
           data-rybbit-prop-location="footer"
-          >{{ t('footer.subscribe') }}</NuxtLink
+          >{{ t('newsletter.name') }}</NuxtLink
         >
         <a :href="locale === 'zh' ? '/zh/rss.xml' : '/rss.xml'">RSS</a>
         <ClientOnly><VoiceAaronAssistant class="folio-voice" /></ClientOnly>

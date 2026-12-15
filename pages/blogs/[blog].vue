@@ -235,13 +235,9 @@ useArticleJsonLd(() => {
 
           <section class="wr-after" :aria-label="locale === 'zh' ? '文末' : 'After the essay'">
             <p class="wr-after-name folio-signature" lang="en">Aaron Guo</p>
-            <p class="wr-after-line">
-              {{ t('portfolio.writingLine', { essays: t('portfolio.readMyWriting') }) }}
-            </p>
+            <p class="wr-after-line">{{ t('newsletter.invite') }}</p>
             <div class="wr-after-actions">
-              <NuxtLink class="folio-button" :to="localePath('/subscribe')">
-                {{ t('newsletter.subscribe') }}
-              </NuxtLink>
+              <NewsletterSignup location="article_end" />
               <a class="wr-after-link" :href="rssPath">RSS</a>
             </div>
 

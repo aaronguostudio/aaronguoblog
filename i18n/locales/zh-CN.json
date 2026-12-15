@@ -349,13 +349,13 @@
     "lastUpdated": "最后更新"
   },
   "newsletter": {
-    "title": "订阅我的邮件通讯",
-    "description": "用 AI 构建，分享真正有效的方法。订阅即可在新文章发布时收到通知。",
-    "placeholder": "输入您的邮箱",
+    "name": "邮件订阅",
+    "invite": "有了新文章，我会发邮件告诉你。",
+    "placeholder": "你的邮箱",
     "subscribe": "订阅",
     "subscribing": "订阅中...",
-    "success": "订阅成功！请查看邮箱中的欢迎邮件。",
-    "alreadySubscribed": "您已经订阅过了——欢迎回来！",
+    "success": "订阅成功，请查收欢迎邮件。",
+    "alreadySubscribed": "你已经订阅过了，欢迎回来！",
     "error": "出了点问题，请重试。",
     "invalidEmail": "请输入有效的邮箱地址。"
   },
@@ -369,8 +369,8 @@
     "privacy": "无追踪。无垃圾邮件。纯粹内容。"
   },
   "subscribe": {
-    "title": "订阅",
-    "description": "新文章直接发送到您的邮箱。关于产品执行、AI 原生系统和真正有效的方法的真实笔记。",
+    "title": "订阅我的文章",
+    "description": "我写自己怎么用 AI 做产品，哪些方法管用，哪些走了弯路。新文章发布后，我会把链接发到你的邮箱。",
     "seoDescription": "订阅 Aaron Guo 的新文章：留下邮箱，新文章发布时直接发到你的收件箱，内容是产品执行、AI 原生系统和真正有效的方法。也可以用 RSS 阅读器订阅：不收邮件、不被追踪，订阅由你自己掌握，还能离线阅读。",
     "playbooks": "实战手册",
     "playbooksDesc": "产品执行和 AI 原生系统的分步指南",
@@ -404,9 +404,6 @@
     },
     "watchOnYouTube": "在 YouTube 观看",
     "explore": "探索"
-  },
-  "footer": {
-    "subscribe": "订阅"
   },
   "start": {
     "title": "关于我",

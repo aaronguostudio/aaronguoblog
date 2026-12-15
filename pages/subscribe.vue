@@ -20,7 +20,10 @@ useSectionSeo(() => t('subscribe.title'), () => t('subscribe.seoDescription'))
       <p class="folio-deck">{{ t('subscribe.description') }}</p>
     </header>
     <div class="subscription-columns">
-      <NewsletterSignup variant="inline" />
+      <div id="subscribe">
+        <NewsletterSignup location="inline" />
+        <NewsletterRss />
+      </div>
       <dl>
         <div v-for="item in ['playbooks', 'lessons', 'tools']" :key="item">
           <dt>{{ t('subscribe.' + item) }}</dt>
