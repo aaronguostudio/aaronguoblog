@@ -11,8 +11,8 @@ and `public/radar/**` must always be treated as website input: the snapshot is
 compiled into prerendered pages. Do not skip Radar updates to reduce build costs
 or move its data/providers/schedule without a separate selected increment.
 
-Vercel runs the website build, not the local acceptance suite. Full GitHub build
-verification is manual; ordinary PR/main events check the deployment policy.
+Vercel runs the website build, not the local acceptance suite. GitHub checks run
+only on manual dispatch. Local verification includes the deployment policy.
 Local evidence is the maintainer's release gate and must match the reviewed
 revision. Preserve bilingual content, current publishing behavior and public URLs.
 

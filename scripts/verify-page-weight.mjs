@@ -1,4 +1,4 @@
-// Checks the built site for two weight problems fixed on 2026-12-09:
+// Checks the built site for redundant article bodies, images and Signal data:
 // list pages that shipped every article's full text in their payload, and
 // article covers served as raw multi-megabyte files instead of through the image optimizer.
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs'
@@ -36,6 +36,23 @@ for (const path of walk(output)) {
     covers++
     const src = cover.match(/\ssrc="([^"]*)"/)?.[1] || ''
     if (!/^\/(_ipx|_vercel\/image)/.test(src)) problems.push(`${file} cover is not optimized: ${src}`)
+  }
+}
+
+// The SSR payload already carries the snapshot. Loading the same data in a
+// preloaded JS chunk makes both language versions download it a second time.
+const snapshot = JSON.parse(readFileSync(join(output, 'radar/latest.json'), 'utf8'))
+if (snapshot.generatedAt && snapshot.items?.length) {
+  for (const page of ['signal', 'zh/signal']) {
+    const html = readFileSync(join(output, page, 'index.html'), 'utf8')
+    const payload = readFileSync(join(output, page, '_payload.json'), 'utf8')
+    if (!payload.includes(snapshot.generatedAt)) problems.push(page + ' is missing its current snapshot')
+    for (const file of readdirSync(join(output, '_nuxt'))) {
+      if (!file.endsWith('.js') || !html.includes('/_nuxt/' + file)) continue
+      const code = readFileSync(join(output, '_nuxt', file), 'utf8')
+      if (code.includes(snapshot.generatedAt) && code.includes('deepReads'))
+        problems.push(page + ' also loads the Radar snapshot in ' + file)
+    }
   }
 }
 
