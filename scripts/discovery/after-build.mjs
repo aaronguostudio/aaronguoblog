@@ -11,7 +11,9 @@ const enabled =
   }).stdout?.trim() === 'true'
 if (enabled) {
   const runner = fileURLToPath(new URL('./run.py', import.meta.url))
-  const check = spawnSync('python3', ['-B', runner, '--just-built', '--allow-missing-browser'], {
+  const articleAliases = fileURLToPath(new URL('../../data/legacy-article-urls.json', import.meta.url))
+  const args = ['-B', runner, '--just-built', '--allow-missing-browser', '--preserve-urls', articleAliases]
+  const check = spawnSync('python3', args, {
     stdio: 'inherit',
   })
   if (check.error) console.error(check.error.message)
