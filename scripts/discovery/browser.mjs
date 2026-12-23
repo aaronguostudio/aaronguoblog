@@ -178,6 +178,44 @@ async function runOrdinaryChecks(chromium, baseUrl, baseOrigin, issues) {
           )
         }
       }
+      if (javaScriptEnabled) {
+        // A missing preload once turned valid server HTML into a noindex 404 during hydration.
+        for (const path of [
+          '/blogs/marriott-timeshare-las-vegas',
+          '/zh/learn/context-language-models',
+        ]) {
+          let blocked = false
+          await page.route(
+            (url) => url.pathname === path + '/_payload.json',
+            (route) => {
+              blocked = true
+              return route.abort()
+            },
+          )
+          const res = await page.goto(baseUrl + path, { waitUntil: 'networkidle' })
+          const state = await page.evaluate(() => ({
+            heading: document.querySelector('main h1')?.textContent?.trim(),
+            canonical: [...document.querySelectorAll('link[rel=canonical]')].map((el) => el.href),
+            noindex: [...document.querySelectorAll('meta[name=robots],meta[name=googlebot]')].some(
+              (el) => /noindex/i.test(el.content),
+            ),
+          }))
+          if (
+            !blocked ||
+            res?.status() !== 200 ||
+            !state.heading ||
+            state.noindex ||
+            state.canonical.length !== 1 ||
+            state.canonical[0] !== SITE_ORIGIN + path
+          )
+            add(
+              'ordinary-missing-payload',
+              path,
+              `Blocked payload: ${blocked}, HTTP ${res?.status()}, rendered ${JSON.stringify(state)}`,
+              'Keep the original page and canonical indexable when an extracted payload fails.',
+            )
+        }
+      }
       if (fetches > 0)
         add(
           `ordinary-no-prefetch-${tag}`,
