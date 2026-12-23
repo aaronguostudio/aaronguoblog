@@ -8,11 +8,27 @@
         "customUrl": "@drumnext",
         "thumbnail": "https://yt3.ggpht.com/SWdh-WpG7y2zncoqDb4WKIyph24NRRz8ep6XxJdAdU08zGSegMMfPuLvEo1zCVpGvVlsqVIgmw=s800-c-k-c0x00ffffff-no-rj",
         "subscriberCount": 222,
-        "videoCount": 127,
-        "viewCount": 100535,
+        "videoCount": 128,
+        "viewCount": 100662,
         "bannerUrl": null
       },
       "videos": [
+        {
+          "id": "xiFkuNnbesc",
+          "title": "AGI Next Year | AI's 2026, the Musical",
+          "description": "Every year they promise it. Every year it's next year. AI's 2026 in three minutes, sung by felt puppets.\n\nThe story behind it: https://www.aaronguo.com/blogs/agi-next-year?utm_source=youtube&utm_medium=video&utm_campaign=agi-next-year&utm_content=description\n\n00:00 Jensen's back\n00:22 The cash walks around the block\n00:55 Yo, Sam\n01:08 Order in the court\n01:33 The open bar\n01:54 Who got paid?\n02:11 Everyone else\n02:31 Anyway!\n02:47 A stupid chip\n\nThis is satire. The puppets are not the people. The singing voices are synthetic and imitate no one. Pictures, voices and music were made with AI tools. Donald Trump's closing speech is performed by the song's lead singer; the words are from his G20 banquet remarks, as transcribed.\n\nSOURCES, in the order you hear them\n- Jensen Huang quits Nvidia, 12 Nov: https://www.theguardian.com/technology/2026/nov/12/nvidia-ceo-jensen-huang-resigns\n- ...and is back on 23 Nov: https://www.theguardian.com/technology/2026/nov/23/jensen-huang-reinstated-as-nvidia-chief-executive\n- OpenAI's $122bn round: https://www.cnbc.com/2026/03/31/openai-funding-round-ipo.html\n- Anthropic's $81.3bn IPO: https://www.cnbc.com/2026/11/18/anthropic-ipo-ai-offering-price.html\n- Seven suppliers buy about $26bn of the stock: https://www.anthropic.com/news/ipo-close\n- AMD's warrant to Meta, up to 160m shares: https://ir.amd.com/news-events/press-releases/detail/1279/amd-and-meta-announce-expanded-strategic-partnership-to-deploy-6-gigawatts-of-amd-gpus\n- \"Overexcited\" investors: https://www.entrepreneur.com/business-news/openais-sam-altman-warns-overexcited-investors-ai-bubble/496081\n- $3bn of the round from retail investors: https://techcrunch.com/2026/03/31/openai-not-yet-public-raises-3b-from-retail-investors-in-monster-122b-fund-raise/\n- $2bn a month, no profit until 2030: https://www.theguardian.com/technology/2026/mar/31/openai-raises-122-billion-ai-boom\n- Musk v. Altman, the verdict: https://techcrunch.com/2026/05/18/elon-musk-has-lost-his-lawsuit-against-sam-altman-and-openai/\n- \"A free license to loot charities\": https://www.bbc.co.uk/news/articles/cewpyv79pw1o\n- OpenAI models in Grok Build: https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex/\n- Trump orders agencies off Anthropic: https://breakingdefense.com/2026/02/trump-orders-government-dod-to-immediately-cease-use-of-anthropics-tech-amid-ai-fight/\n- \"Great\", \"fantastic\", seven months later: https://www.bbc.co.uk/news/articles/c5j9x9pr0240o\n- Open weights 31% to 78% of tokens, closed models nearly three-quarters of the dollars: https://openrouter.ai/state-of-ai/2026\n- DeepSeek, tested in the Claude Code harness: https://api-docs.deepseek.com/updates/\n- Trump's Nvidia shares: https://www.theguardian.com/technology/2026/nov/24/donald-trump-nvidia-stock-jensen-huang-stock-market\n- Huang's $1 salary: https://www.ctvnews.ca/business/article/nvidia-boss-jensen-huang-agrees-to-us1-salary-forfeits-us189-million-in-stock/\n- ...and who his compliance chief reports to: https://www.theguardian.com/technology/2026/dec/09/jensen-huang-paid-1-a-year-nvidia-delayed-filing\n- Who pays for the grid: https://www.cbsnews.com/news/rising-energy-costs-ai-data-centers-lower-income-rural-households-study/\n- Trump at the G20 banquet: https://singjupost.com/transcript-of-president-trump-remarks-at-g20-banquet-dinner/\n\n#AI #AGI #satire",
+          "thumbnail": "https://i.ytimg.com/vi/xiFkuNnbesc/maxresdefault.jpg",
+          "thumbnailWidth": 1280,
+          "thumbnailHeight": 720,
+          "thumbnailQuality": "maxres",
+          "publishedAt": "2026-12-23T02:29:05Z",
+          "duration": "PT3M13S",
+          "durationSeconds": 193,
+          "isShort": false,
+          "viewCount": 40,
+          "likeCount": 9,
+          "commentCount": 1
+        },
         {
           "id": "8PHBtzsV7kI",
           "title": "Cassandra vs. Everyone Who Didn't Listen | My First AI Music Video",
@@ -25,8 +41,8 @@
           "duration": "PT3M48S",
           "durationSeconds": 228,
           "isShort": false,
-          "viewCount": 142,
-          "likeCount": 8,
+          "viewCount": 156,
+          "likeCount": 10,
           "commentCount": 0
         },
         {
@@ -75,7 +91,7 @@
           "duration": "PT31S",
           "durationSeconds": 31,
           "isShort": true,
-          "viewCount": 286,
+          "viewCount": 287,
           "likeCount": 4,
           "commentCount": 0
         },
@@ -91,8 +107,8 @@
           "duration": "PT13S",
           "durationSeconds": 13,
           "isShort": true,
-          "viewCount": 1978,
-          "likeCount": 17,
+          "viewCount": 1987,
+          "likeCount": 18,
           "commentCount": 0
         },
         {
@@ -107,8 +123,8 @@
           "duration": "PT33S",
           "durationSeconds": 33,
           "isShort": true,
-          "viewCount": 1171,
-          "likeCount": 17,
+          "viewCount": 1177,
+          "likeCount": 18,
           "commentCount": 1
         },
         {
@@ -123,7 +139,7 @@
           "duration": "PT24S",
           "durationSeconds": 24,
           "isShort": true,
-          "viewCount": 427,
+          "viewCount": 432,
           "likeCount": 15,
           "commentCount": 2
         },
@@ -139,7 +155,7 @@
           "duration": "PT16S",
           "durationSeconds": 16,
           "isShort": true,
-          "viewCount": 54,
+          "viewCount": 57,
           "likeCount": 7,
           "commentCount": 1
         },
@@ -155,7 +171,7 @@
           "duration": "PT8S",
           "durationSeconds": 8,
           "isShort": true,
-          "viewCount": 46,
+          "viewCount": 47,
           "likeCount": 7,
           "commentCount": 0
         },
@@ -171,7 +187,7 @@
           "duration": "PT30S",
           "durationSeconds": 30,
           "isShort": true,
-          "viewCount": 936,
+          "viewCount": 939,
           "likeCount": 12,
           "commentCount": 0
         },
@@ -187,7 +203,7 @@
           "duration": "PT33S",
           "durationSeconds": 33,
           "isShort": true,
-          "viewCount": 988,
+          "viewCount": 989,
           "likeCount": 23,
           "commentCount": 0
         },
@@ -203,7 +219,7 @@
           "duration": "PT13S",
           "durationSeconds": 13,
           "isShort": true,
-          "viewCount": 256,
+          "viewCount": 258,
           "likeCount": 7,
           "commentCount": 0
         },
@@ -219,7 +235,7 @@
           "duration": "PT34S",
           "durationSeconds": 34,
           "isShort": true,
-          "viewCount": 1113,
+          "viewCount": 1114,
           "likeCount": 21,
           "commentCount": 0
         },
@@ -235,7 +251,7 @@
           "duration": "PT10S",
           "durationSeconds": 10,
           "isShort": true,
-          "viewCount": 431,
+          "viewCount": 434,
           "likeCount": 10,
           "commentCount": 0
         },
@@ -251,7 +267,7 @@
           "duration": "PT36S",
           "durationSeconds": 36,
           "isShort": true,
-          "viewCount": 364,
+          "viewCount": 366,
           "likeCount": 13,
           "commentCount": 0
         },
@@ -267,7 +283,7 @@
           "duration": "PT14S",
           "durationSeconds": 14,
           "isShort": true,
-          "viewCount": 1735,
+          "viewCount": 1737,
           "likeCount": 16,
           "commentCount": 1
         },
@@ -283,7 +299,7 @@
           "duration": "PT34S",
           "durationSeconds": 34,
           "isShort": true,
-          "viewCount": 570,
+          "viewCount": 572,
           "likeCount": 18,
           "commentCount": 0
         },
@@ -347,7 +363,7 @@
           "duration": "PT41S",
           "durationSeconds": 41,
           "isShort": true,
-          "viewCount": 1175,
+          "viewCount": 1187,
           "likeCount": 33,
           "commentCount": 0
         },
@@ -411,7 +427,7 @@
           "duration": "PT33S",
           "durationSeconds": 33,
           "isShort": true,
-          "viewCount": 753,
+          "viewCount": 761,
           "likeCount": 15,
           "commentCount": 4
         },
@@ -427,7 +443,7 @@
           "duration": "PT51S",
           "durationSeconds": 51,
           "isShort": true,
-          "viewCount": 736,
+          "viewCount": 737,
           "likeCount": 9,
           "commentCount": 4
         },
@@ -555,7 +571,7 @@
           "duration": "PT33S",
           "durationSeconds": 33,
           "isShort": true,
-          "viewCount": 1195,
+          "viewCount": 1196,
           "likeCount": 25,
           "commentCount": 1
         },
@@ -603,7 +619,7 @@
           "duration": "PT41S",
           "durationSeconds": 41,
           "isShort": true,
-          "viewCount": 1063,
+          "viewCount": 1064,
           "likeCount": 32,
           "commentCount": 3
         },
@@ -635,7 +651,7 @@
           "duration": "PT42S",
           "durationSeconds": 42,
           "isShort": true,
-          "viewCount": 1219,
+          "viewCount": 1223,
           "likeCount": 19,
           "commentCount": 0
         },
@@ -667,7 +683,7 @@
           "duration": "PT43S",
           "durationSeconds": 43,
           "isShort": true,
-          "viewCount": 1892,
+          "viewCount": 1893,
           "likeCount": 33,
           "commentCount": 0
         },
@@ -763,7 +779,7 @@
           "duration": "PT26S",
           "durationSeconds": 26,
           "isShort": true,
-          "viewCount": 908,
+          "viewCount": 910,
           "likeCount": 11,
           "commentCount": 1
         },
@@ -795,31 +811,15 @@
           "duration": "PT20S",
           "durationSeconds": 20,
           "isShort": true,
-          "viewCount": 554,
+          "viewCount": 556,
           "likeCount": 11,
           "commentCount": 0
-        },
-        {
-          "id": "skarGjuczZM",
-          "title": "One-handed snare roll practice #drums #drummer #roland",
-          "description": "",
-          "thumbnail": "https://i.ytimg.com/vi/skarGjuczZM/maxresdefault.jpg",
-          "thumbnailWidth": 1280,
-          "thumbnailHeight": 720,
-          "thumbnailQuality": "maxres",
-          "publishedAt": "2026-01-04T03:36:28Z",
-          "duration": "PT14S",
-          "durationSeconds": 14,
-          "isShort": true,
-          "viewCount": 70,
-          "likeCount": 7,
-          "commentCount": 2
         }
       ],
       "stats": {
         "totalVideos": 50,
-        "regularVideosCount": 3,
-        "shortsCount": 47
+        "regularVideosCount": 4,
+        "shortsCount": 46
       }
     },
     "ai-native-builder": {
@@ -829,12 +829,44 @@
         "description": "AI-native builder. Human-first thinker. Product thinking, AI-native systems, and lessons from the trenches. Real notes from a builder who ships daily.\n\nWebsite: aaronguo.com\n",
         "customUrl": "@ai-native-builder",
         "thumbnail": "https://yt3.ggpht.com/-Ysz0GWR4v56xMiXznz2_2buYJnkeTdXUGM643yrBm8xi2Ix9EC2J3S-LTr_HAHoMjrGTkLj=s800-c-k-c0x00ffffff-no-rj",
-        "subscriberCount": 201,
-        "videoCount": 36,
-        "viewCount": 19068,
+        "subscriberCount": 206,
+        "videoCount": 38,
+        "viewCount": 19876,
         "bannerUrl": null
       },
       "videos": [
+        {
+          "id": "lCvFvrAnpqQ",
+          "title": "2026: I Did Three to Five Years of Work in One Year",
+          "description": "I paid $400 a month for two AI subscriptions. In one year I made 37 blog posts in two languages, 28 videos, five short films, an iPhone app, a browser game and an open-source toolkit.\n\nThen I invited nine companies to try a paid briefing. Nobody started a trial.\n\nI’ll show you what changed between my first writing workflow in February and the 338 tasks I handed to agents over nine days in December. In February, I published nine posts and the blog got 559 visits. In March, I published two and it got 1,916. Those numbers changed what I want to measure. My most important target for 2027 is ten paying customers.\n\nRead the full review and see the table I’ll come back to next December.\nhttps://www.aaronguo.com/blogs/2026-year-in-review?utm_source=youtube&utm_medium=video&utm_campaign=2026-year-in-review&utm_content=description\n\nChapters\n00:00 Opening\n00:58 What got built\n01:36 How it got built\n02:21 Three numbers I paid for\n03:32 Fast is not valuable\n04:14 Steve Yegge's players\n04:29 The distance to the customer\n04:51 The industry has the same gap\n05:11 Will AI hack every website?\n05:47 My bill and theirs\n06:14 The school fair\n06:34 2027\n07:25 Next December\n\nMy work\nWriting  https://www.aaronguo.com/blogs\nVideos  https://www.aaronguo.com/videos\nDrumNext on the App Store  https://apps.apple.com/us/app/drumnext/id6809225749\nOrbit Courier  https://orbit-courier-playtest.vercel.app/sunrise.html?paused=&edition=playable&level=sundial\nAaron Skills  https://skills.aaronguo.com/\nAaron Skills releases  https://github.com/aaronguostudio/aaron-skills/releases\n\nSources\nThe personal figures come from my publishing archive, site analytics, subscriber counts, September pricing comparison, invitations, task logs and retrospectives. Three to five years is my own estimate. The four companies’ figures cover total capital spending, including spending outside AI.\n\nAmazon, third quarter of 2026  https://www.aboutamazon.com/news/company-news/amazon-earnings-q3-2026-report\nAlphabet, third quarter of 2026  https://abc.xyz/investor/events/event-details/2026/2026-Q3-Earnings-Call-2026-Ujou16CTw9/default.aspx\nMicrosoft, first quarter of fiscal 2027  https://www.microsoft.com/en-us/Investor/events/fy-2027/earnings-fy-2027-q1\nMeta, third quarter of 2026  https://www.prnewswire.com/news-releases/meta-reports-third-quarter-2026-results-302915964.html\nSteve Yegge, AI Engineer talk  https://ai.engineer/code/2026/talks/steve-yegge\nWyvern patch notes  https://ghosttrack.com/\nDemirer, Musolff and Yang, NBER Working Paper 35275  https://www.nber.org/papers/w35275\nUK National Cyber Security Centre, November 2026  https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks\nAnthropic, Project Glasswing initial update  https://www.anthropic.com/news/glasswing-initial-update\n\nCredits\nData centre tour, Lawrence Systems. Two excerpts, trimmed and muted.  https://commons.wikimedia.org/wiki/File:Data_Center_Tour_%26_Technical_Deep_Dive_into_the_Power,_Data_and_Cooling_Infrastructure!.webm\nCC BY 3.0  https://creativecommons.org/licenses/by/3.0\n\nWyvern official trailer (2021) · © Ghost Track, Inc. Short muted excerpt.  https://store.steampowered.com/app/1541710/\n\nDeepSeek logo, MIT licence.  https://commons.wikimedia.org/wiki/File:DeepSeek_logo.svg\n\n#AIagents #YearInReview #BuildInPublic",
+          "thumbnail": "https://i.ytimg.com/vi/lCvFvrAnpqQ/maxresdefault.jpg",
+          "thumbnailWidth": 1280,
+          "thumbnailHeight": 720,
+          "thumbnailQuality": "maxres",
+          "publishedAt": "2026-12-16T04:29:38Z",
+          "duration": "PT7M38S",
+          "durationSeconds": 458,
+          "isShort": false,
+          "viewCount": 380,
+          "likeCount": 11,
+          "commentCount": 5
+        },
+        {
+          "id": "6XM9-E4yCQE",
+          "title": "GPT-6.3 Astra: Second Place, a Quarter of the Cost, and Harder to Stop",
+          "description": "OpenAI released GPT-6.3 Astra on December 11. Within hours the demos were everywhere: a tactical breakdown of a Messi goal, a guitar lesson made from a Hendrix concert, a San Francisco bathhouse rebuilt in 3D.\n\nIndependent testers rank it second, one point behind Claude Fable 5.2, at about a quarter of the cost. OpenAI's own safety report says it got worse at one thing: stopping when it should.\n\nIn this video I go through how it hears a recording, how it watches an hour of video, what a 24-hour deadline buys, what OpenAI published about training, and the number in the system card that decides which jobs I would hand it. The demos are on screen with their makers credited, including which ones came from OpenAI staff or people with early access.\n\nThe article, with every source and every demo:\nhttps://www.aaronguo.com/blogs/gpt-6-3-astra?utm_source=youtube&utm_medium=video&utm_campaign=gpt-6-3-astra&utm_content=description\n\nChapters\n0:00 The week of demos\n0:49 Second place, a quarter of the cost\n1:13 It only writes text\n1:42 How it listens\n2:27 How it watches an hour of video\n3:22 The flash and the bounce\n3:47 Persistent mode\n4:31 What OpenAI published about training\n4:54 What got worse\n5:41 From my seat\n6:26 Taken together\n\nSources\nOpenAI, Introducing GPT-6.3 Astra  https://openai.com/index/introducing-gpt-6-3-astra/\nOpenAI, GPT-6.3 Astra system card  https://deploymentsafety.openai.com/gpt-6-3-astra\nOpenAI, model page  https://developers.openai.com/api/docs/models/gpt-6.3-astra\nOpenAI, audio understanding guide  https://developers.openai.com/api/docs/guides/audio-understanding\nOpenAI, video understanding guide  https://developers.openai.com/api/docs/guides/tools-video-understanding\nOpenAI, persistent reasoning guide  https://developers.openai.com/api/docs/guides/persistent-reasoning\nArtificial Analysis, GPT-6.3 Astra  https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence\nCNBC, December 11, 2026  https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html\nFlavio Copes, the 0.4-second error test  https://flaviocopes.com/gpt-6-3-astra/\nArvind Narayanan on the tennis demo  https://x.com/random_walker/status/2131508106660303136\nLisan al Gaib, the guess about training environments  https://x.com/scaling01/status/2131477131028824152\nMatt Shumer, My GPT-6.3 Astra Review  https://somethingbig.ai/gpt-6-3-review\nHow I AI (Claire Vo), review video  https://www.youtube.com/watch?v=L5Hz5RimWWY\nMia 码上 AI (Chinese-language AI channel), launch-day test  https://www.youtube.com/watch?v=XjGJHa7URPQ\nThe 44-minute and 13.1-hour figures are VentureBeat's reading of OpenAI's chart. The dispatch log is my own, from December 12, 2026.\n\nDemo credits\nShort muted excerpts, shown for commentary. All rights remain with their makers.\n\nMessi goal breakdown: Moustafa Elhadary (OpenAI staff)  https://x.com/TheMoustafa_/status/2131471102853722370\nHendrix guitar lesson: Georgios Konstantopoulos  https://x.com/gakonst/status/2131513729556815971\nString quartet staves: Dmitriy Kovalenko  https://x.com/0xfflock/status/2131512380106662374\nSkatepark sound events: Fahim Rohmon  https://x.com/Famingg1/status/2131552643873124776\nStreet Fighter 6 commentary: ち～ぽん (Japanese developer)  https://x.com/gamemangaanime/status/2131524861654876578\nSutro Baths: Sharif Shameem (OpenAI staff)  https://x.com/sharifshameem/status/2131470229683548483\nSpace elevator: 数字生命卡兹克 (Khazix, Chinese AI creator)  https://x.com/Khazix0918/status/2131536108823662964\n64 KiB demo: Allen Goodman (OpenAI staff)  https://x.com/0x00B1/status/2131492760255369600\n3D world in one HTML file: Token Gremlin  https://x.com/TokenGremlin/status/2131553197080576035\nRacing game: Pietro Schirano (early access)  https://x.com/skirano/status/2131468244158726622\nFishing boat in a storm: Prasenjit  https://x.com/prasenx/status/2131815679796052441\nEmotion chart: konstantine (OpenAI staff)  https://x.com/codestantine/status/2131469197981184356\nTennis rally: OpenAI launch demo (AI-generated video, per OpenAI's caption)  https://openai.com/index/introducing-gpt-6-3-astra/\nScreen recording with the error popup: Flavio Copes  https://flaviocopes.com/gpt-6-3-astra/\nPersistent mode trace image: Dan Shipper, Every  https://x.com/danshipper/status/2131880392089075846\n\n#GPT63Astra #OpenAI #AIagents",
+          "thumbnail": "https://i.ytimg.com/vi/6XM9-E4yCQE/maxresdefault.jpg",
+          "thumbnailWidth": 1280,
+          "thumbnailHeight": 720,
+          "thumbnailQuality": "maxres",
+          "publishedAt": "2026-12-13T19:48:52Z",
+          "duration": "PT7M22S",
+          "durationSeconds": 442,
+          "isShort": false,
+          "viewCount": 247,
+          "likeCount": 5,
+          "commentCount": 0
+        },
         {
           "id": "7wEkDICgYVw",
           "title": "I Tested a Free AI on a MacBook Against Claude, GPT, Gemini and Grok",
@@ -847,8 +879,8 @@
           "duration": "PT5M26S",
           "durationSeconds": 326,
           "isShort": false,
-          "viewCount": 94,
-          "likeCount": 4,
+          "viewCount": 135,
+          "likeCount": 5,
           "commentCount": 0
         },
         {
@@ -863,8 +895,8 @@
           "duration": "PT9M12S",
           "durationSeconds": 552,
           "isShort": false,
-          "viewCount": 186,
-          "likeCount": 5,
+          "viewCount": 195,
+          "likeCount": 6,
           "commentCount": 0
         },
         {
@@ -879,8 +911,8 @@
           "duration": "PT8M35S",
           "durationSeconds": 515,
           "isShort": false,
-          "viewCount": 214,
-          "likeCount": 6,
+          "viewCount": 217,
+          "likeCount": 7,
           "commentCount": 0
         },
         {
@@ -895,8 +927,8 @@
           "duration": "PT8M1S",
           "durationSeconds": 481,
           "isShort": false,
-          "viewCount": 239,
-          "likeCount": 7,
+          "viewCount": 243,
+          "likeCount": 8,
           "commentCount": 0
         },
         {
@@ -911,7 +943,7 @@
           "duration": "PT5M59S",
           "durationSeconds": 359,
           "isShort": false,
-          "viewCount": 830,
+          "viewCount": 833,
           "likeCount": 10,
           "commentCount": 0
         },
@@ -943,8 +975,8 @@
           "duration": "PT7M36S",
           "durationSeconds": 456,
           "isShort": false,
-          "viewCount": 170,
-          "likeCount": 4,
+          "viewCount": 175,
+          "likeCount": 5,
           "commentCount": 0
         },
         {
@@ -975,7 +1007,7 @@
           "duration": "PT5M59S",
           "durationSeconds": 359,
           "isShort": false,
-          "viewCount": 335,
+          "viewCount": 371,
           "likeCount": 5,
           "commentCount": 0
         },
@@ -991,7 +1023,7 @@
           "duration": "PT7M35S",
           "durationSeconds": 455,
           "isShort": false,
-          "viewCount": 509,
+          "viewCount": 520,
           "likeCount": 8,
           "commentCount": 2
         },
@@ -1007,7 +1039,7 @@
           "duration": "PT5M53S",
           "durationSeconds": 353,
           "isShort": false,
-          "viewCount": 108,
+          "viewCount": 109,
           "likeCount": 5,
           "commentCount": 0
         },
@@ -1023,7 +1055,7 @@
           "duration": "PT6M28S",
           "durationSeconds": 388,
           "isShort": false,
-          "viewCount": 222,
+          "viewCount": 224,
           "likeCount": 6,
           "commentCount": 0
         },
@@ -1055,7 +1087,7 @@
           "duration": "PT9M2S",
           "durationSeconds": 542,
           "isShort": false,
-          "viewCount": 218,
+          "viewCount": 219,
           "likeCount": 6,
           "commentCount": 0
         },
@@ -1071,7 +1103,7 @@
           "duration": "PT7M8S",
           "durationSeconds": 428,
           "isShort": false,
-          "viewCount": 101,
+          "viewCount": 107,
           "likeCount": 5,
           "commentCount": 0
         },
@@ -1087,7 +1119,7 @@
           "duration": "PT8M33S",
           "durationSeconds": 513,
           "isShort": false,
-          "viewCount": 486,
+          "viewCount": 488,
           "likeCount": 10,
           "commentCount": 0
         },
@@ -1119,7 +1151,7 @@
           "duration": "PT8M6S",
           "durationSeconds": 486,
           "isShort": false,
-          "viewCount": 503,
+          "viewCount": 505,
           "likeCount": 7,
           "commentCount": 0
         },
@@ -1135,7 +1167,7 @@
           "duration": "PT8M33S",
           "durationSeconds": 513,
           "isShort": false,
-          "viewCount": 676,
+          "viewCount": 678,
           "likeCount": 6,
           "commentCount": 0
         },
@@ -1151,7 +1183,7 @@
           "duration": "PT10M7S",
           "durationSeconds": 607,
           "isShort": false,
-          "viewCount": 11702,
+          "viewCount": 11709,
           "likeCount": 226,
           "commentCount": 15
         },
@@ -1167,7 +1199,7 @@
           "duration": "PT9M48S",
           "durationSeconds": 588,
           "isShort": false,
-          "viewCount": 165,
+          "viewCount": 174,
           "likeCount": 8,
           "commentCount": 1
         },
@@ -1199,7 +1231,7 @@
           "duration": "PT8M29S",
           "durationSeconds": 509,
           "isShort": false,
-          "viewCount": 67,
+          "viewCount": 69,
           "likeCount": 8,
           "commentCount": 0
         },
@@ -1215,7 +1247,7 @@
           "duration": "PT7M30S",
           "durationSeconds": 450,
           "isShort": false,
-          "viewCount": 40,
+          "viewCount": 44,
           "likeCount": 3,
           "commentCount": 2
         },
@@ -1231,7 +1263,7 @@
           "duration": "PT6M3S",
           "durationSeconds": 363,
           "isShort": false,
-          "viewCount": 49,
+          "viewCount": 50,
           "likeCount": 4,
           "commentCount": 1
         },
@@ -1263,7 +1295,7 @@
           "duration": "PT9M54S",
           "durationSeconds": 594,
           "isShort": false,
-          "viewCount": 65,
+          "viewCount": 68,
           "likeCount": 7,
           "commentCount": 0
         },
@@ -1279,8 +1311,8 @@
           "duration": "PT19M13S",
           "durationSeconds": 1153,
           "isShort": false,
-          "viewCount": 154,
-          "likeCount": 14,
+          "viewCount": 160,
+          "likeCount": 15,
           "commentCount": 2
         },
         {
@@ -1311,7 +1343,7 @@
           "duration": "PT8M42S",
           "durationSeconds": 522,
           "isShort": false,
-          "viewCount": 68,
+          "viewCount": 69,
           "likeCount": 7,
           "commentCount": 0
         },
@@ -1327,8 +1359,8 @@
           "duration": "PT8M57S",
           "durationSeconds": 537,
           "isShort": false,
-          "viewCount": 66,
-          "likeCount": 7,
+          "viewCount": 68,
+          "likeCount": 8,
           "commentCount": 0
         }
       ],
@@ -1345,7 +1377,7 @@
           "duration": "PT41S",
           "durationSeconds": 41,
           "isShort": true,
-          "viewCount": 13,
+          "viewCount": 14,
           "likeCount": 2,
           "commentCount": 0
         },
@@ -1415,8 +1447,8 @@
         }
       ],
       "stats": {
-        "totalVideos": 36,
-        "regularVideosCount": 31,
+        "totalVideos": 38,
+        "regularVideosCount": 33,
         "shortsCount": 5
       }
     },
@@ -1427,9 +1459,9 @@
         "description": "Curiosity made visible.\n\nOriginal films about surprising ideas, imagined worlds and the strange things around us — from scientific what-ifs and visual experiments to cinematic stories.\n\nAnd when you want to stay a while: original music and immersive worlds for focus, reading and quiet work.\n\nVisual And Sound is a place to discover something unexpected. Subscribe for new films, Shorts and original music.",
         "customUrl": "@visual-and-sound",
         "thumbnail": "https://yt3.ggpht.com/v8UM-QMMgWUGiVzdg3H4fw6TJcqcPdX11HaU1UkpnJIrfJgTsxCmGVQNBSYeCsCS43W_DZJepg=s800-c-k-c0x00ffffff-no-rj",
-        "subscriberCount": 58,
+        "subscriberCount": 59,
         "videoCount": 106,
-        "viewCount": 26671,
+        "viewCount": 26822,
         "bannerUrl": null
       },
       "videos": [
@@ -1445,7 +1477,7 @@
           "duration": "PT2M24S",
           "durationSeconds": 144,
           "isShort": false,
-          "viewCount": 273,
+          "viewCount": 307,
           "likeCount": 5,
           "commentCount": 1
         },
@@ -1461,8 +1493,8 @@
           "duration": "PT2M46S",
           "durationSeconds": 166,
           "isShort": false,
-          "viewCount": 58,
-          "likeCount": 6,
+          "viewCount": 60,
+          "likeCount": 7,
           "commentCount": 1
         },
         {
@@ -1477,7 +1509,7 @@
           "duration": "PT1M2S",
           "durationSeconds": 62,
           "isShort": false,
-          "viewCount": 9,
+          "viewCount": 10,
           "likeCount": 3,
           "commentCount": 0
         },
@@ -1493,7 +1525,7 @@
           "duration": "PT2M57S",
           "durationSeconds": 177,
           "isShort": false,
-          "viewCount": 246,
+          "viewCount": 247,
           "likeCount": 9,
           "commentCount": 0
         },
@@ -1509,7 +1541,7 @@
           "duration": "PT1M15S",
           "durationSeconds": 75,
           "isShort": false,
-          "viewCount": 26,
+          "viewCount": 28,
           "likeCount": 1,
           "commentCount": 0
         },
@@ -1525,7 +1557,7 @@
           "duration": "PT1M12S",
           "durationSeconds": 72,
           "isShort": false,
-          "viewCount": 13,
+          "viewCount": 14,
           "likeCount": 1,
           "commentCount": 0
         },
@@ -1621,7 +1653,7 @@
           "duration": "PT6M54S",
           "durationSeconds": 414,
           "isShort": false,
-          "viewCount": 58,
+          "viewCount": 64,
           "likeCount": 3,
           "commentCount": 0
         },
@@ -1637,7 +1669,7 @@
           "duration": "PT10M1S",
           "durationSeconds": 601,
           "isShort": false,
-          "viewCount": 158,
+          "viewCount": 159,
           "likeCount": 3,
           "commentCount": 0
         },
@@ -1719,8 +1751,8 @@
           "duration": "PT51S",
           "durationSeconds": 51,
           "isShort": true,
-          "viewCount": 8,
-          "likeCount": 3,
+          "viewCount": 9,
+          "likeCount": 4,
           "commentCount": 0
         },
         {
@@ -1735,7 +1767,7 @@
           "duration": "PT40S",
           "durationSeconds": 40,
           "isShort": true,
-          "viewCount": 17,
+          "viewCount": 21,
           "likeCount": 4,
           "commentCount": 0
         },
@@ -1767,7 +1799,7 @@
           "duration": "PT34S",
           "durationSeconds": 34,
           "isShort": true,
-          "viewCount": 653,
+          "viewCount": 654,
           "likeCount": 8,
           "commentCount": 0
         },
@@ -1863,7 +1895,7 @@
           "duration": "PT32S",
           "durationSeconds": 32,
           "isShort": true,
-          "viewCount": 10,
+          "viewCount": 11,
           "likeCount": 1,
           "commentCount": 0
         },
@@ -2135,7 +2167,7 @@
           "duration": "PT45S",
           "durationSeconds": 45,
           "isShort": true,
-          "viewCount": 552,
+          "viewCount": 554,
           "likeCount": 8,
           "commentCount": 0
         },
@@ -2244,6 +2276,6 @@
     }
   },
   "metadata": {
-    "fetchedAt": "2026-12-12T14:56:29.558Z"
+    "fetchedAt": "2026-12-23T19:48:03.792Z"
   }
 }
