@@ -4,6 +4,8 @@ import { youtubeChannels } from '~/data/channels'
 import youtubeData from '~/data/youtube.json'
 import zhTitles from '~/data/video-titles-zh.json'
 import { serializeJsonLd } from '~/utils/article-schema'
+import { featuredVideo } from '~/utils/featured-video'
+import { localVideoTitle } from '~/utils/home-feed'
 import { VIDEOS_JSONLD_KEY, buildVideoCollectionSchema } from '~/utils/video-schema'
 
 const { t, locale } = useI18n()
@@ -36,11 +38,22 @@ const channels = youtubeChannels.map((channel) => ({
   library: libraries[channel.id === 'drum' ? 'drumnext' : channel.id],
 }))
 
-const { data: premiere } = await useFetch('/api/latest-ai-brief')
-
 // YouTube titles are English; the Chinese page uses data/video-titles-zh.json when it has one.
 const titleOf = (id: string, title: string) =>
   (locale.value.startsWith('zh') && (zhTitles as Record<string, string>)[id]) || title
+
+// The banner splits "AGI Next Year | AI's 2026, the Musical" into a headline and the line above it.
+const featured = featuredVideo(youtubeData.channels)
+const premiere = computed(() => {
+  if (!featured) return undefined
+  const { title, series } = localVideoTitle(
+    featured.title,
+    locale.value,
+    (zhTitles as Record<string, string>)[featured.id],
+  )
+  const channel = channels.find(({ library }) => library === libraries[featured.channel])
+  return { ...featured, headline: title, kicker: series ?? (channel ? t(channel.nameKey) : '') }
+})
 
 useSectionSeo(
   () => t('videos.title'),
@@ -181,9 +194,11 @@ useHead(() => {
         class="video-premiere group grid items-center gap-5 border-b border-[var(--line-subtle)] py-5 sm:gap-8 md:grid-cols-[minmax(0,1.15fr)_minmax(0,0.85fr)] md:py-7 lg:gap-12"
       >
         <div class="min-w-0">
-          <p class="video-kicker text-xs font-semibold uppercase tracking-[0.12em]">The AI Brief</p>
+          <p class="video-kicker text-xs font-semibold uppercase tracking-[0.12em]">
+            {{ premiere.kicker }}
+          </p>
           <h2 id="video-premiere-title" class="video-premiere-title mt-2 sm:mt-3">
-            {{ titleOf(premiere.id, premiere.headline) }}
+            {{ premiere.headline }}
           </h2>
           <p
             class="mt-3 flex flex-wrap items-baseline gap-x-2 text-sm text-muted-foreground sm:mt-4 sm:text-base"

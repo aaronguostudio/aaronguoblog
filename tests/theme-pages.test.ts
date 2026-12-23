@@ -104,7 +104,7 @@ describe('editorial page themes', () => {
     const page = read('pages', 'videos.vue')
     const fetcher = read('scripts', 'fetch-youtube-data.js')
 
-    expect(page).toContain("await useFetch('/api/latest-ai-brief')")
+    expect(page).toContain('featuredVideo(youtubeData.channels)')
     expect(page).toContain(':href="getVideoUrl(premiere.id)"')
     expect(page).toContain('@click="selectChannel(channel.id)"')
     expect(page).toContain('activeChannel.value.library?.[currentFormat.value]')
