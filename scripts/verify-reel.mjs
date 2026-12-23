@@ -56,7 +56,7 @@ try {
   assert.equal(await read('navigator.userActivation.hasBeenActive'), false)
   const card = '[data-panel="drums"]'
   const video = `document.querySelector('${card} video')`
-  const speaker = "document.querySelector('.site-sound-toggle').getAttribute('aria-pressed')"
+  const speaker = "document.querySelector('.reel-sound').getAttribute('aria-pressed')"
   await session.send('Input.dispatchMouseEvent', { type: 'mouseMoved', ...(await point(card)) })
   await until(`${video}?.muted && ${video}.currentTime > 0.1`)
   assert.equal(await read(speaker), 'false', 'The speaker should reflect a browser-blocked tab')

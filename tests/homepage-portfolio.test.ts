@@ -1,4 +1,4 @@
-import { readFileSync } from 'node:fs'
+import { existsSync, readFileSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
 import {
   formatListDate,
@@ -59,6 +59,22 @@ describe('personal portfolio homepage', () => {
     expect(hero).toMatch(/role="group" :aria-label="t\('portfolio\.reelPieces'\)"/)
     expect(panel).toContain('<MainExternalMark v-if="leavesSite"')
     expect(panel).toContain('/^https?:/.test(props.href)')
+  })
+
+  it('opens the reel’s right side with AGI Next Year, then Getaway', () => {
+    const pieces = hero.slice(hero.indexOf('const pieces'), hero.indexOf('const slides'))
+    const ids = [...pieces.matchAll(/(?:\bid: |recording\(\s*)'([a-z-]+)'/g)].map((match) => match[1])
+    const intro = ids.indexOf('intro')
+    expect(ids.slice(intro, intro + 3)).toEqual(['intro', 'agi-next-year', 'film'])
+  })
+
+  it('ships a poster and a clip for every recording in the reel', () => {
+    const ids = [...hero.matchAll(/recording\(\s*'([a-z-]+)'/g)].map((match) => match[1])
+    expect(ids).toContain('agi-next-year')
+    const missing = ids
+      .flatMap((id) => [`${id}.webp`, `${id}-preview.mp4`])
+      .filter((file) => !existsSync(new URL('../public/portfolio/reel/' + file, import.meta.url)))
+    expect(missing).toEqual([])
   })
 })
 
