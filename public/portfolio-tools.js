@@ -124,6 +124,7 @@ async function searchContent(input, { signal } = {}) {
   const catalog = await response.json()
   const segmenter = new Intl.Segmenter(language, { granularity: 'word' })
   const phrase = normalize(query)
+  const queryWords = ' ' + segmentWords(segmenter, phrase).join(' ') + ' '
   const terms = extractQueryTerms(phrase, language, segmenter)
   if (!terms.length) return { language, total: 0, items: [] }
   const items = kind ? catalog.items.filter((item) => item.kind === kind) : catalog.items
@@ -181,12 +182,22 @@ async function searchContent(input, { signal } = {}) {
       }
     }
     const idfCoverage = matchedIdf / totalIdf
-    // Two distinct terms found only in this document can identify it in a long conversational query.
-    if (
-      !exactPhrase &&
-      (matchedCount < minMatched || (idfCoverage < 0.38 && uniqueMatches.size < 2))
-    )
-      continue
+    if (!exactPhrase && matchedCount < minMatched) continue
+    if (!exactPhrase && idfCoverage < 0.38 && uniqueMatches.size < 2) {
+      // A full multiword tag containing a term unique to this entry can also
+      // identify it when the rest of a conversational question is unfamiliar.
+      const namedTag =
+        uniqueMatches.size &&
+        doc.item.tags?.some((tag) => {
+          const words = segmentWords(segmenter, normalize(tag))
+          return (
+            words.length > 1 &&
+            words.some((word) => uniqueTerms.has(word)) &&
+            queryWords.includes(' ' + words.join(' ') + ' ')
+          )
+        })
+      if (!namedTag) continue
+    }
     let score = fieldScore * (0.4 + idfCoverage)
     if (doc.title.norm === phrase) score += 100
     else if (doc.title.norm.includes(phrase) && (allowSubPhrase || doc.title.exact.has(phrase)))

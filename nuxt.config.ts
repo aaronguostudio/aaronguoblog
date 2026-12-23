@@ -1,5 +1,6 @@
 import { fileURLToPath } from 'node:url'
 import { seoData } from './data'
+import legacyArticleUrls from './data/legacy-article-urls.json'
 import rehypeFolioProse from './utils/markdown/folio-prose'
 
 const standaloneTranslations = [
@@ -133,6 +134,13 @@ export default defineNuxtConfig({
   },
 
   routeRules: {
+    // Older links exposed the article's content collection (en/zh) after /blogs/.
+    ...Object.fromEntries(
+      Object.entries(legacyArticleUrls).map(([path, to]) => [
+        path,
+        { redirect: { to, statusCode: 301 }, prerender: false },
+      ]),
+    ),
     '/drum': { redirect: { to: '/videos', statusCode: 301 }, prerender: false },
     '/zh/drum': { redirect: { to: '/zh/videos', statusCode: 301 }, prerender: false },
     '/start': { redirect: { to: '/about', statusCode: 301 }, prerender: false },
