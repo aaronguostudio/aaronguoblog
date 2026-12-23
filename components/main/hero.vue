@@ -56,6 +56,10 @@ const pieces = computed(() => [
   },
   { id: 'intro' },
   {
+    ...recording('agi-next-year', 'AGI Next Year', 'xiFkuNnbesc', t('portfolio.musicalFilm')),
+    initialPoster: true,
+  },
+  {
     id: 'film',
     title: 'Getaway',
     kind: t('portfolio.films'),
@@ -64,7 +68,6 @@ const pieces = computed(() => [
     image: '/portfolio/reel/getaway.webp',
     clip: '/portfolio/reel/getaway-preview.mp4',
     hasAudio: true,
-    initialPoster: true,
   },
   {
     id: 'vinci',
@@ -96,6 +99,8 @@ const slides = computed(() =>
 const viewport = ref<HTMLElement | null>(null)
 const track = ref<HTMLElement | null>(null)
 const tabs = ref<HTMLElement | null>(null)
+// Phones show the introduction above the row, so the row opens on the newest film instead.
+const mobileFirst = 'agi-next-year'
 const activeSlide = ref('intro')
 const player = useReelPlayer(track, slides)
 const initialLayout = computed(() => {
@@ -104,7 +109,7 @@ const initialLayout = computed(() => {
   const widths = before.map((slide) => (slide.portrait ? 'var(--reel-drums)' : 'var(--reel-wide)'))
   return {
     '--reel-before-intro': 'calc(' + [...widths, intro + ' * var(--reel-gap)'].join(' + ') + ')',
-    '--reel-mobile-first': slides.value.findIndex((slide) => slide.id === 'drums'),
+    '--reel-mobile-first': slides.value.findIndex((slide) => slide.id === mobileFirst),
     '--reel-mobile-columns': slides.value.length - 1,
   }
 })
@@ -233,7 +238,7 @@ function syncSize() {
   ready.value = true
   if (first) {
     collapsedOn = null
-    goTo(compact.value ? 'drums' : 'intro', true)
+    goTo(compact.value ? mobileFirst : 'intro', true)
     return
   }
   // Let the browser re-snap to the new layout first, then return to the same piece.
