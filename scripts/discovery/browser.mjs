@@ -394,6 +394,17 @@ async function main() {
     }
 
     await page.goto(baseUrl + '/', { waitUntil: 'domcontentloaded' })
+    const astra = await callTool(page, 'search_portfolio', {
+      language: 'zh',
+      query: 'GPT-6.3 Astra 能听录音和看视频吗，和上一版有什么区别？',
+    })
+    check(
+      astra.items[0]?.url === SITE_ORIGIN + '/zh/blogs/gpt-6-3-astra',
+      'search-specific-tag-in-question',
+      '/zh/blogs/gpt-6-3-astra',
+      `Long question returned ${astra.items[0]?.url || 'no match'}.`,
+      'Retain a specific, complete product name in a conversational query.',
+    )
     for (const [id, language, query] of [
       ['no-match-only-grammar', 'en', 'the and a'],
       ['no-match-gibberish', 'en', 'nosuchresult_77238'],
