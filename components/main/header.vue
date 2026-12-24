@@ -41,7 +41,7 @@ const section = computed(() => route.path.replace(/^\/zh(?=\/|$)/, '').split('/'
 function currentSection(path: string) {
   return (
     path === '/' + section.value ||
-    (path === '/blogs' && ['categories', 'playbooks', 'notes'].includes(section.value))
+    (path === '/blogs' && ['categories', 'topics', 'playbooks', 'notes'].includes(section.value))
   )
 }
 watch(

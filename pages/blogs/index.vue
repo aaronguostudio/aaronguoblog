@@ -20,11 +20,13 @@ import {
   yearSummary,
   type WritingType,
 } from '~/utils/writing'
+import { TOPIC_GUIDES, topicLabel } from '~/utils/topic-guides'
 import { useSeo } from '~/utils/seo'
 
 const { t, locale } = useI18n()
 const route = useRoute()
 const router = useRouter()
+const localePath = useLocalePath()
 
 // Nuxt Content applies a default query cap. Keep this above the complete archive.
 const BLOG_ARCHIVE_QUERY_LIMIT = 1000
@@ -211,6 +213,16 @@ useSeo({
     <header class="wr-archive-head">
       <h1 class="wr-archive-title">{{ t('blogs.title') }}</h1>
       <p class="wr-archive-deck">{{ t('blogs.pageDescription') }}</p>
+      <p class="wr-archive-guides">
+        <span>{{ t('categories.guides') }}</span>
+        <NuxtLink
+          v-for="guide in TOPIC_GUIDES"
+          :key="guide.id"
+          class="wr-quiet-link"
+          :to="localePath(`/topics/${guide.id}`)"
+          >{{ topicLabel(guide.id, locale) }}</NuxtLink
+        >
+      </p>
     </header>
 
     <div class="wr-controls">

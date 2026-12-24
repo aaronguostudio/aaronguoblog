@@ -1,11 +1,13 @@
 <script setup lang="ts">
 import { getBlogCategoryLabel } from '~/utils/blog-taxonomy'
-import { writingListDate, type WritingEntry } from '~/utils/writing'
+import { writingListDate, writingMonthYear, type WritingEntry } from '~/utils/writing'
 
 const props = defineProps<{
   entry: WritingEntry
   /** Chinese titles split at word boundaries, so a line never breaks inside a word. */
   titlePhrases?: string[]
+  /** For lists that are not grouped by year: month and year instead of month and day. */
+  showYear?: boolean
 }>()
 
 const { locale } = useI18n()
@@ -21,7 +23,11 @@ const categoryLabels = computed(() =>
 const phrases = computed(() =>
   props.titlePhrases && props.titlePhrases.length > 1 ? props.titlePhrases : [props.entry.title],
 )
-const listDate = computed(() => writingListDate(props.entry.date, locale.value))
+const listDate = computed(() =>
+  props.showYear
+    ? writingMonthYear(props.entry.date, locale.value)
+    : writingListDate(props.entry.date, locale.value),
+)
 </script>
 
 <template>

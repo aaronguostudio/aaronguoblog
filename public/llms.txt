@@ -17,6 +17,8 @@ On a browser with WebMCP enabled, call `search_portfolio` with `{"query":"Vinci"
 
 - [Writing](/blogs): Essays on AI-native systems and product work.
 - [写作](/zh/blogs): 中文文章。
+- [AI coding](/topics/ai-coding) and [Model evaluation](/topics/model-evaluation): Reading guides that put the essays on one topic in order.
+- [AI 编程](/zh/topics/ai-coding)和[模型评测](/zh/topics/model-evaluation)专题：按阅读顺序整理的同主题文章。
 - [Notes](/notes): Short personal observations.
 - [手记](/zh/notes): 工作和生活中的短记录。
 - [Learn](/learn): Illustrated explanations and working examples.

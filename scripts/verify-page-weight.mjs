@@ -7,7 +7,7 @@ import { fileURLToPath } from 'node:url'
 
 const output = process.argv[2] || fileURLToPath(new URL('../.output/public', import.meta.url))
 const PAYLOAD_LIMIT = 512 * 1024
-const LIST_PAGES = /^(zh\/)?(blogs|categories(\/[^/]+)?|playbooks|learn|notes)\/_payload\.json$/
+const LIST_PAGES = /^(zh\/)?(blogs|categories(\/[^/]+)?|topics\/[^/]+|playbooks|learn|notes)\/_payload\.json$/
 const ARTICLE_PAGE = /^(zh\/)?blogs\/[^/]+\/index\.html$/
 
 function* walk(dir) {

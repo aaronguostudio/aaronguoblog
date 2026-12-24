@@ -12,7 +12,7 @@ describe('main navigation', () => {
 
     expect(header).not.toContain("t('navigation.home')")
     expect(header).not.toContain("path: '/notes'")
-    expect(header).toContain("['categories', 'playbooks', 'notes'].includes(section.value)")
+    expect(header).toContain("['categories', 'topics', 'playbooks', 'notes'].includes(section.value)")
   })
 
   it('keeps the homepage section order throughout the portfolio', () => {
