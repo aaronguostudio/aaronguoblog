@@ -379,7 +379,7 @@
     "copied": "Copied!",
     "quickSubscribe": "Quick subscribe with:",
     "rawFeed": "Raw Feed",
-    "privacy": "No tracking. No spam. Pure content."
+    "privacy": "RSS needs no email address and no account with me."
   },
   "subscribe": {
     "title": "My newsletter",
@@ -392,9 +392,11 @@
     "tools": "Tools & Workflows",
     "toolsDesc": "AI-native workflows and productivity tools",
     "whatIsRss": "What is RSS?",
+    "sampleLabel": "Read a past issue first:",
+    "sampleTitle": "His AI ships 100 features a day. His players asked him to slow down.",
     "rssExplanation": "RSS (Really Simple Syndication) is an open standard for subscribing to content. Instead of checking websites manually, your RSS reader automatically fetches new posts from all your favorite sites in one place.",
     "rssBenefit1": "No email clutter - read in your dedicated RSS reader",
-    "rssBenefit2": "No tracking or analytics - your privacy is protected",
+    "rssBenefit2": "No email address needed - follow without signing up",
     "rssBenefit3": "Own your subscription - not controlled by any platform",
     "rssBenefit4": "Works offline - download posts to read later",
     "popularReaders": "Popular RSS Readers",
