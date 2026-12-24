@@ -1,0 +1,67 @@
+{
+  "cover": "editorial",
+  "date": "2026-12-08",
+  "headline": {
+    "en": "When you switch agents, what should come with you?",
+    "zh": "换了 Agent，哪些东西应该跟着走？"
+  },
+  "intro": {
+    "en": "When I try a different agent, there are a few things I don’t want to work out again. Where are the sources? How do we do the job? How do we check the result? Today’s three readings show which parts can travel and which still need to be checked in the new setup.",
+    "zh": "我想换一个 Agent 时，最不想重来的是那几件已经想清楚的事：到哪找资料，按什么规则做，做完怎么验。今天的三份材料让我把这些要带走的东西和换工具后要重新核对的事分开看。"
+  },
+  "items": [
+    {
+      "id": "p_ab6a04e4d21d227f",
+      "title": {
+        "en": "Several agents could read the same working instructions",
+        "zh": "几个 Agent，可以读同一份工作说明"
+      },
+      "note": {
+        "en": "The four organizations list candidates for sharing across tools, including knowledge bases, skills, instructions and artifacts. They leave room for conversations, memory and other internal state to stay private. The letter proposes a direction and contains no runnable migration test.",
+        "zh": "四家机构在公开信里列出适合跨工具共享的材料，包括知识库、Skills、指令和产物。会话、记忆和其他内部状态的共享由用户或平台决定。这是一份互操作倡议，信里没有附可运行的迁移验证。"
+      },
+      "evidence": "https://interoperable-context.org/en/letter",
+      "discovery": "https://interoperable-context.org/en/letter"
+    },
+    {
+      "id": "p_1af378de42e19477",
+      "title": {
+        "en": "When the glasses switch agents, who remembers the last turn?",
+        "zh": "眼镜换了 Agent，谁记得上一句？"
+      },
+      "note": {
+        "en": "Even documents how to connect a chosen agent to its glasses. The app sends the current question. Follow-ups depend on the backend resuming a saved session. The guide describes this connection and gives no demonstration of transferring an existing session to a different agent.",
+        "zh": "Even 的配置手册说明，眼镜可连接用户选择的 Agent。App 只传当前问题，连续对话需要后端续接已保存的会话。手册讲的是具体连接方式，无法证明换到另一个 Agent 后可以迁走原会话。"
+      },
+      "evidence": "https://support.evenrealities.com/hc/en-us/articles/18505639031055-Custom-Agent-Setup-Guide",
+      "discovery": "https://x.com/EvenRealities/status/2130346668948066706"
+    },
+    {
+      "id": "p_411c5993032371a8",
+      "title": {
+        "en": "Once connected, use the same cases to test the work",
+        "zh": "接上真实系统后，用同一批案例验收"
+      },
+      "note": {
+        "en": "Anthropic published the process its engineers use with customers. It includes setting up identity and access, then running the agent alongside the existing process so domain experts can grade both on the same rubric. It is guidance from the deployment team, without a comparison across vendors.",
+        "zh": "Anthropic 公开了部署团队在客户项目中使用的流程。准备生产环境时核对身份和读写权限，再让 Agent 和原流程并行跑，由领域专家用同一标准打分。这些是团队从项目中总结的方法，文章未比较它在不同供应商平台上的效果。"
+      },
+      "evidence": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents",
+      "discovery": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents"
+    }
+  ],
+  "signal": {
+    "claim": {
+      "en": "Keep the documents, instructions and acceptance examples under your control. When you switch agents, use the same examples to check what the new setup can read and write.",
+      "zh": "把做事需要的文档、规则和验收样例放在自己管得到的地方。换 Agent 时，用同一组样例重新核对它能读什么、能写什么。"
+    },
+    "reasoning": {
+      "en": "The open letter from OpenAI, Microsoft, Nvidia and Notion proposes that several agents could use one knowledge base and pull skills and instructions from a common source. I’d start with a procedure my team maintains and let two agents read it from the same location. After one edit, both should use the same revision on their next run. The letter leaves room for private chats and memory to stay with their hosts. The common formats and interoperability tests are still to be seen.\n\nEven G2 makes one part of that boundary visible. The glasses can send a question to an agent you choose. The Even app sends only the current message. To follow up with “add the one from before,” the adapter has to resume the original session. When switching the backend, I’d try a question that refers to the previous turn and check which component is preserving the context.\n\nAnthropic’s deployment team puts read and write access and acceptance checks into the actual workflow. In shadow mode, the new agent runs alongside the current process without anyone acting on its output. A domain expert grades both using the same criteria. I would carry those acceptance cases to the new platform and confirm access again against the systems the new agent actually uses.",
+      "zh": "OpenAI、微软、英伟达和 Notion 的公开信提出，团队可以让多个 Agent 共用一个知识库，也可以从一处维护它们要用的 Skills 和指令。我会先挑一份团队自己维护的工作说明，让两款 Agent 从同一个地址读取。只要修正一处规则，两边下次就该读到同一个版本。公开信也给私有会话和记忆留了空间。目前这是共同方向，具体格式和互操作测试还要看落地。\n\nEven G2 给了一个能看见这条边界的例子。眼镜可以把问题交给你选的 Agent，但 Even App 每次只发送当前一句。想接着说「把刚才那条也加进去」，负责连接的适配器要续上原会话。如果我换一个后端，会先试一轮需要引用上一句的对话，看是哪一端保住了上下文。设备能连上新 Agent，这一步可以先验清楚。\n\nAnthropic 的部署团队把读写权限和验收放到了真实流程里。把新 Agent 接进来，先让它在旁边跑现有案例，暂时由原流程处理结果。让懂业务的人按同一标准比较两边的输出，再决定哪些操作可以交给新工具。换工具时，我想复用的是这些验收案例。权限还得按新 Agent 实际连上的系统逐项确认。"
+    },
+    "nextCheck": {
+      "en": "I’d give two agents the same sanitized ticket, the same documents and the same acceptance examples. First let each complete it independently. Then remove one read permission and see whether both stop at the right step and explain what is missing. If either still needs an old conversation or a teammate to fill in a detail, I’d put that detail in the procedure and rerun the case.",
+      "zh": "我会拿一条已脱敏的工单交给两款 Agent，只给它们同一份文档和同一组验收样例。先让两边独立完成任务，再临时移走一项读权限，看两边能不能停在同一步并指出缺什么。如果任一款 Agent 还得靠旧平台的会话或人工补充才能完成，我会把那条缺失信息补进团队的工作说明，再重跑一次。"
+    }
+  }
+}

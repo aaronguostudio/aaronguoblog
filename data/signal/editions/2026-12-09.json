@@ -1,0 +1,67 @@
+{
+  "cover": "editorial",
+  "date": "2026-12-09",
+  "headline": {
+    "en": "What does it cost an agent to finish a job?",
+    "zh": "让 Agent 做完一件事，到底花多少？"
+  },
+  "intro": {
+    "en": "If a ticket takes three attempts to pass review, I need all three on the bill. Today’s three readings show where some of that cost comes from and how to connect it to the work that actually gets done.",
+    "zh": "如果一件工单跑了三次才通过验收，我得把前三次的账都算进去。今天的三份材料告诉我，可以从哪里找这些开销，又该怎么把它们记到同一份工作上。"
+  },
+  "items": [
+    {
+      "id": "p_906f91eaddff570d",
+      "title": {
+        "en": "The same model can come with a different bill",
+        "zh": "同一个模型，换外层工具也会换账单"
+      },
+      "note": {
+        "en": "The team compared models and coding-agent harnesses across public tasks and measured passes, cost and calls. For Fable 5 on the tested Terminal-Bench CPU tasks, the clear difference was in cost. The experiment used specified versions and did not measure real interactive use or people’s time.",
+        "zh": "团队对照了多款模型和编程 Agent 外层，在多项公开任务上量了通过率、费用和调用情况。Fable 5 在所测的 Terminal-Bench CPU 任务上的明显差异出现在费用。这些是固定版本的基准实验，还没有测真实交互中的体验和人工时间。"
+      },
+      "evidence": "https://arxiv.org/abs/2612.05657",
+      "discovery": "https://arxiv.org/abs/2612.05657"
+    },
+    {
+      "id": "p_4e37ffdcc423ea60",
+      "title": {
+        "en": "Count both the input saved and the tools picked in error",
+        "zh": "工具按需加载，省下的输入和选错的工具一起算"
+      },
+      "note": {
+        "en": "Ryku compared showing all tool definitions with looking them up on demand. Search reduced input and exposed errors when smaller models chose among similar tools. The tasks were synthetic and the search was custom. Production savings need their own measurement.",
+        "zh": "ryku 比较把工具定义一次交给模型和按需搜索两种做法。搜索版减少输入，也暴露出小模型处理相似工具时的错误。任务是合成的，搜索由作者自写，生产里能省多少需要另测。"
+      },
+      "evidence": "https://zenn.dev/enterprise_ai/articles/5c71e3354177f0",
+      "discovery": "https://zenn.dev/enterprise_ai/articles/5c71e3354177f0"
+    },
+    {
+      "id": "p_e76431827bf285ba",
+      "title": {
+        "en": "Typical and average requests use different amounts of electricity",
+        "zh": "典型请求的用电，和平均请求差很远"
+      },
+      "note": {
+        "en": "OpenAI estimated ChatGPT and Codex electricity and water use from July 2026 requests and data-center records. A request includes the steps needed to deliver the reply. The report gives a median, a mean and a 90th percentile for its services and sample period.",
+        "zh": "OpenAI 用 2026 年 7 月真实请求和数据中心记录估算 ChatGPT、Codex 的用电与用水。每次请求包括完成回复需要的步骤。报告按请求给出中位数、平均值和第 90 百分位，范围限于该服务和样本期。"
+      },
+      "evidence": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+      "discovery": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/"
+    }
+  ],
+  "signal": {
+    "claim": {
+      "en": "When comparing agent workflows, I’d divide the total spend, including failures and retries, by the number of jobs that pass acceptance. I’d also record manual recovery time and inspect the most expensive jobs.",
+      "zh": "比较两套 Agent 流程时，我会把失败和重试也算进总账，再除以通过验收的工单数。另记人工补救时间和最贵的几单。"
+    },
+    "reasoning": {
+      "en": "The HarnessTax paper put the same model in different harnesses. For Terminal-Bench 4.0, each pairing ran once on each of 63 CPU tasks. Claude Fable 5 cost 2.1 times as much on average in Claude Code as it did in Pi. The study could not detect a difference in success rate in that sample. A model’s price list alone misses the instructions, context and output each harness carries through the job. On my own tickets, I would hold the model fixed and look at which jobs each harness actually passes.\n\nRyku’s Zenn experiment isolates one part of that cost. Showing 200 tool definitions to the model made the inputs longer. Loading tools on demand through a custom keyword search cut input substantially, and some smaller models confused similar tools. For purchasing and expense workflows, I would keep a set of easily confused cases. An erroneous call may need a person to undo it, which the token tally misses.\n\nOpenAI’s report shows how far apart requests can be even when they share a unit of measurement. For its July 2026 estimates across ChatGPT and Codex, the median request used 0.33 watt-hours and the mean was 2.9. Those are estimates per request within the report’s scope. A ticket can involve several requests and a person taking over. I’d budget from usage over a period and read through the most expensive tickets to see which were genuinely complex and which kept coming back for rework.",
+      "zh": "HarnessTax 论文给同一个模型换了外层工具。在 Terminal-Bench 4.0 的 63 道 CPU 任务上，每种搭配每题跑一次。Claude Fable 5 搭配 Claude Code 的平均费用是 Pi 的 2.1 倍，两者的通过率差异在这个样本里没测出来。只盯模型的单价，很容易漏掉外层工具反复带进请求的说明、上下文和输出。我要试自己的工单，会固定模型，分别记两套流程通过了哪些任务。\n\nZenn 上，ryku 用十套虚构的公司系统做了一次更窄的检查。给模型看 200 个工具定义，输入随之变长。用自写的关键词搜索按需加载，输入少了很多，但有的小模型选错了名字相近的工具。如果我要用它来处理采购和报销，会把这类容易混淆的任务单独留一组。一个错误调用要人工撤回，光看 token 省了多少会漏掉这笔成本。\n\nOpenAI 的报告提醒我，哪怕把单位定成一次请求，开销也会差得很远。它估算 2026 年 7 月的 ChatGPT 和 Codex 请求，中位用电是 0.33 瓦时，平均是 2.9 瓦时。这是报告范围内的一次请求能耗。工单有时包括好几次请求，员工还可能接手。做预算时，我会看一段时间的总用量，并读几张最贵的工单，区分正常复杂任务和反复返工。"
+    },
+    "nextCheck": {
+      "en": "I’d repeat both workflows on the same sanitized tickets, set the acceptance criteria in advance and look separately at short jobs, long jobs and cases with easily confused tools. If the more expensive workflow consistently completes more hard jobs or cuts enough manual recovery time, I’d keep it for those cases.",
+      "zh": "我会用同一批真实、已脱敏的工单反复跑两套流程，事先写好通过条件，并按短单、长单和容易选错工具的任务看结果。要是多花钱的流程稳定多交出难单，或省下足够多的人工补救时间，我会给这些任务保留它。"
+    }
+  }
+}

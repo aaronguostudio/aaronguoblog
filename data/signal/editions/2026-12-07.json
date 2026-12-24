@@ -1,0 +1,67 @@
+{
+  "cover": "editorial",
+  "date": "2026-12-07",
+  "headline": {
+    "en": "What can you build on an AI math result?",
+    "zh": "AI 找到的新结果，能拿来做什么？"
+  },
+  "intro": {
+    "en": "When I see a new result from AI, I want to know what someone will do with it. A topologist may want to cite a proof. An engineer may want to put an algorithm in a library. Another agent may want to use it to solve the next problem. Each needs something different from the result.",
+    "zh": "看到 AI 得出一个数学结果，我会先问谁打算拿它做什么。拓扑学家可能想引用证明，工程师想把算法放进库，另一个 Agent 想接着做题。三个人手上需要的东西各不相同。"
+  },
+  "items": [
+    {
+      "id": "p_8bde8ebe98369b4a",
+      "title": {
+        "en": "An exotic four-sphere with a formal proof others rebuilt",
+        "zh": "四维球面的反例，形式化证明已独立重建"
+      },
+      "note": {
+        "en": "OpenAI released the counterexample preprint and source alongside a related Lean formalization in the same project. An independent audit checked the formal statement using three kernels. Human mathematical review and unformalized companion claims remain open.",
+        "zh": "OpenAI 公布了反例预印本、源码，并在同一项目发布相关 Lean 证明。独立审计用三个内核检查器复核了形式化命题，人工数学审读和配套的未形式化结论仍有待完成。"
+      },
+      "evidence": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/README.md",
+      "discovery": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/README.md"
+    },
+    {
+      "id": "p_c23e5b105743bf0c",
+      "title": {
+        "en": "Multiplication does less work as the inputs grow",
+        "zh": "随着位数增长，乘法能少做一点功"
+      },
+      "note": {
+        "en": "Vitalik Buterin works through how an AI-discovered integer multiplication algorithm saves a fraction of the work inside its recursion. He explains the complexity and why the overhead pushes the gain to enormous inputs. The article does not benchmark an implementation on typical operand sizes.",
+        "zh": "Vitalik Buterin 用变换拆开一项 AI 发现的整数乘法算法，说明优势来自递归里省掉的一部分运算。文章分析了复杂度，也说明这个优势要到极大输入才抵得上额外成本。它没有提供常用位数的实现测速。"
+      },
+      "evidence": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+      "discovery": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html"
+    },
+    {
+      "id": "p_46f23c5b13f5039d",
+      "title": {
+        "en": "Peers can reopen a problem after a bad proof gets in",
+        "zh": "证明库收进了错解，同行能把题重新打开"
+      },
+      "note": {
+        "en": "DeepMind compared ways to govern a shared proof library in a simulation with 71 problems and 100 agents. With 5% seeded cheaters, the peer-governance condition ran three times on each of two models. Every invalid submission admitted to the library had been removed by the end of those runs. The verifier was simplified, and the result applies to the tested setup.",
+        "zh": "DeepMind 在一套 71 题、100 个 Agent 的模拟里比较了共享证明库的治理方式。5% 作假者的同行治理条件在两个模型上各跑三次，每轮结束都撤掉了已收录的错误解。验证器经过简化，结论只适用于论文测试的设置。"
+      },
+      "evidence": "https://arxiv.org/abs/2612.07908",
+      "discovery": "https://x.com/PaglieriDavide/status/2130013955565461653"
+    }
+  ],
+  "signal": {
+    "claim": {
+      "en": "Judge an AI math result by the next step it is supposed to support: citing a proof, replacing an algorithm or building another result on top of it.",
+      "zh": "判断 AI 的数学成果能不能接着用，要看下一步是引用证明、替换算法，还是让别人继续推导。"
+    },
+    "reasoning": {
+      "en": "OpenAI’s preprint reports a counterexample to the smooth four-dimensional Poincaré conjecture. It describes a four-dimensional space that is topologically a standard sphere but lacks a smooth equivalence to it. Go Check Yourself independently rebuilt the related Lean formalization and passed it through three kernel checkers. The audit still lists human review of the mathematical definitions and unformalized companion claims as open. We can already point to what the independent check establishes and what a reader would still have to review.\n\nVitalik’s walkthrough of integer multiplication shows why a mathematical advance and a software speedup need separate evidence. The work grows more slowly as the inputs get larger, but in this case the gain kicks in at an enormous scale. Before switching a real library, I’d measure across the integer sizes it sees, find the crossover and record the memory cost. The improved growth rate remains worth understanding.\n\nDeepMind’s simulation gave a hundred agents a shared proof library. Once a submission was accepted, the problem closed. In the peer-governance condition with 5% seeded cheaters, peers could retract invalid entries and reopen problems. Across six runs, none of the invalid entries remained at the end. The simulation used a deliberately simplified verifier. If one job automatically passes a result to another, I’d want to be able to withdraw a faulty result and tell downstream jobs which step to rerun.",
+      "zh": "OpenAI 的预印本报告找到了光滑四维庞加莱猜想的反例。简单说，它描述了一种在拓扑意义上和标准四维球面一样、却不能光滑等同的四维空间。Go Check Yourself 独立重建了相关 Lean 形式化证明，三个内核检查器都通过。审计仍把数学定义的人工复核和配套论文中没有形式化的部分列为待审。现在可以准确地说形式化命题通过了独立检查，也能说清哪些结论还在等同行逐项审读。\n\nVitalik 拆解的整数乘法说明，算法的数学贡献和软件里的收益需要两份证据。它让运算量随输入增长得更慢，省下的那一项却要到极大规模才显出来。要给实际的库换算法，我会拿库里常见的整数长度，看它从哪里开始更快，以及换来多少额外内存。论文里已经证明的增长趋势仍然值得读。\n\nDeepMind 的模拟让一百个 Agent 共用一个证明库。第一次提交被接受后，这道题就会关闭。在注入 5% 作假 Agent 的测试里，同行可以撤回错误条目并重新开放题目，同行治理组的六次运行结束时，错误条目都已撤掉。这个结果来自一个刻意简化了验证器的模拟。它提示我，如果程序要自动把前一轮工作传下去，就要能撤销后来发现有问题的结论，并让后续任务知道该重做哪一步。"
+    },
+    "nextCheck": {
+      "en": "I’d change my judgment with evidence specific to each next step. Independent topologists could match the Lean definitions to the usual geometric statement. A public implementation could beat the incumbent across realistic operand sizes. A shared library with a full verifier could trace and withdraw deductions that already relied on a bad entry. Those are the tests I would use before citing, switching or automating.",
+      "zh": "这三件事各有一种会改变我判断的新证据。独立拓扑学家能把 Lean 的定义和通常的几何表述逐项对上。有人公开跑出实际位数范围里更快的乘法实现。或者用完整校验器的共享证明库能在后续任务已经引用错误结果时，准确撤回受影响的推导。我会先看这些结果，再决定该引用、该换算法，还是该让流程自动接着跑。"
+    }
+  }
+}

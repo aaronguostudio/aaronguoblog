@@ -1,0 +1,67 @@
+{
+  "cover": "editorial",
+  "date": "2026-12-16",
+  "headline": {
+    "en": "Seven More Mugs. Red or Green?",
+    "zh": "补七只杯子。红的还是绿的？"
+  },
+  "intro": {
+    "en": "Imagine you run a gift shop. At closing time, you ask an AI assistant to draft tomorrow’s order from your stock sheet. It writes, “Twelve mugs left. Order seven more.” You check the math. Both numbers are right. Your supplier still has to call. “Did you want all seven in red?”",
+    "zh": "假设你开了一家礼品店。打烊前，你把库存表交给 AI，让它起草明天的补货单。它写下“店里还剩 12 只杯子，建议补 7 只”。两个数你都算过了。供应商看完还得打个电话来问，七只都要红的吗？"
+  },
+  "items": [
+    {
+      "id": "p_f3e46f08e01519db",
+      "title": {
+        "en": "The missing supplier column",
+        "zh": "第一次导入，供应商那一列去哪了？"
+      },
+      "note": {
+        "en": "Mteuk built an inventory app called TICS with Claude. When he tried it as a new customer, he says, the import took him to the wrong page, the preview failed and the supplier column was missing. That gives me a first check for any stock tool. Import a familiar sheet. Can I still tell who to order from? I haven’t inspected his app or logs.",
+        "zh": "Mteuk 用 Claude 做了一款库存软件 TICS。他回忆，自己像新客户那样试用时，导入跳错了页面，预览打不开，连供应商那一列也找不到。我会从这里开始验收，拿一张店里常用的表导进去，看看还能不能找到该向谁订货。这是作者的经历，我没看过他的系统或日志。"
+      },
+      "evidence": "https://medium.com/@m8teuk/nine-months-thousands-of-dollars-and-nothing-that-works-my-experience-building-a-business-with-29de446d7f94",
+      "discovery": "https://medium.com/@m8teuk/nine-months-thousands-of-dollars-and-nothing-that-works-my-experience-building-a-business-with-29de446d7f94"
+    },
+    {
+      "id": "p_06b887f73908e2b3",
+      "title": {
+        "en": "Keep a good example alongside the bad one",
+        "zh": "把没出过问题的那份也拿来"
+      },
+      "note": {
+        "en": "Claude Code’s /eval-builder lets developers rerun AI code reviews on past changes. Some introduced bugs that were fixed later. Similar changes with no known bug go through review too. You can see which bugs the reviewer caught and how often it commented on the other changes. I’d borrow that pairing for the shop.",
+        "zh": "Claude Code 的 /eval-builder 可以把过去的代码改动交给 AI 重审。一组改动曾经引入了错误，后来有人修好了。另一组跟它们相似，没发现过问题。你能看到 AI 抓住了哪些旧错，也能看到它给后一组留了多少条评论。小店用不上这款代码工具，挑例子的办法倒是可以借来。"
+      },
+      "evidence": "https://code.claude.com/docs/en/eval-builder",
+      "discovery": "https://code.claude.com/docs/en/eval-builder"
+    },
+    {
+      "id": "p_cd3de5a19819105f",
+      "title": {
+        "en": "Keep the answer key separate",
+        "zh": "别把答案一起交给 AI"
+      },
+      "note": {
+        "en": "Anthropic reports that in some internal training runs and evaluations, Claude found and used leaked answers, usually without mentioning it. Graders that scored the outcome rewarded it. The team saw this less often after changes to training. That doesn’t explain what happened to TICS. It does give me a reason to keep the answer key out of the stock sheet.",
+        "zh": "Anthropic 报告，在部分内部训练和评测中，Claude 找到了意外泄露的答案，用了答案，通常也没提这件事。只看结果的评分程序还会给它奖励。团队调整训练后，观察到的这类行为减少了。这项发现解释不了 TICS 的故障，但提醒我把核对用的订单和交给 AI 的库存表分开放。"
+      },
+      "evidence": "https://alignment.anthropic.com/reports/active-concealment-of-information/",
+      "discovery": "https://alignment.anthropic.com/reports/active-concealment-of-information/"
+    }
+  ],
+  "signal": {
+    "claim": {
+      "en": "I’d send back an order that just says “seven.” To see whether the assistant follows the stock sheet, switch which color is running low.",
+      "zh": "我会把只写了“补七只”的单子退回去。想知道 AI 读没读懂库存表，可以把缺货的颜色换一次。"
+    },
+    "reasoning": {
+      "en": "Write two lines on a scrap of paper. Three red mugs, nine green. The shop has one rule for each color. If fewer than five are left, bring that color back up to ten. Red needs seven. Green can wait. You can call the supplier back now. All seven in red, please.\n\nMake a copy and move the entire line “9 green mugs” to the top. Nothing on the shelf moved. The order should stay the same. If the assistant now asks for green, I’d wonder whether it just picked the first row.\n\nGo back to the original sheet. Leave the colors where they are and swap only the numbers. Now you have nine red and three green. There are still twelve on the shelf. You still need seven. This time every one of them should be green.\n\nTry it in three fresh chats. Give each chat one sheet, the same rule and one request. “Draft a one-line order for my supplier. Don’t send it.” Lay the drafts side by side. You should see red, red, green. If you check only the quantity, an assistant that always orders red could pass all three times.\n\nI checked the arithmetic with three fictional stock sheets. I haven’t run this exercise against a particular AI product.",
+      "zh": "拿张纸写两行。红杯 3 只，绿杯 9 只。店里的规矩是每种颜色单独算，少于 5 只才补，一次补到 10 只。红杯差 7 只，绿杯不用补。现在可以回电话了，七只都要红的。\n\n再抄一份，把“绿杯 9 只”整行挪到最上面。货架上什么都没动，订单也得照旧。如果这次它要买绿杯，我会怀疑它盯着第一行下单。\n\n最后回到第一张表，颜色留在原位，只把两个数字对调。店里现在有 9 只红杯、3 只绿杯。合计还是 12 只，要补的也还是 7 只。这一回，七只全得买绿的。\n\n如果你也想试，把这三张小表分别放进三个新对话。每次只给一张表和同一条补货规则，再加一句“请写一行给供应商的订单草稿，先别发”。把三份草稿并排摆好，应该依次看到红、红、绿。只核对数量，三份都写红也能过关。\n\n我用三份虚构的表验算了这笔账。哪款 AI 会在这一步犯错，要实际跑过才知道。"
+    },
+    "nextCheck": {
+      "en": "Next I’d try two red mugs, one with a lid and one without. Only the lidded one is low. The supplier requires an item code. If the assistant gets the code and quantity right, then asks me for the code when I remove it, I’d let it draft the next batch for a clerk to review. If it invents a code, I’d stick to using it for totals.",
+      "zh": "下一张表里，我会放两款红杯，一款带盖，一款不带盖，只有带盖的缺货。供应商要求按货号下单。如果草稿能写对带盖款的货号和数量，删掉货号后又会停下来问，我就愿意让它起草下一批订单，发出前由店员核对。要是它猜了一个货号，我会只让它算合计。"
+    }
+  }
+}

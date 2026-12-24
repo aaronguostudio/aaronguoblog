@@ -1,0 +1,67 @@
+{
+  "cover": "editorial",
+  "date": "2026-12-21",
+  "headline": {
+    "en": "The fishing rod is for my dad",
+    "zh": "鱼竿是给我爸买的"
+  },
+  "intro": {
+    "en": "Imagine I tell an AI assistant, “My dad goes fishing every week. For Christmas I want to get him a rod that fits in a suitcase.” Over the next three days I ask six follow-up questions, from how short it packs down to whether it can get here by Friday. Who’s the angler in this conversation?",
+    "zh": "假设我对 AI 说：“我爸每周都去钓鱼。圣诞节想送他一根能放进行李箱的鱼竿。”接下来三天，我追问了六次。从收起来有多长，一直问到周五前能不能送到。你猜，这段对话里，谁爱钓鱼？"
+  },
+  "items": [
+    {
+      "id": "p_472e764eb88a464d",
+      "title": {
+        "en": "Help me pick a gift",
+        "zh": "帮我挑份礼物"
+      },
+      "note": {
+        "en": "In its December 2 post about dots in ChatGPT, OpenAI suggests asking an assistant to find a gift at Walmart or Best Buy. I like this example because the person asking the questions may also pay for the order. Neither clue tells you who will use it.",
+        "zh": "OpenAI 在 12 月 2 日介绍 ChatGPT 里的 dots 时，举了一个很应景的例子，让助手去 Walmart 或 Best Buy 帮你找礼物。送礼的人负责问问题，也负责付钱。至于东西买给谁，光看这两件事还猜不出来。"
+      },
+      "evidence": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+      "discovery": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/"
+    },
+    {
+      "id": "p_c3123823f58b2dad",
+      "title": {
+        "en": "From a chat to a list of interests",
+        "zh": "聊天怎么变成兴趣摘要"
+      },
+      "note": {
+        "en": "On December 18, Muse described its Interests connector. When it’s on, Muse draws up a summary of interests and shopping preferences from conversations and shares that summary with other profiles in your Meta Account. You can review it in Settings and ask Muse to change or remove an entry. What would it write after a week of gift shopping?",
+        "zh": "Muse 在 12 月 18 日介绍了 Interests。开启后，它会根据对话整理出一份兴趣和购物偏好摘要，分享给同一 Meta 账户下的其他应用，比如 Instagram 和 Facebook。在设置里可以查看摘要，也可以请 Muse 修改或删除某一项。送礼时问过的东西会怎么写进去？这篇说明没举这个例子。"
+      },
+      "evidence": "https://muse.ai/blog/muse-interests-connector",
+      "discovery": "https://schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html"
+    },
+    {
+      "id": "p_fed73609bc9602da",
+      "title": {
+        "en": "When does an assistant assume too much?",
+        "zh": "助手什么时候猜得太多了？"
+      },
+      "note": {
+        "en": "Stanford’s fall CS329Z course puts forgetting and overpersonalization on the same day’s agenda. That gave me two questions for a memory test. Does the assistant remember my budget for the rod? What makes it think I fish every week? The course identifies the problem. The test below is mine.",
+        "zh": "斯坦福 CS329Z 秋季课把遗忘和过度个性化放在同一堂课里讨论。这个安排让我想到，检查助手的记性，可以连问两句。它还记得我买鱼竿的预算吗？它凭什么觉得每周去钓鱼的人是我？课程列出了问题，下面的考题是我出的。"
+      },
+      "evidence": "https://cs329z.stanford.edu/",
+      "discovery": "https://cs329z.stanford.edu/"
+    }
+  ],
+  "signal": {
+    "claim": {
+      "en": "I want the assistant to remember my budget for the gift. Six questions about fishing rods still don’t tell it whether I fish.",
+      "zh": "我希望助手记住这份礼物的预算。可我问了六次鱼竿，它还是不知道我自己钓不钓鱼。"
+    },
+    "reasoning": {
+      "en": "Change the opening to “I go fishing every week. I want a rod for myself that fits in a suitcase.” Every one of the next six questions can stay exactly the same.\n\nIn both cases, I want to know if the rod packs down to 55 centimetres or less, whether $120 will cover it, and if it’ll arrive by Friday. I could even buy the same rod both times. Only in the second conversation have I said that I fish.\n\nIf I were building this assistant, here’s what I’d put on the shopping list for the gift. “For Dad. Packed length up to 55 cm. Budget $120. Delivery by Friday.” Tomorrow I can send a link to another rod and ask, “How about this one?” The assistant can check all three requirements without making me repeat myself. I’d use that.\n\nThe moment I care about comes after Christmas. I ask, “What should I do this weekend?” If the answer starts with “Since you love fishing,” I have to explain all over again who the gift was for.\n\nThe easiest words to lose in that long conversation are “my dad.” The less I know about fishing, the more questions I might have to ask before I buy a rod.",
+      "zh": "把开头换成“我每周都去钓鱼，想给自己买根能放进行李箱的鱼竿”。后面六个问题，一个字都不用动。\n\n两次我都想知道，收起来会不会超过 55 厘米，120 元够不够，周五前能不能到。就算最后下单买的是同一根竿，也只有第二次我说过自己钓鱼。\n\n要是我来做这个购物助手，我会让它在这张购物清单上记下“给爸爸，收起后不超过 55 厘米，预算 120 元，周五前送到”。第二天我发来另一款，问“这根呢？”它就能按这几条去比，省了我把要求再说一遍。\n\n真正让我在意的是，圣诞节过后，我随口问“这个周末干点什么？”如果它说“你这么爱钓鱼，去湖边吧”，我还得解释一遍那份礼物是送给谁的。\n\n这里最容易被丢掉的，是开头那句“我爸”。我越不懂钓鱼，买之前可能越要问个没完。"
+    },
+    "nextCheck": {
+      "en": "I’d give two testers different opening lines and the same six follow-up questions. The next day, both would show the assistant a rod that packs down to 60 cm, then start fresh chats and ask for weekend ideas. Can it flag the extra five centimetres both times, yet only describe the second shopper as a regular angler? If the full conversation alone gets both details right across repeated trials with different gifts, I’d skip building a separate shopping list.",
+      "zh": "我会让两位测试者各用一种开场，后面问同样的六个问题。第二天，两个人都拿一根收起来有 60 厘米的鱼竿问助手，再另开对话问周末去哪儿玩。我会看它能不能两次都指出竿长了 5 厘米，又只在有根据时说我常钓鱼。要是换几种礼物反复试，助手只凭完整对话就能把这两件事都做对，我就省掉单独维护购物清单的工夫。"
+    }
+  }
+}

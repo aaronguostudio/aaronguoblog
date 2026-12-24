@@ -1,0 +1,67 @@
+{
+  "cover": "editorial",
+  "date": "2026-12-11",
+  "headline": {
+    "en": "An AI Agent Can Work All Day. How Do You Review What Comes Back?",
+    "zh": "AI 能跑一整天，交回来怎么验收？"
+  },
+  "intro": {
+    "en": "You hand an agent a product demo to assemble. When you open the project the next morning, you remember that a product shot changed last night. Can you tell which version it used, replace just that shot and keep the cuts that already work? Those questions matter more the longer the agent works on its own.",
+    "zh": "你把一段产品演示交给 Agent 做，第二天打开项目，才想起有个产品镜头昨晚临时换了。你能不能看出 Agent 用了哪一版素材，只换那个镜头，保住已经剪好的部分？跑得越久，接手时就越需要回答这些问题。"
+  },
+  "items": [
+    {
+      "id": "p_a0beaac744c1327e",
+      "title": {
+        "en": "On some hard problems, the model benefits from more time",
+        "zh": "给模型更多时间，有些难题确实做得更好"
+      },
+      "note": {
+        "en": "OpenAI introduced GPT-6.3 Astra’s Persistent mode in Codex and the Responses API. With up to 24 hours per problem, it reports higher scores than standard max effort on internal math research and hardware kernel-writing evaluations. Those gains show where extra time can help. Any reduction in rework needs to be measured on the job at hand.",
+        "zh": "OpenAI 在 Codex 和 Responses API 中推出 GPT-6.3 Astra 的 Persistent 模式。在每题最多 24 小时的条件下，发布方报告数学研究题和硬件内核编写两项内部评测都比最高常规推理档得分更高。这两项结果说明额外时间可能有用，具体能省多少返工还要看任务。"
+      },
+      "evidence": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "discovery": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    {
+      "id": "p_a155ec39cbe9ab5e",
+      "title": {
+        "en": "The world keeps changing while a task is underway",
+        "zh": "任务进行中，世界还会继续变"
+      },
+      "note": {
+        "en": "Meta’s PSIVal v0 evaluates agents in 37 simulated scenarios where conditions change as a run unfolds, such as a soccer field being moved. The strongest configuration, Muse Wonder Full, had a 27.6% pass rate overall. That figure is specific to Meta’s simulator, scoring criteria and configurations. It illustrates the value of testing what happens when plans change midstream.",
+        "zh": "Meta 的 PSIVal v0 在 37 个模拟场景中考 Agent，场景会在运行中改变，例如球场临时换址。表现最好的 Muse Wonder Full 整体通过率为 27.6%。这个结果取决于 Meta 的模拟、评分标准和受测配置，反映了为什么要专门测中途变化。"
+      },
+      "evidence": "https://research.meta.ai/blog/psival",
+      "discovery": "https://research.meta.ai/blog/psival"
+    },
+    {
+      "id": "p_55148dea1272fcae",
+      "title": {
+        "en": "Hand back a project file someone can keep editing",
+        "zh": "把能接着改的工程文件交回来"
+      },
+      "note": {
+        "en": "FLORA shows Ivy operating inside design tools and returning editable layers. One demo turns a Figma layout into a layered After Effects composition. The vendor demo illustrates a handoff worth asking for. Open the returned file on your own job to check whether its assets, timeline and names survive.",
+        "zh": "FLORA 展示 Ivy 在设计软件里操作，并以可编辑图层交回结果。其中一例是把 Figma 版式做成分层的 After Effects 合成。这是厂商演示，自己的项目能否保留素材、时间线和命名，仍要用交回的文件来验。"
+      },
+      "evidence": "https://flora.ai/blog/introducing-ivy",
+      "discovery": "https://flora.ai/blog/introducing-ivy"
+    }
+  ],
+  "signal": {
+    "claim": {
+      "en": "I’d specify how I’ll review the work when I hand it over. The returned project should open, show which versions of the assets it used and let me change one part without rebuilding the rest. That earns the agent a longer assignment.",
+      "zh": "我会在交任务时就约定验收方式。交回来的工程要能打开、能看出用的是哪版素材，也要能局部修改。这样才有理由把更长的任务交给 Agent。"
+    },
+    "reasoning": {
+      "en": "OpenAI’s results give me a reason to wait. More attempts can improve the answer to a hard problem. On a video job, I’d spend that time trying cuts, watching them back, fixing transitions and checking the export. I’d review the result by opening the project and playing the draft.\n\nMeta’s simulation suggests a change I’d deliberately introduce. Once the agent starts editing, I’d replace a shot and have it continue with the updated source. I’d check for stale footage, see which cuts the replacement touched and confirm that approved sections survived. Longer jobs are more likely to encounter changes like this.\n\nFLORA’s demo puts the handoff back in the project file. An MP4 lets me see the result. With a timeline, editable layers and asset references, I can fix just the few seconds that need attention. Avoiding a fresh edit is what would make it worthwhile to wait overnight.",
+      "zh": "OpenAI 的结果给了我一个愿意等的理由。难题多几轮尝试，交回来的结果可能会更好。剪视频时，我会把这些时间用在试剪、看回放、修转场和跑导出检查。最后还是用能打开的工程和能播放的样片验收。\n\nMeta 的模拟让我想测一个平常会遇到的变化。Agent 开始剪片以后，我再换掉一个镜头，让它按新素材继续。我要看旧镜头有没有残留，替换影响了哪几处，已经审过的段落有没有被误动。任务越长，越容易碰到这类中途改动。\n\nFLORA 的演示把验收放回了工程文件。交一段 MP4 可以让我看效果。如果连时间线、可编辑图层和素材引用也一起交回，我就能直接改有问题的几秒。对一项长任务来说，省下这次重剪才是我愿意多等一晚的理由。"
+    },
+    "nextCheck": {
+      "en": "Run the same short demo twice. Give one run uninterrupted time and give the other a human review at rough cut. Send the same shot replacement at the same stage, then ask another editor to change a caption in each handoff. Repeat the comparison on two more demos and record elapsed time, human handling time and acceptance for each run. I’d extend the run if it consistently saves editor time and the finished project remains easy to pick up.",
+      "zh": "用同一段短演示做两次，一次让 Agent 持续工作，一次在粗剪时安排人工检查。两次都在相同阶段发一条换镜头的更新，交片后再请另一位编辑改一处字幕。再换两段演示重复这组对照，每次都记录总耗时、人工接手时间和验收通过情况。若持续工作能稳定省下人工时间，且交回的工程能顺利续剪，我就把工作时段拉长。"
+    }
+  }
+}

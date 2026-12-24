@@ -1,0 +1,67 @@
+{
+  "cover": "editorial",
+  "date": "2026-12-15",
+  "headline": {
+    "en": "Is the $55 Dinner Cheaper Than the $60 One?",
+    "zh": "人均便宜 5 元，整桌就便宜吗？"
+  },
+  "intro": {
+    "en": "Imagine you’re booking a year-end dinner for ten. Two restaurants can seat you in a private room on Friday. Both prices include tax and service. The first email says “$55 per person, private room available.” The second says “$60 per person, private room included.”",
+    "zh": "假设年末聚餐一共十个人，你负责订餐，想要一间包房。两家餐厅周五都有空，报价都含税和服务费。第一家每人 55 元，邮件里写着“有包房”。第二家每人 60 元，写的是“已含包房费”。"
+  },
+  "items": [
+    {
+      "id": "p_cb6abc3bd12f0986",
+      "title": {
+        "en": "Ask dot to get one more number",
+        "zh": "让 dot 追问一个数"
+      },
+      "note": {
+        "en": "OpenAI is rolling out email for dots on ChatGPT Plus. Once you have it, you can forward a thread to your dot and ask it to contact a restaurant and read the reply. You can keep the rest of your inbox private. I’d have it ask the first restaurant, “What’s the total for ten in the private room on Friday night, including every fee?”",
+        "zh": "OpenAI 正逐步向 ChatGPT Plus 用户开放 dot 邮箱。开通后，你可以把询价邮件转给 dot，让它联系餐厅、读回信，无需接入整个收件箱。我会让它只问第一家一句：“周五晚上，十个人坐包房，所有费用加起来一共多少钱？”"
+      },
+      "evidence": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "discovery": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+    },
+    {
+      "id": "p_e04ac360ed233e06",
+      "title": {
+        "en": "Give the model a “not stated” option",
+        "zh": "给报价单留一个“没写”"
+      },
+      "note": {
+        "en": "Google’s Gemini Decision 2 can read a PDF and assign probabilities to choices you supply. If you handle event quotes, try asking Google AI Studio, “Is the room fee included, charged separately, or not stated?” Without that third choice, neither answer fits a quote that only says “room available.”",
+        "zh": "Google 的 Gemini Decision 2 可以读 PDF，给你列出的每个选项算出一个概率。经常收到活动报价单的人，可以在 Google AI Studio 试着问：“包房费已含、另收，还是没写？”这三个选项是我拟的。如果只给前两个，模型就算读懂了“有包房”，也没有合适的答案可选。"
+      },
+      "evidence": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "discovery": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+    },
+    {
+      "id": "p_9eb48f9693ecf948",
+      "title": {
+        "en": "Put the open question on your phone",
+        "zh": "手机上只留那件没问清的事"
+      },
+      "note": {
+        "en": "A Claude Home Screen widget can pull information from an app you connect. I’d keep a dinner checklist in that app and ask the widget to show just the reply I’m waiting for. Anthropic says widgets typically refresh every 15 to 60 minutes. If the restaurant will hold the room for ten minutes, I’d check the email itself.",
+        "zh": "Claude 的手机小组件可以从你连接的应用里取信息。要是聚餐清单就在里面，我会让它只显示“等第一家确认包房费”。Anthropic 说，小组件通常每 15 到 60 分钟刷新一次。要是餐厅只帮你留位十分钟，还是得打开原邮件看。"
+      },
+      "evidence": "https://claude.com/resources/articles/make-widgets",
+      "discovery": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/"
+    }
+  ],
+  "signal": {
+    "claim": {
+      "en": "I’d ask AI to flag the missing charge first. Until the first restaurant replies, I’d leave its total blank.",
+      "zh": "我会先让 AI 找出哪一笔钱还没问清。第一家没回信，整桌总价那一格就先空着。"
+    },
+    "reasoning": {
+      "en": "Someone in the group chat asks which place costs less. You’ve already typed “The first one saves us $50.” Then you look back at the two emails. The first restaurant told you it has a room. It hasn’t told you what the room costs.\n\nThat $50 is still useful. At five dollars a head for ten people, it tells you exactly what room fee would make the two offers come out even.\n\nSuppose the first restaurant writes back, “We charge $75 for the room for the evening.” The first dinner comes to $550 plus $75, or $625. The second costs $600. Now you can tell the group, “For ten of us, the second place saves $25.”\n\nThen the team down the hall wants to join. If the room fits sixteen and the rates hold, the first place comes to $955 and the second to $960. You pay the $75 fee once, and now you save $80 on the food.\n\nYou can try this in a single chat. Strip the names and contact details from two quotes, paste the original wording, and ask, “What’s missing that could change which offer costs less? Write one question I can send to find out.” I checked the arithmetic here. I haven’t connected these three tools or booked a dinner with them.",
+      "zh": "同事在群里问：“哪家便宜？”你已经打好了“第一家，能省 50 元”。再看一眼那两封邮件，第一家只说有一间屋子可以用。它还没说用这间屋子要花多少钱。\n\n这 50 元倒是有用。十个人，每人差 5 元，第一家只要再收 50 元包房费，两家的总价就一样了。\n\n假设第一家回了一句“包房每晚另收 75 元”。第一家是 550 加 75，一共 625 元。第二家 600 元。现在你可以回同事了：“十个人订第二家，省 25 元。”\n\n如果隔壁组也来，凑到 16 个人呢？只要房间坐得下，收费照旧，第一家 955 元，第二家 960 元。那 75 元只收一次，16 个人的菜钱却能省下 80 元。\n\n这招用平常的聊天助手就能试。把店名和联系方式删掉，贴进两段原话，问它：“要判断哪家总价低，还缺什么？替我写一句能问清楚的话。”这笔账我算过了。三款工具各能帮上一小段，我没有把它们接起来订餐。"
+    },
+    "nextCheck": {
+      "en": "I’d try a quote with the room fee covered up, then reveal that line. If the assistant asks for the fee, uses it correctly once it’s visible, and switches its recommendation when the headcount goes from ten to sixteen, I’d let it do the first round of comparisons.",
+      "zh": "下次我会拿一份写明包房费的报价，先遮住那一行，再把它放回来。如果 AI 第一次能追问，第二次能算对，还能在人数从 10 改到 16 时换个推荐，我就愿意把第一轮比价也交给它。"
+    }
+  }
+}

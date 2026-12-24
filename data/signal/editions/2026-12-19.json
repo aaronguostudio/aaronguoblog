@@ -1,0 +1,67 @@
+{
+  "cover": "editorial",
+  "date": "2026-12-19",
+  "headline": {
+    "en": "Print 30. What Would 100 Cost?",
+    "zh": "印 30 张，问问 100 张的价"
+  },
+  "intro": {
+    "en": "You’ve circled 30 names in your address book. With the print shop’s AI assistant, you pick a holiday card with a little red bird on it and start an order for 30. Just before checkout you ask, “How much cheaper per card if I get a hundred?” The assistant gives you a slider. You drag it all the way to the right.",
+    "zh": "通讯录里圈了 30 个名字。你在印刷店的 AI 助手里选好一张红鸟贺卡，按 30 张做了份草稿。临下单，你又问了句“要是印 100 张，每张能便宜多少？”助手给了你一个滑块。你把它拖到了头。"
+  },
+  "items": [
+    {
+      "id": "p_d7e1ba763c15f50e",
+      "title": {
+        "en": "A slider that stays put",
+        "zh": "拖到 100，松手后留在 100"
+      },
+      "note": {
+        "en": "OpenAI describes how ChatGPT lets you interact with an answer while it’s still appearing. Move a slider and it should stay where you put it as the rest of the answer arrives. That’s handy for comparing prices. The shop still has to decide what it means to leave the slider at 100.",
+        "zh": "OpenAI 介绍了 ChatGPT 怎样一边生成回答，一边让人操作里面的控件。比如你拖动了滑块，后面的文字还在往外出，滑块也该停在你选的位置。算价时我很想要这个细节。至于停在 100 是什么意思，得由店家说清楚。"
+      },
+      "evidence": "https://openai.com/index/how-we-built-intelligent-ui",
+      "discovery": "https://openai.com/index/how-we-built-intelligent-ui"
+    },
+    {
+      "id": "p_673d1ec28202082a",
+      "title": {
+        "en": "A tool the app can keep to itself",
+        "zh": "下单的工具可以留给应用"
+      },
+      "note": {
+        "en": "The Claude Code 2.1.353 release notes describe a way for app code to call certain tools that stay hidden from the model. I’d borrow that split. The AI gets a price calculator. The shop’s checkout gets the tool that sends work to the press. The shop still needs to check which order the customer approved.",
+        "zh": "Claude Code 2.1.353 的更新说明里有个小例子。应用可以调用某些特意对模型隐藏的工具。我会借用这个分工，让 AI 调报价工具，把送印留给店里的下单页面。工具藏起来以后，店里仍要核对顾客点头的是哪一份订单。"
+      },
+      "evidence": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
+      "discovery": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353"
+    },
+    {
+      "id": "p_0925350ea10ad0eb",
+      "title": {
+        "en": "Who approves the order?",
+        "zh": "换个入口，谁来点头？"
+      },
+      "note": {
+        "en": "Robinhood says trades through its Muse connector and ChatGPT plugin currently require human approval. With Grok Bot, customers can choose whether to require it. That difference makes me want to try both doors into our imaginary shop. Do I get the same order to review if I start in chat as I do on the website?",
+        "zh": "Robinhood 在公告里写明，经 Muse 连接器或 ChatGPT 插件发起的交易，目前都需要人批准。用 Grok Bot 则可以选择是否开启人工批准。这让我想到印刷店的两个入口。顾客从聊天窗口进来，和从网站进来，最后看到的是同一张确认单吗？"
+      },
+      "evidence": "https://robinhood.com/newsroom/robinhood-muse-chatgpt-grokbot/",
+      "discovery": "https://robinhood.com/newsroom/robinhood-muse-chatgpt-grokbot/"
+    }
+  ],
+  "signal": {
+    "claim": {
+      "en": "The quote can stay at 100 while the order stays at 30. You shouldn’t have to remember to slide back just because you asked about a price.",
+      "zh": "报价可以停在 100 张，订单草稿应该留在 30 张。顾客得能放心问价，不用记得把滑块拖回去。"
+    },
+    "reasoning": {
+      "en": "Say the shop charges $12 for setup and 60 cents a card. Thirty cost $30. A hundred cost $72. Here’s the answer I’d like to hear from the assistant. “You save 28 cents a card. You’d spend $42 more today.”\n\nI look down at the address book. Still 30 names.\n\nI built a little offline example in Chinese to see if both numbers could fit comfortably on a phone. The quote sits above the draft order. I moved the slider to 100. The quote read “100 cards · $72.” The green button still said “Confirm 30 cards · $30.” I pressed it. The simulated print queue received a job for 30.\n\nI tried it again. This time I chose “Put 100 in the draft,” then slid the quote back to 30. The green button still showed 100. When I confirmed, the queue got 100.\n\nThe last step is easy to miss. A button can say 30 while the software reads 100 from the slider the moment you press it. I deliberately made that mistake in a copy of the example. The button looked identical. Only the print queue gave away the extra 70 cards.\n\nThe example runs entirely in a browser. I didn’t connect the three products or send anything to a printer. In a real shop, I’d have the order system check the artwork, quantity and total against the exact draft the customer reviewed.",
+      "zh": "假设制版收 12 元，每张再收 6 角。印 30 张，一共 30 元。印 100 张，一共 72 元。我希望助手算完能告诉我，“每张便宜 2 毛 8，今天要多付 42 元。”\n\n我低头又看了一眼通讯录。还是那 30 个人。\n\n为了看看这两个数能不能在一张小屏幕上讲清楚，我做了个离线样例。上半张是报价，下面是订单草稿。我把滑块拉到 100。上面显示“100 张 · 72 元”，下面的绿色按钮还写着“确认印 30 张 · 30 元”。我按了它，模拟打印队列收到 30 张。\n\n我又试了一次。这回点了“把 100 张填入草稿”，再把滑块拉回 30。绿色按钮上还是 100 张。确认后，队列里也确实是 100 张。\n\n最值得查的是最后一步。就算按钮写着 30 张，程序也可能在你按下去的那一刻，去读滑块上的 100。我在样例副本里故意改错了这一处。按钮看起来一模一样，直到查队列，才发现订单多了 70 张。\n\n这个样例只在浏览器里记一笔，没有连接三家产品，也没有真的送印。真要给店里用，我会让店里的系统按顾客刚看过的那份草稿接单，连同卡面、数量和总价一起核对。"
+    },
+    "nextCheck": {
+      "en": "I’d open the same draft on two devices in a test shop. Leave the phone showing 30, then have a colleague change the draft to 100 on a computer. Press confirm on the phone. I’d want the shop to pause, show what changed and ask me to choose again. If either quantity goes to press without that check, I’d keep the assistant on quotes alone.",
+      "zh": "我会请店员在测试系统里打开同一份草稿，先在手机上看到 30 张，再让同事在电脑上改成 100 张。回到手机点确认，旧页面应该停下来，列出改动，请顾客再选一次。只要有一次悄悄送印，我就先让 AI 做报价。"
+    }
+  }
+}

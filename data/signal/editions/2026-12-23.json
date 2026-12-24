@@ -1,0 +1,67 @@
+{
+  "cover": "editorial",
+  "date": "2026-12-23",
+  "headline": {
+    "en": "The two dots in Zoë",
+    "zh": "落针前，看看 Zoë 的两个点"
+  },
+  "intro": {
+    "en": "Imagine you run an embroidery shop. A mother orders a green Christmas stocking and types Zoe in the box for the name. Ten minutes later she sends a message. “Could you put two dots over the e? She spells it Zoë.”",
+    "zh": "假设你开了一家刺绣店。圣诞节前，一位妈妈订了一只绿色圣诞袜，绣字栏填的是 Zoe。过了十分钟，她又捎来一句话，“麻烦在最后那个 e 上加两个点。她叫 Zoë。”"
+  },
+  "items": [
+    {
+      "id": "p_d8e0258dfa7dd39c",
+      "title": {
+        "en": "A place for the embroidery text",
+        "zh": "订单上，给绣字留一格"
+      },
+      "note": {
+        "en": "On December 21, Shopify introduced Shell, an experimental product that lets merchants use AI to customize their order pages. Changes start as drafts by default. I’d ask it to put the customer’s latest note right beside the lettering, so the person taking the order could see both at once. That’s my proposed layout.",
+        "zh": "Shopify 在 12 月 21 日发布了实验产品 Shell。商家可以让 AI 改造订单页，改动默认先存成草稿。我想请它把顾客最后一条留言放到绣字旁边，让接单的人少翻一个页面。这个绣字界面是我的设想。"
+      },
+      "evidence": "https://www.shopify.com/news/introducing-shell",
+      "discovery": "https://www.shopify.com/news/introducing-shell"
+    },
+    {
+      "id": "p_48e6f4251fa165ae",
+      "title": {
+        "en": "Which orders need a question?",
+        "zh": "哪张订单得问一句？"
+      },
+      "note": {
+        "en": "Charley Carriero at Gradiated describes models that assign probabilities to a set of possible answers. I’d try three labels for incoming notes. Is this a change to the lettering, a wrapping request, or something unclear? The article explains how to train on labeled examples. A small shop may have very few of those.",
+        "zh": "Gradiated 的 Charley Carriero 介绍了一种做法，先列出几种可能的答案，让模型给每种答案打分。拿到一条留言，我想先问它，顾客是在改绣字、改包装，还是说得不够清楚？原文讲了怎样用标好的例子训练模型。这家小店能不能攒够例子，还得另说。"
+      },
+      "evidence": "https://www.gradiated.com/library/train-your-own-decision-model/",
+      "discovery": "https://www.gradiated.com/library/train-your-own-decision-model/"
+    },
+    {
+      "id": "p_755585a6fc395e06",
+      "title": {
+        "en": "Turn a recurring mistake into a check",
+        "zh": "同一个错，别让人天天盯着"
+      },
+      "note": {
+        "en": "The Grok Build team describes how it turned recurring Android code review findings into checks that run when the app is built. I’d borrow that practice for the shop. Once someone records the exact lettering the customer wants, the software has something concrete to check against the work ticket.",
+        "zh": "Grok Build 的安卓团队把代码审查中反复出现的问题写成了自动检查。后来再有同样的错，构建时就能发现。把这个办法借到刺绣店，一旦顾客要绣的字确定下来，程序就有了核对工单的依据。原文的经验来自软件开发。"
+      },
+      "evidence": "https://grok.com/news/how-we-built-grok-android",
+      "discovery": "https://grok.com/news/how-we-built-grok-android"
+    }
+  ],
+  "signal": {
+    "claim": {
+      "en": "I’d use AI to move possible lettering changes to the front of the queue. A person reads the note and confirms the spelling. Then the software checks the work ticket against it.",
+      "zh": "我会让 AI 把可能改了绣字的留言挑出来，排在前面。店员读过原话，确认要绣什么，程序再拿这几个字去核对工单。"
+    },
+    "reasoning": {
+      "en": "Walk over to the workbench. The order says Zoe. The printed ticket says Zoe. Check them twice and every letter matches.\n\nThe two dots are still in the inbox.\n\nIf I could make one change to the shop in Shell, I’d put messages that came in after checkout right beside the button for printing the ticket. If a note is still waiting for someone to read it, the order waits too. That alone gives the shop a chance to catch the change before anyone picks up a needle.\n\nThe week before Christmas, the inbox might be full of requests like “Could you wrap it in red paper?” That’s when I’d want AI to bring likely lettering changes to the top. You can pick up the red paper at the packing table. Picking out stitches takes a little longer.\n\nThe clerk reads the note and changes the name to Zoë. What about the old ticket still sitting by the printer? I’d put a code on each ticket that identifies that particular printout. Scan it at the bench and the screen shows the spelling on that ticket beside the one the clerk confirmed. Two dots missing? Print a fresh ticket.\n\nI’d save one last look for the person at the machine. Even with a perfect ticket, I’d want to see those two dots in the stitch preview.",
+      "zh": "现在你走到工作台前。订单上写着 Zoe，打印出来的工单上也写着 Zoe。你来回看了两遍，一个字母都没错。\n\n两个点还在收件箱里。\n\n如果让我用 Shell 给这家店改一个地方，我会把顾客下单后的留言放在打印工单的按钮旁边。有人留言还没看过，这一单就先等等。哪怕只做了这一步，店员也有机会在拿起针之前看到那句话。\n\n到了圣诞节前一周，收件箱里可能还有一长串“能用红纸包吗？”这时我才会想请 AI 帮忙，把可能要改绣字的几单排到前面。毕竟红纸可以在打包时再拿，拆线可就费劲了。\n\n店员对照原话，把绣字改成 Zoë。要是打印机旁边还搁着早上那张 Zoe 的工单，怎么办？我会让每次打印出来的工单都有自己的编号。师傅一扫，就能并排看到这张纸上的拼写和店员最新确认的拼写。少了两个点，就提示重打。\n\n最后还有一眼得留给师傅。工单上的字对了，也得看看绣花机上的花样。那两个点，得真能绣出来。"
+    },
+    "nextCheck": {
+      "en": "I’d give two groups of clerks the same anonymized notes. One group reads in time order and the other takes AI’s picks first. Then they swap methods on a fresh batch. How many spelling changes did they catch before stitching, and how long did other orders wait? If putting the notes beside the ticket works just as well on its own, I’d skip the AI ranking. I’d also scan both tickets for the same order. The old one should stop the job and the new one should pass.",
+      "zh": "我会把同一批去掉个人信息的留言交给两组店员。一组按时间看，一组先看 AI 挑出的留言，再换一批互换顺序。记下改字的留言有多少在开绣前被发现，普通订单又多等了多久。要是把留言摆到工单旁边就能做得一样好，我会省掉 AI 排序。另拿同一单的新旧两张工单各扫一次，旧的要拦住，新的要能用。"
+    }
+  }
+}

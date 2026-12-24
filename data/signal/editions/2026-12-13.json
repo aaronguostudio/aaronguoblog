@@ -1,0 +1,67 @@
+{
+  "cover": "editorial",
+  "date": "2026-12-13",
+  "headline": {
+    "en": "When a Customer Reschedules, Does the Reminder Move Too?",
+    "zh": "顾客改约了，旧提醒还会发吗？"
+  },
+  "intro": {
+    "en": "You run a barbershop and you’re using AI to update the booking system. On Thursday, Mia moves her Friday haircut from 3 p.m. to Saturday at 10 a.m. Ben takes the slot she gave up. Your shop texts customers two hours ahead. Whose phone should buzz at one on Friday?",
+    "zh": "假设你开了一家理发店，正请 AI 帮你改预约系统。周四，米娅打电话，把周五下午三点的预约改到周六上午十点。本杰明订走了空出来的时段。店里习惯提前两小时发短信。周五下午一点，谁的手机该响？"
+  },
+  "items": [
+    {
+      "id": "p_3c2f00d5815b8cdb",
+      "title": {
+        "en": "What has to survive a rewrite?",
+        "zh": "改系统时，哪些事必须照旧？"
+      },
+      "note": {
+        "en": "The RSCode team rebuilt VS Code in Rust. Its ledger lists 442 parts it considers matched and 156 it deliberately left out, counting by source folder. I’d borrow that second list. A shop owner might assume texts move with the booking. If the developer left reminders out of the rewrite, I’d want to know up front.",
+        "zh": "RSCode 用 Rust 重写 VS Code。项目团队把原版的代码按目录逐项核对，列出 442 个已对齐的部分，也写明有 156 个部分刻意没做。我最想借用的是后一张清单。店主看见新日历，会默认短信也跟着改了。要是开发者没把短信算进这次改动，得提前说清楚。"
+      },
+      "evidence": "https://github.com/rokartur/rscode",
+      "discovery": "https://github.com/rokartur/rscode"
+    },
+    {
+      "id": "p_e53d89f4510ac4fc",
+      "title": {
+        "en": "Write down who should get a text",
+        "zh": "先写下谁该收到短信"
+      },
+      "note": {
+        "en": "The researchers behind nanolize strengthened tests on the original software and fixed the expected outputs before evaluating an AI rewrite. They report that all 715 checks passed across nine open-source projects. That tells us about the behaviors they chose to test. A test that only looks at the calendar could miss every wrong text.",
+        "zh": "nanolize 让 AI 重写代码。研究者先在原版上补足测试、记录输出，再把检查标准固定下来。论文报告，在九个开源项目上，重写后的代码通过了全部 715 项检查。结果只覆盖事先选定的行为。要是当初只查日历，发错了短信也查不出来。"
+      },
+      "evidence": "https://arxiv.org/abs/2612.10354",
+      "discovery": "https://github.com/NVlabs/nanolize"
+    },
+    {
+      "id": "p_790f280d4f3c4074",
+      "title": {
+        "en": "When does the old record stop counting?",
+        "zh": "旧记录留着，何时不再算数？"
+      },
+      "note": {
+        "en": "The Claude Code memory tool nenrin lets you correct an entry by naming the old one and supplying its replacement. It keeps the original and marks it as superseded. That’s a feature for memories. I’d apply the same idea to appointments. Keep the history of Mia’s change and retire her Friday reminder.",
+        "zh": "给 Claude Code 管理记忆的 nenrin 提供了一个纠错操作。告诉它要改哪一条，再给出正确信息，它会保留旧记录，标明已有新内容取代它。这个工具管的是记忆。放到预约上，我想保留米娅改过时间的记录，同时让周五那条提醒失效。"
+      },
+      "evidence": "https://github.com/edhiblemeer/nenrin",
+      "discovery": "https://zenn.dev/edhiblemeer/articles/124987d2dbcf04"
+    }
+  ],
+  "signal": {
+    "claim": {
+      "en": "I’d wait until eight on Saturday morning to sign off. Ben should get the only Friday text, Mia the only Saturday text. One each.",
+      "zh": "我会等到周六早上八点再验收。周五只有本杰明收到提醒，周六只有米娅收到，两人各一条，才算改约成功。"
+    },
+    "reasoning": {
+      "en": "The front desk checks the calendar. Mia checks her phone. If those disagree, she has to call back just to find out which day the shop is expecting her.\n\nI ran the same two fictional bookings twice on my laptop with a mock texting service. Both calendars showed Ben on Friday and Mia on Saturday. On the first run, the system sent every reminder in its queue as it came due. Ben and Mia both got a Friday text. Mia got another on Saturday.\n\nClearing every reminder for Friday at three would cost Ben his text. On the second run, just before sending, the system looked up each booking by its ID and checked the version. Mia’s Friday reminder belonged to an older version of her booking. The system skipped it and sent the other two.\n\nThose three projects gave me a line to add to the acceptance test. I already had “Mia is booked for Saturday at ten.” Now I also have “Leave Mia alone on Friday at one.”",
+      "zh": "前台看日历，顾客看手机。两边说的时间要是对不上，米娅很可能还得再打一次电话，问店里到底给她留了哪一天。\n\n我在电脑上建了两笔虚构预约，接上一个模拟短信服务。两次打开日历，周五都是本杰明，周六都是米娅。第一遍，系统把排好队的提醒到点就发。周五下午一点，本杰明和米娅都收到提醒，周六早上米娅又收到一条。\n\n直接把周五三点的提醒全删了也不行。本杰明刚订的正是这个时间。第二遍，我让系统在发送前按预约编号查一下，这条提醒对应的还是这笔预约的最新版本吗？米娅周五的那条对应旧版本，跳过。另两条照发。\n\n看完这三个项目，我在验收单上多写了一行。原来写的是“米娅周六上午十点来”。现在还得写上“周五下午一点，别打扰米娅”。"
+    },
+    "nextCheck": {
+      "en": "Next I’d move the change to one second before the Friday reminder and have the receptionist hit Save twice. If the text provider already accepted the old message, can the receptionist see that in time to confirm Saturday with Mia? If the built-in rescheduling feature handles that timing and a second click neither duplicates nor loses a text, I’d use it and drop my extra check.",
+      "zh": "下次我会把改约挪到周五下午一点前一秒，再让前台连点两次保存。如果短信服务商已经接收旧提醒，前台能不能当场看出来，告诉米娅以周六为准？如果预约系统自带的改约功能就能处理好这个时间差，重试也不重发、不漏发，我会直接用它，省掉自己加的那道检查。"
+    }
+  }
+}

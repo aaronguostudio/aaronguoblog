@@ -1,0 +1,67 @@
+{
+  "cover": "editorial",
+  "date": "2026-12-06",
+  "headline": {
+    "en": "Who can take over when you step away?",
+    "zh": "你不在，谁能接手？"
+  },
+  "intro": {
+    "en": "I would ask one practical question about any agent tool. If I am away tomorrow, who can carry on? Today’s three readings put that question to a task list, a shared coding agent and an app host.",
+    "zh": "我会用一个很具体的问题看 Agent 工具：如果明天我不在，谁能接着做？今天的三份材料把这个问题落到了待办、团队权限和应用托管上。"
+  },
+  "items": [
+    {
+      "id": "p_08426663c02f3d7b",
+      "title": {
+        "en": "Twelve days of cleanup and zero jobs picked up",
+        "zh": "整理做了 12 天，待办一件也没领"
+      },
+      "note": {
+        "en": "Maura separated routine cleanup, scheduling and backlog pickup across 12 saved daily reports from one home computer. The agent checked the backlog on nine days and picked up no work, and the rules changed during the trial. The counts come from the agent’s reports in one personal workflow.",
+        "zh": "Maura 根据家用电脑上保留的 12 份日报，拆开了例行整理、定时启动和从待办领任务的结果。9 次查看待办都没有领走任务，规则在试验中也有变化。这是一套个人流程的复盘，数据来自 Agent 写下的日报。"
+      },
+      "evidence": "https://zenn.dev/maura/articles/4abdbd3a7bba33",
+      "discovery": "https://zenn.dev/maura/articles/4abdbd3a7bba33"
+    },
+    {
+      "id": "p_be75c40092e53749",
+      "title": {
+        "en": "A teammate can steer. Their authorization goes with them.",
+        "zh": "同事能接着引导，权限跟着当前操作者走"
+      },
+      "note": {
+        "en": "Cursor describes how shared integrations work. A cloud agent runs on a team-owned service account, with user authorization, attribution and billing tied to the teammate steering it. Teammates still need repository access. The changelog describes the mechanism. It gives no measured handoff outcomes.",
+        "zh": "Cursor 公布了共享入口的设计。云端 Agent 用团队服务账号运行，个人授权、提交归属和费用按引导者计算。同事仍需有该仓库的访问权限。这份更新日志说明了机制，没有给出团队实际交接的成效。"
+      },
+      "evidence": "https://cursor.com/changelog/multiplayer-slack",
+      "discovery": "https://cursor.com/changelog/multiplayer-slack"
+    },
+    {
+      "id": "p_7e6dd98f875f246f",
+      "title": {
+        "en": "Editing, hosting and export have separate deadlines",
+        "zh": "编辑器、托管和导出各有截止日"
+      },
+      "note": {
+        "en": "Anything’s official notice gives separate dates for ending editing, ending hosting and deleting projects. It describes export and a move to Replit. The notice gives no migration success rate. Getting the code and data out is the first step in restoring the app.",
+        "zh": "Anything 的官方公告列出了关闭应用编辑器、停止托管和删除项目的三个时间点，也给出了导出或迁到 Replit 的路径。公告没有给出迁移成功率。能拿到代码和数据，只是恢复应用的第一步。"
+      },
+      "evidence": "https://www.create.xyz/docs/closure",
+      "discovery": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+    }
+  ],
+  "signal": {
+    "claim": {
+      "en": "Before putting an agent in charge of recurring work, I’d run one handoff and see whether another authorized person can carry on.",
+      "zh": "在把工作交给 Agent 之前，我会先试一次交接，看另一位有权限的人能不能接着做。"
+    },
+    "reasoning": {
+      "en": "Maura put Claude Code in charge of tidying a folder and picking jobs from a backlog on a home computer. The reports show progress on the cleanup on all 12 days. The agent looked at the backlog on nine days and picked up zero jobs. Later in the trial it could take only marked tasks, and nobody applied the mark. For my first run, I’d give it one reversible job with an owner who can clear it, a trigger and a completion check on the same ticket.\n\nCursor gives teammates a place to take over. One person starts a cloud agent, and another can steer it in the same Slack or GitHub thread. According to the changelog, the team owns the runtime and the steering teammate supplies the authorization, attribution and billing. A real shift change would let the team see whether a second person with repository access can continue the same job and where the approval goes.\n\nAnything’s shutdown notice adds a handoff for the app itself. Editing ends December 11, hosting ends January 4, and exports remain available until the March 4 deletion deadline. Once the files are downloaded, someone still has to deploy them elsewhere, sign in with a test account and read the migrated data. I would do that before handing the app to its first users.",
+      "zh": "Maura 把自家电脑的整理和待办都交给 Claude Code。12 份日报里，目录整理每天都有进展。它有 9 天查看了待办，一件也没领走。试验后半段要求任务带有允许自动领取的标记，负责打标的那一环没有发生。我要试这个流程，会从一件可恢复的小任务开始，把谁放行、什么时候领、怎样算做完写在同一张工单里。\n\nCursor 给团队里的接手安排了明确的位置。一个人可以启动云端 Agent，同事在 Slack 或 GitHub 的原线程里接着引导。按它的更新日志，运行环境属于团队，具体的授权、署名和费用跟着当前引导的人走。团队可以用一次真实的交班检查：第二个人有仓库权限时，能不能继续推进同一个任务，审批实际发给了谁？\n\nAnything 的关停公告让交接多了一步。编辑器在 12 月 11 日停用，托管到 1 月 4 日结束，项目还能导出到 3 月 4 日的删除期限。下载文件以后，接手的人还要能在别处部署，用测试账号完成登录，再读到迁来的数据。我会把这一步放在应用第一次给别人用之前。"
+    },
+    "nextCheck": {
+      "en": "I’d ask the original owner to sit out one round in a test environment. A teammate uses their own account to pick up a ticket, continue a running job and move a test app to a second environment. I’d record who had to step in and where work stopped. If a teammate can repeat all three handoffs independently with the platform’s built-in tools, I’d keep that workflow.",
+      "zh": "我会在测试环境里让原负责人离开一轮，请同事用自己的账号领一件工单、继续运行中的任务，再把测试应用迁到第二个环境。记下每次要找谁和卡在哪一步。如果现有平台已经能做完三次交接，而且同事能够独立复现，我会继续用平台自带的流程。"
+    }
+  }
+}

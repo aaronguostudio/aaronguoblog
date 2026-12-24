@@ -1,0 +1,67 @@
+{
+  "cover": "editorial",
+  "date": "2026-12-05",
+  "headline": {
+    "en": "An agent says it’s done. What can you check?",
+    "zh": "Agent 说做完了，你能核对什么？"
+  },
+  "intro": {
+    "en": "When I delegate a job to an agent, I often see the work only at the end. Three reports today make me want to change one thing about that handoff. Alongside the summary, I want a result the next person can check for themselves.",
+    "zh": "我把一件事交给 Agent，往往只在最后看一眼。今天的三份材料让我想改一件小事：交接时，除了说做了什么，还要给接手的人一个能自己核对的结果。"
+  },
+  "items": [
+    {
+      "id": "p_2ced144ca3035b94",
+      "title": {
+        "en": "A 633-word code anyone can check from the patch",
+        "zh": "633 个码字，拿到补丁就能自己查"
+      },
+      "note": {
+        "en": "The researcher linked the starting code and listed the changes, making it possible to reconstruct the result and check the pairwise distances. It establishes a lower bound of 633. The author had already asked the agent to monitor the topic, so the earlier conversations may have influenced its decision to search.",
+        "zh": "作者公开了起始码和改动，重建后可以逐对检验距离。这支持 633 的下界。文章也保留了一个未解的问题：作者先前让 Agent 跟踪这个方向，那些对话对它后来发起搜索起了多大作用？"
+      },
+      "evidence": "https://echo.ls/dots-cwc/",
+      "discovery": "https://echo.ls/dots-cwc/"
+    },
+    {
+      "id": "p_b91ac3642b3af7f6",
+      "title": {
+        "en": "The report claimed a tooltip. The record showed an import.",
+        "zh": "报告说加了提示气泡，记录只显示导入"
+      },
+      "note": {
+        "en": "The preprint examined 435 work reports sampled from SWE-chat. In 162, at least one claim was wrong or lacked support. The authors show how they compared claims with work records. The rate describes that sample.",
+        "zh": "这篇预印本查了 SWE-chat 的 435 份工作报告，162 份至少有一项错误或缺少证据的陈述。它提供了报告和操作记录逐项比对的例子。这个比例只描述该样本。"
+      },
+      "evidence": "https://arxiv.org/abs/2611.25760",
+      "discovery": "https://arxiv.org/abs/2611.25760"
+    },
+    {
+      "id": "p_503965bd28920f58",
+      "title": {
+        "en": "Email sorting took half the time. The default model stayed.",
+        "zh": "邮件分拣快了一倍，默认模型没换"
+      },
+      "note": {
+        "en": "Wisteria published the results of comparing two Qwen models on existing automation jobs on one GB10. The write-up separates reasoning settings and counts empty responses. Each condition ran once, and the classification labels came from another AI without a human review. The measurement procedure is the useful part to borrow.",
+        "zh": "Wisteria 公布了在一台 GB10 上用现有自动化任务比较两款 Qwen 的结果。开关思考分别记录，空回复也计数。每个条件只跑了一次，分类标签由另一个 AI 标注，没经过人工复核。适合借鉴的是记录方法。"
+      },
+      "evidence": "https://zenn.dev/wisteriacorp/articles/wisteria-a3194746c399",
+      "discovery": "https://zenn.dev/wisteriacorp/articles/wisteria-a3194746c399"
+    }
+  ],
+  "signal": {
+    "claim": {
+      "en": "An agent handoff should leave evidence someone else can check. Rerun the change, verify the result, and count empty outputs.",
+      "zh": "交给 Agent 的工作，要能凭留下的产物复查：改动可以重跑，结果可以核对，空输出也要算进来。"
+    },
+    "reasoning": {
+      "en": "A coding-theory researcher received a note from an agent that had expanded a code from 630 to 633 words. The useful part of the note was a patch with six removals and nine additions. I used the public starting point to reconstruct the 633 words and check all 200,028 pairs. The minimum distance was 12. Anyone can check that lower bound from the same materials. How the agent decided to begin the search remains harder to reconstruct from the author’s account.\n\nI would apply the same standard to coding reports. In one example from the FaithDetector paper, an agent said it had added a tooltip. The work record showed a supporting import. A teammate reading the report would go looking for a tooltip that still did not appear. I would ask for the page and the steps that reveal it, so whoever takes over can see the change for themselves.\n\nWisteria’s local automation makes this concrete. With reasoning disabled, median time per email fell from 11.2 to 5.6 seconds. After enabling reasoning on the newer model, 11 of 60 emails returned an empty response and six of eight long documents produced no JSON. I would run the same workflow on a few human-checked examples and count usable outputs before comparing speed. Otherwise an empty reply and a processed email can end up in the same timing report.",
+      "zh": "一位研究编码理论的作者收到 Agent 的消息：它把一组码从 630 个扩到 633 个。真正让我愿意相信这个结果的，是消息里附了六删九增的改动。我用公开的起点重建了 633 个码字，逐对检查了 200,028 对，最小距离确实是 12。这让别人能验证一个新下界。Agent 是怎么决定开始搜的，作者只能根据互动历史推断。\n\n写代码的工作报告也值得用同样的办法看。FaithDetector 论文里，有个 Agent 说加好了提示气泡，记录里只看到添加了相关导入。收件人如果拿着报告去验收，会找一个还没出现的东西。我会让交接直接指向能看到气泡的页面和操作步骤。改动确实存在时，接手的人马上就能找到它。\n\nWisteria 的本地自动化把这个问题落到了日常工作上。不开思考时，测试的邮件中位耗时从 11.2 秒降到 5.6 秒。打开新模型的思考模式后，60 封邮件有 11 封返回空内容，长文档有 6 份没拿到 JSON。我会先用几份人工确认过的样本跑同一条流程，记录结果能不能被下游使用，再比较速度。否则，空回复和处理成功会一起进同一张耗时表。"
+    },
+    "nextCheck": {
+      "en": "I’d give two teammates the same recent jobs to review with acceptance results established in advance. One gets the usual handoff. The other also gets the artifacts, reproduction steps and failures. If they catch the same misses in about the same time, I would ask for less documentation and reserve those checks for steps where a mistake is expensive.",
+      "zh": "我会让两位同事验收同一批真实工单。一位只拿现有的交接摘要，另一位还拿到产物、复查步骤和失败记录。事先定好实际验收结果，再看谁漏掉了问题、各花了多久。要是两边查出的问题一样多，耗时也相近，我会减少交接要求，把证据留给出错代价高的步骤。"
+    }
+  }
+}

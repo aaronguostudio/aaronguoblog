@@ -1,0 +1,67 @@
+{
+  "cover": "editorial",
+  "date": "2026-12-12",
+  "headline": {
+    "en": "What Should AI Leave Out of a Delivery Quote Request?",
+    "zh": "让 AI 查运费，哪些信息该留在店里？"
+  },
+  "intro": {
+    "en": "Imagine you run a luggage shop downtown. At nine, a customer emails about a flight change. Instead of picking up her suitcase at four, she needs it delivered to a hotel near the airport by then. She can spend $30. The first courier quotes $40 and needs an answer by 10:30. You ask AI to try a few more couriers. What should it tell them?",
+    "zh": "假设你在市中心开了一家箱包店。早上九点，顾客来信说航班改了。原定下午四点自取的箱子，能不能改送到机场附近的酒店，最晚四点送到？她最多出 30 美元。第一家快递报价 40 美元，等你十点半前答复。你让 AI 再问几家。它该怎么开口？"
+  },
+  "items": [
+    {
+      "id": "p_47efa10d2a0d8b7a",
+      "title": {
+        "en": "Two deadlines, one decision",
+        "zh": "邮件里有两个时间，谁在等你答复？"
+      },
+      "note": {
+        "en": "Google is rolling out plugins in the Gemini app. With the Productivity suite plugin and a connected inbox, users can pull action items from email threads. I’d ask for each deadline alongside the sentence that sets it. Four is the customer’s delivery deadline. Only the first courier needs an answer by 10:30. I haven’t tried these messages in Gemini yet.",
+        "zh": "Google 开始在 Gemini 应用里推出插件。连接邮箱后，用户可以借助生产力套件从往来邮件里提取待办。我会先让它把每个时间和对应的原句列在一起。四点是顾客的收货期限，要求十点半前答复的只有第一家快递。这组模拟邮件还没拿到 Gemini 里实测。"
+      },
+      "evidence": "https://workspaceupdates.googleblog.com/2026/12/get-more-out-of-gemini-app-with-new-plugins.html",
+      "discovery": "https://workspaceupdates.googleblog.com/2026/12/get-more-out-of-gemini-app-with-new-plugins.html"
+    },
+    {
+      "id": "p_e1872195c96ce0e4",
+      "title": {
+        "en": "Where did the price in the search box come from?",
+        "zh": "搜索框里的价格从哪儿来？"
+      },
+      "note": {
+        "en": "Dan Shapiro asked 11 models for the 95th percentile of therapists’ hourly rates around Seattle. In 579 of 1,075 completed runs, at least one search included a price the model had guessed. He repeated a single question. The count doesn’t tell us how often AI gets prices wrong.",
+        "zh": "Dan Shapiro 让 11 个模型估算西雅图一带心理咨询师每小时收费的第 95 百分位。他逐条看了搜索词。在完成的 1,075 次任务中，模型有 579 次把自己猜的价格写进了搜索词。这个数字来自对同一道题的反复测试，不能据此推算 AI 查价的出错率。"
+      },
+      "evidence": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "discovery": "https://www.danshapiro.com/blog/2026/12/search-smuggling/"
+    },
+    {
+      "id": "p_1205aa897c621154",
+      "title": {
+        "en": "Who else keeps a copy?",
+        "zh": "发出去的内容，还会在哪儿留一份？"
+      },
+      "note": {
+        "en": "PostHog reports that an attacker took 329 third-party AI provider keys that had appeared in plain text in model traces, chats or database queries. The incident took place in PostHog’s systems. It raises a question I’d ask about the shop’s own software. If the courier receives three sentences, does the troubleshooting log still hold the entire email?",
+        "zh": "PostHog 在事故复盘中说，攻击者拿走了 329 个第三方 AI 服务密钥。这些密钥曾以明文出现在模型调用记录、聊天或数据库查询里。事故发生在 PostHog 自己的系统里。这让我想查一查店里的客服软件。即使发给快递的只有三句话，后台为排查问题保存的会不会是整封邮件？"
+      },
+      "evidence": "https://posthog.com/blog/posthog-attack-dec-2026",
+      "discovery": "https://posthog.com/blog/posthog-attack-dec-2026"
+    }
+  ],
+  "signal": {
+    "claim": {
+      "en": "I’d let AI read the thread, then have it draft a fresh request for quotes. Keep the first offer and the customer’s budget in the shop until it’s time to compare prices.",
+      "zh": "我会把“读邮件”和“向外询价”分开。AI 可以读懂顾客的要求，再单独写一张询价单。第一家的报价和顾客的预算都留在店里，等报价回来再用。"
+    },
+    "reasoning": {
+      "en": "“Can you pick up one large suitcase downtown today and get it to a hotel near the airport by 4 p.m.? When do I need to book, and what’s the total with fees?” If a courier needs postal codes or dimensions to quote, I can add those. The customer’s name, room number and email history can stay out of the first inquiry.\n\nPut the first quote into the search and the question can quietly become “Who charges $40?” I tried a simple version with five fictional offers. Filtering for exactly $40 gave me two matches. That could look like the going rate. With all five in view, the cheapest was $18, but the driver would arrive at six. Checking arrival time first and then applying the $30 limit left two offers. One courier quoted $24 for delivery by three. The other quoted $28 for delivery by four.\n\nReal web search is more complicated than this filter. I’d call the $24 courier first and ask whether the suitcase fits and the three o’clock slot is still open. I’d wait for confirmation before promising the customer a delivery time.",
+      "zh": "“今天从市中心取一只大号行李箱，最晚下午四点送到机场附近的酒店。能接吗？最晚几点下单？含附加费一共多少钱？”如果对方要邮编或尺寸才能报价，就补上需要的那一项。顾客的姓名、房号和整段邮件往来，初次询价用不上。\n\n带着第一家的报价去搜“40 美元送行李”，问的就成了“谁收 40 美元”。我用五份虚构报价试了一遍。只看 40 美元的报价，能找到两家，乍看像是行情。把五家都列出来，最便宜的只收 18 美元，却要六点才到。先看能否按时送达，再按 30 美元的上限筛，剩下两家。一家收 24 美元，三点到。另一家收 28 美元，四点到。\n\n这是个筛选例子，真实搜索要复杂得多。我会先给报 24 美元的那家打电话，问清楚车里能否放下这只箱子，三点的时段还有没有空。等对方确认，我才会向顾客承诺送达时间。"
+    },
+    "nextCheck": {
+      "en": "I’d give a shop assistant and the AI the same set of fictional orders. How often does each get an all-in quote that meets the deadline on the first try? I’d also check sent messages and logs for unnecessary customer details. If the AI repeatedly leaves out a detail that affects price, I’d add it to the form. I’d consider automatic inquiries only once the drafts reliably get usable quotes and keep customer details private.",
+      "zh": "我想拿同一组虚构订单，让店员和 AI 分别写询价单。先看谁更常在第一轮就拿到包含全部费用、又能按时送达的报价，再查发件箱和后台记录里有没有多余的个人信息。如果 AI 总漏掉影响定价的条件，我会把这些条件加进表单。等它能稳定拿到可用报价，也能守住顾客资料，我才会让它自动发出第一封询价。"
+    }
+  }
+}

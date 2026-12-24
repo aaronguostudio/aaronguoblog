@@ -1,0 +1,67 @@
+{
+  "cover": "editorial",
+  "date": "2026-12-22",
+  "headline": {
+    "en": "The three seconds the store needs to see",
+    "zh": "给客服看抽屉滑开的那三秒"
+  },
+  "intro": {
+    "en": "Imagine you’ve just put together a nightstand. You push the top drawer shut, let go, and it slides back out the width of your hand. The store asks for a video. You record eight seconds. As you lower your phone, you get a perfectly clear shot of your name and address on the box.",
+    "zh": "假设你刚装好床头柜。上面那只抽屉推到底，一松手，自己又滑出来一掌宽。客服说，能拍给我看看吗？你录了八秒。放下手机时，镜头扫过旁边的快递箱，面单上的姓名和住址拍得清清楚楚。"
+  },
+  "items": [
+    {
+      "id": "p_cbf4bdeb4754175d",
+      "title": {
+        "en": "The drawer is already open in the photo",
+        "zh": "照片里，抽屉已经开了"
+      },
+      "note": {
+        "en": "Kimi says K3.2 Flash can take both images and video as input. A still shows an open drawer. Who pulled it out? With the video, I could ask the model to mark when my hand lets go and when the drawer comes to rest. I’d want to see how accurately it can do that on real footage.",
+        "zh": "Kimi 在 K3.2 Flash 的技术文章里介绍了模型对图片和视频输入的支持。给它一张抽屉敞开的照片，谁拉的？看不出来。有了视频，我会先请它标出两个时刻，手什么时候松开，抽屉什么时候停下。它能不能把这两个点找准，还得拿实拍片段试。"
+      },
+      "evidence": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "discovery": "https://www.kimi.ai/blog/kimi-k3-2-flash"
+    },
+    {
+      "id": "p_b4ade99174b50822",
+      "title": {
+        "en": "What can I review on my phone?",
+        "zh": "手机上能看见什么？"
+      },
+      "note": {
+        "en": "LM Studio’s Bionic for iOS lets me connect to a paired computer, inspect images and documents an agent has made, and approve tool calls from my phone. I’d borrow that idea for a returns app. I’d want to play the proposed cut while I’m still kneeling beside the drawer. The video feature is my suggestion.",
+        "zh": "LM Studio 推出的 Bionic for iOS 能连上配对的电脑。人离开了书桌，也能在手机上查看助手生成的图片和文档，决定是否允许它调用工具。我想借用这个做法，让站在床头柜旁的人能直接看一遍待发的片段。剪片和回放是我给售后工具的设想。"
+      },
+      "evidence": "https://lmstudio.ai/blog/bionic-ios",
+      "discovery": "https://lmstudio.ai/blog/bionic-ios"
+    },
+    {
+      "id": "p_05b4320b4b5f3f7d",
+      "title": {
+        "en": "Check the attachment at send time",
+        "zh": "点发送时，再看一眼附件"
+      },
+      "note": {
+        "en": "Google DeepMind describes a safeguard against prompt injection that checks what an agent is about to do. Sending data to an unfamiliar site, for instance, can trigger a pause. My furniture store could be a familiar recipient and still get the wrong file. I’d add a check for that case.",
+        "zh": "Google DeepMind 介绍了一种防范提示注入的办法。助手准备执行操作时，另一个程序会先检查它要做什么。比如要把数据发到陌生网站，程序可以先拦下来。家具店是我熟悉的收件人，可我照样可能选错附件。这是我想另加一道检查的地方。"
+      },
+      "evidence": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "discovery": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+    }
+  ],
+  "signal": {
+    "claim": {
+      "en": "I’d send the store the three seconds around the moment I let go. AI can help find those seconds. The app should make sure the store gets the exact clip I watched.",
+      "zh": "我会把松手前后那三秒发给客服。AI 可以帮我找这三秒，发送程序得保证客服收到的就是我看过的那一段。"
+    },
+    "reasoning": {
+      "en": "Rewind that silent video to the two-second mark. The drawer is flush with the cabinet and my hand is still on it. My hand pulls away. The drawer slides out and comes to rest at five seconds. At seven seconds the shipping label comes into view.\n\nSend a still from second five and the store might ask, “Could you close it and film that again?” Back up three seconds and you can see that the drawer was fully closed and watch it move with my hand clear. You still can’t tell whether to blame the floor or the runners.\n\nIf I were building a returns assistant, I’d have AI suggest the start and end points. An editing tool would save those three seconds as a separate file. I’d play it on my phone, check that you can see me let go and that the label stays out of frame, then tap Send.\n\nHere’s the step I’d be tempted to miss. The preview can play for three seconds while the email still has the eight-second original attached. The two files could even have the same name. The app can compare their contents and stop for another review if the attachment has changed.\n\nThe reply I’d like to get is “Could we see the feet of the cabinet?” I can get down on the floor and take that photo without juggling my phone and the drawer to show them the same thing twice.",
+      "zh": "试着把这段无声录像倒回第二秒。抽屉已经推到底，手还按在上面。手一离开，抽屉就开始往外滑。到第五秒，它停了。第七秒，快递单入镜。\n\n只截第五秒，客服可能得追问一句，“你能把它关上，再拍一次吗？”往前多留三秒，对方就看得见抽屉确实关上过，也看得见手已经离开了。至于是地板斜了，还是滑轨有问题，光看这段还分不出来。\n\n要是我来做这个售后助手，我会让 AI 标出起点和终点，让剪辑程序把这一段另存成一个文件。我在手机上看一遍，确认松手的动作还在，快递单没进来，再点发送。\n\n最容易漏掉的一步在这之后。预览窗口放了三秒，邮件里挂的却可能还是八秒原片。两个文件甚至可以同名。程序可以比对文件内容，发现附件换了，就停下来让我重看。\n\n我希望客服的下一封邮件里问的是“能拍一下柜脚吗？”这样我就能直接蹲下去拍柜脚，省得再腾出一只手，重拍一遍抽屉是怎么滑开的。"
+    },
+    "nextCheck": {
+      "en": "I’d show repair technicians one version each, a still, the three-second cut or the full video with the label hidden. I’d ask what else they need to see. If people who saw the short cut keep asking how I pushed the drawer in and those who saw the longer version don’t, I’d start the clip earlier. I’d also swap in the original under the same filename after preview. The app should stop before it sends.",
+      "zh": "我会让几位维修师傅各看一个版本，照片、三秒片段，或者遮住面单的完整录像。先不解释，问他们下一步还需要我拍什么。如果看过三秒的人常常还想看抽屉怎么推回去，看片头更长的版本就不用追问，我会把起点往前挪。再做一次故意换错附件的测试，预览后换回同名原片，程序应该在发送前停住。"
+    }
+  }
+}

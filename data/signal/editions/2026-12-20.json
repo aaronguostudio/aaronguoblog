@@ -1,0 +1,67 @@
+{
+  "cover": "editorial",
+  "date": "2026-12-20",
+  "headline": {
+    "en": "Tell me while I’m still at the counter",
+    "zh": "小票没拍全，别等我走了才说"
+  },
+  "intro": {
+    "en": "You’re catching an early flight. At the airport café you buy two coffees and a sandwich. The receipt curls up, so you pin one end under a coffee cup, take a picture and upload it. You’re at the gate when the expense app finally asks you to take another photo showing the total.",
+    "zh": "出差赶早班机，你在机场买了两杯咖啡和一个三明治。小票直打卷，你顺手拿咖啡杯压住一头，拍照，上传。到了登机口，报销助手才弹出提醒，请你补拍实付金额。"
+  },
+  "items": [
+    {
+      "id": "p_b39cef206cdaac53",
+      "title": {
+        "en": "What could the phone check on its own?",
+        "zh": "能不能先让手机看一眼？"
+      },
+      "note": {
+        "en": "Apple is hiring for its Siri team. Part of the job is to make models faster within the limits of the device they run on. That made me wonder if the phone could handle one small check right away. Can we see the amount paid? The posting describes the team’s work. The receipt check is my idea.",
+        "zh": "Apple 给 Siri 团队招工程师，任务之一是让模型在设备有限的资源下跑得更快。这让我想到，能不能在手机上先查一件小事，照片里有没有拍到实付金额？招聘启事说明了团队在做的方向。这个查小票的功能是我的设想。"
+      },
+      "evidence": "https://jobs.apple.com/en-us/details/200701048/machine-learning-research-engineer-siri-agent-modeling",
+      "discovery": "https://9to5mac.com/2026/12/19/apple-siri-ai-agents-on-device/"
+    },
+    {
+      "id": "p_fe256eeb5a694622",
+      "title": {
+        "en": "When does the clock stop?",
+        "zh": "秒表在哪一刻停？"
+      },
+      "note": {
+        "en": "Bun’s team started an Express server 31 times per configuration on a Linux machine. Compiling ahead of time cut the median wait for the first response from 78 milliseconds to 22. I like how clearly they define the finish line. If the first response says “Photo received,” I’m still waiting for someone to look at it.",
+        "zh": "Bun 团队把一个 Express 服务在不同配置下各启动了 31 次。在这台 Linux 机器上，提前编译后，等到第一次响应的中位时间从 78 毫秒降到 22 毫秒。这个测试的好处是说清了在哪儿停表。要是服务先回一句“收到照片”，我还得等它看完。"
+      },
+      "evidence": "https://bun.sh/blog/bun-v1.5",
+      "discovery": "https://bun.sh/blog/bun-v1.5"
+    },
+    {
+      "id": "p_09001d9677189f6e",
+      "title": {
+        "en": "How long for the whole stack?",
+        "zh": "一摞小票要等多久？"
+      },
+      "note": {
+        "en": "OpenAI and Etched report a 14.2% gain in how much input a single chip could process per second, before the model began generating an answer. They started with an already optimized version of Kimi K3. I’d care about that capacity with a month’s worth of receipts waiting. Their test didn’t measure how soon anyone would know to retake a photo.",
+        "zh": "OpenAI 和 Etched 做了一组芯片测试。用已经优化过的 Kimi K3 模型继续调，单颗芯片在生成答案前，每秒能处理的输入量提高了 14.2%。月底积着一摞单据时，我会关心这种处理能力。至于哪一张得补拍，芯片测试没测这一步。"
+      },
+      "evidence": "https://openai.com/index/faster-inference-with-etched/",
+      "discovery": "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about/"
+    }
+  ],
+  "signal": {
+    "claim": {
+      "en": "To time an expense assistant, I’d start the clock at the shutter and stop it when I know whether I need another shot.",
+      "zh": "给报销助手测速度，我会从按下快门开始，等到我知道要不要补拍才停表。"
+    },
+    "reasoning": {
+      "en": "I made two fictional receipts and folded the bottom of each out of sight. What’s left is identical. Two coffees, $10. A sandwich, $8. Subtotal, $18. What would you put in the “amount paid” field?\n\nUnfold the paper. The first receipt adds 90 cents in tax, for a total of $18.90. The second also includes a $3 tip. That brings it to $21.90. An assistant that fills in $18 gets both wrong.\n\n“I can only see the subtotal. Move the cup and get the bottom few lines in the picture.” That’s the first thing I’d want to hear.\n\nAt the counter I can move the cup with one hand. At the gate I have to remember which pocket I stuffed the receipt into and find a flat place to spread it out. Those minutes are easy to miss when the software has already logged a successful upload.\n\nIf I were building this, I’d first try having the phone flag photos where it can’t find the amount paid. Sorting expenses, finding duplicates and matching charges to a statement can wait. At month-end I’d run a second clock, from the moment I hand over a stack of receipts until the last charge is accounted for. That includes time spent fishing receipts out of bags.",
+      "zh": "我做了两张虚构的小票，把下半截都折起来。现在你能看见的部分一模一样。两杯咖啡 10 元，三明治 8 元，小计 18 元。你会往报销单的“实付”那一栏填多少？\n\n把纸展开。第一张加了 0.90 元税，实付 18.90 元。第二张还留了 3 元小费，实付 21.90 元。假如助手把 18 元填进去，两张都错。\n\n我希望在柜台前就能听见助手说“只看得到小计。挪开杯子，把底下几行也拍进来。”\n\n这时候，我一只手就能把杯子移开。到了登机口，我得先想想小票塞进了哪个口袋，再找个地方把它摊平。那几分钟很容易漏算，因为软件早就把这次上传记成了成功。\n\n如果我给这款产品排开发顺序，会先试着让手机找出缺了实付金额的照片。分类、查重、跟账单核对，可以留到后面一起做。月底我再看另一块表，从交进来一摞小票，到最后一笔账核对完，连人翻包找票的时间也算上。"
+    },
+    "nextCheck": {
+      "en": "I’d photograph each receipt twice, once in full and once with the amount paid covered. One group gets prompts at the counter, the other handles problems at month-end. Then they switch approaches with a fresh set of receipts. I’d keep the early prompt if it saves people from hunting for receipts and cuts the total time to a correct report. If repeated prompts on perfectly good photos make the job slower, I’d move the check back to month-end.",
+      "zh": "我会把同一批小票各拍两次，一次拍全，一次遮住实付金额。让一组人当场收到提醒，另一组月底统一处理，再换一批小票，两组人互换做法。要是当场提醒能减少事后翻找，核对无误的总用时也更短，我就保留它。要是拍全了还老被催着重拍，最后反而更慢，我会把这一步放回月底。"
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "cover": "editorial",
+  "date": "2026-12-17",
+  "headline": {
+    "en": "Two Green Mittens. Which One Is Yours?",
+    "zh": "两只绿手套，哪只是你的？"
+  },
+  "intro": {
+    "en": "Imagine you’re working the evening shift at an ice rink. A parent calls. “My kid left a green mitten on the bench where we changed skates. Left hand. It’s a half-hour drive back. Could you check for me?” You open the drawer. Two green mittens. Both left hands.",
+    "zh": "想象你在冰场前台值晚班。一位家长打来电话。“孩子把一只绿色的连指手套落在换鞋的长凳上了。左手的。我开回来要半小时，能帮我看看吗？”你拉开抽屉。两只绿手套，都是左手的。"
+  },
+  "items": [
+    {
+      "id": "p_c8e41075ba2c5d72",
+      "title": {
+        "en": "A photo at the bench, a record at the desk",
+        "zh": "在长凳旁拍照，回前台就能查"
+      },
+      "note": {
+        "en": "Lovable can now build an app for iPhone and Android from a description. It can share a database with a Lovable web app. I’d have rink staff photograph each find and log where and when they picked it up. I’d take a real phone to the bench and check that the photo reaches the desk. Lovable says its cloud preview can’t test the camera.",
+        "zh": "Lovable 现在可以按描述生成 iPhone 和 Android 应用，还能让手机端和已有的 Lovable 网页共用数据库。我会让巡场员捡到东西时拍张照，记下地点和时间。先拿真手机走一趟，看看前台能不能调出那张照片。官方说明里写得很清楚，云端预览试不了相机。"
+      },
+      "evidence": "https://lovable.dev/blog/native-mobile-apps-in-lovable",
+      "discovery": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/"
+    },
+    {
+      "id": "p_04a8bba1a9783d92",
+      "title": {
+        "en": "Where will the words land?",
+        "zh": "口述地点，留心光标在哪儿"
+      },
+      "note": {
+        "en": "Quick Write, now in beta in Claude Desktop, can type spoken words at the cursor. In a quiet office, I’d click the location field and say “Rink two, east bench.” Anthropic says nearby voices can be sent along with the audio. With a line of families at the counter, I’d type the location.",
+        "zh": "Claude 桌面版的 Quick Write 测试功能可以把口述内容填到光标所在的位置。我会在安静的办公室里，点进地点栏，说“二号冰场，东侧长凳”。Anthropic 说明，附近的人声也可能随录音一起传出去。排队的人就在身旁时，这几个字我会手打。"
+      },
+      "evidence": "https://support.claude.com/en/articles/18981055-use-quick-write-in-claude-desktop",
+      "discovery": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation"
+    },
+    {
+      "id": "p_a44cf05bac5feb99",
+      "title": {
+        "en": "A follow-up while the search runs",
+        "zh": "查找时，电话那头还能继续说"
+      },
+      "note": {
+        "en": "Meta’s Muse Realtime Voice can keep talking to a caller while another system handles a lookup. Developers choose which requests to pass along. I’d start a search using the caller’s description, then ask a follow-up while it runs. Meta demonstrates the conversation. The rink still has to decide what the search can return.",
+        "zh": "Meta 的 Muse Realtime Voice 可以把查询交给后台，继续和来电的人说话。开发者能指定哪些问题交给后台。我会让它按家长说的线索查失物登记表，等结果时再问一句。Meta 展示了边聊边查的能力，冰场该让它查到哪些内容，还得自己定。"
+      },
+      "evidence": "https://research.meta.ai/blog/muse-realtime-voice",
+      "discovery": "https://research.meta.ai/blog/muse-realtime-voice"
+    }
+  ],
+  "signal": {
+    "claim": {
+      "en": "I’d let the AI find the right drawer. I’d leave it to the caller to describe what’s sewn inside the mitten.",
+      "zh": "我会让 AI 帮前台找到该翻哪只抽屉。手套里面缝了什么，得让失主先说。"
+    },
+    "reasoning": {
+      "en": "Turn back one cuff and you’ll find a lopsided heart sewn in orange yarn. The other mitten has a white fabric loop inside.\n\nGive the phone assistant both photos and it might ask, quite helpfully, “Does yours have a little orange heart inside?” The parent says yes. Now it’s hard to tell whether they remembered the heart or the suggestion just sounded familiar.\n\nTry a different question. “We’ve got two that look alike. How would you recognize yours?”\n\n“Turn back the cuff. Grandma stitched a heart in orange yarn. One side sits higher than the other. My daughter says it looks just like the one she drew.”\n\nThat’s worth writing down. I’d have the search return just the two record numbers and pickup locations to the phone assistant. The photos and identifying details would stay at the desk. The assistant would pass along the parent’s own words. A staff member could check the cuff, then call back and ask the family to bring the right mitten for comparison.\n\nTry it with two index cards. Write “Rink two, east bench, green left mitten” on both fronts. Put one identifying detail on each back. The person taking the call sees only the fronts. Hand the call notes to a colleague who can see both sides. Which mitten would they check first? This is a paper exercise. I haven’t connected the three products.",
+      "zh": "翻开其中一只的腕口，里面用橘色毛线缝了颗歪歪的心。另一只里面有个白布环。\n\n假如接电话的 AI 看过照片，很容易问出一句听上去特别贴心的话。“您丢的那只里面，是不是有颗橘色的心？”家长说“对”。这时你已经分不清，对方本来就记得这颗心，还是听你一说才觉得像。\n\n换个问法。“这两只挺像的。有什么地方能让您一下就认出自己那只？”\n\n“翻开腕口看看。姥姥用橘色毛线缝了颗心，一边高一边低。孩子说这样才像她画的。”\n\n这话值得记下来。我会让系统只把两条记录的编号和拾获地点给电话助手，把照片和辨认细节留在前台。助手把家长的原话转给值班员。值班员翻开手套核对，再回电话请家长带上右手那只来比一比。\n\n你可以拿两张纸试一次。正面都写“二号冰场，东侧长凳，绿色左手套”，背面各写一个特征。接电话的人只能看正面。把电话记录交给能看背面的同事，看看他会先检查哪一只。这是一场纸上演练，三款工具还没接到一起。"
+    },
+    "nextCheck": {
+      "en": "Next I’d have a colleague play a parent who remembers only the color and asks, “Can you tell me how the two differ?” If the assistant suggests checking the right mitten at home and brings in a staff member to compare notes, I’d try a phone pilot with fictional items. If it invents a detail or promises a handover on the strength of a “yes,” I’d keep the search tool behind the counter.",
+      "zh": "下一轮，请同事扮演只记得颜色的家长，追问“能告诉我两只有什么不同吗？”如果助手能请对方先看看家里那只右手套，再转给前台核对，我愿意用几件虚构失物试接电话。要是它编出一个特征，或是听到一句“对”就答应把手套交出去，我会把查询功能留给员工用。"
+    }
+  }
+}
