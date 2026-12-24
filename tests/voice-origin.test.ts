@@ -18,6 +18,11 @@ describe('isAllowedVoiceOrigin', () => {
     )
   })
 
+  it('rejects requests that send no origin', () => {
+    expect(isAllowedVoiceOrigin(undefined, undefined)).toBe(false)
+    expect(isAllowedVoiceOrigin('', 'https://voice.example.com')).toBe(false)
+  })
+
   it('rejects malformed and lookalike origins', () => {
     expect(isAllowedVoiceOrigin('not-an-origin', undefined)).toBe(false)
     expect(isAllowedVoiceOrigin('https://aaronguostudio.com.example.com', undefined)).toBe(false)

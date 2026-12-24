@@ -21,7 +21,8 @@ export function isAllowedVoiceOrigin(
   origin: string | undefined,
   configuredOrigins: string | undefined,
 ) {
-  if (!origin) return true
+  // Browsers always send Origin on this POST; a request without one is a script.
+  if (!origin) return false
 
   const normalizedOrigin = normalizeOrigin(origin)
   if (!normalizedOrigin) return false
