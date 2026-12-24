@@ -107,12 +107,14 @@ description: 'Brief description of the post'
 image: '/images/post-image.jpg'
 alt: 'Image description for accessibility'
 ogImage: '/images/og-image.jpg'
-tags: ['tag1', 'tag2']
+tags: ['AI agents', 'AI coding', 'Codex']
 published: true
 ---
 
 Post content goes here...
 ```
+
+Start `tags` with one to four shared topics from `utils/blog-topics.ts` (the Chinese post uses the Chinese labels of the same topics), then add product or people names if they help search. Shared topics decide which essays "Keep reading" suggests.
 
 When you materially revise a published post, add `updated:` in the same format as `date`. The post then shows the revision date, and search engines receive it as `dateModified`, `article:modified_time` and the sitemap `lastmod`. Leave it out for posts that have not changed.
 

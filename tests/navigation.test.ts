@@ -42,7 +42,8 @@ describe('main navigation', () => {
 
     expect(header).toContain('class="folio-signature"')
     expect(css).toMatch(/\.folio-signature \{[^}]*font-family: var\(--folio-serif\)/)
-    expect(config).toContain('family=Newsreader:ital')
+    expect(css).toContain("url('/fonts/newsreader-signature.woff2')")
+    expect(config).not.toContain('fonts.googleapis.com')
   })
 
   it('moves the sound toggle out of the header', () => {

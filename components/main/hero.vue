@@ -68,6 +68,8 @@ const pieces = computed(() => [
     image: '/portfolio/reel/getaway.webp',
     clip: '/portfolio/reel/getaway-preview.mp4',
     hasAudio: true,
+    // Phones show the edge of this card beside the first one.
+    initialPoster: true,
   },
   {
     id: 'vinci',
@@ -109,7 +111,10 @@ const initialLayout = computed(() => {
   const widths = before.map((slide) => (slide.portrait ? 'var(--reel-drums)' : 'var(--reel-wide)'))
   return {
     '--reel-before-intro': 'calc(' + [...widths, intro + ' * var(--reel-gap)'].join(' + ') + ')',
-    '--reel-mobile-first': slides.value.findIndex((slide) => slide.id === mobileFirst),
+    // The intro has its own row on phones, so it does not count as a column.
+    '--reel-mobile-first': slides.value
+      .filter((slide) => slide.id !== 'intro')
+      .findIndex((slide) => slide.id === mobileFirst),
     '--reel-mobile-columns': slides.value.length - 1,
   }
 })
@@ -353,6 +358,7 @@ onBeforeUnmount(() => {
             :image="slide.image"
             :clip="slide.clip"
             :initial-poster="slide.initialPoster"
+            :priority="slide.id === mobileFirst"
             :playing="player.playing.value === slide.id"
             :needs-gesture="
               player.blocked.value && player.requested.value === slide.id && !!slide.hasAudio

@@ -68,6 +68,12 @@ describe('personal portfolio homepage', () => {
     expect(ids.slice(intro, intro + 3)).toEqual(['intro', 'agi-next-year', 'film'])
   })
 
+  it('does not count the intro when phones pick the first card before hydration', () => {
+    expect(hero).toMatch(
+      /'--reel-mobile-first': slides\.value\s*\.filter\(\(slide\) => slide\.id !== 'intro'\)/,
+    )
+  })
+
   it('ships a poster and a clip for every recording in the reel', () => {
     const ids = [...hero.matchAll(/recording\(\s*'([a-z-]+)'/g)].map((match) => match[1])
     expect(ids).toContain('agi-next-year')

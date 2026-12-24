@@ -102,22 +102,24 @@ function sourceLabel(url: string) {
             class="cover-entry"
             :aria-label="t('signal.openEdition', { title: edition.headline[language] })"
           >
-            <img
+            <NuxtImg
               class="feature-cover"
               :src="coverImage(edition)"
               alt=""
               width="1200"
               height="800"
+              sizes="427:90vw 861:590px"
               fetchpriority="high"
             />
           </NuxtLink>
-          <img
+          <NuxtImg
             v-else
             class="feature-cover"
             :src="coverImage(edition)"
             alt=""
             width="1200"
             height="800"
+            sizes="427:90vw 861:590px"
             fetchpriority="high"
           />
         </div>
@@ -232,7 +234,14 @@ function sourceLabel(url: string) {
         <ul>
           <li v-for="issue in previousEditions" :key="issue.date">
             <NuxtLink :to="localePath('/signal/editions/' + issue.date)" class="past-edition">
-              <img :src="coverImage(issue)" alt="" width="84" height="56" loading="lazy" />
+              <NuxtImg
+                :src="coverImage(issue)"
+                alt=""
+                width="84"
+                height="56"
+                densities="1x 2x"
+                loading="lazy"
+              />
               <span>
                 <time class="folio-meta" :datetime="issue.date">{{
                   issue.date.replaceAll('-', '.')

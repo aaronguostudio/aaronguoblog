@@ -25,7 +25,14 @@ useSectionSeo(
       <ol class="sig-archive-list">
         <li v-for="issue in signalEditions" :key="issue.date">
           <NuxtLink :to="localePath('/signal/editions/' + issue.date)" class="sig-archive-row">
-            <img :src="coverImage(issue)" alt="" width="1200" height="800" loading="lazy" />
+            <NuxtImg
+              :src="coverImage(issue)"
+              alt=""
+              width="1200"
+              height="800"
+              sizes="640:88px 641:168px"
+              loading="lazy"
+            />
             <div class="min-w-0">
               <time class="folio-meta" :datetime="issue.date">
                 {{ issue.date.replaceAll('-', '.') }}
