@@ -69,16 +69,7 @@ export default defineNuxtConfig({
       viewport: 'width=device-width,initial-scale=1',
       title: seoData.title,
       titleTemplate: `%s | Aaron Guo`,
-      link: [
-        { rel: 'describedby', type: 'text/plain', href: '/llms.txt' },
-        // Newsreader italic sets the name signature (--folio-serif); nothing else loads a web font.
-        { rel: 'preconnect', href: 'https://fonts.googleapis.com' },
-        { rel: 'preconnect', href: 'https://fonts.gstatic.com', crossorigin: '' },
-        {
-          rel: 'stylesheet',
-          href: 'https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@1,6..72,400..600&display=swap',
-        },
-      ],
+      link: [{ rel: 'describedby', type: 'text/plain', href: '/llms.txt' }],
       script: [
         { type: 'module', src: '/portfolio-tools.js' },
         {
@@ -177,6 +168,10 @@ export default defineNuxtConfig({
     dir: 'public',
     format: ['webp'],
     quality: 80,
+    // Vercel serves only widths listed here and rounds up; the defaults start at 640.
+    screens: { thumb: 160, small: 320 },
+    // The Videos banner resizes YouTube's full-size still.
+    domains: ['i.ytimg.com'],
   },
 
   content: {

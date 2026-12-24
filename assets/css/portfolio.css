@@ -1,3 +1,13 @@
+/* The name signature is the only web font. The file holds just the letters of "Aaron Guo";
+   any other text set in --folio-serif falls back to Georgia. */
+@font-face {
+  font-family: 'Newsreader';
+  font-style: italic;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url('/fonts/newsreader-signature.woff2') format('woff2');
+  unicode-range: U+20, U+41, U+47, U+61, U+6E-6F, U+72, U+75;
+}
 .portfolio {
   --folio-bg: #fff;
   --folio-ink: #191a1b;

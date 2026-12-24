@@ -61,6 +61,11 @@ useSectionSeo(
   '/portfolio/reel/getaway-social.jpg',
 )
 
+// YouTube's smaller stills. The 640px one is letterboxed to 4:3, which the 16:9 crop hides;
+// Shorts use a tall crop, so they keep the full-size still.
+const stillSrcset = (id: string) =>
+  `https://i.ytimg.com/vi_webp/${id}/mqdefault.webp 320w, https://i.ytimg.com/vi_webp/${id}/sddefault.webp 640w`
+
 const chunkSize = 6
 const activeChannelId = ref(channels[0].id)
 const activeFormat = ref<VideoFormat>('videos')
@@ -217,12 +222,14 @@ useHead(() => {
             {{ t('drum.watchOnYouTube') }}
           </span>
         </div>
-        <img
+        <NuxtImg
           :src="premiere.thumbnail"
           alt=""
           width="1280"
           height="720"
+          sizes="427:90vw 768:590px"
           fetchpriority="high"
+          preload
           class="order-first aspect-video w-full rounded-lg bg-muted object-cover"
         />
       </a>
@@ -249,9 +256,10 @@ useHead(() => {
           class="video-channel-option relative flex min-w-0 flex-col items-center justify-start gap-2 px-2 py-3 text-center text-xs font-semibold text-foreground transition-colors sm:flex-row sm:justify-start sm:gap-3 sm:px-4 sm:py-3 sm:text-left sm:text-sm lg:text-base"
           @click="selectChannel(channel.id)"
         >
-          <img
+          <NuxtImg
             v-if="channel.logo"
             :src="channel.logo"
+            densities="1x 2x"
             width="44"
             height="44"
             alt=""
@@ -334,6 +342,8 @@ useHead(() => {
                 <div class="video-still relative overflow-hidden rounded-md bg-muted">
                   <img
                     :src="video.thumbnail"
+                    :srcset="currentFormat === 'videos' ? stillSrcset(video.id) : undefined"
+                    sizes="(max-width: 430px) 90vw, (max-width: 760px) 45vw, 350px"
                     alt=""
                     loading="lazy"
                     decoding="async"
@@ -394,9 +404,7 @@ useHead(() => {
     <p class="mt-6 text-xs text-muted-foreground">
       <a
         :href="
-          locale.startsWith('zh')
-            ? '/aaron-studio-youtube-zh.html'
-            : '/aaron-studio-youtube.html'
+          locale.startsWith('zh') ? '/aaron-studio-youtube-zh.html' : '/aaron-studio-youtube.html'
         "
         class="underline underline-offset-4"
         >{{ t('videos.toolsPrivacy') }}</a

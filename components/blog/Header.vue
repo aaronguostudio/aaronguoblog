@@ -105,7 +105,7 @@ const phrases = computed(() => (props.titlePhrases.length ? props.titlePhrases :
       :src="image"
       :alt="alt"
       class="wr-cover"
-      sizes="xs:100vw md:768px"
+      sizes="427:90vw 768:768px"
       loading="eager"
       fetchpriority="high"
       preload

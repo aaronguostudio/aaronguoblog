@@ -7,6 +7,7 @@ const props = defineProps<{
   linkLabel: string
   clip?: string
   initialPoster?: boolean
+  priority?: boolean
   playing: boolean
   needsGesture: boolean
 }>()
@@ -71,7 +72,14 @@ onBeforeUnmount(() => {
       }
     "
   >
-    <img v-if="showPoster" class="reel-poster" :src="image" alt="" decoding="async" />
+    <img
+      v-if="showPoster"
+      class="reel-poster"
+      :src="image"
+      alt=""
+      decoding="async"
+      :fetchpriority="priority ? 'high' : 'low'"
+    />
     <div v-if="clip" class="reel-player-slot" aria-hidden="true"></div>
     <div class="reel-caption">
       <span class="reel-kind">{{ kind }}</span>
