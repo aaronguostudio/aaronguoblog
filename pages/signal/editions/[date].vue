@@ -15,7 +15,7 @@ const localePath = useLocalePath()
 const { locale, t } = useI18n()
 const editionIndex = signalEditions.findIndex((issue) => issue.date === route.params.date)
 const edition = signalEditions[editionIndex]
-if (!edition) throw createError({ statusCode: 404, statusMessage: 'Signal edition not found' })
+if (!edition) throw createError({ status: 404, statusText: 'Signal edition not found' })
 const newerEdition = editionIndex > 0 ? signalEditions[editionIndex - 1] : null
 const olderEdition =
   editionIndex < signalEditions.length - 1 ? signalEditions[editionIndex + 1] : null

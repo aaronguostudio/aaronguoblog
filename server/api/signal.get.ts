@@ -1,3 +1,5 @@
+import { defineCachedHandler } from 'nitro/cache'
+import { getQuery } from 'nuxt/server'
 import { isMissingTursoConfigError, useTurso } from '../utils/turso'
 import {
   buildRadarCountQuery,
@@ -8,7 +10,7 @@ import {
   mapRadarItemRow,
 } from '../utils/signal-radar'
 
-export default defineCachedEventHandler(
+export default defineCachedHandler(
   async (event) => {
     const query = getQuery(event)
     const source = (query.source as string) || ''
@@ -117,6 +119,9 @@ export default defineCachedEventHandler(
     }
   },
   {
+    // Nitro 3 drops the query from cached requests unless it is listed.
+    allowQuery: ['source', 'category', 'topic', 'minRelevance', 'limit', 'offset', 'q'],
+    swr: true,
     maxAge: 300, // Cache for 5 minutes
     name: 'signal',
     getKey: (event) => {

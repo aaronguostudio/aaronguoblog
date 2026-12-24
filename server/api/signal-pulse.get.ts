@@ -1,3 +1,4 @@
+import { defineCachedHandler } from 'nitro/cache'
 import { isMissingTursoConfigError, useTurso } from '../utils/turso'
 import { buildPulseItemsQuery, isMissingRadarTableError } from '../utils/signal-radar'
 
@@ -12,7 +13,7 @@ function parseJson(value: unknown, fallback: unknown) {
   }
 }
 
-export default defineCachedEventHandler(
+export default defineCachedHandler(
   async () => {
     let db: ReturnType<typeof useTurso>
     try {
@@ -115,6 +116,7 @@ export default defineCachedEventHandler(
     }
   },
   {
+    swr: true,
     maxAge: 600, // Cache for 10 minutes
     name: 'signal-pulse',
   },

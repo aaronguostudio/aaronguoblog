@@ -1,4 +1,4 @@
-import type { H3Event } from 'h3'
+import { createError, defineHandler, type RequestEvent, useRuntimeConfig } from 'nuxt/server'
 
 import { isAllowedVoiceOrigin } from '../../utils/voice-origin'
 
@@ -20,9 +20,9 @@ type XaiClientSecretResponse = {
 
 const rateLimits = new Map<string, RateLimitEntry>()
 
-function getClientIp(event: H3Event) {
-  const forwardedFor = getRequestHeader(event, 'x-forwarded-for')
-  return forwardedFor?.split(',')[0]?.trim() || getRequestHeader(event, 'x-real-ip') || 'unknown'
+function getClientIp(event: RequestEvent) {
+  const forwardedFor = event.req.headers.get('x-forwarded-for')
+  return forwardedFor?.split(',')[0]?.trim() || event.req.headers.get('x-real-ip') || 'unknown'
 }
 
 function consumeRateLimit(ip: string) {
@@ -40,25 +40,25 @@ function consumeRateLimit(ip: string) {
   return true
 }
 
-export default defineEventHandler(async (event) => {
-  setHeader(event, 'cache-control', 'no-store')
+export default defineHandler(async (event) => {
+  event.res.headers.set('cache-control', 'no-store')
 
-  const config = useRuntimeConfig(event)
-  const origin = getRequestHeader(event, 'origin')
+  const config = useRuntimeConfig()
+  const origin = event.req.headers.get('origin') ?? undefined
 
   if (!isAllowedVoiceOrigin(origin, config.voiceAgentAllowedOrigins)) {
-    throw createError({ statusCode: 403, statusMessage: 'Voice session origin is not allowed' })
+    throw createError({ status: 403, statusText: 'Voice session origin is not allowed' })
   }
 
   if (!consumeRateLimit(getClientIp(event))) {
     throw createError({
-      statusCode: 429,
-      statusMessage: 'Too many voice sessions requested. Please try again later.',
+      status: 429,
+      statusText: 'Too many voice sessions requested. Please try again later.',
     })
   }
 
   if (!config.xaiApiKey) {
-    throw createError({ statusCode: 503, statusMessage: 'Voice assistant is not configured' })
+    throw createError({ status: 503, statusText: 'Voice assistant is not configured' })
   }
 
   const response = await fetch(TOKEN_ENDPOINT, {
@@ -76,7 +76,7 @@ export default defineEventHandler(async (event) => {
 
   if (!response.ok) {
     console.error('xAI voice token request failed', { status: response.status })
-    throw createError({ statusCode: 502, statusMessage: 'Unable to start the voice assistant' })
+    throw createError({ status: 502, statusText: 'Unable to start the voice assistant' })
   }
 
   const nestedSecret =
@@ -87,7 +87,7 @@ export default defineEventHandler(async (event) => {
 
   if (!token) {
     console.error('xAI voice token response did not contain a token')
-    throw createError({ statusCode: 502, statusMessage: 'Unable to start the voice assistant' })
+    throw createError({ status: 502, statusText: 'Unable to start the voice assistant' })
   }
 
   return {

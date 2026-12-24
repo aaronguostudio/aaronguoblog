@@ -26,7 +26,7 @@ if (
   !rawConcept.value ||
   (process.env.NODE_ENV === 'production' && rawConcept.value.published !== true)
 ) {
-  throw createError({ statusCode: 404, statusMessage: 'Concept not found' })
+  throw createError({ status: 404, statusText: 'Concept not found' })
 }
 
 const concept = computed(() => rawConcept.value as unknown as LearnContentItem)

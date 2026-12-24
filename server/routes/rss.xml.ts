@@ -1,4 +1,6 @@
+import { queryCollection } from '@nuxt/content/server'
 import { Feed } from 'feed'
+import { defineHandler } from 'nuxt/server'
 import { seoData } from '../../data'
 import {
   getRssPostDate,
@@ -9,11 +11,11 @@ import {
 
 const basePath = seoData.mySite
 
-export default defineEventHandler(async (event) => {
-  setHeader(event, 'content-type', 'application/rss+xml; charset=utf-8')
+export default defineHandler(async (event) => {
+  event.res.headers.set('content-type', 'application/rss+xml; charset=utf-8')
 
   // Get the locale from the URL or default to 'en'
-  const url = getRequestURL(event)
+  const { url } = event
   const locale = url.pathname.startsWith('/zh') ? 'zh' : 'en'
 
   // Query the appropriate collection based on locale

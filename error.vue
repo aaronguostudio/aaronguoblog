@@ -6,6 +6,6 @@ defineProps<{ error: NuxtError }>()
 
 <template>
   <NuxtLayout name="default"
-    ><MainPageError :status="error.statusCode" :path="error.url"
+    ><MainPageError :status="error.status" :path="error.url"
   /></NuxtLayout>
 </template>

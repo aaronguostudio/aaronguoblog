@@ -199,9 +199,11 @@ async function runOrdinaryChecks(chromium, baseUrl, baseOrigin, issues) {
             noindex: [...document.querySelectorAll('meta[name=robots],meta[name=googlebot]')].some(
               (el) => /noindex/i.test(el.content),
             ),
+            // Nuxt 5 inlines the first page's payload, so there may be no request to block.
+            extracted: Boolean(document.getElementById('__NUXT_DATA__')?.dataset.src),
           }))
           if (
-            !blocked ||
+            (state.extracted && !blocked) ||
             res?.status() !== 200 ||
             !state.heading ||
             state.noindex ||
@@ -275,7 +277,7 @@ async function main() {
     )
   }
 
-  let browserVersion = '',
+  let browserVersion,
     checkCount = 0,
     checksPassed = 0,
     pageErrors = 0,

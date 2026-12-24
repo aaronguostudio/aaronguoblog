@@ -26,7 +26,7 @@ const { data: note } = await useAsyncData(
 )
 
 if (!note.value || (process.env.NODE_ENV === 'production' && note.value.published !== true)) {
-  throw createError({ statusCode: 404, statusMessage: 'Note not found' })
+  throw createError({ status: 404, statusText: 'Note not found' })
 }
 
 const noteTitle = computed(() => note.value?.title || '')

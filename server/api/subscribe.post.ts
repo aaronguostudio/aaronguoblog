@@ -1,22 +1,25 @@
-export default defineEventHandler(async (event) => {
+import { createError, defineHandler, readBody, useRuntimeConfig } from 'nuxt/server'
+import { $fetch } from 'ofetch'
+
+export default defineHandler(async (event) => {
   const config = useRuntimeConfig()
-  const body = await readBody(event)
+  const body = await readBody<{ email?: string }>(event)
 
   const email = body?.email?.trim()
 
   // Validate email
   if (!email) {
     throw createError({
-      statusCode: 400,
-      statusMessage: 'Email is required',
+      status: 400,
+      statusText: 'Email is required',
     })
   }
 
   const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
   if (!emailRegex.test(email)) {
     throw createError({
-      statusCode: 400,
-      statusMessage: 'Invalid email address',
+      status: 400,
+      statusText: 'Invalid email address',
     })
   }
 
@@ -24,8 +27,8 @@ export default defineEventHandler(async (event) => {
   if (!config.beehiivApiKey || !config.beehiivPublicationId) {
     console.error('Beehiiv API key or publication ID is not configured')
     throw createError({
-      statusCode: 500,
-      statusMessage: 'Newsletter service is not configured',
+      status: 500,
+      statusText: 'Newsletter service is not configured',
     })
   }
 
@@ -87,14 +90,14 @@ export default defineEventHandler(async (event) => {
 
     if (statusCode === 429) {
       throw createError({
-        statusCode: 429,
-        statusMessage: 'Too many requests. Please try again later.',
+        status: 429,
+        statusText: 'Too many requests. Please try again later.',
       })
     }
 
     throw createError({
-      statusCode: statusCode >= 500 ? 500 : statusCode,
-      statusMessage: errorMessage,
+      status: statusCode >= 500 ? 500 : statusCode,
+      statusText: errorMessage,
     })
   }
 })

@@ -1,5 +1,6 @@
 <script setup lang="ts">
-if (import.meta.server) setResponseStatus(404)
+const event = useRequestEvent()
+if (event) setResponseStatus(event, 404)
 </script>
 
 <template><MainPageError /></template>

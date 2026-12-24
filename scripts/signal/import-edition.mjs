@@ -90,7 +90,7 @@ export async function saveEdition(result, directory = new URL('../../data/signal
     } catch (error) {
       if (error.code !== 'EEXIST') throw error
       if (await readFile(target, 'utf8') !== snapshot) {
-        throw new Error('An edition already exists for ' + result.date)
+        throw new Error('An edition already exists for ' + result.date, { cause: error })
       }
     }
   } finally {

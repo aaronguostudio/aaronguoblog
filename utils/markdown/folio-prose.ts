@@ -7,7 +7,7 @@
  * - a blockquote that is not a single italic line is a prompt for a model, and gets the
  *   `prompt` class so ProseBlockquote renders it as a Prompt block with a Copy button.
  */
-import { convertQuotes, createQuoteState, type QuoteState } from './smart-quotes'
+import { convertQuotes, createQuoteState, type QuoteState } from './smart-quotes.ts'
 
 interface HastText {
   type: 'text'
