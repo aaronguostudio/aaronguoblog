@@ -2,6 +2,8 @@
 import { useI18n } from 'vue-i18n'
 
 const { t } = useI18n()
+const sampleIssueUrl =
+  'https://shipwithai.beehiiv.com/p/his-ai-ships-100-features-a-day-his-players-asked-him-to-slow-down'
 const readers = [
   { name: 'Feedly', url: 'https://feedly.com', platforms: 'webMobile' },
   { name: 'Inoreader', url: 'https://www.inoreader.com', platforms: 'webMobile' },
@@ -22,6 +24,18 @@ useSectionSeo(() => t('subscribe.title'), () => t('subscribe.seoDescription'))
     <div class="subscription-columns">
       <div id="subscribe">
         <NewsletterSignup location="inline" />
+        <p class="sample-issue">
+          {{ t('subscribe.sampleLabel') }}
+          <a
+            :href="sampleIssueUrl"
+            target="_blank"
+            rel="noopener noreferrer"
+            lang="en"
+            data-rybbit-event="outbound_click"
+            data-rybbit-prop-location="subscribe_sample_issue"
+            >{{ t('subscribe.sampleTitle') }}</a
+          >
+        </p>
         <NewsletterRss />
       </div>
       <dl>
@@ -63,6 +77,20 @@ useSectionSeo(() => t('subscribe.title'), () => t('subscribe.seoDescription'))
   grid-template-columns: 1.25fr 0.75fr;
   gap: clamp(2rem, 7vw, 7rem);
   padding-block: clamp(2.2rem, 4.5vw, 4rem);
+}
+.sample-issue {
+  margin-top: 1rem;
+  color: var(--folio-soft);
+  font-size: 0.95rem;
+  line-height: 1.65;
+}
+.sample-issue a {
+  color: var(--folio-ink);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+.sample-issue a:hover {
+  color: var(--folio-highlight);
 }
 .subscription dl > div + div {
   margin-top: 1.2rem;

@@ -367,12 +367,12 @@
     "copied": "已复制！",
     "quickSubscribe": "快速订阅：",
     "rawFeed": "原始订阅源",
-    "privacy": "无追踪。无垃圾邮件。纯粹内容。"
+    "privacy": "用 RSS 订阅，不用留邮箱，也不用注册。"
   },
   "subscribe": {
     "title": "订阅我的文章",
     "description": "我写自己怎么用 AI 做产品，哪些方法管用，哪些走了弯路。新文章发布后，我会把链接发到你的邮箱。",
-    "seoDescription": "订阅 Aaron Guo 的新文章：留下邮箱，新文章发布时直接发到你的收件箱，内容是产品执行、AI 原生系统和真正有效的方法。也可以用 RSS 阅读器订阅：不收邮件、不被追踪，订阅由你自己掌握，还能离线阅读。",
+    "seoDescription": "订阅 Aaron Guo 的新文章：留下邮箱，新文章发布时直接发到你的收件箱，内容是产品执行、AI 原生系统和真正有效的方法。也可以用 RSS 阅读器订阅：不收邮件、不用留邮箱，订阅由你自己掌握，还能离线阅读。",
     "playbooks": "实战手册",
     "playbooksDesc": "产品执行和 AI 原生系统的分步指南",
     "lessons": "经验教训",
@@ -380,9 +380,11 @@
     "tools": "工具与工作流",
     "toolsDesc": "AI 原生工作流程和生产力工具",
     "whatIsRss": "什么是 RSS？",
+    "sampleLabel": "邮件用英文写，可以先看一期：",
+    "sampleTitle": "His AI ships 100 features a day. His players asked him to slow down.",
     "rssExplanation": "RSS（简易信息聚合）是一种订阅内容的开放标准。无需手动检查网站，您的 RSS 阅读器会自动从所有您喜欢的网站获取新文章，集中在一个地方。",
     "rssBenefit1": "无邮件混乱 - 在专用的 RSS 阅读器中阅读",
-    "rssBenefit2": "无追踪或分析 - 保护您的隐私",
+    "rssBenefit2": "不用留邮箱 - 无需注册也能关注更新",
     "rssBenefit3": "拥有您的订阅 - 不受任何平台控制",
     "rssBenefit4": "离线工作 - 下载文章稍后阅读",
     "popularReaders": "流行的 RSS 阅读器",
