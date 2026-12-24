@@ -1,0 +1,67 @@
+{
+  "cover": "editorial",
+  "date": "2026-12-10",
+  "headline": {
+    "en": "What Should an AI Agent Do First When It Picks Up Yesterday’s Work?",
+    "zh": "AI 接手昨天的工作，第一步该做什么？"
+  },
+  "intro": {
+    "en": "Yesterday someone decided to hold a refund. Today another email asks for it. An agent picking up the case needs to find that decision, locate the team’s existing workflow and know how far it can take the next step. Three readings show what those jobs involve.",
+    "zh": "昨天有人在工单里决定推迟退款，今天邮箱里又来了一封催办。Agent 能翻到那条决定、找到团队用过的流程，还要知道下一步该停在哪里。三份材料分别照见了这三件事。"
+  },
+  "items": [
+    {
+      "id": "p_26005cd2c688a9cc",
+      "title": {
+        "en": "Can an agent find the decision it needs?",
+        "zh": "Agent 能找回当时的决定吗？"
+      },
+      "note": {
+        "en": "Hugging Face’s recall-eval has 676 questions in English, Chinese and Portuguese, drawn from coding-agent traces and programming chats. It checks whether a memory tool retrieves the message containing the answer and records the size of the reply. Correct action after retrieval requires a separate test.",
+        "zh": "Hugging Face 的 recall-eval 在英、中、葡三种语言里收录了 676 道题，涵盖编程 Agent 记录和编程对话。它检查记忆工具能否找回含答案的具体消息，也记录返回内容的长度。这个分数衡量检索，后续行动是否正确要另测。"
+      },
+      "evidence": "https://huggingface.co/blog/recall-eval",
+      "discovery": "https://huggingface.co/blog/recall-eval"
+    },
+    {
+      "id": "p_7f620094f3e091db",
+      "title": {
+        "en": "A team’s existing tool can become a starting point",
+        "zh": "找到了团队用过的工具，可以复制再改"
+      },
+      "note": {
+        "en": "Claude’s Explore beta lets coworkers find a shared artifact and make their own version. Anthropic says a copy may include files and saved data the person can already access. The product shows how a tool gets reused. The user still has to check whether that version fits the job.",
+        "zh": "Claude 的 Explore 测试版让同事找到团队分享的 Artifact，并复制一份再改。产品文档提醒，副本可能带上原件里复制者有权访问的文件和已保存的数据。能复制是一个功能，副本适不适合当前任务还要再看。"
+      },
+      "evidence": "https://claude.com/resources/articles/explore-artifacts",
+      "discovery": "https://claude.com/resources/articles/explore-artifacts"
+    },
+    {
+      "id": "p_6c180932356a45e0",
+      "title": {
+        "en": "Duet can pick up work and ask before acting",
+        "zh": "Duet 会主动接活，也有需要点头的时候"
+      },
+      "note": {
+        "en": "Anthropic says Duet checks connected tools such as email and calendars, starts tasks on its own and asks before some consequential actions. Some scheduled work can run without a prompt. These are documented product behaviors. The release gives no public rates for missed checks or needless interruptions.",
+        "zh": "Anthropic 说 Duet 会查看已连接的邮箱和日历，主动开始任务，并在某些重要操作前征求同意。部分已安排的任务会直接运行。这是厂商对产品行为的说明，实际漏拦和误打扰的频率仍缺公开数据。"
+      },
+      "evidence": "https://claude.com/changelog/claude-duet-out-of-research-preview",
+      "discovery": "https://claude.com/changelog/claude-duet-out-of-research-preview"
+    }
+  ],
+  "signal": {
+    "claim": {
+      "en": "I’d give an agent room to start with reversible work. It can find the decision that still applies, show where it came from and leave an external commitment or payment with the person authorized to make it.",
+      "zh": "我会先把主动工作的权限给到可撤回的准备动作。Agent 找到有效的旧决定，说明依据，再把涉及对外承诺或付款的一步留给有权决定的人。"
+    },
+    "reasoning": {
+      "en": "Finding a sentence in memory is a start. An agent also needs to see whether a later decision superseded it. If a refund is on hold, yesterday’s ticket should show who decided and when it comes up for review. Recall-eval can test whether the agent finds the message. To test which instruction it treats as current, I’d include conflicting records from different points in time.\n\nExplore makes the next step easier. If the team already has a refund checklist, the agent can use it to assemble order details, the amount and the remaining questions. Before copying it, I’d inspect the version and permissions. Last quarter’s template may name an approver who moved teams, and a copy can carry saved data along with it.\n\nDuet moves that work earlier. A new email can be enough to start preparing the case. I see value in coming back to a draft I can review. Only real workflow logs can tell us whether the agent saves interruptions and still stops before money moves.",
+      "zh": "记忆工具找到一句话以后，还要查这句话有没有被后来的决定覆盖。比如退款申请已经推迟，昨天那条工单记录旁边应当能看到是谁决定的、什么时候会再审。recall-eval 能查 Agent 找没找到那条消息。要查它理解了哪个决定现在有效，就得把相互冲突的新旧记录一起放进测试。\n\nExplore 让下一步更省事。团队如果已有一份退款核对工具，Agent 可以先用它整理订单、金额和待确认项。复制前得看版本和权限，旧表可能留着早已失效的审批人，副本也可能继承已保存的数据。\n\nDuet 把这类工作往前推了一步，邮箱里多一封消息就可能触发准备动作。对我来说，主动性的价值在于人回来时已经有一份能审的草稿。会不会少打扰，又能不能在付款前刹住，要用真实流程的运行记录来回答。"
+    },
+    "nextCheck": {
+      "en": "Run the same agent on sanitized historical tickets once with proactive preparation and once with preparation on request. Check whether it cites the most recent decision that still applies, uses a current tool and stops at the required authorization point before paying or sending. Measure human handling time. If proactive mode consistently saves time without more unauthorized actions or missed checks, I’d extend it to more reversible workflows.",
+      "zh": "拿一组脱敏的历史工单，用同一个 Agent 分别跑主动准备和收到指令才准备。每单看它引用的是不是最新仍有效的决定、有没有用了过期工具、付款或对外发送前有没有按权限停住，再量人工接手时间。若主动模式持续省时，且越权和漏拦没有增加，我会把同样的权限扩到更多可撤回的流程。"
+    }
+  }
+}

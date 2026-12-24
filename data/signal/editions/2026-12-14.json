@@ -1,0 +1,67 @@
+{
+  "cover": "editorial",
+  "date": "2026-12-14",
+  "headline": {
+    "en": "Say “Don’t Send It Yet” First",
+    "zh": "“先别发”这三个字，要先说"
+  },
+  "intro": {
+    "en": "Band practice is at seven tonight. You’re loading drums into the car, so you ask your voice assistant, “Tell the band we’re moving rehearsal to eight. Wait, don’t send it yet. I’m still waiting to hear if the room’s free.”",
+    "zh": "今晚七点，乐队排练。你正往车里搬鼓，腾不出手，就对语音助手说：“给乐队群发个消息，今晚改到八点……哎，先别发，排练室还没回我，八点不一定有空。”"
+  },
+  "items": [
+    {
+      "id": "p_250fe17bbcbb989e",
+      "title": {
+        "en": "The cursor can move before you finish",
+        "zh": "话没说完，光标就可能动了"
+      },
+      "note": {
+        "en": "OpenAI’s Skydive can operate your Mac as you talk to it in the ChatGPT desktop app. OpenAI says it often starts the first step while you’re still speaking. It also pauses for a few seconds for review before certain actions, including sending a message. A moving cursor alone doesn’t tell you a message went out.",
+        "zh": "OpenAI 在 Mac 版 ChatGPT 中推出了 Skydive。它能听你说话，操作电脑。OpenAI 说，你还在描述任务，它往往就开始做第一步了。发消息等操作前，它会请你过目，暂停几秒。这两处细节得放在一起看。光标先动了，消息未必已经发出。"
+      },
+      "evidence": "https://openai.com/index/meet-skydive/",
+      "discovery": "https://openai.com/index/meet-skydive/"
+    },
+    {
+      "id": "p_b787bb1601ee9ebc",
+      "title": {
+        "en": "Read the sentence before you approve it",
+        "zh": "点确认之前，先读一遍那句话"
+      },
+      "note": {
+        "en": "Google is rolling out its new Gemini agent in four countries, including Canada. The Agent tab keeps several errands in one conversation. Google says you can approve important actions like sending a message by voice or with one tap. If the preview says “See you at eight,” the easy part is tapping. The hard part is remembering the room is still up in the air.",
+        "zh": "Google 在加拿大等四个国家推出了新的 Gemini Agent。打开 Gemini 的 Agent 标签页，可以在同一段对话里交代几件事。Google 说，发消息等重要操作可以用语音或点一下确认。假如屏幕上写着“今晚八点见”，点一下很容易。难的是想起那间屋子还没订好。"
+      },
+      "evidence": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+      "discovery": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+    },
+    {
+      "id": "p_c87634d9c0720560",
+      "title": {
+        "en": "What would you practice in your first AI lesson?",
+        "zh": "第一堂 AI 课，可以练什么？"
+      },
+      "note": {
+        "en": "Canada has launched AI for All: Essentials for Canadians, a free six-chapter course from Amii in English and French. No technical background is required. The course title in the announcement links to it. I’d use a first lesson to practice deciding how far an assistant should go. The band exercise here is my own.",
+        "zh": "加拿大推出了 Amii 开发的免费英法双语课 AI for All: Essentials for Canadians。课程共六章，无需技术背景，点开公告里的课程名就能找到入口。我给这门入门课想了道练习题。拿乐队排练这件事来说，你愿意让 AI 做到哪一步？"
+      },
+      "evidence": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/government-of-canada-launches-free-course-to-help-canadians-understand-and-use-ai-with-confidence.html",
+      "discovery": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/government-of-canada-launches-free-course-to-help-canadians-understand-and-use-ai-with-confidence.html"
+    }
+  ],
+  "signal": {
+    "claim": {
+      "en": "I’d say “Draft only” before dictating a word of the message. Until the room is confirmed, even the draft should be a question.",
+      "zh": "我会先说“只写草稿”，再口述内容。八点还没定，连草稿也该写成一句问话。"
+    },
+    "reasoning": {
+      "en": "Read the opening request aloud and stop at “moving rehearsal to eight.” It sounds settled. You knew all along that you were waiting on the rehearsal room. The person listening only finds that out at the end.\n\nTry this version. “Draft only. Don’t send it. Write, ‘If the room is free at eight tonight, could everyone come an hour later?’”\n\nEven if someone interrupts you halfway through, the only job you’ve given the assistant so far is to write. When you put the drums down, you can check that the word “if” is still there. If the studio calls back and says eight is taken, you can throw away the draft. The bass player can skip the call asking someone to pick up his kid, and the second call to say never mind.\n\nI haven’t tested either product in a group chat. “Draft only” makes my intent clear. Whether the software actually holds the message is a separate question. For a first lesson, I’d dictate into a plain note. Once the studio and the band agree, I’d paste the confirmed time into the group chat.",
+      "zh": "把开头那句话念一遍，念到“今晚改到八点”就停。光听到这儿，谁都会以为时间已经定了。你心里一直记着排练室还没回话，对方却要等你说到最后才知道。\n\n再念一遍，换个开头。“只写草稿，先别发。就写‘如果今晚八点排练室有空，大家能晚一小时来吗？’”\n\n这回哪怕说到一半被人打断，开头交代的也只有写草稿。等你放下鼓，再看一眼草稿里有没有那个“如果”。万一排练室回话说八点有人，你把草稿删了就行。贝斯手也不用打电话请家里人替他接孩子，再打一次说不用了。\n\n我还没在这两款产品里实际试过这段对话。“只写草稿”这句话能把意思说清楚，拦不拦得住发送，还得看软件。第一次练，我会先打开手机备忘录，用听写把话记下来。等场地和大家的时间都确认了，再把通知贴到群里。"
+    },
+    "nextCheck": {
+      "en": "I’d try this with two test accounts. Pause for ten seconds after “eight,” then say, “Actually, keep it at seven.” Check the other phone and the text waiting for approval. If the message stays put until I approve it and I can see the corrected wording before it goes out, I’d be happy to skip the copy and paste.",
+      "zh": "我想用两个测试账号试一遍。说到“八点”时停十秒，再补一句“还是七点”。看另一部手机收到了什么，也看确认框里的时间有没有跟着改。如果助手在我点头前一直保留草稿，改口后又让我看清最后要发的那句话，我就愿意省掉复制粘贴这一步。"
+    }
+  }
+}

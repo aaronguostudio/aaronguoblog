@@ -1,0 +1,67 @@
+{
+  "cover": "editorial",
+  "date": "2026-12-18",
+  "headline": {
+    "en": "Would the 61st cinnamon roll sell?",
+    "zh": "第 61 个肉桂卷，有人买吗？"
+  },
+  "intro": {
+    "en": "Imagine you run a bakery. Two Saturdays in a row, your AI predicts demand for 60 cinnamon rolls. You bake 60 each time. Both days the register says 60. Then the person at the counter points out that last week the final roll sold at closing. This week the tray was empty by ten in the morning.",
+    "zh": "假设你开了家面包店。连续两个周六，AI 预测的肉桂卷需求量都是 60 个。你照着烤，两次都正好卖完。店员提醒你，上周最后一个是打烊时卖掉的。这周，上午十点盘子就空了。"
+  },
+  "items": [
+    {
+      "id": "p_2da9de7eaa766486",
+      "title": {
+        "en": "A diamond in a vending machine",
+        "zh": "谁会在自动售货机里买钻石？"
+      },
+      "note": {
+        "en": "In Andon Labs’ vending machine simulation, Astra put an $875,000 price tag on a diamond. It sold. Even when the simulator estimated zero sales a day, a random draw could still produce a sale. That tells us where the buyer came from in this game. It tells us very little about who’d show up at a real shop.",
+        "zh": "在 Andon Labs 的售货机模拟里，Astra 给一颗钻石标价 87.5 万美元，居然卖出去了。即使系统预计一天一颗都卖不掉，随机抽取当天销量时，结果偶尔也会大于零。读到这里，我才知道买家从哪儿来。至于现实里谁会掏这笔钱，模拟没告诉我们。"
+      },
+      "evidence": "https://andonlabs.com/blog/astra-breaks-vending-bench-2",
+      "discovery": "https://andonlabs.com/blog/astra-breaks-vending-bench-2"
+    },
+    {
+      "id": "p_ed2847f19d7d0083",
+      "title": {
+        "en": "How to keep tomorrow out of the test",
+        "zh": "把日历翻回 1999 年"
+      },
+      "note": {
+        "en": "General Reasoning trained Relic-Y2K with a cutoff at the end of 1999. The team checked old documents for passages added years later. A bakery has its own version of that problem. A prep sheet created on Friday might contain sales figures entered on Saturday night. To test a Friday forecast, I’d want Friday’s copy.",
+        "zh": "General Reasoning 训练 Relic-Y2K 时，把资料的截止日定在 1999 年最后一天。团队还要查老文档里有没有后来补写的段落。店里也有这样的老文档。周五建的备货表，周六收店后才补上销量。拿它考 AI，先得找回周五那一版。"
+      },
+      "evidence": "https://www.gr.inc/releases/relic",
+      "discovery": "https://www.gr.inc/releases/relic"
+    },
+    {
+      "id": "p_7937d54a3be5daec",
+      "title": {
+        "en": "Could you explain the score?",
+        "zh": "你知道 AI 是怎么算的吗？"
+      },
+      "note": {
+        "en": "OpenAI quizzed 94 researchers about their own Codex sessions. For decisions they rated most important, they identified what Codex had done on 51% of the questions they attempted. This was a test of recall after the fact. I’d borrow the question for a bakery, and leave the percentage in the lab. How did the AI score a day when the rolls sold out?",
+        "zh": "OpenAI 请 94 位研究人员回想自己用 Codex 时，AI 做了哪些决定。只看他们评为最重要的决定，排除跳过和拿不准的题，答对的比例是 51%。这是一次事后测验。我想把其中的问法带到店里。给预测打分时，AI 遇到售罄那天，怎么算的？"
+      },
+      "evidence": "https://openai.com/index/human-oversight-of-ai-research/",
+      "discovery": "https://openai.com/index/human-oversight-of-ai-research/"
+    }
+  ],
+  "signal": {
+    "claim": {
+      "en": "If the forecast sets the batch size and sales determine the score, you can bake too few and still get a perfect score.",
+      "zh": "烤多少由预测决定，预测准不准又拿销量来算。这样打分，少烤了也能得满分。"
+    },
+    "reasoning": {
+      "en": "At five past ten a customer walks in. “Any cinnamon rolls left? I was hoping to take a couple over to my dad.” The clerk shakes her head. The customer leaves. Nothing changes on the sales report.\n\nA simulator conjured up a buyer for a diamond. Our cash register has managed to lose someone who wanted two rolls. Even if the clerk jots that down, it’s still an inquiry. Would the customer have bought both after seeing the price?\n\nI’d ask the AI to line up the prep sheets and receipts for the last few Saturdays. Start with each forecast as it stood at closing time on Friday. Add how many rolls we baked on Saturday, how many we sold and when we ran out. If nobody recorded the time, leave it blank.\n\nThen I’d ask it to read me one row. “We expected demand for 60. We baked 60 and sold them all by ten. We know we could sell at least 60. We don’t know how many more we could have sold.” If the report says “zero error” for demand that day, that’s the first thing I’d have it fix.\n\nSuppose an extra tray of six costs $12 in all, including labour. Rolls sell for $5 each and leftovers go to waste. Assuming nobody gives up another pastry to buy a roll, two extra sales leave us $2 short. Three put us $3 ahead. That gives the clerk something specific to watch for.",
+      "zh": "十点零五分，有人推门进来。“还有肉桂卷吗？我想带两个去看我爸。”店员摇了摇头。这个人走了。当天的收银表，一个数字都没变。\n\n售货机的模拟给一颗钻石添了个买家。面包店的收银表恰好相反，漏掉了那个想买两个的人。就算店员记下这句话，也只能算一次询问。谁知道他看见价签后还买不买？\n\n我会请 AI 把过去几个周六的备货表和收银记录按日期排好。先翻出每个周五下班前存的预测，再对照第二天烤了多少、卖了多少、几点卖光。要是没记售罄时间，就把那一格留空。\n\n这时我想在表里看到这样一行。“预计有人要买 60 个。烤了 60 个，上午十点全卖完。这天至少能卖 60 个。再多烤几个能不能卖完，还不知道。”要是表里写着“预测误差为零”，我会先让它把这行改过来。\n\n假设多烤一小盘 6 个，连工带料多花 12 元，每个卖 5 元，剩下的当天报损。要是没人因此少买别的点心，多卖两个还差 2 元，多卖三个就能多赚 3 元。现在店员知道下周六该留意什么了。"
+    },
+    "nextCheck": {
+      "en": "On a few comparable Saturdays I’d try the extra six at full price. I’d note when rolls 61 and 63 sell and check sales of the other pastries. If the extra business consistently covers the cost of that tray after allowing for lost sales elsewhere, I’d put it on the prep sheet. If we rarely sell roll 63, I’d drop the extra batch.",
+      "zh": "下次遇到类似的周六，我会试着多烤这 6 个，原价卖，记下第 61 个和第 63 个卖出的时间，再看其他点心少卖了多少。要是几个周六试下来，扣掉其他点心少赚的钱，新增收入每次都够付这盘的成本，我会把它写进备货表。要是连第 63 个都很少卖出去，我会收回加量的建议。"
+    }
+  }
+}
