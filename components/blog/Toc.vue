@@ -11,7 +11,7 @@ interface TocLink {
 // The article page passes the table of contents it already loaded. Querying the
 // collection here ran again in the browser and downloaded the SQLite engine.
 // `rail` is the sticky column beside the essay; `fold` is the one-line "On this page"
-// that opens on phones and tablets.
+// that opens on phones.
 const props = withDefaults(defineProps<{ links?: TocLink[]; variant?: 'rail' | 'fold' }>(), {
   links: () => [],
   variant: 'rail',

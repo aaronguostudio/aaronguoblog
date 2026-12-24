@@ -586,12 +586,13 @@ button:is(.wr-link, .wr-quiet-link) {
 }
 
 /* ------------------------------------------------------------------------------------------
- * Essay page: a margin column (date, topic, reading time, video), a 42rem measure,
- * and "On this page" on the right. Phones fold the margin column around the title.
+ * Essay page: a margin column (date, topic, reading time, video, "On this page") and one
+ * 48rem column for everything else. Phones fold the margin column around the title.
  * ---------------------------------------------------------------------------------------- */
 .wr-article {
-  /* Wider than --folio-measure so figures in the essay are big enough to read. */
-  --wr-measure: 42rem;
+  /* Wider than --folio-measure so figures in the essay are big enough to read; the text is
+     set larger to match. */
+  --wr-measure: 48rem;
   padding-top: 1.5rem;
 }
 .wr-head {
@@ -754,7 +755,7 @@ button:is(.wr-link, .wr-quiet-link) {
   color: var(--folio-ink);
 }
 
-/* "On this page" in the right column. */
+/* "On this page" in the margin column. */
 .wr-toc-label {
   margin: 0 0 0.375rem;
   color: var(--folio-ink);
@@ -1191,25 +1192,43 @@ html:not(.dark) .wr-prompt :not(pre) > code {
   text-underline-offset: 0.2em;
 }
 
-/* Tablet and up: the margin column sits beside the title and the essay. */
+/* Tablet and up: the margin column runs beside the whole essay, so the contents under the
+   date and links can stay in view. The title, cover, text, figures and the end share one
+   column and its two edges. */
 @media (min-width: 48rem) {
   .wr-article {
+    display: grid;
+    grid-template-columns: clamp(11.5rem, 21vw, 15rem) minmax(0, var(--wr-measure));
+    grid-template-rows: auto auto 1fr;
+    column-gap: clamp(2.5rem, 7vw, 6rem);
     padding-top: 3.5rem;
   }
-  .wr-head,
-  .wr-article-grid {
-    grid-template-columns: 11.5rem minmax(0, var(--wr-measure));
-    column-gap: 2.5rem;
-  }
   .wr-head {
-    grid-template-columns: 11.5rem minmax(0, 51rem);
-    grid-template-areas: 'margin title' 'margin cover';
-    grid-template-rows: auto 1fr;
+    display: contents;
   }
   .wr-head-margin {
-    grid-area: margin;
     display: block;
+    grid-area: 1 / 1 / 4 / 2;
     padding-top: 0.75rem;
+    /* This column spans the essay, so the browser would hold its place instead of the text's
+       when images load, and links in the contents would miss their headings. */
+    overflow-anchor: none;
+  }
+  .wr-head-title {
+    grid-area: 1 / 2;
+    margin: 0;
+    font-size: clamp(2.25rem, 4.6vw, var(--folio-fs-article));
+    line-height: 1.08;
+    letter-spacing: var(--folio-track-article);
+  }
+  .wr-cover {
+    grid-area: 2 / 2;
+    align-self: start;
+    margin-top: 2.5rem;
+  }
+  .wr-article-grid {
+    grid-area: 3 / 2;
+    margin-top: 3.5rem;
   }
   .wr-head-meta {
     display: grid;
@@ -1221,37 +1240,21 @@ html:not(.dark) .wr-prompt :not(pre) > code {
     row-gap: 0.25rem;
     margin: 1.5rem 0 0;
   }
-  .wr-head-title {
-    margin: 0;
-    font-size: clamp(2.25rem, 4.6vw, var(--folio-fs-article));
-    line-height: 1.08;
-    letter-spacing: var(--folio-track-article);
-  }
-  .wr-cover {
-    align-self: start;
-    margin-top: 2.5rem;
-  }
-  .wr-article-grid {
-    margin-top: 3.5rem;
-  }
-  .wr-article-main {
-    grid-column: 2;
-  }
   .wr-toc-inline {
-    margin: 0 0 2rem;
+    display: none;
+  }
+  .wr-rail {
+    position: sticky;
+    top: 5.5rem;
+    display: block;
+    max-height: calc(100dvh - 7rem);
+    margin-top: 2.5rem;
+    overflow-y: auto;
   }
   .wr-article .wr-body {
     margin-top: 0;
-    font-size: var(--folio-fs-body);
+    font-size: 1.1875rem;
     line-height: 1.75;
-  }
-  /* Figures and videos hang into the empty margin column, so the text inside them can be
-     read: 56rem wide beside a 42rem measure. */
-  .wr-article .wr-body p > img:only-child,
-  .wr-article .wr-body .wr-video {
-    width: calc(100% + 14rem);
-    max-width: none;
-    margin-left: -14rem;
   }
   .wr-article .wr-body :is(p, ul, ol) {
     margin-bottom: 1.5rem;
@@ -1270,36 +1273,6 @@ html:not(.dark) .wr-prompt :not(pre) > code {
   }
   .wr-article .wr-body .wr-table :is(th, td):last-child {
     padding-right: 0.75rem;
-  }
-}
-
-/* Wide screens: "On this page" moves to its own column on the right. */
-@media (min-width: 68rem) {
-  .wr-head,
-  .wr-article-grid {
-    grid-template-columns:
-      11.5rem minmax(0, var(--wr-measure))
-      minmax(10rem, 1fr);
-  }
-  .wr-head {
-    grid-template-areas: 'margin title title' 'margin cover cover';
-  }
-  .wr-head-title,
-  .wr-cover {
-    max-width: 51rem;
-  }
-  .wr-toc-inline {
-    display: none;
-  }
-  .wr-rail {
-    position: sticky;
-    top: 5.5rem;
-    display: block;
-    grid-column: 3;
-    grid-row: 1;
-    align-self: start;
-    max-height: calc(100dvh - 7rem);
-    overflow-y: auto;
   }
 }
 
