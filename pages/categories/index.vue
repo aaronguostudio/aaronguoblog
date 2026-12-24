@@ -1,6 +1,8 @@
 <script lang="ts" setup>
 import { BLOG_LIST_FIELDS, blogCollectionFor } from '~/utils/content-fields'
+import { blogTagKeys } from '~/utils/blog-topics'
 import { createCategoryCounts, getBlogCategoryLabel } from '~/utils/blog-taxonomy'
+import { TOPIC_GUIDES, topicLabel } from '~/utils/topic-guides'
 import { useI18n } from 'vue-i18n'
 
 const { t, locale } = useI18n()
@@ -40,6 +42,18 @@ const categoryCards = computed(() =>
   })),
 )
 
+const guideCards = computed(() =>
+  TOPIC_GUIDES.map(({ id }) => ({
+    id,
+    title: topicLabel(id, locale.value),
+    count: (data.value || []).filter(
+      (post) =>
+        (!import.meta.env.PROD || post.meta.published === true) &&
+        blogTagKeys(post.meta.tags).topics.has(id),
+    ).length,
+  })),
+)
+
 useSectionSeo(() => t('categories.title'), () => t('categories.seoDescription'))
 
 </script>
@@ -54,6 +68,18 @@ useSectionSeo(() => t('categories.title'), () => t('categories.seoDescription'))
         :key="category.id"
         :title="category.title"
         :count="category.count"
+      />
+    </nav>
+    <nav class="wr-guides" aria-labelledby="wr-guides">
+      <h2 id="wr-guides" class="wr-guides-heading">{{ t('categories.guides') }}</h2>
+      <CategoryCard
+        v-for="guide in guideCards"
+        :id="guide.id"
+        :key="guide.id"
+        base="/topics"
+        heading="h3"
+        :title="guide.title"
+        :count="guide.count"
       />
     </nav>
     <BlogEmpty v-if="categoryCards.length === 0" />

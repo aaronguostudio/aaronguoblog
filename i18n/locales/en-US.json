@@ -200,6 +200,9 @@
   },
   "categories": {
     "title": "All topics",
+    "guides": "Reading guides",
+    "guideLink": "All essays on {topic}",
+    "moreEssays": "More essays",
     "description": "Every topic I write about, with its essays.",
     "seoDescription": "Browse my writing by topic: AI-native systems, product execution, business strategy, personal operating system, and creation and media, each with its essays.",
     "filterDescription": "Select categories to filter blog posts. You can select multiple categories.",

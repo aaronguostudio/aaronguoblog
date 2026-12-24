@@ -175,6 +175,15 @@ export function writingListDate(value: string, locale: string): string {
     : `${MONTHS_SHORT[parts.month - 1]} ${parts.day}`
 }
 
+/** Dates in lists that span years: "Dec 2026" / "2026.12". */
+export function writingMonthYear(value: string, locale: string): string {
+  const parts = dateParts(toIsoDate(value) || '')
+  if (!parts) return ''
+  return locale === 'zh'
+    ? `${parts.year}.${String(parts.month).padStart(2, '0')}`
+    : `${MONTHS_SHORT[parts.month - 1]} ${parts.year}`
+}
+
 /** Essay dates: "December 9, 2026" / "2026年12月9日". */
 export function essayDate(value: string, locale: string): string {
   const parts = dateParts(toIsoDate(value) || '')

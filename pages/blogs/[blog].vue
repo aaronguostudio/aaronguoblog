@@ -6,6 +6,7 @@ import { toIsoDate } from '~/utils/date'
 import { useArticleJsonLd } from '~/utils/article-schema'
 import { BLOG_LIST_FIELDS, blogCollectionFor } from '~/utils/content-fields'
 import { pickRelatedPosts } from '~/utils/related-posts'
+import { topicGuideLinks } from '~/utils/topic-guides'
 import { smartQuotes } from '~/utils/markdown/smart-quotes'
 import { bodyText, chinesePhrases, readingMinutes, writingListDate } from '~/utils/writing'
 
@@ -89,6 +90,7 @@ const relatedRows = computed(() =>
     listDate: writingListDate(post.date, locale.value),
   })),
 )
+const guideLinks = computed(() => topicGuideLinks(data.value.tags, locale.value))
 const rssPath = computed(() => (locale.value === 'zh' ? '/zh/rss.xml' : '/rss.xml'))
 
 const data = computed<BlogPost>(() => {
@@ -256,6 +258,16 @@ useArticleJsonLd(() => {
                 </li>
               </ul>
             </template>
+            <div v-if="guideLinks.length" class="wr-guide-links">
+              <NuxtLink
+                v-for="guide in guideLinks"
+                :key="guide.path"
+                class="wr-after-link"
+                :to="localePath(guide.path)"
+                >{{ t('categories.guideLink', { topic: guide.label }) }}
+                <span aria-hidden="true">→</span></NuxtLink
+              >
+            </div>
           </section>
         </div>
       </div>

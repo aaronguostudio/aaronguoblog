@@ -260,16 +260,26 @@ button:is(.wr-link, .wr-quiet-link) {
   padding: 1.05rem 0;
   border-bottom: 1px solid var(--folio-rule);
 }
-.wr-topic h2 {
+.wr-topic-name {
   font-size: clamp(1.2rem, 2vw, 1.6rem);
   font-weight: 570;
   line-height: 1.35;
   letter-spacing: -0.045em;
 }
-.wr-topic:hover h2 {
+.wr-topic:hover .wr-topic-name {
   text-decoration: underline;
   text-decoration-thickness: 1px;
   text-underline-offset: 0.19em;
+}
+.wr-guides {
+  margin-top: 3.5rem;
+}
+.wr-guides-heading {
+  color: var(--folio-ink);
+  font-size: var(--folio-fs-h2);
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: var(--folio-track-h2);
 }
 
 @media (max-width: 650px) {
@@ -325,6 +335,20 @@ button:is(.wr-link, .wr-quiet-link) {
   color: var(--folio-body);
   font-size: var(--folio-fs-card);
   line-height: 1.5;
+}
+.wr-archive-guides {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 1.25rem;
+  margin-top: 0.75rem;
+  color: var(--folio-soft);
+  font-size: var(--folio-fs-ui);
+}
+.wr-archive-guides a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
 }
 .wr-controls {
   display: flex;
@@ -1152,6 +1176,13 @@ html:not(.dark) .wr-prompt :not(pre) > code {
 }
 .wr-after-link:hover {
   color: var(--folio-ink);
+}
+.wr-guide-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1.5rem;
+  padding-top: 0.5rem;
+  border-top: 1px solid var(--folio-rule);
 }
 .wr-after-heading {
   margin: 3rem 0 0.5rem;
