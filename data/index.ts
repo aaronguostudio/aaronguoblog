@@ -1,4 +1,4 @@
-import { siteDescription } from '../app/content'
+import { siteDescription } from '../app/content/index.ts'
 
 export const navbarData = {
   homeTitle: 'Aaron Guo',

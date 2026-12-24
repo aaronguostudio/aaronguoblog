@@ -13,7 +13,7 @@ definePageMeta({
   middleware: (to) => {
     const slug = String(to.params.category)
     const canonical = normalizeBlogCategoryId(slug)
-    if (!canonical) throw createError({ statusCode: 404, statusMessage: 'Category not found' })
+    if (!canonical) throw createError({ status: 404, statusText: 'Category not found' })
     if (canonical !== slug) {
       const base = to.path.startsWith('/zh/') ? '/zh/categories/' : '/categories/'
       return navigateTo(

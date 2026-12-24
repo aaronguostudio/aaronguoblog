@@ -1,4 +1,6 @@
-import type { H3Event } from 'h3'
+import { queryCollection } from '@nuxt/content/server'
+import { useKV } from 'nitro/kv'
+import { createError, type RequestEvent } from 'nuxt/server'
 import { seoData } from '../../data'
 import { toIsoDate } from '../../utils/date'
 import { getLearnSlug } from '../../utils/learn'
@@ -210,16 +212,16 @@ export function buildContentIndex(
 
 /** Reads every public entry at request (or prerender) time; nothing here reaches the client bundle. */
 export async function loadContentIndex(
-  event: H3Event,
+  event: RequestEvent,
   language: ContentIndexLanguage,
 ): Promise<ContentIndex> {
   const zh = language === 'zh'
-  const editions = useStorage(SIGNAL_EDITIONS_STORAGE)
+  const editions = useKV(SIGNAL_EDITIONS_STORAGE)
   const editionKeys = (await editions.getKeys()).filter((key) => EDITION_KEY.test(key))
   if (!editionKeys.length) {
     throw createError({
-      statusCode: 500,
-      statusMessage: `No Signal editions under ${SIGNAL_EDITIONS_STORAGE}; map data/signal/editions in nitro.serverAssets`,
+      status: 500,
+      statusText: `No Signal editions under ${SIGNAL_EDITIONS_STORAGE}; map data/signal/editions in nitro.serverAssets`,
     })
   }
   // `.all()` carries no LIMIT, so the catalog is never clipped to a page size.

@@ -1,4 +1,5 @@
 import { createClient } from '@libsql/client'
+import { useRuntimeConfig } from 'nuxt/server'
 
 const MISSING_TURSO_CONFIG_MESSAGE = 'TURSO_URL and TURSO_AUTH_TOKEN are required'
 

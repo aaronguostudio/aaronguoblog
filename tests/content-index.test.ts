@@ -1,7 +1,10 @@
 import { readdirSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
-import { describe, expect, it } from 'vitest'
+import { describe, expect, it, vi } from 'vitest'
 import { buildContentIndex, toIndexDate } from '../server/utils/content-index'
+
+// The queries need Nuxt's generated manifest; these tests cover the pure index builder.
+vi.mock('@nuxt/content/server', () => ({ queryCollection: vi.fn() }))
 
 const site = 'https://www.aaronguo.com'
 const root = process.cwd()

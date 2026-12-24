@@ -1,4 +1,6 @@
-export default defineNitroPlugin((nitro) => {
+import { definePlugin } from 'nitro'
+
+export default definePlugin((nitro) => {
   nitro.hooks.hook('sitemap:resolved', ({ urls }) => {
     for (const page of urls) {
       for (const image of page.images ?? []) {

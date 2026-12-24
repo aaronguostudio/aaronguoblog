@@ -54,7 +54,7 @@ const { data: articles, error } = await useAsyncData(
 
 if (error.value) throw error.value
 if (!articles.value || (import.meta.env.PROD && articles.value.meta?.published === false)) {
-  throw createError({ statusCode: 404, statusMessage: 'Article not found' })
+  throw createError({ status: 404, statusText: 'Article not found' })
 }
 
 // Three posts to read next, chosen at build time so the payload carries only those three.

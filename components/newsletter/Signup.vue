@@ -60,8 +60,8 @@ const subscribe = async () => {
     email.value = ''
   } catch (err: unknown) {
     status.value = 'error'
-    const e = err as { data?: { message?: string }; statusMessage?: string }
-    message.value = e?.data?.message || e?.statusMessage || t('newsletter.error')
+    const e = err as { data?: { message?: string }; statusText?: string }
+    message.value = e?.data?.message || e?.statusText || t('newsletter.error')
   }
 }
 </script>

@@ -1,13 +1,22 @@
 import { afterEach, describe, expect, it, vi } from 'vitest'
 import { isMissingTursoConfigError, useTurso } from '../server/utils/turso'
 
+const server = vi.hoisted(() => ({
+  config: { tursoUrl: '', tursoAuthToken: '' } as Record<string, string>,
+  query: {} as Record<string, string>,
+}))
+vi.mock('nuxt/server', () => ({
+  getQuery: () => server.query,
+  useRuntimeConfig: () => server.config,
+}))
+vi.mock('nitro/cache', () => ({ defineCachedHandler: (handler: unknown) => handler }))
+
 type ApiHandler = (event?: unknown) => Promise<unknown>
 
 async function loadSignalHandler(query: Record<string, string> = {}) {
   vi.resetModules()
   vi.doUnmock('../server/utils/turso')
-  vi.stubGlobal('defineCachedEventHandler', (handler: ApiHandler) => handler)
-  vi.stubGlobal('getQuery', () => query)
+  server.query = query
 
   const module = await import('../server/api/signal.get')
   return module.default as ApiHandler
@@ -22,8 +31,7 @@ async function loadSignalHandlerWithDb(
     isMissingTursoConfigError: () => false,
     useTurso: () => ({ execute }),
   }))
-  vi.stubGlobal('defineCachedEventHandler', (handler: ApiHandler) => handler)
-  vi.stubGlobal('getQuery', () => query)
+  server.query = query
 
   const module = await import('../server/api/signal.get')
   return module.default as ApiHandler
@@ -31,7 +39,6 @@ async function loadSignalHandlerWithDb(
 
 async function loadSignalPulseHandler() {
   vi.resetModules()
-  vi.stubGlobal('defineCachedEventHandler', (handler: ApiHandler) => handler)
 
   const module = await import('../server/api/signal-pulse.get')
   return module.default as ApiHandler
@@ -43,7 +50,6 @@ async function loadSignalPulseHandlerWithDb(execute: ReturnType<typeof vi.fn>) {
     isMissingTursoConfigError: () => false,
     useTurso: () => ({ execute }),
   }))
-  vi.stubGlobal('defineCachedEventHandler', (handler: ApiHandler) => handler)
 
   const module = await import('../server/api/signal-pulse.get')
   return module.default as ApiHandler
@@ -51,14 +57,14 @@ async function loadSignalPulseHandlerWithDb(execute: ReturnType<typeof vi.fn>) {
 
 describe('useTurso', () => {
   afterEach(() => {
-    vi.unstubAllGlobals()
+    server.config = { tursoUrl: '', tursoAuthToken: '' }
   })
 
   it('throws a classified error when Turso config is missing', () => {
-    vi.stubGlobal('useRuntimeConfig', () => ({
+    server.config = {
       tursoUrl: '',
       tursoAuthToken: '',
-    }))
+    }
 
     let error: unknown
     try {
@@ -75,16 +81,16 @@ describe('useTurso', () => {
 
 describe('Signal API missing Turso fallbacks', () => {
   afterEach(() => {
-    vi.unstubAllGlobals()
+    server.config = { tursoUrl: '', tursoAuthToken: '' }
     vi.doUnmock('../server/utils/turso')
     vi.resetModules()
   })
 
   it('returns an empty signal payload when Turso config is empty', async () => {
-    vi.stubGlobal('useRuntimeConfig', () => ({
+    server.config = {
       tursoUrl: '',
       tursoAuthToken: '',
-    }))
+    }
 
     const handler = await loadSignalHandler({ limit: '20', offset: '4', minRelevance: '7' })
 
@@ -132,7 +138,7 @@ describe('Signal API missing Turso fallbacks', () => {
   })
 
   it('returns an empty signal pulse payload when Turso config is missing', async () => {
-    vi.stubGlobal('useRuntimeConfig', () => ({}))
+    server.config = {}
 
     const handler = await loadSignalPulseHandler()
 
@@ -184,10 +190,10 @@ describe('Signal API missing Turso fallbacks', () => {
   })
 
   it('does not convert unclassified Turso errors into empty signal payloads', async () => {
-    vi.stubGlobal('useRuntimeConfig', () => ({
+    server.config = {
       tursoUrl: 'not-a-valid-url',
       tursoAuthToken: 'token',
-    }))
+    }
 
     const handler = await loadSignalHandler()
 

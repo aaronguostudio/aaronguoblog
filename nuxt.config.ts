@@ -1,7 +1,7 @@
 import { fileURLToPath } from 'node:url'
-import { seoData } from './data'
-import legacyArticleUrls from './data/legacy-article-urls.json'
-import rehypeFolioProse from './utils/markdown/folio-prose'
+import { seoData } from './data/index.ts'
+import legacyArticleUrls from './data/legacy-article-urls.json' with { type: 'json' }
+import rehypeFolioProse from './utils/markdown/folio-prose.ts'
 
 const standaloneTranslations = [
   ['/riemann/zeros.html', '/riemann/zeros-zh.html'],
@@ -42,10 +42,14 @@ export default defineNuxtConfig({
     voiceAgentAllowedOrigins: process.env.VOICE_AGENT_ALLOWED_ORIGINS,
   },
 
-  css: ['~/assets/css/custom.css'],
+  srcDir: '.',
+
+  css: ['~/assets/css/tailwind.css', '~/assets/css/custom.css'],
+
+  postcss: { plugins: { tailwindcss: {}, autoprefixer: {} } },
 
   modules: [
-    'nuxt-icon',
+    '@nuxt/icon',
     '@nuxt/image',
     // Only include fonts module in development to avoid network errors during build
     ...(process.env.NODE_ENV === 'production' ? [] : ['@nuxt/fonts']),
@@ -53,12 +57,9 @@ export default defineNuxtConfig({
     '@vueuse/nuxt',
     '@nuxtjs/robots',
     '@nuxtjs/sitemap',
-    'nuxt-og-image',
     '@nuxt/content',
     '@nuxtjs/color-mode',
-    '@nuxtjs/tailwindcss',
     '@formkit/auto-animate',
-    '@stefanobartoletti/nuxt-social-share',
     '@nuxtjs/i18n',
   ],
 
@@ -138,13 +139,13 @@ export default defineNuxtConfig({
     ...Object.fromEntries(
       Object.entries(legacyArticleUrls).map(([path, to]) => [
         path,
-        { redirect: { to, statusCode: 301 }, prerender: false },
+        { redirect: { to, status: 301 }, prerender: false },
       ]),
     ),
-    '/drum': { redirect: { to: '/videos', statusCode: 301 }, prerender: false },
-    '/zh/drum': { redirect: { to: '/zh/videos', statusCode: 301 }, prerender: false },
-    '/start': { redirect: { to: '/about', statusCode: 301 }, prerender: false },
-    '/zh/start': { redirect: { to: '/zh/about', statusCode: 301 }, prerender: false },
+    '/drum': { redirect: { to: '/videos', status: 301 }, prerender: false },
+    '/zh/drum': { redirect: { to: '/zh/videos', status: 301 }, prerender: false },
+    '/start': { redirect: { to: '/about', status: 301 }, prerender: false },
+    '/zh/start': { redirect: { to: '/zh/about', status: 301 }, prerender: false },
     '/': { prerender: true },
     '/zh': { prerender: true },
     '/signal': { prerender: true },
@@ -161,14 +162,9 @@ export default defineNuxtConfig({
     'nitro:config'(nitroConfig) {
       nitroConfig.routeRules = {
         ...nitroConfig.routeRules,
-        '/sitemap.xml': { redirect: { to: '/sitemap_index.xml', statusCode: 301 }, prerender: false },
+        '/sitemap.xml': { redirect: { to: '/sitemap_index.xml', status: 301 }, prerender: false },
       }
     },
-  },
-
-  ogImage: {
-    // Disable OG image generation during build
-    skipGeneration: process.env.NODE_ENV === 'production',
   },
 
   colorMode: {

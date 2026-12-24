@@ -10,7 +10,7 @@ const { data } = await useBuildProjects()
 const project = computed(() =>
   data.value?.[locale.value === 'zh' ? 'zh' : 'en'].find((item) => item.slug === 'aaron-skills'),
 )
-if (!project.value) throw createError({ statusCode: 404, statusMessage: 'Project not found' })
+if (!project.value) throw createError({ status: 404, statusText: 'Project not found' })
 
 const skills = {
   Shape: 'feature-blueprint',

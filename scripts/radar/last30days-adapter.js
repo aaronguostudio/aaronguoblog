@@ -53,7 +53,7 @@ export function parseLast30DaysJson(stdout) {
   try {
     return JSON.parse(stdout)
   } catch (error) {
-    throw new Error(`last30days emitted invalid JSON: ${error.message}`)
+    throw new Error(`last30days emitted invalid JSON: ${error.message}`, { cause: error })
   }
 }
 

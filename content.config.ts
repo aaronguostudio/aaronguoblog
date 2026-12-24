@@ -1,7 +1,7 @@
 import { defineCollection, defineContentConfig, z } from '@nuxt/content'
-import { asRobotsCollection } from '@nuxtjs/robots/content'
-import { asSitemapCollection } from '@nuxtjs/sitemap/content'
-import { asOgImageCollection } from 'nuxt-og-image/content'
+
+// Read by the pages for social previews, so it stays a top-level field.
+const articleSchema = z.object({ ogImage: z.string().optional() })
 
 const noteSchema = z.object({
   date: z.string(),
@@ -56,97 +56,30 @@ const learnConceptSchema = z.object({
 
 export default defineContentConfig({
   collections: {
-    content: defineCollection({
-      ...asRobotsCollection({
-        type: 'page',
-        source: '**/*.md',
-      }),
-      ...asSitemapCollection({
-        type: 'page',
-        source: '**/*.md',
-      }),
-      ...asOgImageCollection({
-        type: 'page',
-        source: '**/*.md',
-      }),
+    content: defineCollection({ type: 'page', source: '**/*.md', schema: articleSchema }),
+    en: defineCollection({ type: 'page', source: 'blogs/en/*.md', schema: articleSchema }),
+    zh: defineCollection({ type: 'page', source: 'blogs/zh/*.md', schema: articleSchema }),
+    projectsEn: defineCollection({ type: 'page', source: 'projects/en/*.md' }),
+    projectsZh: defineCollection({ type: 'page', source: 'projects/zh/*.md' }),
+    notesEn: defineCollection({
+      type: 'page',
+      source: { include: 'notes/en/*.md', prefix: '/notes' },
+      schema: noteSchema,
     }),
-    en: defineCollection({
-      ...asRobotsCollection({
-        type: 'page',
-        source: 'blogs/en/*.md',
-      }),
-      ...asSitemapCollection({
-        type: 'page',
-        source: 'blogs/en/*.md',
-      }),
-      ...asOgImageCollection({
-        type: 'page',
-        source: 'blogs/en/*.md',
-      }),
+    notesZh: defineCollection({
+      type: 'page',
+      source: { include: 'notes/zh/*.md', prefix: '/zh/notes' },
+      schema: noteSchema,
     }),
-    zh: defineCollection({
-      ...asRobotsCollection({
-        type: 'page',
-        source: 'blogs/zh/*.md',
-      }),
-      ...asSitemapCollection({
-        type: 'page',
-        source: 'blogs/zh/*.md',
-      }),
-      ...asOgImageCollection({
-        type: 'page',
-        source: 'blogs/zh/*.md',
-      }),
+    learnEn: defineCollection({
+      type: 'page',
+      source: { include: 'learn/en/*.md', prefix: '/learn' },
+      schema: learnConceptSchema,
     }),
-    projectsEn: defineCollection({
-      source: 'projects/en/*.md',
+    learnZh: defineCollection({
+      type: 'page',
+      source: { include: 'learn/zh/*.md', prefix: '/zh/learn' },
+      schema: learnConceptSchema,
     }),
-    projectsZh: defineCollection({
-      source: 'projects/zh/*.md',
-    }),
-    notesEn: defineCollection(
-      asRobotsCollection(
-        asSitemapCollection(
-          asOgImageCollection({
-            type: 'page',
-            source: { include: 'notes/en/*.md', prefix: '/notes' },
-            schema: noteSchema,
-          }),
-        ),
-      ),
-    ),
-    notesZh: defineCollection(
-      asRobotsCollection(
-        asSitemapCollection(
-          asOgImageCollection({
-            type: 'page',
-            source: { include: 'notes/zh/*.md', prefix: '/zh/notes' },
-            schema: noteSchema,
-          }),
-        ),
-      ),
-    ),
-    learnEn: defineCollection(
-      asRobotsCollection(
-        asSitemapCollection(
-          asOgImageCollection({
-            type: 'page',
-            source: { include: 'learn/en/*.md', prefix: '/learn' },
-            schema: learnConceptSchema,
-          }),
-        ),
-      ),
-    ),
-    learnZh: defineCollection(
-      asRobotsCollection(
-        asSitemapCollection(
-          asOgImageCollection({
-            type: 'page',
-            source: { include: 'learn/zh/*.md', prefix: '/zh/learn' },
-            schema: learnConceptSchema,
-          }),
-        ),
-      ),
-    ),
   },
 })
