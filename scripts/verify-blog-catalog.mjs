@@ -1,5 +1,6 @@
 import { readdirSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
+import { blogTagKeys } from '../utils/blog-topics.ts'
 
 const root = process.cwd()
 const archivePage = readFileSync(join(root, 'pages', 'blogs', 'index.vue'), 'utf8')
@@ -45,6 +46,24 @@ if (queryLimit < englishPosts.length) {
 const archiveQuery = 'queryCollection(blogCollection).select(...BLOG_LIST_FIELDS).limit(BLOG_ARCHIVE_QUERY_LIMIT).all()'
 if (!archivePage.includes('blogCollectionFor(locale.value)') || !archivePage.includes(archiveQuery)) {
   throw new Error(`Blog archive must query the reader's collection with ${archiveQuery}.`)
+}
+
+// Shared topics drive "Keep reading". Missing ones weaken the suggestions but never block a post.
+function topicsOf(locale, name) {
+  const source = readFileSync(join(root, 'content', 'blogs', locale, name), 'utf8')
+  const list = /^tags:\s*\[(.*)\]\s*$/m.exec(source)?.[1] || ''
+  const tags = [...list.matchAll(/'([^']*)'|"([^"]*)"|([^,'"]+)/g)]
+    .map(([, single, double, bare]) => (single ?? double ?? bare).trim())
+  return [...blogTagKeys(tags).topics].sort()
+}
+
+for (const name of englishPosts) {
+  const [english, chinese] = locales.map((locale) => topicsOf(locale, name))
+  if (!english.length || !chinese.length) {
+    console.warn(`Warning: ${name} has no shared topic in its tags; see utils/blog-topics.ts.`)
+  } else if (english.join() !== chinese.join()) {
+    console.warn(`Warning: ${name} has different topics in English (${english}) and Chinese (${chinese}).`)
+  }
 }
 
 console.log(
