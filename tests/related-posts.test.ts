@@ -37,4 +37,46 @@ describe('pickRelatedPosts', () => {
     expect(blogPageUrl('/blogs/en/qwen4-macbook', 'en')).toBe('/blogs/qwen4-macbook')
     expect(pickRelatedPosts(posts, '/blogs/en/post-1', 'en', 1)[0].path).toBe('/blogs/post-6')
   })
+
+  const tagged = (n: number, date: string, tags: string[], category = 'ai-native-systems') => {
+    const base = post(n, date, [category])
+    return { ...base, meta: { ...base.meta, tags } }
+  }
+  const titles = (items: ReturnType<typeof tagged>[], n: number, limit = 3) =>
+    pickRelatedPosts(items, `/blogs/en/post-${n}`, 'en', limit).map((item) => item.title)
+
+  it('puts an older post on the same topic ahead of newer same-category posts', () => {
+    const items = [
+      tagged(1, '2025-01-01', ['Cryptography'], 'business-strategy'),
+      tagged(2, '2026-01-01', ['AI coding']),
+      tagged(3, '2026-02-01', ['AI coding']),
+      tagged(4, '2026-03-01', ['Cryptography']),
+    ]
+    expect(titles(items, 4)).toEqual(['Post 1', 'Post 3', 'Post 2'])
+  })
+
+  it('counts a rare shared topic above a common one, and a topic above a name', () => {
+    const items = [
+      tagged(1, '2026-01-01', ['Local AI']),
+      tagged(2, '2026-01-02', ['Codex']),
+      tagged(3, '2026-01-03', ['AI agents']),
+      tagged(4, '2026-01-04', ['AI agents']),
+      tagged(5, '2026-01-05', ['AI agents', 'Local AI', 'Codex']),
+    ]
+    expect(titles(items, 5, 4)).toEqual(['Post 1', 'Post 4', 'Post 3', 'Post 2'])
+  })
+
+  it('keeps every tagged post reachable from some other post', () => {
+    const items = Array.from({ length: 12 }, (_, i) =>
+      tagged(i + 1, `2026-01-${String(i + 1).padStart(2, '0')}`, ['AI agents']),
+    )
+    const linked = new Set(items.flatMap((_, i) => titles(items, i + 1)))
+    expect(linked.size).toBe(items.length)
+    for (let n = 1; n <= items.length; n++) {
+      const own = titles(items, n)
+      expect(own).toHaveLength(3)
+      expect(new Set(own).size).toBe(3)
+      expect(own).not.toContain(`Post ${n}`)
+    }
+  })
 })
