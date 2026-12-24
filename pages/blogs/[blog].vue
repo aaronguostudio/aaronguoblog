@@ -218,7 +218,11 @@ useArticleJsonLd(() => {
         :read-minutes="readMinutes"
         :youtube="data.youtube"
         :audio="data.audio"
-      />
+      >
+        <aside class="wr-rail">
+          <BlogToc :links="articles?.body?.toc?.links" />
+        </aside>
+      </BlogHeader>
 
       <div class="wr-article-grid">
         <div class="wr-article-main">
@@ -254,10 +258,6 @@ useArticleJsonLd(() => {
             </template>
           </section>
         </div>
-
-        <aside class="wr-rail">
-          <BlogToc :links="articles?.body?.toc?.links" />
-        </aside>
       </div>
     </article>
   </main>

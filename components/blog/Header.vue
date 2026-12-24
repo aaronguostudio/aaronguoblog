@@ -4,8 +4,9 @@ import { toIsoDate } from '~/utils/date'
 import { essayDate } from '~/utils/writing'
 
 // The top of an essay: a margin column with the date, topic, reading time and the
-// video and audio links, beside the title and cover. On phones the margin
-// column folds into a line above the title and a line of links below it.
+// video and audio links, beside the title and cover. The default slot sits under those links
+// and holds the table of contents, which stays in view beside the whole essay. On phones the
+// margin column folds into a line above the title and a line of links below it.
 const { locale, t } = useI18n()
 const localePath = useLocalePath()
 
@@ -88,6 +89,7 @@ const phrases = computed(() => (props.titlePhrases.length ? props.titlePhrases :
         <span v-if="readTime">{{ readTime }}</span>
       </p>
       <BlogMediaLinks :youtube="youtube" :audio="audio" />
+      <slot />
     </div>
 
     <h1 class="wr-head-title" :class="{ 'is-phrased': phrases.length > 1 }">
@@ -103,7 +105,7 @@ const phrases = computed(() => (props.titlePhrases.length ? props.titlePhrases :
       :src="image"
       :alt="alt"
       class="wr-cover"
-      sizes="xs:100vw md:816px"
+      sizes="xs:100vw md:768px"
       loading="eager"
       fetchpriority="high"
       preload

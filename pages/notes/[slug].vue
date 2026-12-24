@@ -36,7 +36,7 @@ const noteSeoDescription = computed(() => note.value?.seo?.description || noteDe
 const noteDate = computed(() => note.value?.date || '')
 const noteTopics = computed(() => note.value?.topics || [])
 const socialImage = computed(() => note.value?.socialImage || note.value?.image || '/social/aaron-guo-midnight-v1.jpg')
-// Notes use the essay template: the margin column, the 42rem measure, the same end.
+// Notes use the essay template: the margin column, the shared measure, the same end.
 const readMinutes = computed(() => readingMinutes(bodyText(note.value?.body)))
 const { data: titlePhrases } = await useAsyncData(
   `builder-note-title-${normalizedRoutePath.value}`,
