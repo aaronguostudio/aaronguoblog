@@ -61,11 +61,6 @@ useSectionSeo(
   '/portfolio/reel/getaway-social.jpg',
 )
 
-// YouTube's smaller stills. The 640px one is letterboxed to 4:3, which the 16:9 crop hides;
-// Shorts use a tall crop, so they keep the full-size still.
-const stillSrcset = (id: string) =>
-  `https://i.ytimg.com/vi_webp/${id}/mqdefault.webp 320w, https://i.ytimg.com/vi_webp/${id}/sddefault.webp 640w`
-
 const chunkSize = 6
 const activeChannelId = ref(channels[0].id)
 const activeFormat = ref<VideoFormat>('videos')
@@ -340,15 +335,15 @@ useHead(() => {
                 class="video-release group block"
               >
                 <div class="video-still relative overflow-hidden rounded-md bg-muted">
-                  <img
+                  <!-- Served from this site: some networks and browser extensions block i.ytimg.com. -->
+                  <NuxtImg
                     :src="video.thumbnail"
-                    :srcset="currentFormat === 'videos' ? stillSrcset(video.id) : undefined"
-                    sizes="(max-width: 430px) 90vw, (max-width: 760px) 45vw, 350px"
                     alt=""
                     loading="lazy"
                     decoding="async"
-                    :width="currentFormat === 'shorts' ? 72 : 160"
-                    :height="currentFormat === 'shorts' ? 128 : 90"
+                    width="768"
+                    height="432"
+                    densities="1x"
                     class="h-full w-full object-cover"
                   />
                   <span
