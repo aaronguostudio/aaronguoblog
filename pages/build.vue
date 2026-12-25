@@ -76,6 +76,11 @@ function coverFitClass(project: BuildProject) {
   return project.mediaAspect === 'wide' ? 'build-cover-banner' : 'folio-project-cutout'
 }
 
+// A square cutout fills only the height of its frame.
+function coverSizes(project: BuildProject) {
+  return coverFitClass(project) === 'folio-project-cutout' ? '380px' : '427:90vw 768:600px'
+}
+
 function phoneShots(project: BuildProject) {
   return project.appStore && (project.screenshots?.length ?? 0) > 1
     ? (project.screenshots ?? []).slice(0, 3)
@@ -164,8 +169,10 @@ useSectionSeo(
                 :aria-label="t('build.openPreview', { project: imageLabel(project, shotIndex) })"
                 @click="openLightbox(screenshot, imageLabel(project, shotIndex))"
               >
-                <img
+                <NuxtImg
                   :src="screenshot"
+                  densities="1x 2x"
+                  fit="inside"
                   alt=""
                   width="150"
                   height="325"
@@ -183,8 +190,10 @@ useSectionSeo(
               class="build-project-media build-cover"
               :class="index < LEAD_COUNT ? 'build-cover--lead' : 'build-cover--card'"
             >
-              <img
+              <NuxtImg
                 :src="coverImage(project)"
+                :sizes="coverSizes(project)"
+                fit="inside"
                 :alt="internalPath(project) ? '' : coverAlt(project)"
                 :class="coverFitClass(project)"
                 width="1200"
@@ -196,9 +205,10 @@ useSectionSeo(
             </component>
 
             <div class="build-project-copy">
-              <img
+              <NuxtImg
                 v-if="index < LEAD_COUNT && project.logo"
                 :src="project.logo"
+                densities="1x 2x"
                 alt=""
                 class="build-icon"
                 width="48"

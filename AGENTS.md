@@ -20,3 +20,12 @@ Production must come only from a Git-triggered deployment of committed `main`.
 Never use local production deploys, promotion or alias swaps. Verify Git/main/
 expected-commit provenance and the actual domain before claiming a release.
 Implementation or local testing does not itself authorize publication.
+
+## Images
+
+Never make a visitor's browser load an image straight from YouTube
+(`i.ytimg.com`): where it is blocked, the page shows broken covers. Use `NuxtImg`,
+which resizes the image and serves it from this site. Use it for content images in
+`public/` too, with `sizes` or `densities` that match the size on the page.
+Animated images, videos' own files and the small source pictures in the Signal radar are exceptions.
+`tests/image-delivery.test.ts` checks this.

@@ -169,7 +169,7 @@ export default defineNuxtConfig({
     format: ['webp'],
     quality: 80,
     // Vercel serves only widths listed here and rounds up; the defaults start at 640.
-    screens: { thumb: 160, small: 320 },
+    screens: { thumb: 160, small: 320, card: 480 },
     // YouTube stills are resized and served from this site.
     domains: ['i.ytimg.com'],
     // YouTube's own two-hour lifetime would mean resizing every still again on most visits.

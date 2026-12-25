@@ -66,9 +66,11 @@ const playbooksData = computed(() => {
     </header>
     <div v-if="playbooksData.length" class="playbook-list">
       <NuxtLink v-for="playbook in playbooksData" :key="playbook.path" :to="playbook.path">
-        <img
+        <NuxtImg
           v-if="playbook.image"
           :src="playbook.image"
+          densities="1x 2x"
+          fit="inside"
           alt=""
           loading="lazy"
           width="240"
