@@ -1,0 +1,67 @@
+{
+  "cover": "editorial",
+  "date": "2026-12-24",
+  "headline": {
+    "en": "Just the second chime, half a second later",
+    "zh": "第二声铃，晚半秒"
+  },
+  "intro": {
+    "en": "Picture a bakery’s Christmas Eve ad. The first chime rings just as the window lights up. The second lands right on “six” in “We close at six.” The owner loves the first one.",
+    "zh": "想象一条面包店的平安夜短片。橱窗的灯一亮，第一声铃刚好响起。旁白说“今天六点打烊”，第二声铃正好和“六”撞在了一起。店主特别喜欢第一声。"
+  },
+  "items": [
+    {
+      "id": "p_47c8b3394061b9a3",
+      "title": {
+        "en": "What’s in the soundtrack?",
+        "zh": "听听这一镜里有几种声音"
+      },
+      "note": {
+        "en": "In OpenAI’s animation preview, the sound study for The Manta Express lists station echoes, fish calls and wing strokes separately. Artists can try sounds with prompts and fine-tune them by hand. I’d borrow that idea and let the owner hear the bells alone. The preview uses a Voyager model with limited access.",
+        "zh": "OpenAI 的动画预览里有一段《The Manta Express》。车站里的回声、鱼叫声、拍翅声，一样一样列了出来。创作者可以用提示词试音效，再动手细调。我想借这个办法，让店主单听铃声。这次展示用的 Voyager 模型只向部分机构开放。"
+      },
+      "evidence": "https://openai.com/index/animating-worlds",
+      "discovery": "https://openai.com/index/animating-worlds"
+    },
+    {
+      "id": "p_b37816112f406033",
+      "title": {
+        "en": "The exception in a repeating bass line",
+        "zh": "同一句低音，有一处要照旧"
+      },
+      "note": {
+        "en": "A producer in a Codex GitHub discussion described shifting a rest in a repeating bass phrase and keeping the old timing where the kick drum dropped out. MIDI stores notes and their timing, so a musician can keep that exception. On December 24, the producer reported that Codex declined to compose new MIDI parts. The report leaves open how widespread that behavior was.",
+        "zh": "一位制作人在 Codex 的 GitHub 讨论里写道，一句低音在曲子里反复出现。他挪了休止符，唯独在底鼓停下来的那一段保留了原来的节奏。MIDI 记着每个音符在什么时候响，方便他保留这个例外。12 月 24 日，他说 Codex 拒绝帮他写新的 MIDI 声部。影响范围还不清楚。"
+      },
+      "evidence": "https://github.com/openai/codex/issues/70477",
+      "discovery": "https://github.com/openai/codex/issues/70477"
+    },
+    {
+      "id": "p_c061f56dae5cd320",
+      "title": {
+        "en": "How small an edit can you make?",
+        "zh": "换一种乐器，和只动一声铃"
+      },
+      "note": {
+        "en": "Google’s December 15 introduction to Lyria 4 shows how to rework a section or replace an instrument. Near the end, Google flags a limitation that matters here. Tiny edits in a busy mix are still difficult. Even if the bells have a track to themselves, the owner wants to change just one strike.",
+        "zh": "Google 在 12 月 15 日介绍 Lyria 4 时，演示了怎么选中一段音乐重做，或单独替换一种乐器。文末提到一个难点，好几种声音叠在一起时，只改极短的一小段还不够稳。店主的要求甚至比换乐器更细，两声铃里只动一声。"
+      },
+      "evidence": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "discovery": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
+    }
+  ],
+  "signal": {
+    "claim": {
+      "en": "I’d pay for an AI editor that can take a note like “I missed the closing time” and find the exact sound to change. Once it’s selected, I can move it myself.",
+      "zh": "店主说“打烊时间没听清”，AI 能帮我找到跟人声撞在一起的那一下，我愿意为这一步付钱。选中以后，往后挪半秒，我自己就能做。"
+    },
+    "reasoning": {
+      "en": "“Could you turn the music down a bit? I missed the closing time.” That might be the whole note from the owner. I could lower the music in seconds. I’d also make that first chime quieter, the one the owner just told me was perfect.\n\nI made a five-second audio test with a synthetic voice saying “We close at six.” I used the same chime twice. The first rang half a second in. The second started at three seconds, right on “six.”\n\nI kept the voice separate and gave each chime its own start time. I used FFmpeg to move the second one to 3.5 seconds. I checked the audio sample by sample. The voice and the first chime stayed identical. When I tried shifting the entire bell track, the first chime went with it. In the ad, the window would light up half a second before the sound.\n\nI could make out “six” in both versions. I also knew the answer before I pressed play.\n\nOn a five-second clip, I’d just drag the sound myself. Where I’d want AI is at the end of a day cutting holiday ads for a dozen stores. A dozen notes come in. I’d like to click the baker’s message, jump to the line about closing time and hear it once with just that chime muted. If the words are still hard to catch, I can stop fiddling with the bells.\n\nWhen I hand over the ad, I’d keep the project file with each chime still selectable. And I have a harder test for the next AI editing demo I see. Can it pick out that second chime if all I give it is the finished mix?",
+      "zh": "店主的消息可能只有一句“音乐能小点儿吗？我没听清几点关门。”把整段音乐调小当然快。可他刚夸过的那声铃，也跟着轻了。\n\n我做了个五秒钟的声音小样。合成旁白说的是“We close at six”。同一声铃放了两遍，第一声在开头半秒，第二声在第 3 秒，和 six 同时响。\n\n旁白单独存着，两声铃各有自己的起点。我用音频工具 FFmpeg 把第二声挪到第 3.5 秒。逐个采样点比过，旁白和第一声铃都原封不动。我又试着把整条铃声轨往后拖，第一声也跟着走了。放回面包店的短片里，就是橱窗已经亮了，铃还没响。\n\n两版我都听得出 six。可我还没按播放，就知道答案了。\n\n剪五秒钟的小片子，我伸手拖一下就行。换成一天给十几家店剪节日广告，傍晚陆续收到十几条改稿意见，我就想请 AI 帮忙了。点开店主的留言，直接跳到报打烊时间的那一句，先把同时响起的铃声单独关掉，听一遍。要是还听不清，就不用再跟铃声较劲了。\n\n所以交片时，我会把能单独选中每一声铃的工程文件也留下。下次有人给我演示 AI 剪辑，我会再出一道难题。只给他一份已经混好的成片，他还能单独挑出第二声铃吗？"
+    },
+    "nextCheck": {
+      "en": "I’d split fresh listeners into two groups. Each person hears one version once on a phone, then tells me when the bakery closes. If the original does just as well, I’d keep it. I’d also have editors take turns finding sounds with and without AI on comparable batches of notes. I’d only pay if they saved time after checking the edits and fixing mistakes.",
+      "zh": "我会找两组没看过广告的人，每人用手机只听一版，听一遍就问面包店几点关门。要是两组答对的比例一样，我就留原版。再让剪辑师拿两批类似的改稿意见，轮流用 AI 找声音和自己找，把核对、改错的时间也算进去。要是没省下时间，这笔钱我就不花了。"
+    }
+  }
+}
