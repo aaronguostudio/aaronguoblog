@@ -33,8 +33,9 @@ useSectionSeo(
         class="about-stage"
         :aria-labelledby="'about-' + stage.key + '-title'"
       >
-        <img
+        <NuxtImg
           :src="stage.image"
+          sizes="370px"
           :alt="t('about.stages.' + stage.key + '.imageAlt')"
           width="1350"
           height="900"

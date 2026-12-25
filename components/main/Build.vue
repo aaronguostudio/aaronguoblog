@@ -55,8 +55,10 @@ function previewProject(event: PointerEvent, project: BuildProject) {
         @pointerleave="previewing = null"
       >
         <div class="folio-project-art">
-          <img
+          <NuxtImg
             :src="project.portfolioCover"
+            :sizes="project.mediaFit === 'contain' ? '200px' : '350px'"
+            fit="inside"
             :class="{ 'folio-project-cutout': project.mediaFit === 'contain' }"
             :alt="project.portfolioCoverAlt || ''"
             width="1120"
@@ -67,7 +69,6 @@ function previewProject(event: PointerEvent, project: BuildProject) {
           <video
             v-if="previewing === project.slug && project.portfolioClip"
             :src="project.portfolioClip"
-            :poster="project.portfolioCover"
             autoplay
             :muted="!sound"
             playsinline

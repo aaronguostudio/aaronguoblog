@@ -64,9 +64,10 @@ useHead(() => ({
           <a :href="project.github">GitHub <span aria-hidden="true">↗</span></a>
         </div>
       </div>
-      <img
+      <NuxtImg
         class="skills-workshop folio-project-cutout"
         :src="project.portfolioCover"
+        sizes="427:90vw 768:590px"
         :alt="project.portfolioCoverAlt"
         width="960"
         height="960"
@@ -92,8 +93,9 @@ useHead(() => ({
 
       <aside>
         <a class="skills-example" :href="project.demo + '#example-blog'">
-          <img
+          <NuxtImg
             src="/projects/aaron-skills/builder-notes.webp"
+            sizes="370px"
             alt=""
             width="600"
             height="416"

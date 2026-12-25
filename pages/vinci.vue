@@ -74,8 +74,9 @@ useHead(() => ({
             <p class="folio-deck">{{ t('vinciCase.description') }}</p>
             <p class="folio-meta mt-5">{{ t('vinciCase.status') }}</p>
           </div>
-          <img
+          <NuxtImg
             src="/portfolio/vinci.webp"
+            sizes="427:90vw 768:590px"
             alt=""
             class="vinci-portrait"
             width="1120"
@@ -98,8 +99,9 @@ useHead(() => ({
               rel="noopener noreferrer"
             >
               <span class="vinci-frame">
-                <img
+                <NuxtImg
                   :src="`${assetPath}/${screen.file}`"
+                  :sizes="screen.key === 'workspace' ? '427:90vw 768:768px' : '370px'"
                   :alt="t(`vinciCase.screens.${screen.key}.alt`)"
                   :width="screen.width"
                   :height="screen.height"
@@ -141,8 +143,9 @@ useHead(() => ({
             target="_blank"
             rel="noopener noreferrer"
           >
-            <img
+            <NuxtImg
               :src="`${assetPath}/run-consent.webp`"
+              sizes="427:90vw 768:640px"
               :alt="t('vinciCase.reviewImageAlt')"
               width="1292"
               height="1004"
@@ -164,8 +167,9 @@ useHead(() => ({
               target="_blank"
               rel="noopener noreferrer"
             >
-              <img
+              <NuxtImg
                 :src="`${assetPath}/run-result.webp`"
+                sizes="427:90vw 768:768px"
                 :alt="t('vinciCase.resultImageAlt')"
                 width="1836"
                 height="482"

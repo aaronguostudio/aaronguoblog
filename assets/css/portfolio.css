@@ -36,7 +36,7 @@
   --folio-track-h2: -0.015em;
   --folio-track-card: -0.01em;
   --folio-track-meta: 0.01em;
-  --folio-grain: url('/portfolio/grain.png');
+  --folio-grain: url('/portfolio/grain.webp');
   --folio-intro-light: radial-gradient(ellipse at 16% 0%, #fff 12%, #f7f7f7 100%);
   --folio-width: 69rem;
   --folio-gutter: clamp(1.35rem, 5vw, 4rem);
