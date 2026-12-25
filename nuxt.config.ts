@@ -170,8 +170,10 @@ export default defineNuxtConfig({
     quality: 80,
     // Vercel serves only widths listed here and rounds up; the defaults start at 640.
     screens: { thumb: 160, small: 320 },
-    // The Videos banner resizes YouTube's full-size still.
+    // YouTube stills are resized and served from this site.
     domains: ['i.ytimg.com'],
+    // YouTube's own two-hour lifetime would mean resizing every still again on most visits.
+    vercel: { minimumCacheTTL: 60 * 60 * 24 * 7 },
   },
 
   content: {

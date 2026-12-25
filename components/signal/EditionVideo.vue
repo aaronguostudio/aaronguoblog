@@ -25,11 +25,12 @@ const playerUrl = computed(() => {
       allowfullscreen
     />
     <button v-else type="button" :aria-label="t('signal.playBrief')" @click="$emit('play')">
-      <img
+      <NuxtImg
         :src="'https://i.ytimg.com/vi/' + videoId + '/maxresdefault.jpg'"
         alt=""
         width="1280"
         height="720"
+        sizes="427:90vw 768:768px"
         loading="lazy"
       />
       <span class="play-button" aria-hidden="true">

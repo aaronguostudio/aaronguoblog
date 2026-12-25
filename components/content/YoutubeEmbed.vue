@@ -31,13 +31,10 @@ const embedUrl = computed(
   () => `https://www.youtube-nocookie.com/embed/${props.videoId}?autoplay=1&rel=0`,
 )
 
-// Older uploads have no full-size thumbnail; YouTube then answers with a 120px placeholder.
+// Older uploads have no full-size thumbnail; the image optimizer then answers with a 404.
 function useSmallerThumbnail() {
   const fallback = `https://i.ytimg.com/vi/${props.videoId}/hqdefault.jpg`
   if (thumbnail.value !== fallback) thumbnail.value = fallback
-}
-function checkThumbnail(event: Event) {
-  if ((event.target as HTMLImageElement).naturalWidth <= 120) useSmallerThumbnail()
 }
 
 async function play() {
@@ -60,12 +57,12 @@ async function play() {
         referrerpolicy="strict-origin-when-cross-origin"
       />
       <button v-else type="button" class="wr-video-play" :aria-label="copy.play" @click="play">
-        <img
+        <NuxtImg
           :src="thumbnail"
+          sizes="427:90vw 768:768px"
           alt=""
           loading="lazy"
           decoding="async"
-          @load="checkThumbnail"
           @error="useSmallerThumbnail"
         />
         <span class="wr-video-shade" aria-hidden="true" />
