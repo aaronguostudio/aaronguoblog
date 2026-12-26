@@ -1,0 +1,67 @@
+{
+  "cover": "editorial",
+  "date": "2026-12-25",
+  "headline": {
+    "en": "First place 80 times. Who wrote the questions?",
+    "zh": "80 次都排第一，谁出的题？"
+  },
+  "intro": {
+    "en": "After a rewrite of the product description, TMOO’s video tool took first place in 80 out of 80 AI recommendations. The developer wanted to reach people who’d never edited a video. So who was asking on their behalf?",
+    "zh": "开发者 TMOO 想知道，没剪过视频的人请 AI 推荐工具，自家产品能排第几。介绍一改，连测 80 次，次次第一。TMOO 觉得好得有点过头了。"
+  },
+  "items": [
+    {
+      "id": "p_491715788eadf2ca",
+      "title": {
+        "en": "The sales pitch hiding in the question",
+        "zh": "题目里藏着自家产品的卖点"
+      },
+      "note": {
+        "en": "TMOO asked AI to rank six project descriptions. Claude Code helped rewrite one and also drafted questions that played to its strengths. In a follow-up, Claude got just a sketch of the intended audience and wrote 30 questions. Two models answered each one. They picked TMOO’s tool 15 times in 60 decisions. No actual customers wrote the questions.",
+        "zh": "TMOO 把六份开源工具的说明交给 AI 排序。帮忙改介绍的 Claude Code 也出了题，题目里恰好有自家产品擅长的功能。复测时，TMOO 只给了 Claude 一份目标人群简介，让它另出一组题。两个模型各答 30 题，合计选中这款工具 15 次。两轮题目都由 AI 代拟。"
+      },
+      "evidence": "https://zenn.dev/tmoow/articles/4f2112a60219d0",
+      "discovery": "https://zenn.dev/tmoow/articles/4f2112a60219d0"
+    },
+    {
+      "id": "p_05233766f3208219",
+      "title": {
+        "en": "What carries over into a fresh search?",
+        "zh": "新开对话，搜索还记得什么？"
+      },
+      "note": {
+        "en": "OpenAI explains how ChatGPT turns a request into search queries. Earlier messages, location and enabled Memory can influence what it looks up. For a cleaner check, try Temporary Chat and choose Unpersonalized if offered. Location can still matter. The guide gives no guarantee that a customer will see your results.",
+        "zh": "OpenAI 解释了 ChatGPT 怎么把一句话变成搜索词。上文、位置和已开启的记忆都可能影响它搜什么。想少带点自己的偏好，可以开临时聊天，有选项时再选“Unpersonalized”。即便这样，你和顾客也可能看到不同的结果。"
+      },
+      "evidence": "https://help.openai.com/en/articles/20001763-chatgpt-search-recommendation-ranking-and-personalization",
+      "discovery": "https://help.openai.com/en/articles/20001763-chatgpt-search-recommendation-ranking-and-personalization"
+    },
+    {
+      "id": "p_ecb7a51eefb974ff",
+      "title": {
+        "en": "The first frame that wouldn’t render",
+        "zh": "照着说明做，第一帧就卡住了"
+      },
+      "note": {
+        "en": "In a separate test of Cinetic Studio, matsu followed the installation instructions and hit an error on the first frame. The log shows a missing graphics library. After adding it, matsu exported two sample clips, five and four seconds long. That’s one setup. It shows exactly where I’d look when someone tries a recommendation.",
+        "zh": "开发者 matsu 试的是另一款工具 Cinetic Studio。照说明装完软件，连一帧图都没画出来。翻开运行日志，能看到他补装了缺少的图形库，随后顺利导出五秒和四秒的两个样片。这个例子让我知道该去哪里找新手卡住的原因，至于有多常见，一台机器说明不了。"
+      },
+      "evidence": "https://zenn.dev/matsushima_a/articles/day-085-cinetic-studio-agent-video",
+      "discovery": "https://zenn.dev/matsushima_a/articles/day-085-cinetic-studio-agent-video"
+    }
+  ],
+  "signal": {
+    "claim": {
+      "en": "If I made a video tool for beginners, I’d track one number. Out of every 100 people who asked AI for help, how many followed its recommendation and used my tool to finish a video they could post? I’d trade a few first-place finishes to bring that number up.",
+      "zh": "如果我做的是给新手用的视频工具，我会盯着一个数。每 100 个向 AI 问办法的人里，有几个跟着推荐，用我的工具做出了第一条能发的视频？只要这个数涨了，少拿几次第一也值得。"
+    },
+    "reasoning": {
+      "en": "Picture a florist whose last delivery van leaves in half an hour. “I’ve got photos of six bouquets I still need to sell. How do I turn them into a quick video? All I have with me is my phone.”\n\nI took that question to the first step in TMOO’s getting-started guide. You need a computer with a coding assistant such as Claude Code or Codex that can run commands. If you already have one set up, the assistant can take it from there. Our florist can stop reading at “computer.”\n\nWho wrote the questions behind those 80 wins? Claude Code, the same assistant that helped rewrite the product description. One of its imagined beginners wanted diagrams, captions and a distinctive look for a channel. Those happen to be strengths of the tool. The florist is watching the clock. Neither has edited a video before.\n\nFor one set of follow-up questions, TMOO told Claude only that the audience had never edited video and wanted to explain something on YouTube. The tool got picked 15 times in 60 trials. The models also got the full descriptions instead of shortened ones, and they could say none of the tools fit. That makes it hard to tell how much of the gap came from the questions alone.\n\nI’d spend more time on the 28 times Claude Sonnet passed over the tool in that set. In 19 of those decisions, it pointed to another tool’s free web or app option. That’s the model’s explanation. My first question for a real customer would be, “What device did you have with you?”\n\nThe original test also skipped a step. All six descriptions were already on the table. When the florist searches on her own, will AI even find you? OpenAI says earlier messages in a ChatGPT conversation can influence the words it searches for.\n\nAnd how far is it from finding a tool to finishing a video? I read the log from a developer named matsu who tried a different tool, Cinetic Studio. The first frame failed because a graphics library was missing. Once matsu installed it, both sample clips rendered. Watch the clips alone and you’d never see the step where a beginner might need a hand.\n\nIf this were my product, tomorrow I’d put “Requires a computer and an AI coding assistant” next to “No editing experience needed.” Then I’d ask a few new customers to put their own question to AI, with no shortlist. I’d see if the tool came up. If it did, I’d sit beside them and watch how far they got.\n\nIf the florist gets stuck at the first step, there’s still time to help her find a way to do it on her phone.",
+      "zh": "想象一家花店，最后一趟送花的车半小时后出发。店主问：“还剩六束花没卖掉，照片都拍好了。手边只有手机，怎么赶紧做条视频发出去？”\n\n我带着这句话，翻到 TMOO 那款工具的“开始使用”。第一步就要有台电脑，上面得有能执行命令的 AI 编程助手，比如 Claude Code 或 Codex。装好助手，接下来不少事都可以交给它。花店老板读到“电脑”就可以停了。\n\n那 80 次第一，题是谁出的？正是帮 TMOO 改产品介绍的 Claude Code。它笔下的一位新手想用图解和字幕做出自己频道的风格，正好说中了这款工具的长处。花店老板惦记的是车几点走。两个人都没剪过视频。\n\n后来，TMOO 只告诉出题的 AI，这群人没剪过视频，想上 YouTube 讲清楚一件事。用这组题测了 60 次，自家工具入选 15 次。复测还把原来截短的说明补全了，也允许 AI 回答“哪个都不合适”。光看分数，算不出换题有多大影响。\n\n我更想看落选的理由。在这组题里，Claude Sonnet 有 28 次没选 TMOO 的工具。其中 19 次，它提到了别家有免费的网页版或应用。这是模型给的解释。换成真人，我想问一句：“你当时手边有什么设备？”\n\n最初的测试还跳过了一步。那六份说明早就摆在 AI 面前。花店老板自己去搜，AI 会不会找到你？按 OpenAI 的说明，连你之前和 ChatGPT 聊过什么，都可能影响它拿哪些词去搜。\n\n就算搜到了，离做出视频还有多远？我翻了开发者 matsu 试用另一款工具 Cinetic Studio 的日志。第一帧图就报错，电脑里少了一个图形库。补上以后，两条样片都顺利导出了。只看最后的作品，很容易漏掉新手可能需要人搭把手的那一步。\n\n如果是我的产品，明天我会把“需要电脑和 AI 编程助手”挪到“不会剪辑也能用”旁边。再请几位新顾客照自己的说法问 AI，不给候选名单。先看它提不提我的产品。提到了，就坐在顾客旁边，看他们能不能把视频发出去。\n\n花店老板要是卡在第一步，趁车还没开，我还能帮她找个手机上能用的办法。"
+    },
+    "nextCheck": {
+      "en": "I’d split people asking for the first time into two groups at random. One would see the original description, the other the version with the requirements up front. I’d count everyone who asked, including people who walked away. If the new wording just sends people away sooner and no more of them finish a video, I’d put my effort into a phone prototype.",
+      "zh": "我会把第一次来问的人随机分成两组，分别给他们看原来的介绍和把设备要求提前的版本。两组都从开口问的人算起，中途离开的也算。如果新介绍只让人走得更早，没让更多人做完第一条视频，我会把精力花在试做一个手机版上。"
+    }
+  }
+}
