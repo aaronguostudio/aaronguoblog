@@ -294,6 +294,11 @@
     "image": "https://opengraph.githubassets.com/bac1bd902f6329f88ffc4ec25e379d9210f9c177ddfdbc885021096cbe338d77/duzhenxun/pop-agent",
     "checked_at": 1795726953055
   },
+  "n_10f1a0bf5879217a": {
+    "url": "https://news.ycombinator.com/item?id=51053043",
+    "image": null,
+    "checked_at": 1798306490453
+  },
   "n_10f701649ddc87f1": {
     "url": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
     "image": null,
@@ -433,6 +438,11 @@
     "url": "https://thequantuminsider.com/2026/11/26/stanford-physicist-uses-ai-to-tackle-quantum-gravity-problem/",
     "image": "https://thequantuminsider.com/wp-content/uploads/2026/11/Black-Hole-Shadow-Causal-Diamonds-1.png",
     "checked_at": 1795833323886
+  },
+  "n_189b9df350b9654a": {
+    "url": "https://twitter.com/elonmusk/status/2136508265571721228",
+    "image": null,
+    "checked_at": 1798306490453
   },
   "n_18e547b64e3d0da3": {
     "url": "https://arxiv.org/abs/2612.37602v1",
@@ -583,6 +593,11 @@
     "url": "https://www.youtube.com/watch?v=S01Brt-Svdw",
     "image": null,
     "checked_at": 1796092178910
+  },
+  "n_21148c0ef6eb0a55": {
+    "url": "https://www.ithome.com/1/047/920.htm",
+    "image": null,
+    "checked_at": 1798306490453
   },
   "n_211fbe8009a45ecd": {
     "url": "https://huggingface.co/blog/harness-adapters-at-scale",
@@ -769,6 +784,11 @@
     "image": null,
     "checked_at": 1796178635324
   },
+  "n_2a8327019bf9a378": {
+    "url": "https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3",
+    "image": "https://substackcdn.com/image/fetch/$s_!lG8P!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb26314e6-b42e-4170-bb28-c3ef7ad81855_3000x1500.png",
+    "checked_at": 1798306490453
+  },
   "n_2a99f168595cd5f3": {
     "url": "https://www.technologyreview.com/2026/11/25/1149836/data-centers-gas-power-plants/",
     "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/261124_RichlandParishDataCenter.jpg?resize=1200,600",
@@ -898,6 +918,11 @@
     "url": "https://arxiv.org/abs/2612.39625v1",
     "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
     "checked_at": 1798159193978
+  },
+  "n_324d29ff2f86e8c3": {
+    "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+    "image": "https://bair.berkeley.edu/static/blog/hardening-intelligence/card.jpg",
+    "checked_at": 1798306490453
   },
   "n_3257990fdf8c5f79": {
     "url": "https://9to5mac.com/2026/11/30/cyber-monday-airpods-pro-3-for-149-selling-out-quickly-airpods-max-more/",
@@ -1203,6 +1228,11 @@
     "url": "https://9to5google.com/2026/11/27/all-xreal-glasses-black-friday-sale-2026/",
     "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/11/xreal-one-pro-vs-xreal-one-pro-plus-01-1.jpg?quality=82&strip=all&resize=1200,628",
     "checked_at": 1795790013139
+  },
+  "n_3f272813ccaa9484": {
+    "url": "https://www.ithome.com/1/047/903.htm",
+    "image": null,
+    "checked_at": 1798306490453
   },
   "n_3f51ff3d7e4659c7": {
     "url": "https://www.bilibili.com/video/av117680610871877",
@@ -1834,6 +1864,11 @@
     "image": "https://blog.github.com/media/changelog/automations-cron-trigger-and-more-in-copilot-for-jetbrains/header.png",
     "checked_at": 1798159193978
   },
+  "n_5fe2d67dd6504b6d": {
+    "url": "https://www.bilibili.com/video/av117836924062211",
+    "image": null,
+    "checked_at": 1798306490453
+  },
   "n_60e7dd75a350a2fe": {
     "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
     "image": "https://techcrunch.com/wp-content/uploads/2026/11/2.-Dubai-future-week-2026-.jpg?resize=1200,675",
@@ -1853,6 +1888,11 @@
     "url": "https://arxiv.org/abs/2612.39090v1",
     "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
     "checked_at": 1798159193978
+  },
+  "n_626851729fc4423d": {
+    "url": "https://www.ithome.com/1/047/967.htm",
+    "image": null,
+    "checked_at": 1798306490453
   },
   "n_62b3e935cc192d77": {
     "url": "https://github.com/SWE-agent/mini-swe-agent",
@@ -2884,6 +2924,11 @@
     "image": null,
     "checked_at": 1798245017554
   },
+  "n_9eec6c1e1365fa1b": {
+    "url": "https://qiita.com/ace2in5the6hole8/items/7015fc7132eed8b43444",
+    "image": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkYwJTJGNjEwODU4JTJGcHJvZmlsZS1pbWFnZXMlMkYxNzk4MTE2NDI3P2l4bGliPXJiLTQuMS4xJmFyPTElM0ExJmZpdD1jcm9wJm1hc2s9ZWxsaXBzZSZiZz1GRkZGRkYmZm09cG5nMzImcz0wNTIyMDgwYjZjNzk3ZTNkZDE0MTk2NjU0ZGU4NDg2NQ%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D6fc9dbfe53d58c89228bb1a27b1da3f5?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9T2xsYW1hJUUzJTgxJUE3TXVzZS1HbGltbWVyJTIwMzBCJUUzJTgyJTkyJUU2JUI4JUFDJUUzJTgyJThCJUUzJTgxJUE4JUUzJTgxJThEJUUzJTgwJTgxdG9rZW5zJTJGcyVFMyU4MSVBMCVFMyU4MSU5MSVFMyU4MSVBNyVFMyU4MSVBRiVFOCVCNiVCMyVFMyU4MiU4QSVFMyU4MSVBQSVFMyU4MSU4QiVFMyU4MSVBMyVFMyU4MSU5RiZ0eHQtYWxpZ249bGVmdCUyQ3RvcCZ0eHQtY29sb3I9JTIzM0EzQzNDJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTU2JnR4dC1wYWQ9MCZzPTE0NDM2MTU1MzFkNjk0MDQ1MDhiMWQ1OWUwY2NlNjQ5&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBhY2UyaW41dGhlNmhvbGU4JnR4dC1jb2xvcj0lMjMzQTNDM0MmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9N2Y0NzVkMjEzY2U4MzI5YzhlZDk1ZGQyMTQxMDJlNjY&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=56bbf87781fd42614f9fec7d13e37111",
+    "checked_at": 1798306490453
+  },
   "n_9f2b81be416076f1": {
     "url": "https://9to5google.com/2026/11/27/like-clockwork-the-pixel-11-is-a-way-better-buy-after-a-few-months-video/",
     "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/09/Pixel-11-design-6.jpg?quality=82&strip=all&resize=1200,628",
@@ -3033,6 +3078,11 @@
     "url": "https://simonwillison.net/2026/Nov/27/datasette-mcp/",
     "image": null,
     "checked_at": 1795833323886
+  },
+  "n_a69dc25c1eee2533": {
+    "url": "https://www.foxnews.com/world/iran-vows-destroy-us-artificial-intelligence-infrastructure-war-resumes",
+    "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/Hossein-Mohebbi.jpg",
+    "checked_at": 1798306490453
   },
   "n_a6f0225d25bd6295": {
     "url": "https://www.ithome.com/1/035/971.htm",
@@ -3909,6 +3959,11 @@
     "image": "https://9to5mac.com/wp-content/uploads/sites/6/2024/03/epic-app-store.jpg?quality=82&strip=all&resize=1200,628",
     "checked_at": 1795726953055
   },
+  "n_d5b41db9209a6d96": {
+    "url": "https://eugeneyan.com/writing/2026-review",
+    "image": "https://eugeneyan.com/assets/og_image/2026-review.jpg",
+    "checked_at": 1798306490453
+  },
   "n_d664b5a459f3111e": {
     "url": "https://github.com/mjmirza/app-store-compliance",
     "image": "https://opengraph.githubassets.com/2e2b675b72cffd443f29a6017164a504b4f47a4aaeff9bc861dc94753d39b432/mjmirza/app-store-compliance",
@@ -3949,6 +4004,11 @@
     "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
     "checked_at": 1798219858800
   },
+  "n_d7a12fe7d65c6653": {
+    "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+    "image": null,
+    "checked_at": 1798306490453
+  },
   "n_d8034ac44c358999": {
     "url": "https://www.ithome.com/1/036/497.htm",
     "image": null,
@@ -3958,6 +4018,11 @@
     "url": "https://arxiv.org/abs/2611.34703v1",
     "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
     "checked_at": 1796049098470
+  },
+  "n_d88fd52e5b95bfd8": {
+    "url": "https://twitter.com/Ansleysgarden/status/2135831753877016946",
+    "image": null,
+    "checked_at": 1798306490453
   },
   "n_d8d6777ecf090783": {
     "url": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
@@ -4044,6 +4109,11 @@
     "image": "https://techcrunch.com/wp-content/uploads/2026/12/Maven-sensor-on-dog-.png?w=1140",
     "checked_at": 1798159193978
   },
+  "n_dd8a7e0f914109ec": {
+    "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+    "image": null,
+    "checked_at": 1798306490453
+  },
   "n_de332f513811920a": {
     "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
     "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2304067595.jpg?resize=1200,800",
@@ -4078,6 +4148,11 @@
     "url": "https://9to5mac.com/2026/12/23/iphone-diary-setting-the-duo-aside-to-see-how-much-i-miss-it/",
     "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Setting-the-iPhone-Duo-aside-to-see-how-much-I-miss-it.jpg?quality=82&strip=all&resize=1200,628",
     "checked_at": 1798159193978
+  },
+  "n_e051cdaf1ee9cd00": {
+    "url": "https://www.ithome.com/1/047/896.htm",
+    "image": null,
+    "checked_at": 1798306490453
   },
   "n_e06f5204c3ed91bb": {
     "url": "https://github.com/daedlock/hyperbox",
@@ -4564,6 +4639,11 @@
     "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iA5v6wDk3RLE/v3/500x-1.webp",
     "checked_at": 1798159193978
   },
+  "n_fae94858bf6d8a15": {
+    "url": "https://www.ithome.com/1/047/968.htm",
+    "image": null,
+    "checked_at": 1798306490453
+  },
   "n_fb0e9705d50d0cd2": {
     "url": "https://www.ithome.com/1/036/042.htm",
     "image": null,
@@ -4598,6 +4678,11 @@
     "url": "https://arxiv.org/abs/2611.40972",
     "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
     "checked_at": 1796135710477
+  },
+  "n_fd1532bd72bed68c": {
+    "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+    "image": "https://cdn.sanity.io/images/6vfeftx9/articles/8b221d9b841918cda4f74bb6df8fa6a1eae530c6-1254x1254.png?w=1200&auto=format",
+    "checked_at": 1798306490453
   },
   "n_fd59603d89785028": {
     "url": "https://www.youtube.com/watch?v=mX7wHNnsghs",
@@ -4799,6 +4884,11 @@
     "image": "https://pbs.twimg.com/profile_images/2093715898204884992/goERjC9G_400x400.jpg",
     "checked_at": 1795726953055
   },
+  "p_16fc53a67e13b8a2": {
+    "url": "https://ytimesy.com/blog/bash-only",
+    "image": "https://ytimesy.com/blog/bash-only/banner.jpg",
+    "checked_at": 1798306490453
+  },
   "p_1719902a9f4f7ed9": {
     "url": "https://x.com/elonmusk/status/2124042864891982292",
     "image": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_400x400.jpg",
@@ -4939,6 +5029,11 @@
     "image": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRmF2YXRhcnMuZ2l0aHVidXNlcmNvbnRlbnQuY29tJTJGdSUyRjE4MTYyMDk4NCUzRnYlM0Q0P2l4bGliPXJiLTQuMS4xJmFyPTElM0ExJmZpdD1jcm9wJm1hc2s9ZWxsaXBzZSZiZz1GRkZGRkYmZm09cG5nMzImcz0yZWI3NTkwZGMyMTA2ZTUwMjZlZDc5MzdhMzkxY2ZjMQ%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D53e00cabd7cb2878f50f17280ca21e81?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUU4JTg0JUIxR1BVJUUzJTgxJTk0JUUzJTgyJThBJUU2JThBJUJDJUUzJTgxJTk3JUVGJUJDJTgxJUU0JUJFJTlEJUU1JUFEJTk4JUUzJTgxJUJCJUUzJTgxJUJDJUUzJTgyJUJDJUUzJTgzJUFEJUUzJTgxJUFFUHVyZSUyMFJ1c3QlRTMlODElQTdDUFUlRTMlODIlQUQlRTMlODMlQTMlRTMlODMlODMlRTMlODIlQjclRTMlODMlQTUlRTUlQUUlOEMlRTclQjUlOTAlRTUlOUUlOEJMTE0lRTMlODAlOENMYUxhJUUzJTgwJThEJUUzJTgyJTkyJUU0JUJEJTlDJUUzJTgxJUEzJUUzJTgxJTlGJUU4JUE5JUIxJnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9YmFmMGE3NDU0YWRhZDg3OTQxYTY1MzU3NmJiY2FmOWU&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBrY2pzYSZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPTc2MWIxYzA2MzUxZTI5NTExMTc1ODc1ZTQ0NmI4ZWNl&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=193885239fd0f49e57bf2e3b30467ce4",
     "checked_at": 1798159193978
   },
+  "p_3a81f9cabab3ca4b": {
+    "url": "https://qiita.com/fukukei23/items/7124e24775db1873f9fb",
+    "image": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnNlY3VyZS5ncmF2YXRhci5jb20lMkZhdmF0YXIlMkY1ZjQ2OWNhMDE5NjIyOTU4MTY0NzA3ODg2MjU3ODg1ZD9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9MDBlNTBjZjg2NzA0YWYzOTU4YzUyZWE0NDAyYjVkZDg%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3Db0fb7b518cbe6fd4515b7a3f5b82a516?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9QW50aHJvcGljJUUzJTgxJUFFJUU1JUJEJUEyJUU1JUJDJThGJUU2JUE0JTlDJUU4JUE4JUJDJUU4JUE4JTgwJUU4JUFBJTlFUmF0dGxlJUUzJTgyJTkyQUklRTMlODElQTglRTUlQUUlOUYlRTMlODMlOTMlRTMlODMlQUIlRTMlODMlODklRTMlODElOTclRTMlODElQTYlRTMlODAlODElRTclOUQlQTElRTclOUMlQTAlRTMlODIlQjklRTMlODIlQjMlRTMlODIlQTIlRTglQTglODglRTclQUUlOTclRTMlODIlOTIlRTYlOTUlQjAlRTUlQUQlQTYlRTclOUElODQlRTMlODElQUIlRTglQTglQkMlRTYlOTglOEUlRTMlODElOTclRTMlODElOUYlRTglQTklQjEmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz0wZjk3NmUyMjlkYTZiNWE4YWY3ZTM1YWI2NTQ0NmY0NA&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBmdWt1a2VpMjMmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz1mZjI4OTNiOTM5OTRjYzYzYjBhYWQzNmU1ZGJhOGVlNQ&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=1d51505924d4859ad24829652889c14e",
+    "checked_at": 1798306490453
+  },
   "p_3aeade938fbaf241": {
     "url": "https://openai.com/index/introducing-gpt-live-1-2/",
     "image": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill",
@@ -5078,6 +5173,11 @@
     "url": "https://x.com/OpenAI/status/2123856316187975756",
     "image": "https://pbs.twimg.com/amplify_video_thumb/2123855630335430656/img/4tCLd3eyj5V-Vrdz?format=webp&name=large",
     "checked_at": 1795726953055
+  },
+  "p_4f2ac1f041582053": {
+    "url": "https://news.ycombinator.com/item?id=51050528",
+    "image": null,
+    "checked_at": 1798306490453
   },
   "p_502dfa41f4b36050": {
     "url": "https://www.ithome.com/1/047/776.htm",
@@ -5629,6 +5729,11 @@
     "image": "https://pbs.twimg.com/profile_images/1957484507730518016/JKtDNrOH_400x400.jpg",
     "checked_at": 1795726953055
   },
+  "p_c11b8e35daa38f88": {
+    "url": "https://huggingface.co/Amazon-FAR/Ora-BF16",
+    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Amazon-FAR/Ora-BF16.png",
+    "checked_at": 1798306490453
+  },
   "p_c3123823f58b2dad": {
     "url": "https://schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
     "image": null,
@@ -5678,6 +5783,11 @@
     "url": "https://x.com/OpenBMB%EF%BC%88%E9%9D%A2%E5%A3%81%E6%99%BA%E8%83%BD%20/%20OpenBMB%EF%BC%89/status/2128481966773452987",
     "image": null,
     "checked_at": 1796308050022
+  },
+  "p_c95cdd6caf15e292": {
+    "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+    "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/Ya4d5kYsj4Epxo4W9/wi6fwxcaesoicoug6tot",
+    "checked_at": 1798306490453
   },
   "p_ca7efd0c9bb94d77": {
     "url": "https://prismml.com/news/bonsai-2-5-27b",
@@ -5873,6 +5983,11 @@
     "url": "https://github.com/ShinMegamiBoson/lookatmyquant",
     "image": "https://opengraph.githubassets.com/dc764afd9776b2179b4660e4efbd79fdccdf34585c3ae6174819bbc28a04c2af/ShinMegamiBoson/lookatmyquant",
     "checked_at": 1795726953055
+  },
+  "p_f1b881dc7b806896": {
+    "url": "https://github.com/Motionsites-AI/cinematic-scroll",
+    "image": "https://opengraph.githubassets.com/584761128e4273dc0a11362753d5ab795ced3d3194e0869cfd8fb8187e70d0ae/Motionsites-AI/cinematic-scroll",
+    "checked_at": 1798306490453
   },
   "p_f3aa9260f1094b37": {
     "url": "https://openai.com/index/searching-for-distant-planets-with-astra/",
