@@ -2,9 +2,9 @@
   "version": 2,
   "producer": "grokbot",
   "date": "2026-12-25",
-  "generatedAt": "2026-12-25T14:20:35.000Z",
+  "generatedAt": "2026-12-26T00:15:22.000Z",
   "latestRun": {
-    "completedAt": "2026-12-25T14:20:35.000Z"
+    "completedAt": "2026-12-26T00:15:22.000Z"
   },
   "topics": [
     {
@@ -41,15 +41,15 @@
   "stats": [
     {
       "source": "Zenn",
-      "count": 13
+      "count": 15
+    },
+    {
+      "source": "IT之家",
+      "count": 12
     },
     {
       "source": "TechCrunch",
       "count": 12
-    },
-    {
-      "source": "IT之家",
-      "count": 11
     },
     {
       "source": "arXiv",
@@ -57,6 +57,10 @@
     },
     {
       "source": "Qiita",
+      "count": 10
+    },
+    {
+      "source": "GitHub",
       "count": 10
     },
     {
@@ -80,10 +84,6 @@
       "count": 9
     },
     {
-      "source": "GitHub",
-      "count": 9
-    },
-    {
       "source": "Simon Willison",
       "count": 8
     },
@@ -104,14 +104,6 @@
       "count": 8
     },
     {
-      "source": "arXiv cs.AI",
-      "count": 8
-    },
-    {
-      "source": "9to5Google",
-      "count": 8
-    },
-    {
       "source": "Wired",
       "count": 8
     },
@@ -124,19 +116,23 @@
       "count": 8
     },
     {
+      "source": "arXiv cs.AI",
+      "count": 7
+    },
+    {
+      "source": "9to5Google",
+      "count": 7
+    },
+    {
       "source": "Latent Space",
-      "count": 7
-    },
-    {
-      "source": "Bloomberg",
-      "count": 7
-    },
-    {
-      "source": "YouTube · OpenAI",
-      "count": 7
+      "count": 6
     },
     {
       "source": "CNBC",
+      "count": 6
+    },
+    {
+      "source": "Bloomberg",
       "count": 6
     },
     {
@@ -144,11 +140,7 @@
       "count": 6
     },
     {
-      "source": "GitHub Changelog",
-      "count": 5
-    },
-    {
-      "source": "Financial Times",
+      "source": "arXiv cs.CL",
       "count": 5
     },
     {
@@ -156,27 +148,27 @@
       "count": 5
     },
     {
-      "source": "arXiv cs.CL",
-      "count": 4
+      "source": "GitHub Changelog",
+      "count": 3
     },
     {
       "source": "Cloudflare blog",
       "count": 3
     },
     {
-      "source": "Google Research",
+      "source": "Financial Times",
       "count": 3
     },
     {
-      "source": "Ars Technica",
-      "count": 3
+      "source": "YouTube · Matthew Berman",
+      "count": 2
     },
     {
       "source": "GitHub releases ollama/ollama",
       "count": 2
     },
     {
-      "source": "Lobsters",
+      "source": "YouTube · OpenAI",
       "count": 2
     },
     {
@@ -184,11 +176,7 @@
       "count": 2
     },
     {
-      "source": "Meta Newsroom",
-      "count": 2
-    },
-    {
-      "source": "Google AI (The Keyword)",
+      "source": "Ars Technica",
       "count": 2
     },
     {
@@ -196,7 +184,23 @@
       "count": 2
     },
     {
+      "source": "X",
+      "count": 1
+    },
+    {
+      "source": "Freenet",
+      "count": 1
+    },
+    {
+      "source": "Inference Cooperative",
+      "count": 1
+    },
+    {
       "source": "X (@wufang40615703)",
+      "count": 1
+    },
+    {
+      "source": "OpenAI Help Center",
       "count": 1
     },
     {
@@ -304,10 +308,6 @@
       "count": 1
     },
     {
-      "source": "YouTube · Matthew Berman",
-      "count": 1
-    },
-    {
       "source": "Space.com",
       "count": 1
     },
@@ -328,7 +328,15 @@
       "count": 1
     },
     {
+      "source": "Google Research",
+      "count": 1
+    },
+    {
       "source": "Mistral AI",
+      "count": 1
+    },
+    {
+      "source": "Lobsters",
       "count": 1
     },
     {
@@ -352,7 +360,15 @@
       "count": 1
     },
     {
+      "source": "Meta Newsroom",
+      "count": 1
+    },
+    {
       "source": "Hugging Face Blog",
+      "count": 1
+    },
+    {
+      "source": "Google AI (The Keyword)",
       "count": 1
     },
     {
@@ -478,6 +494,444 @@
   ],
   "items": [
     {
+      "id": "n_f2761f6d6b51d128",
+      "title": {
+        "en": "使わないと決めた AI の開発の道具を、形を変えて使い直した。組織の API キーのエージェントを新人のように段階で育て、画面4つを2.44ドル・手直し0回で書いた2026年11月【連載 第6部①】",
+        "zh": "使わないと決めた AI の開発の道具を、形を変えて使い直した。組織の API キーのエージェントを新人のように段階で育て、画面4つを2.44ドル・手直し0回で書いた2026年11月【連載 第6部①】",
+        "original": "使わないと決めた AI の開発の道具を、形を変えて使い直した。組織の API キーのエージェントを新人のように段階で育て、画面4つを2.44ドル・手直し0回で書いた2026年11月【連載 第6部①】"
+      },
+      "lang": "ja",
+      "url": "https://qiita.com/BrainCommunity/items/2b000a899df4f00f9b4e",
+      "source": "Qiita",
+      "topic": "coding-agents",
+      "published_at": "2026-12-26T00:05:04.000Z",
+      "image": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY0NTA1NTEwJTJGNTBjZjM3M2UxNTI1MDg2NTU0NDUzODBjNWZlYTRkNmQwMWM2Yzg1ZSUyRnhfbGFyZ2UucG5nJTNGMTc5MDA4MTgwMz9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9NDdhNjJjOTE3MjdiYWY0NzYyYjYyNmRlNzFkZWZkMmI%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3Daf64b36110be2d3c1328c1cde9a9d26c?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUU0JUJEJUJGJUUzJTgyJThGJUUzJTgxJUFBJUUzJTgxJTg0JUUzJTgxJUE4JUU2JUIxJUJBJUUzJTgyJTgxJUUzJTgxJTlGJTIwQUklMjAlRTMlODElQUUlRTklOTYlOEIlRTclOTklQkElRTMlODElQUUlRTklODElOTMlRTUlODUlQjclRTMlODIlOTIlRTMlODAlODElRTUlQkQlQTIlRTMlODIlOTIlRTUlQTQlODklRTMlODElODglRTMlODElQTYlRTQlQkQlQkYlRTMlODElODQlRTclOUIlQjQlRTMlODElOTclRTMlODElOUYlRTMlODAlODIlRTclQjUlODQlRTclQjklOTQlRTMlODElQUUlMjBBUEklMjAlRTMlODIlQUQlRTMlODMlQkMlRTMlODElQUUlRTMlODIlQTglRTMlODMlQkMlRTMlODIlQjglRTMlODIlQTclRTMlODMlQjMlRTMlODMlODglRTMlODIlOTIlRTYlOTYlQjAlRTQlQkElQkElRTMlODElQUUlRTMlODIlODglRTMlODElODYlRTIlODAlQTYmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz1kYTFjY2ZmZDI4ODA0MTcyNzY0MTI1NWNkNGFkZDQ1ZA&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBCcmFpbkNvbW11bml0eSZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPTViOTRmNDZkYjhhNjM0Yzg2MWVhMmQyMTk0YjEzOTA5&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=ab478700218eca1708479de8c7fb04a9"
+    },
+    {
+      "id": "p_502dfa41f4b36050",
+      "title": {
+        "en": "Cerebras Systems Inc. (NASDAQ: CBRS) IPO Investors: Class Action Lawsuit Filed",
+        "zh": "Cerebras Systems Inc. (NASDAQ: CBRS) IPO Investors: Class Action Lawsuit Filed",
+        "original": "Cerebras Systems Inc. (NASDAQ: CBRS) IPO Investors: Class Action Lawsuit Filed"
+      },
+      "lang": "en",
+      "url": "https://www.ithome.com/1/047/776.htm",
+      "source": "IT之家",
+      "topic": "general",
+      "published_at": "2026-12-25T23:54:37.000Z"
+    },
+    {
+      "id": "n_22a0887d32fb09ae",
+      "title": {
+        "en": "【書評】『読んでつなげる GitHub Copilot』は GH-300 対策にも組織導入にもおすすめの一冊",
+        "zh": "【書評】『読んでつなげる GitHub Copilot』は GH-300 対策にも組織導入にもおすすめの一冊",
+        "original": "【書評】『読んでつなげる GitHub Copilot』は GH-300 対策にも組織導入にもおすすめの一冊"
+      },
+      "lang": "ja",
+      "url": "https://qiita.com/Takashi_Masumori/items/cb3ec6577b4b533857c5",
+      "source": "Qiita",
+      "topic": "coding-agents",
+      "published_at": "2026-12-25T23:47:19.000Z",
+      "image": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkYzMDc0NTExJTJGYTMyMGQ2ZDIyODhkM2Y2OGI5YWJmOTI0ZGM4Y2M1MTk0YjI3ODk3YyUyRnhfbGFyZ2UucG5nJTNGMTc5MzMxNDg3OD9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9MWZhMzU4OGM4MWI4ZTc3MmM1NmUyYjBhMTZiYjRiYjY%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D42f4fa281b8238eb334fb206cff24688?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUUzJTgwJTkwJUU2JTlCJUI4JUU4JUE5JTk1JUUzJTgwJTkxJUUzJTgwJThFJUU4JUFBJUFEJUUzJTgyJTkzJUUzJTgxJUE3JUUzJTgxJUE0JUUzJTgxJUFBJUUzJTgxJTkyJUUzJTgyJThCJTIwR2l0SHViJTIwQ29waWxvdCVFMyU4MCU4RiVFMyU4MSVBRiUyMEdILTMwMCUyMCVFNSVBRiVCRSVFNyVBRCU5NiVFMyU4MSVBQiVFMyU4MiU4MiVFNyVCNSU4NCVFNyVCOSU5NCVFNSVCMCU4RSVFNSU4NSVBNSVFMyU4MSVBQiVFMyU4MiU4MiVFMyU4MSU4QSVFMyU4MSU5OSVFMyU4MSU5OSVFMyU4MiU4MSVFMyU4MSVBRSVFNCVCOCU4MCVFNSU4NiU4QSZ0eHQtYWxpZ249bGVmdCUyQ3RvcCZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTU2JnR4dC1wYWQ9MCZzPTQxMTI2YzUwMzM2NjY0MmQzMGY3OWFlZjY0MjI2MTZh&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBUYWthc2hpX01hc3Vtb3JpJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9N2JkMTY4YzUyOWRlOGVkYjM2ZjE1MGM1MGQzYjc1MDI&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=8768069ed7bd36cf67d2e03144f5cb86"
+    },
+    {
+      "id": "p_092c9d192b3ce9ed",
+      "title": {
+        "en": "NVlabs/nanolize: nano-code2video & nano-skill",
+        "zh": "NVlabs/nanolize: nano-code2video & nano-skill",
+        "original": "NVlabs/nanolize: nano-code2video & nano-skill"
+      },
+      "lang": "en",
+      "url": "https://github.com/NVlabs/nanolize",
+      "source": "GitHub",
+      "topic": "general",
+      "published_at": "2026-12-25T23:45:18.000Z",
+      "image": "https://opengraph.githubassets.com/d1c18ba4ef5f5699f8f107a1a839035d5d37f9f0ea25e7945227e0a2704335f6/NVlabs/nanolize"
+    },
+    {
+      "id": "n_2be8401246f163e6",
+      "title": {
+        "en": "IT早报 1226：雷军称小米 10 年内不造摩托车暂无造火箭计划；苹果 iPhone 20 Pro 四曲面盖板曝光；2026 国内十大科技新闻揭晓；柯洁谈 AI 焦虑...",
+        "zh": "IT早报 1226：雷军称小米 10 年内不造摩托车暂无造火箭计划；苹果 iPhone 20 Pro 四曲面盖板曝光；2026 国内十大科技新闻揭晓；柯洁谈 AI 焦虑...",
+        "original": "IT早报 1226：雷军称小米 10 年内不造摩托车暂无造火箭计划；苹果 iPhone 20 Pro 四曲面盖板曝光；2026 国内十大科技新闻揭晓；柯洁谈 AI 焦虑..."
+      },
+      "lang": "zh",
+      "url": "https://www.ithome.com/1/047/773.htm",
+      "source": "IT之家",
+      "topic": "mobile-ai",
+      "published_at": "2026-12-25T23:28:10.000Z"
+    },
+    {
+      "id": "n_c29ce0efef089af1",
+      "title": {
+        "en": "2026 was the year AI pace-quitting became a thing",
+        "zh": "2026 was the year AI pace-quitting became a thing",
+        "original": "2026 was the year AI pace-quitting became a thing"
+      },
+      "lang": "en",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "source": "TechCrunch",
+      "topic": "general",
+      "published_at": "2026-12-25T23:25:29.000Z",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/nick-fewings-GpplHQ-fyvA-unsplash.jpg?resize=1200,800"
+    },
+    {
+      "id": "n_b804f708ef06b420",
+      "title": {
+        "en": "OpenAI AI 额度二次重置最迟北京时间明日 8 时落地",
+        "zh": "OpenAI AI 额度二次重置最迟北京时间明日 8 时落地",
+        "original": "OpenAI AI 额度二次重置最迟北京时间明日 8 时落地"
+      },
+      "lang": "zh",
+      "url": "https://www.ithome.com/1/047/771.htm",
+      "source": "IT之家",
+      "topic": "consumer-ai-apps",
+      "published_at": "2026-12-25T23:24:27.000Z"
+    },
+    {
+      "id": "n_9ecf35facfe957e0",
+      "title": {
+        "en": "马斯克：22 万张 GB300 齐上阵，约 20 天训完 3.6T 循环 Grok AI 模型",
+        "zh": "马斯克：22 万张 GB300 齐上阵，约 20 天训完 3.6T 循环 Grok AI 模型",
+        "original": "马斯克：22 万张 GB300 齐上阵，约 20 天训完 3.6T 循环 Grok AI 模型"
+      },
+      "lang": "zh",
+      "url": "https://www.ithome.com/1/047/767.htm",
+      "source": "IT之家",
+      "topic": "consumer-ai-apps",
+      "published_at": "2026-12-25T22:59:49.000Z"
+    },
+    {
+      "id": "n_f77ea357c538443b",
+      "title": {
+        "en": "AI開発環境42選を分類したら、最多はIDEでもCLIでもなくADEだった",
+        "zh": "AI開発環境42選を分類したら、最多はIDEでもCLIでもなくADEだった",
+        "original": "AI開発環境42選を分類したら、最多はIDEでもCLIでもなくADEだった"
+      },
+      "lang": "ja",
+      "url": "https://zenn.dev/charge0315/articles/ai-dev-environment-42-ade",
+      "source": "Zenn",
+      "topic": "coding-agents",
+      "published_at": "2026-12-25T21:18:43.000Z",
+      "image": "https://res.cloudinary.com/zenn/image/upload/s--qyj1P_M4--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E9%2596%258B%25E7%2599%25BA%25E7%2592%25B0%25E5%25A2%258342%25E9%2581%25B8%25E3%2582%2592%25E5%2588%2586%25E9%25A1%259E%25E3%2581%2597%25E3%2581%259F%25E3%2582%2589%25E3%2580%2581%25E6%259C%2580%25E5%25A4%259A%25E3%2581%25AFIDE%25E3%2581%25A7%25E3%2582%2582CLI%25E3%2581%25A7%25E3%2582%2582%25E3%2581%25AA%25E3%2581%258FADE%25E3%2581%25A0%25E3%2581%25A3%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E5%2585%25AB%25E5%2592%25AB%25E7%2583%258F%25EF%25BC%2588%25E3%2582%2584%25E3%2581%259F%25E3%2581%258C%25E3%2582%2589%25E3%2581%2599%25EF%25BC%2589%25EF%25BD%259C%25E3%2582%2584%25E3%2581%259F%25E3%2583%25A9%25E3%2583%259C%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2M3MTMxZmU5MmMuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+    },
+    {
+      "id": "n_e06f5204c3ed91bb",
+      "title": {
+        "en": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+        "zh": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+        "original": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows"
+      },
+      "lang": "en",
+      "url": "https://github.com/daedlock/hyperbox",
+      "source": "Hacker News",
+      "topic": "general",
+      "published_at": "2026-12-25T20:26:59.000Z",
+      "image": "https://opengraph.githubassets.com/58e3ec99d490b8b200b6915a06797fa10154a8423f224de2208ba68d677f619c/daedlock/hyperbox"
+    },
+    {
+      "id": "p_7b99cc67b758888a",
+      "title": {
+        "en": "APIキー管理なしで30以上の動画・音声モデルを横断するローカル編集ワークフロー（OpenMontage Studio V2）",
+        "zh": "APIキー管理なしで30以上の動画・音声モデルを横断するローカル編集ワークフロー（OpenMontage Studio V2）",
+        "original": "APIキー管理なしで30以上の動画・音声モデルを横断するローカル編集ワークフロー（OpenMontage Studio V2）"
+      },
+      "lang": "ja",
+      "url": "https://zenn.dev/openmontage/articles/3b3b501d2d0dd5",
+      "source": "Zenn",
+      "topic": "consumer-ai-apps",
+      "published_at": "2026-12-25T20:21:16.000Z",
+      "image": "https://res.cloudinary.com/zenn/image/upload/s--OJfBw_9Q--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:API%25E3%2582%25AD%25E3%2583%25BC%25E7%25AE%25A1%25E7%2590%2586%25E3%2581%25AA%25E3%2581%2597%25E3%2581%25A730%25E4%25BB%25A5%25E4%25B8%258A%25E3%2581%25AE%25E5%258B%2595%25E7%2594%25BB%25E3%2583%25BB%25E9%259F%25B3%25E5%25A3%25B0%25E3%2583%25A2%25E3%2583%2587%25E3%2583%25AB%25E3%2582%2592%25E6%25A8%25AA%25E6%2596%25AD%25E3%2581%2599%25E3%2582%258B%25E3%2583%25AD%25E3%2583%25BC%25E3%2582%25AB%25E3%2583%25AB%25E7%25B7%25A8%25E9%259B%2586%25E3%2583%25AF%25E3%2583%25BC%25E3%2582%25AF%25E3%2583%2595%25E3%2583%25AD%25E3%2583%25BC%25EF%25BC%2588OpenMontage%2520Stud...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:OpenMontage%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly96ZW5uLWRldi5naXRodWIuaW8vZGVmYXVsdC1hdmF0YXJzL2Rhcmsvby5wbmc=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+    },
+    {
+      "id": "n_eec94352b5b8c133",
+      "title": {
+        "en": "証明は通った。0を返すミキサーで ── Anthropic の Rattle で契約の穴を18回のビルドで測る",
+        "zh": "証明は通った。0を返すミキサーで ── Anthropic の Rattle で契約の穴を18回のビルドで測る",
+        "original": "証明は通った。0を返すミキサーで ── Anthropic の Rattle で契約の穴を18回のビルドで測る"
+      },
+      "lang": "ja",
+      "url": "https://zenn.dev/ryok/articles/rattle-weak-contract-mutation",
+      "source": "Zenn",
+      "topic": "coding-agents",
+      "published_at": "2026-12-25T20:04:44.000Z",
+      "image": "https://res.cloudinary.com/zenn/image/upload/s--Qfueg_WN--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E8%25A8%25BC%25E6%2598%258E%25E3%2581%25AF%25E9%2580%259A%25E3%2581%25A3%25E3%2581%259F%25E3%2580%25820%25E3%2582%2592%25E8%25BF%2594%25E3%2581%2599%25E3%2583%259F%25E3%2582%25AD%25E3%2582%25B5%25E3%2583%25BC%25E3%2581%25A7%2520%25E2%2594%2580%25E2%2594%2580%2520Anthropic%2520%25E3%2581%25AE%2520Rattle%2520%25E3%2581%25A7%25E5%25A5%2591%25E7%25B4%2584%25E3%2581%25AE%25E7%25A9%25B4%25E3%2582%259218%25E5%259B%259E%25E3%2581%25AE%25E3%2583%2593%25E3%2583%25AB%25E3%2583%2589%25E3%2581%25A7%25E6%25B8%25AC%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:ryok%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzc3MjU0NDY4YzUuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+    },
+    {
+      "id": "n_295063f12f8e4d8b",
+      "title": {
+        "en": "Agent Skillを入れる前に見てほしい、SKILL.mdの怖い書き方4パターン",
+        "zh": "Agent Skillを入れる前に見てほしい、SKILL.mdの怖い書き方4パターン",
+        "original": "Agent Skillを入れる前に見てほしい、SKILL.mdの怖い書き方4パターン"
+      },
+      "lang": "ja",
+      "url": "https://zenn.dev/agenttenken/articles/f8d28211e53425",
+      "source": "Zenn",
+      "topic": "coding-agents",
+      "published_at": "2026-12-25T19:37:55.000Z",
+      "image": "https://res.cloudinary.com/zenn/image/upload/s--tiAzDfY_--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Agent%2520Skill%25E3%2582%2592%25E5%2585%25A5%25E3%2582%258C%25E3%2582%258B%25E5%2589%258D%25E3%2581%25AB%25E8%25A6%258B%25E3%2581%25A6%25E3%2581%25BB%25E3%2581%2597%25E3%2581%2584%25E3%2580%2581SKILL.md%25E3%2581%25AE%25E6%2580%2596%25E3%2581%2584%25E6%259B%25B8%25E3%2581%258D%25E6%2596%25B94%25E3%2583%2591%25E3%2582%25BF%25E3%2583%25BC%25E3%2583%25B3%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2582%25A8%25E3%2583%25BC%25E3%2582%25B8%25E3%2582%25A7%25E3%2583%25B3%25E3%2583%2588%25E7%2582%25B9%25E6%25A4%259C%25E6%2589%2580%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSXV4Z2FfWjZPbHE2UkpERElCTzdNVEg1d2dNNFZDbTZZVFhJSnhnNFNiXzBhN2xBPXMyNTAtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+    },
+    {
+      "id": "p_90d04b1a0b3e5014",
+      "title": {
+        "en": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+        "zh": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+        "original": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails"
+      },
+      "lang": "en",
+      "url": "https://x.com/_sholtodouglas/status/2136543791209455758",
+      "source": "X",
+      "topic": "coding-agents",
+      "published_at": "2026-12-25T19:25:09.000Z"
+    },
+    {
+      "id": "n_fd7b70cb2cba8e7b",
+      "title": {
+        "en": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+        "zh": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+        "original": "Astronauts conduct Christmas Eve spacewalk to repair ISS"
+      },
+      "lang": "en",
+      "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+      "source": "Hacker News",
+      "topic": "general",
+      "published_at": "2026-12-25T18:32:19.000Z"
+    },
+    {
+      "id": "n_3dd20b6678296a1a",
+      "title": {
+        "en": "Pope Leo's Christmas message: 'Wake-up call' needed on AI",
+        "zh": "Pope Leo's Christmas message: 'Wake-up call' needed on AI",
+        "original": "Pope Leo's Christmas message: 'Wake-up call' needed on AI"
+      },
+      "lang": "en",
+      "url": "https://www.cnn.com/2026/12/25/world/pope-leo-christmas-message-ai-intl",
+      "source": "Hacker News",
+      "topic": "general",
+      "published_at": "2026-12-25T18:29:40.000Z"
+    },
+    {
+      "id": "p_eb119aff021b7251",
+      "title": {
+        "en": "Freenet 1.0",
+        "zh": "Freenet 1.0",
+        "original": "Freenet 1.0"
+      },
+      "lang": "en",
+      "url": "https://freenet.org/about/news/freenet-1-0/",
+      "source": "Freenet",
+      "topic": "general",
+      "published_at": "2026-12-25T18:01:56.000Z",
+      "image": "https://freenet.org/images/og-card.png"
+    },
+    {
+      "id": "p_26bc7ea6c1f259e6",
+      "title": {
+        "en": "Claude CodeとCodexが同じosFoundryのノートを記憶に使うと、どれくらい書き込みが衝突するのか",
+        "zh": "Claude CodeとCodexが同じosFoundryのノートを記憶に使うと、どれくらい書き込みが衝突するのか",
+        "original": "Claude CodeとCodexが同じosFoundryのノートを記憶に使うと、どれくらい書き込みが衝突するのか"
+      },
+      "lang": "ja",
+      "url": "https://zenn.dev/bbt/articles/2966740a38c081",
+      "source": "Zenn",
+      "topic": "coding-agents",
+      "published_at": "2026-12-25T17:55:35.000Z",
+      "image": "https://res.cloudinary.com/zenn/image/upload/s--scjuj6j1--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Claude%2520Code%25E3%2581%25A8Codex%25E3%2581%258C%25E5%2590%258C%25E3%2581%2598osFoundry%25E3%2581%25AE%25E3%2583%258E%25E3%2583%25BC%25E3%2583%2588%25E3%2582%2592%25E8%25A8%2598%25E6%2586%25B6%25E3%2581%25AB%25E4%25BD%25BF%25E3%2581%2586%25E3%2581%25A8%25E3%2580%2581%25E3%2581%25A9%25E3%2582%258C%25E3%2581%258F%25E3%2582%2589%25E3%2581%2584%25E6%259B%25B8%25E3%2581%258D%25E8%25BE%25BC%25E3%2581%25BF%25E3%2581%258C%25E8%25A1%259D%25E7%25AA%2581%25E3%2581%2599%25E3%2582%258B%25E3%2581%25AE%25E3%2581%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:BBT%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzJhMTgxYWVhOTkuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+    },
+    {
+      "id": "n_43919d176085cc62",
+      "title": {
+        "en": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
+        "zh": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
+        "original": "Show HN: Rogue – Edit open-weight language models without using a refusal vector"
+      },
+      "lang": "en",
+      "url": "https://github.com/italianconcerto/roguelm",
+      "source": "Hacker News",
+      "topic": "general",
+      "published_at": "2026-12-25T17:48:18.000Z",
+      "image": "https://opengraph.githubassets.com/db644f8f7a5a3fc8ac8c46852324fddc9ecf287dc17273d0f266ddce91af5fbc/italianconcerto/roguelm"
+    },
+    {
+      "id": "n_9148e31342dd00b5",
+      "title": {
+        "en": "How Google builds a data center supply chain AI platform with ADK and MCP",
+        "zh": "How Google builds a data center supply chain AI platform with ADK and MCP",
+        "original": "How Google builds a data center supply chain AI platform with ADK and MCP"
+      },
+      "lang": "en",
+      "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+      "source": "Hacker News",
+      "topic": "general",
+      "published_at": "2026-12-25T17:35:19.000Z",
+      "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/meta_hydrogen_1200x630.2e16d0ba.fill-1200x600.jpg"
+    },
+    {
+      "id": "n_0fd4dcf89f622eb7",
+      "title": {
+        "en": "デジタル庁の「AI駆動開発実践ガイドブック」をじっくり読む 第2回 ― AIに渡せる情報は、日本の法律が物差し",
+        "zh": "デジタル庁の「AI駆動開発実践ガイドブック」をじっくり読む 第2回 ― AIに渡せる情報は、日本の法律が物差し",
+        "original": "デジタル庁の「AI駆動開発実践ガイドブック」をじっくり読む 第2回 ― AIに渡せる情報は、日本の法律が物差し"
+      },
+      "lang": "ja",
+      "url": "https://zenn.dev/rhirahira/articles/digital-agency-ai-dev-guide-02",
+      "source": "Zenn",
+      "topic": "coding-agents",
+      "published_at": "2026-12-25T16:25:08.000Z",
+      "image": "https://res.cloudinary.com/zenn/image/upload/s--XHPmcejb--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2583%2587%25E3%2582%25B8%25E3%2582%25BF%25E3%2583%25AB%25E5%25BA%2581%25E3%2581%25AE%25E3%2580%258CAI%25E9%25A7%2586%25E5%258B%2595%25E9%2596%258B%25E7%2599%25BA%25E5%25AE%259F%25E8%25B7%25B5%25E3%2582%25AC%25E3%2582%25A4%25E3%2583%2589%25E3%2583%2596%25E3%2583%2583%25E3%2582%25AF%25E3%2580%258D%25E3%2582%2592%25E3%2581%2598%25E3%2581%25A3%25E3%2581%258F%25E3%2582%258A%25E8%25AA%25AD%25E3%2582%2580%2520%25E7%25AC%25AC2%25E5%259B%259E%2520%25E2%2580%2595%2520AI%25E3%2581%25AB%25E6%25B8%25A1%25E3%2581%259B%25E3%2582%258B%25E6%2583%2585%25E5%25A0%25B1%25E3%2581%25AF%25E3%2580%2581%25E6%2597%25A5%25E6%259C%25AC%25E3%2581%25AE%25E6%25B3%2595%25E5%25BE%258B%25E3%2581%258C%25E7%2589%25A9%25E5%25B7%25AE%25E3%2581%2597%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2581%25B2%25E3%2582%2589%25E3%2581%25B2%25E3%2582%2589%25E3%2582%258A%25E3%2582%2593%25E3%2582%258A%25E3%2582%2593%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSkZ1bF9uYk9wRWtmMlQwc2pVN1RTYkZkZTBwMGEwRmlRc1pPY0Q3akl2aTBzdlEwST1zMjUwLWM=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+    },
+    {
+      "id": "n_7b550a9586f2112b",
+      "title": {
+        "en": "AI Is an Anti-Tool",
+        "zh": "AI Is an Anti-Tool",
+        "original": "AI Is an Anti-Tool"
+      },
+      "lang": "en",
+      "url": "https://jairajdevadiga.com/ai-is-an-anti-tool/",
+      "source": "Hacker News",
+      "topic": "general",
+      "published_at": "2026-12-25T16:21:01.000Z",
+      "image": "https://images.unsplash.com/reserve/oIpwxeeSPy1cnwYpqJ1w_Dufer%20Collateral%20test.jpg?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDF8fHRvb2x8ZW58MHx8fHwxNzk4MjAwNjgwfDA&ixlib=rb-4.1.0&q=80&w=2000"
+    },
+    {
+      "id": "n_a581f0dcd1ffc3ab",
+      "title": {
+        "en": "The impact of Elon Musk's aid cuts is beginning to emerge",
+        "zh": "The impact of Elon Musk's aid cuts is beginning to emerge",
+        "original": "The impact of Elon Musk's aid cuts is beginning to emerge"
+      },
+      "lang": "en",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/23/elon-musk-usaid-cuts-deaths-accountable",
+      "source": "Hacker News",
+      "topic": "general",
+      "published_at": "2026-12-25T16:14:03.000Z",
+      "image": "https://i.guim.co.uk/img/media/efefb62aadbbb8e1fe93bd5c6ca665538c73877c/320_0_6693_5354/master/6693.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=917115c37afb267009d3ab239c634491"
+    },
+    {
+      "id": "n_bf040d48f2292818",
+      "title": {
+        "en": "Claude Opus 5.6 writes a synthwave demo for threejs, C64, 286 and Atari STE",
+        "zh": "Claude Opus 5.6 writes a synthwave demo for threejs, C64, 286 and Atari STE",
+        "original": "Claude Opus 5.6 writes a synthwave demo for threejs, C64, 286 and Atari STE"
+      },
+      "lang": "en",
+      "url": "https://www.szymkowiak.fr/blog/synthwave-c64-threejs_en/",
+      "source": "Hacker News",
+      "topic": "general",
+      "published_at": "2026-12-25T16:13:28.000Z",
+      "image": "https://www.szymkowiak.fr/og.png"
+    },
+    {
+      "id": "n_bad47743d1e4d732",
+      "title": {
+        "en": "Who Is Local AI Really For?",
+        "zh": "Who Is Local AI Really For?",
+        "original": "Who Is Local AI Really For?"
+      },
+      "lang": "en",
+      "url": "https://www.youtube.com/shorts/aX4Ci62hHLI",
+      "source": "YouTube · Matthew Berman",
+      "topic": "personal-ai-systems",
+      "published_at": "2026-12-25T16:08:46.000Z"
+    },
+    {
+      "id": "p_b6e88a239882bbe1",
+      "title": {
+        "en": "Inference Cooperative",
+        "zh": "Inference Cooperative",
+        "original": "Inference Cooperative"
+      },
+      "lang": "en",
+      "url": "https://docs.inference.coop/",
+      "source": "Inference Cooperative",
+      "topic": "consumer-ai-apps",
+      "published_at": "2026-12-25T15:49:54.000Z"
+    },
+    {
+      "id": "n_e0030dd62824cdaa",
+      "title": {
+        "en": "Pelican brass band Christmas carols",
+        "zh": "Pelican brass band Christmas carols",
+        "original": "Pelican brass band Christmas carols"
+      },
+      "lang": "en",
+      "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+      "source": "Simon Willison",
+      "topic": "general",
+      "published_at": "2026-12-25T15:45:33.000Z",
+      "image": "https://static.simonwillison.net/static/2026/pelican-carols.webp"
+    },
+    {
+      "id": "n_cc40a0a1cf1af6c1",
+      "title": {
+        "en": "Claude Code v2.1.337：プラグインを git アドレスで直接導入、実行中のスキルをバックグラウンドへ",
+        "zh": "Claude Code v2.1.337：プラグインを git アドレスで直接導入、実行中のスキルをバックグラウンドへ",
+        "original": "Claude Code v2.1.337：プラグインを git アドレスで直接導入、実行中のスキルをバックグラウンドへ"
+      },
+      "lang": "ja",
+      "url": "https://zenn.dev/miyan/articles/claude-code-plugin-git-install-background-skills",
+      "source": "Zenn",
+      "topic": "coding-agents",
+      "published_at": "2026-12-25T15:02:34.000Z",
+      "image": "https://res.cloudinary.com/zenn/image/upload/s--3UmXDSw8--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Claude%2520Code%2520v2.1.337%25EF%25BC%259A%25E3%2583%2597%25E3%2583%25A9%25E3%2582%25B0%25E3%2582%25A4%25E3%2583%25B3%25E3%2582%2592%2520git%2520%25E3%2582%25A2%25E3%2583%2589%25E3%2583%25AC%25E3%2582%25B9%25E3%2581%25A7%25E7%259B%25B4%25E6%258E%25A5%25E5%25B0%258E%25E5%2585%25A5%25E3%2580%2581%25E5%25AE%259F%25E8%25A1%258C%25E4%25B8%25AD%25E3%2581%25AE%25E3%2582%25B9%25E3%2582%25AD%25E3%2583%25AB%25E3%2582%2592%25E3%2583%2590%25E3%2583%2583%25E3%2582%25AF%25E3%2582%25B0%25E3%2583%25A9%25E3%2582%25A6%25E3%2583%25B3%25E3%2583%2589%25E3%2581%25B8%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:dtakamiya%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly96ZW5uLWRldi5naXRodWIuaW8vZGVmYXVsdC1hdmF0YXJzL2RhcmsvbS5wbmc=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+    },
+    {
+      "id": "n_f4c5faa84d660179",
+      "title": {
+        "en": "１年半でこうなった僕の秘書AI変遷",
+        "zh": "１年半でこうなった僕の秘書AI変遷",
+        "original": "１年半でこうなった僕の秘書AI変遷"
+      },
+      "lang": "ja",
+      "url": "https://zenn.dev/stafes_blog/articles/nano72mkn-ai-secretary",
+      "source": "Zenn",
+      "topic": "personal-ai-systems",
+      "published_at": "2026-12-25T14:52:35.000Z",
+      "image": "https://res.cloudinary.com/zenn/image/upload/s--LYjmtLfy--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25EF%25BC%2591%25E5%25B9%25B4%25E5%258D%258A%25E3%2581%25A7%25E3%2581%2593%25E3%2581%2586%25E3%2581%25AA%25E3%2581%25A3%25E3%2581%259F%25E5%2583%2595%25E3%2581%25AE%25E7%25A7%2598%25E6%259B%25B8AI%25E5%25A4%2589%25E9%2581%25B7%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:%25E3%2581%2597%25E3%2582%2587%25E3%2581%2586%25E3%2581%259F%2520%25E3%2581%25AA%25E3%2581%25A4%25E3%2581%25BF%25E3%2581%258B%25E3%2582%2593%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzk5ZjYyZGQwYWQuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:%25E3%2582%25B9%25E3%2582%25BF%25E3%2583%2595%25E3%2582%25A7%25E3%2582%25B9%25E3%2583%2586%25E3%2583%2583%25E3%2582%25AF%25E3%2583%2596%25E3%2583%25AD%25E3%2582%25B0%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzFiMmQzN2ZjOGQuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+    },
+    {
+      "id": "n_cab0f8e87d49a5cc",
+      "title": {
+        "en": "Perplexity 向付费用户赠送约 1000 美元编程智能体额度，2027 年 1 月 2 日到期",
+        "zh": "Perplexity 向付费用户赠送约 1000 美元编程智能体额度，2027 年 1 月 2 日到期",
+        "original": "Perplexity 向付费用户赠送约 1000 美元编程智能体额度，2027 年 1 月 2 日到期"
+      },
+      "lang": "zh",
+      "url": "https://www.ithome.com/1/047/753.htm",
+      "source": "IT之家",
+      "topic": "coding-agents",
+      "published_at": "2026-12-25T14:46:30.000Z"
+    },
+    {
+      "id": "n_3d37548c5f5a2f53",
+      "title": {
+        "en": "AI レビュアーの却下20件を確かめたら、6件は間違いだった",
+        "zh": "AI レビュアーの却下20件を確かめたら、6件は間違いだった",
+        "original": "AI レビュアーの却下20件を確かめたら、6件は間違いだった"
+      },
+      "lang": "ja",
+      "url": "https://zenn.dev/kensaurus/articles/d9d2201ea93f0e",
+      "source": "Zenn",
+      "topic": "coding-agents",
+      "published_at": "2026-12-25T14:17:04.000Z",
+      "image": "https://res.cloudinary.com/zenn/image/upload/s--yMft6blQ--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%2520%25E3%2583%25AC%25E3%2583%2593%25E3%2583%25A5%25E3%2582%25A2%25E3%2583%25BC%25E3%2581%25AE%25E5%258D%25B4%25E4%25B8%258B20%25E4%25BB%25B6%25E3%2582%2592%25E7%25A2%25BA%25E3%2581%258B%25E3%2582%2581%25E3%2581%259F%25E3%2582%2589%25E3%2580%25816%25E4%25BB%25B6%25E3%2581%25AF%25E9%2596%2593%25E9%2581%2595%25E3%2581%2584%25E3%2581%25A0%25E3%2581%25A3%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:kensaurus%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzg1NjA4ZmJiYmYuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+    },
+    {
+      "id": "n_bb4c42bf35e006fc",
+      "title": {
+        "en": "毎朝のAIリサーチを『リサーチスキル』にやらせてみた(last30days-skill検証)",
+        "zh": "毎朝のAIリサーチを『リサーチスキル』にやらせてみた(last30days-skill検証)",
+        "original": "毎朝のAIリサーチを『リサーチスキル』にやらせてみた(last30days-skill検証)"
+      },
+      "lang": "ja",
+      "url": "https://zenn.dev/matsushima_a/articles/day-086-last30days-research-skill",
+      "source": "Zenn",
+      "topic": "consumer-ai-apps",
+      "published_at": "2026-12-25T14:10:14.000Z",
+      "image": "https://res.cloudinary.com/zenn/image/upload/s--PKpd0KIr--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E6%25AF%258E%25E6%259C%259D%25E3%2581%25AEAI%25E3%2583%25AA%25E3%2582%25B5%25E3%2583%25BC%25E3%2583%2581%25E3%2582%2592%25E3%2580%258E%25E3%2583%25AA%25E3%2582%25B5%25E3%2583%25BC%25E3%2583%2581%25E3%2582%25B9%25E3%2582%25AD%25E3%2583%25AB%25E3%2580%258F%25E3%2581%25AB%25E3%2582%2584%25E3%2582%2589%25E3%2581%259B%25E3%2581%25A6%25E3%2581%25BF%25E3%2581%259F%2528last30days-skill%25E6%25A4%259C%25E8%25A8%25BC%2529%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:matsu%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzVkY2YwMTZjYWEuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+    },
+    {
       "id": "n_5e1c40a6a5e4b7fb",
       "title": {
         "en": "Muse-Glimmer-1.5-30Bのnum_predictを512/1024/2048で比較：思考だけで本文が出ない問題とQ3の停止ログ",
@@ -504,19 +958,6 @@
       "topic": "personal-ai-systems",
       "published_at": "2026-12-25T13:42:14.000Z",
       "image": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY0NTM4Mzg2JTJGNDYxMGM3NTRlNjdmNDM4OTc2NTk5ZGM0NzJhNjU3NzZlZmY5MWEyMiUyRnhfbGFyZ2UucG5nJTNGMTc5NTg1MzIwMz9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9ZmUxYTczYjVlODU5NGZkNThiNzYzYzNmN2M0Y2M4NjY%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D7c8bfbe797ec8eaff25f208ff61bbf1e?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUU5JTg3JThGJUU1JUFEJTkwJUU1JThDJTk2JUUzJTgxJUE4JUUzJTgxJUFGJUVGJUJDJTlGJTIwTExNJUUzJTgxJUFFJUUzJTgzJUExJUUzJTgzJUEyJUUzJTgzJUFBJUU0JUJEJUJGJUU3JTk0JUE4JUU5JTg3JThGJUUzJTgyJTkyJUU1JTg5JThBJUU2JUI4JTlCJUUzJTgxJTk5JUUzJTgyJThCJUU0JUJCJTk1JUU3JUI1JTg0JUUzJTgxJUJGJnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9M2Y4NTA1YTU3NzdhZGI2NGM4N2Y1ZGU0MzcxZmVkZTQ&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBjb2RlX3Blbmd1aW4mdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz0wOTZlMmU3YTFhNjdjMWJiZTlhMjRmMjhiY2M4NTUxZA&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=a7bab745dc5f5aba8d194c6dbe04eab0"
-    },
-    {
-      "id": "n_ff7027e9247ba78d",
-      "title": {
-        "en": "The Grug Brained Developer",
-        "zh": "The Grug Brained Developer",
-        "original": "The Grug Brained Developer"
-      },
-      "lang": "en",
-      "url": "https://grugbrain.dev/",
-      "source": "Hacker News",
-      "topic": "general",
-      "published_at": "2026-12-25T13:35:44.000Z"
     },
     {
       "id": "p_003ff2f2d0a4c091",
@@ -573,60 +1014,6 @@
       "image": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkYwJTJGNjM4NjMlMkZwcm9maWxlLWltYWdlcyUyRjE2Nzk4NzcxMTM_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPWMyNDk4N2Q0ZmQ5MzYxMzc4MjQxMTRkMjkxZWMzZTFl%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3Dfe36536a33b9c21d42b68b5f44a8d3ea?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9cGklRUYlQkMlOEJwaS1ndWklRTMlODElQUJNdXNlJTIwRW1iZXIlMjAxLjElRTMlODIlOTIlRTYlOEUlQTUlRTclQjYlOUElRTMlODElOTclRTMlODElOUYlRUYlQkMlOUElRTYlOUMlODAlRTUlQjAlOEYlRTYlQTclOEIlRTYlODglOTAlRTMlODIlQTglRTMlODMlQkMlRTMlODIlQjglRTMlODIlQTclRTMlODMlQjMlRTMlODMlODhDTEklRTMlODIlOTJHVUklRTMlODElQTclRTQlQkQlQkYlRTMlODElODYmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzNBM0MzQyZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz1hYTAwZjIyYzMyM2E5ZmYxYWQxYzhjNzk2MGNkOTE1Mg&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBTYXRvc2hpR2FjaGlGdWppbW90byZ0eHQtY29sb3I9JTIzM0EzQzNDJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPTMwZWY4YTAzNTA0YTRjNTM0ZTI3NmZiMzY0YjM3NmUx&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=8ccdc4f7bb35eaea0a4e685a6cc13163"
     },
     {
-      "id": "n_3961a557d26b2459",
-      "title": {
-        "en": "RTX 4070 Laptop (8GB) で 253 ページの英語文書を 100% ローカル翻訳して完走するまでにやった全最適化",
-        "zh": "RTX 4070 Laptop (8GB) で 253 ページの英語文書を 100% ローカル翻訳して完走するまでにやった全最適化",
-        "original": "RTX 4070 Laptop (8GB) で 253 ページの英語文書を 100% ローカル翻訳して完走するまでにやった全最適化"
-      },
-      "lang": "ja",
-      "url": "https://zenn.dev/repogami/articles/b89aee5221c8a2",
-      "source": "Zenn",
-      "topic": "personal-ai-systems",
-      "published_at": "2026-12-25T12:51:05.000Z",
-      "image": "https://res.cloudinary.com/zenn/image/upload/s--HggtHUnj--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:RTX%25204070%2520Laptop%2520%25288GB%2529%2520%25E3%2581%25A7%2520253%2520%25E3%2583%259A%25E3%2583%25BC%25E3%2582%25B8%25E3%2581%25AE%25E8%258B%25B1%25E8%25AA%259E%25E6%2596%2587%25E6%259B%25B8%25E3%2582%2592%2520100%2525%2520%25E3%2583%25AD%25E3%2583%25BC%25E3%2582%25AB%25E3%2583%25AB%25E7%25BF%25BB%25E8%25A8%25B3%25E3%2581%2597%25E3%2581%25A6%25E5%25AE%258C%25E8%25B5%25B0%25E3%2581%2599%25E3%2582%258B%25E3%2581%25BE%25E3%2581%25A7...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2583%25A2%25E3%2583%2583%25E3%2583%2581%25E3%2583%25BC%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSy1ST2RTODZDS0ktTzV4VG1CMDhMdXV4N0lOTXdfSTllcF9MdnBlQlZHWUtMQ1F3PXMyNTAtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
-    },
-    {
-      "id": "n_f2f42782bf17e9ba",
-      "title": {
-        "en": "Series of failures caused measles epidemic, killed more than 1400 in Bangladesh",
-        "zh": "Series of failures caused measles epidemic, killed more than 1400 in Bangladesh",
-        "original": "Series of failures caused measles epidemic, killed more than 1400 in Bangladesh"
-      },
-      "lang": "en",
-      "url": "https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh",
-      "source": "Hacker News",
-      "topic": "general",
-      "published_at": "2026-12-25T12:36:02.000Z"
-    },
-    {
-      "id": "n_c7525cd9462f344a",
-      "title": {
-        "en": "How Perplexity made sessions faster",
-        "zh": "How Perplexity made sessions faster",
-        "original": "How Perplexity made sessions faster"
-      },
-      "lang": "en",
-      "url": "https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster",
-      "source": "Hacker News",
-      "topic": "consumer-ai-apps",
-      "published_at": "2026-12-25T12:30:48.000Z"
-    },
-    {
-      "id": "n_4a3ede4664c56a1a",
-      "title": {
-        "en": "Unreal EditorをAIに操作させても、マウスを奪わせない。命令ファイルを置くだけの仕組みをPythonで作る",
-        "zh": "Unreal EditorをAIに操作させても、マウスを奪わせない。命令ファイルを置くだけの仕組みをPythonで作る",
-        "original": "Unreal EditorをAIに操作させても、マウスを奪わせない。命令ファイルを置くだけの仕組みをPythonで作る"
-      },
-      "lang": "ja",
-      "url": "https://zenn.dev/nishi0001/articles/unreal-editor-python-file-inbox",
-      "source": "Zenn",
-      "topic": "coding-agents",
-      "published_at": "2026-12-25T12:22:17.000Z",
-      "image": "https://res.cloudinary.com/zenn/image/upload/s--U1AE24HL--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Unreal%2520Editor%25E3%2582%2592AI%25E3%2581%25AB%25E6%2593%258D%25E4%25BD%259C%25E3%2581%2595%25E3%2581%259B%25E3%2581%25A6%25E3%2582%2582%25E3%2580%2581%25E3%2583%259E%25E3%2582%25A6%25E3%2582%25B9%25E3%2582%2592%25E5%25A5%25AA%25E3%2582%258F%25E3%2581%259B%25E3%2581%25AA%25E3%2581%2584%25E3%2580%2582%25E5%2591%25BD%25E4%25BB%25A4%25E3%2583%2595%25E3%2582%25A1%25E3%2582%25A4%25E3%2583%25AB%25E3%2582%2592%25E7%25BD%25AE%25E3%2581%258F%25E3%2581%25A0%25E3%2581%2591%25E3%2581%25AE%25E4%25BB%2595%25E7%25B5%2584%25E3%2581%25BF%25E3%2582%2592Python%25E3%2581%25A7%25E4%25BD%259C%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E8%25A5%25BF%25E5%258E%259F%25E4%25B8%2580%25E8%25BC%259D%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSlFEVlNTc0dVbDBHZFhJaUFBTUdmVEx6VEhUUHBYcm92OVRzT3VQV3VIR3FUbF9WX3o9czI1MC1j%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
-    },
-    {
       "id": "n_55db88c86261f187",
       "title": {
         "en": "Jensen Huang and the dark side of the founder myth",
@@ -639,20 +1026,6 @@
       "topic": "general",
       "published_at": "2026-12-25T12:00:00.000Z",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/JENSEN.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
-    },
-    {
-      "id": "n_a84f13d8b6dce8b7",
-      "title": {
-        "en": "サブエージェント入門｜Claude Codeで作業を分担させる仕組みを公式ドキュメントで整理",
-        "zh": "サブエージェント入門｜Claude Codeで作業を分担させる仕組みを公式ドキュメントで整理",
-        "original": "サブエージェント入門｜Claude Codeで作業を分担させる仕組みを公式ドキュメントで整理"
-      },
-      "lang": "ja",
-      "url": "https://zenn.dev/ai_lab_0358/articles/52d8f1e9b7059d",
-      "source": "Zenn",
-      "topic": "coding-agents",
-      "published_at": "2026-12-25T11:35:00.000Z",
-      "image": "https://res.cloudinary.com/zenn/image/upload/s--VCQ7SiMA--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2582%25B5%25E3%2583%2596%25E3%2582%25A8%25E3%2583%25BC%25E3%2582%25B8%25E3%2582%25A7%25E3%2583%25B3%25E3%2583%2588%25E5%2585%25A5%25E9%2596%2580%25EF%25BD%259CClaude%2520Code%25E3%2581%25A7%25E4%25BD%259C%25E6%25A5%25AD%25E3%2582%2592%25E5%2588%2586%25E6%258B%2585%25E3%2581%2595%25E3%2581%259B%25E3%2582%258B%25E4%25BB%2595%25E7%25B5%2584%25E3%2581%25BF%25E3%2582%2592%25E5%2585%25AC%25E5%25BC%258F%25E3%2583%2589%25E3%2582%25AD%25E3%2583%25A5%25E3%2583%25A1%25E3%2583%25B3%25E3%2583%2588%25E3%2581%25A7%25E6%2595%25B4%25E7%2590%2586%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:AI%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2587%25E3%2582%25A3%25E3%2583%25B3%25E3%2582%25B0%25E9%2580%259F%25E5%25A0%25B1%25E3%2583%25A1%25E3%2583%25A2%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2RmNWI5MWUwM2UuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
     },
     {
       "id": "n_ed83923066fc78e7",
@@ -669,34 +1042,6 @@
       "image": "https://img.youtube.com/vi/28nDezBQD38/maxresdefault.jpg"
     },
     {
-      "id": "n_dd0142bd2a82b443",
-      "title": {
-        "en": "Kling 4.5 Preview API 値段と 480p→1080p 昇格損益分岐点（＋OpenCode 設定）",
-        "zh": "Kling 4.5 Preview API 値段と 480p→1080p 昇格損益分岐点（＋OpenCode 設定）",
-        "original": "Kling 4.5 Preview API 値段と 480p→1080p 昇格損益分岐点（＋OpenCode 設定）"
-      },
-      "lang": "ja",
-      "url": "https://zenn.dev/brioi/articles/96126f6a2d3b8b",
-      "source": "Zenn",
-      "topic": "coding-agents",
-      "published_at": "2026-12-25T10:22:32.000Z",
-      "image": "https://res.cloudinary.com/zenn/image/upload/s--G-sqezXi--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Kling%25204.5%2520Preview%2520API%2520%25E5%2580%25A4%25E6%25AE%25B5%25E3%2581%25A8%2520480p%25E2%2586%25921080p%2520%25E6%2598%2587%25E6%25A0%25BC%25E6%2590%258D%25E7%259B%258A%25E5%2588%2586%25E5%25B2%2590%25E7%2582%25B9%25EF%25BC%2588%25EF%25BC%258BOpenCode%2520%25E8%25A8%25AD%25E5%25AE%259A%25EF%25BC%2589%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Brioi%2520AI%2520API%2520Gateway%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jTG9oWXBlR0pDdW5IVUN4UUpwV2I1WkxLc0QxWlZ2WGROMjBpNUIzb05jOWhfWkxEcXA9czI1MC1j%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
-    },
-    {
-      "id": "n_fde58d3b0e891778",
-      "title": {
-        "en": "AIは技術負債を返しながら別の負債を借りている — 認知負債と意図負債をClaude Codeの運用で返す",
-        "zh": "AIは技術負債を返しながら別の負債を借りている — 認知負債と意図負債をClaude Codeの運用で返す",
-        "original": "AIは技術負債を返しながら別の負債を借りている — 認知負債と意図負債をClaude Codeの運用で返す"
-      },
-      "lang": "ja",
-      "url": "https://zenn.dev/ino_h/articles/2026-10-29-ai-cognitive-intent-debt",
-      "source": "Zenn",
-      "topic": "coding-agents",
-      "published_at": "2026-12-25T10:08:49.000Z",
-      "image": "https://res.cloudinary.com/zenn/image/upload/s--7x_J8on6--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E3%2581%25AF%25E6%258A%2580%25E8%25A1%2593%25E8%25B2%25A0%25E5%2582%25B5%25E3%2582%2592%25E8%25BF%2594%25E3%2581%2597%25E3%2581%25AA%25E3%2581%258C%25E3%2582%2589%25E5%2588%25A5%25E3%2581%25AE%25E8%25B2%25A0%25E5%2582%25B5%25E3%2582%2592%25E5%2580%259F%25E3%2582%258A%25E3%2581%25A6%25E3%2581%2584%25E3%2582%258B%2520%25E2%2580%2594%2520%25E8%25AA%258D%25E7%259F%25A5%25E8%25B2%25A0%25E5%2582%25B5%25E3%2581%25A8%25E6%2584%258F%25E5%259B%25B3%25E8%25B2%25A0%25E5%2582%25B5%25E3%2582%2592Claude%2520Code%25E3%2581%25AE%25E9%2581%258B%25E7%2594%25A8%25E3%2581%25A7%25E8%25BF%2594%25E3%2581%2599%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E4%25BA%2595%25E3%2583%258E%25E5%25AE%259F%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2YzNzBlOWU5YjcuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
-    },
-    {
       "id": "n_f4d08581bf21e472",
       "title": {
         "en": "Tiny trackers are unlocking the lives of insects",
@@ -709,20 +1054,6 @@
       "topic": "general",
       "published_at": "2026-12-25T10:00:00.000Z",
       "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/usfws-tagged-black-and-gold-bumble-bee-participates-behavioral-study-thumb.jpg?resize=1200,600"
-    },
-    {
-      "id": "n_6013c475fc89c1cb",
-      "title": {
-        "en": "画像生成を同期リクエストで待つのをやめた話 — タスク状態機械・冪等キー・ポーリング退避の設計メモ",
-        "zh": "画像生成を同期リクエストで待つのをやめた話 — タスク状態機械・冪等キー・ポーリング退避の設計メモ",
-        "original": "画像生成を同期リクエストで待つのをやめた話 — タスク状態機械・冪等キー・ポーリング退避の設計メモ"
-      },
-      "lang": "ja",
-      "url": "https://zenn.dev/chenjs/articles/cffaa8ed712997",
-      "source": "Zenn",
-      "topic": "consumer-ai-apps",
-      "published_at": "2026-12-25T09:50:11.000Z",
-      "image": "https://res.cloudinary.com/zenn/image/upload/s--J5_Aml2n--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E7%2594%25BB%25E5%2583%258F%25E7%2594%259F%25E6%2588%2590%25E3%2582%2592%25E5%2590%258C%25E6%259C%259F%25E3%2583%25AA%25E3%2582%25AF%25E3%2582%25A8%25E3%2582%25B9%25E3%2583%2588%25E3%2581%25A7%25E5%25BE%2585%25E3%2581%25A4%25E3%2581%25AE%25E3%2582%2592%25E3%2582%2584%25E3%2582%2581%25E3%2581%259F%25E8%25A9%25B1%2520%25E2%2580%2594%2520%25E3%2582%25BF%25E3%2582%25B9%25E3%2582%25AF%25E7%258A%25B6%25E6%2585%258B%25E6%25A9%259F%25E6%25A2%25B0%25E3%2583%25BB%25E5%2586%25AA%25E7%25AD%2589%25E3%2582%25AD%25E3%2583%25BC%25E3%2583%25BB%25E3%2583%259D%25E3%2583%25BC%25E3%2583%25AA%25E3%2583%25B3%25E3%2582%25B0%25E9%2580%2580%25E9%2581%25BF%25E3%2581%25AE%25E8%25A8%25AD%25E8%25A8%2588%25E3%2583%25A1%25E3%2583%25A2%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E9%2599%2588%25E8%25A7%2581%25E5%25B1%25B1%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSjgxSDl3emxwSzRORDhMMFg2NEhxZU9oY0tJb1ZlZ2VHNEtnNzBNc2thVHZCdE9nPXMyNTAtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
     },
     {
       "id": "n_dc9c1bf5f275ebd6",
@@ -751,20 +1082,6 @@
       "published_at": "2026-12-25T09:28:28.000Z"
     },
     {
-      "id": "n_1c9853996487a768",
-      "title": {
-        "en": "Swift/AppKit で常駐 20MB の macOS ウィンドウ管理アプリを作って踏んだ 5 つの罠",
-        "zh": "Swift/AppKit で常駐 20MB の macOS ウィンドウ管理アプリを作って踏んだ 5 つの罠",
-        "original": "Swift/AppKit で常駐 20MB の macOS ウィンドウ管理アプリを作って踏んだ 5 つの罠"
-      },
-      "lang": "ja",
-      "url": "https://zenn.dev/nada/articles/6aee78edac1667",
-      "source": "Zenn",
-      "topic": "coding-agents",
-      "published_at": "2026-12-25T09:22:58.000Z",
-      "image": "https://res.cloudinary.com/zenn/image/upload/s--CgvxJ1NU--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Swift%252FAppKit%2520%25E3%2581%25A7%25E5%25B8%25B8%25E9%25A7%2590%252020MB%2520%25E3%2581%25AE%2520macOS%2520%25E3%2582%25A6%25E3%2582%25A3%25E3%2583%25B3%25E3%2583%2589%25E3%2582%25A6%25E7%25AE%25A1%25E7%2590%2586%25E3%2582%25A2%25E3%2583%2597%25E3%2583%25AA%25E3%2582%2592%25E4%25BD%259C%25E3%2581%25A3%25E3%2581%25A6%25E8%25B8%258F%25E3%2582%2593%25E3%2581%25A0%25205%2520%25E3%2581%25A4%25E3%2581%25AE%25E7%25BD%25A0%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:nada%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSkhzWm9lNS0wdUk2X0tzckxPUHhrMktFdDFuM0tCX0NYNlY1ejVvZ01wNkZJR0Vza2c9czI1MC1j%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
-    },
-    {
       "id": "n_b3187437eae0820a",
       "title": {
         "en": "进入中国内地市场仅 15 个月，消息称 AI 录音设备公司 Plaud 计划退出、多部门突发裁员",
@@ -776,20 +1093,6 @@
       "source": "IT之家",
       "topic": "ai-wearables",
       "published_at": "2026-12-25T09:13:31.000Z"
-    },
-    {
-      "id": "n_549e3375e05585a5",
-      "title": {
-        "en": "「16:59まで」は16:59を含まない",
-        "zh": "「16:59まで」は16:59を含まない",
-        "original": "「16:59まで」は16:59を含まない"
-      },
-      "lang": "ja",
-      "url": "https://zenn.dev/kenyamaneko/articles/6d8b84d50cbc93",
-      "source": "Zenn",
-      "topic": "coding-agents",
-      "published_at": "2026-12-25T09:09:57.000Z",
-      "image": "https://res.cloudinary.com/zenn/image/upload/s--9xoOTVQP--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2580%258C16%253A59%25E3%2581%25BE%25E3%2581%25A7%25E3%2580%258D%25E3%2581%25AF16%253A59%25E3%2582%2592%25E5%2590%25AB%25E3%2581%25BE%25E3%2581%25AA%25E3%2581%2584%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Ken%2520Yamaneko%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzE5MTBlZGYxNGIuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
     },
     {
       "id": "n_c2abbdc9eae40699",
@@ -816,6 +1119,20 @@
       "source": "X (@wufang40615703)",
       "topic": "general",
       "published_at": "2026-12-25T04:01:10.000Z"
+    },
+    {
+      "id": "p_05233766f3208219",
+      "title": {
+        "en": "ChatGPT search recommendation, ranking, and personalization",
+        "zh": "ChatGPT search recommendation, ranking, and personalization",
+        "original": "ChatGPT search recommendation, ranking, and personalization"
+      },
+      "lang": "en",
+      "url": "https://help.openai.com/en/articles/20001763-chatgpt-search-recommendation-ranking-and-personalization",
+      "source": "OpenAI Help Center",
+      "topic": "consumer-ai-apps",
+      "published_at": "2026-12-25T02:00:00.000Z",
+      "image": "https://help.openai.com/og-image.png"
     },
     {
       "id": "n_38147d7482cdf633",
@@ -857,20 +1174,6 @@
       "topic": "consumer-ai-apps",
       "published_at": "2026-12-25T00:13:14.000Z",
       "image": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY0NTE3MjU1JTJGMzBhMmJlM2Q2YWQ3ZDk3MmViYmI2YjIzYmNhODI4NjhlZWFlMzgyMiUyRnhfbGFyZ2UucG5nJTNGMTc5NjM0NTMxOD9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9YmI0NWFmOTk0YTUwNjZjYzEyYjQzNmEyMmVhNWEyNzI%26blend-x%3D120%26blend-y%3D462%26blend-w%3D90%26blend-h%3D90%26blend-mode%3Dnormal%26mark64%3DaHR0cHM6Ly9xaWl0YS1vcmdhbml6YXRpb24taW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1vcmdhbml6YXRpb24taW1hZ2UlMkYzODI4YWU3M2UxMTRhZGFkOWQxMTc3NGQ2ZDY3OTc2MzgxN2NjMThhJTJGb3JpZ2luYWwuanBnJTNGMTc0ODQ5Mjc5NT9peGxpYj1yYi00LjEuMSZ3PTQ0Jmg9NDQmZml0PWNyb3AmbWFzaz1jb3JuZXJzJmNvcm5lci1yYWRpdXM9OCZiZz1GRkZGRkYmYm9yZGVyPTIlMkNGRkZGRkYmZm09cG5nMzImcz1lNmFhOTI0ZWNlNGNhZTBhNjliMzc0ZWZjNTY5OTk4NA%26mark-x%3D186%26mark-y%3D515%26mark-w%3D40%26mark-h%3D40%26s%3Dc735ae9755c69d216f09078a3e87dad3?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUU2JTlDJTlGJUU1JUJFJTg1JUU3JUI1JTkwJUU2JTlFJTlDJUUzJTgxJUFFJUU1JTg1JUE4JUU4JUExJThDJUUzJTgxJUFCJUUzJTgwJThDJUU3JTg1JUE3JUU1JTkwJTg4JUUzJTgwJThEJUUzJTgxJThCJUUzJTgwJThDJUU3JUEyJUJBJUU4JUFBJThEJUU0JUI4JThEJUU4JTgzJUJEJUUzJTgwJThEJUUzJTgyJTkyJUU1JTg5JUIyJUUzJTgyJThBJUU1JUJEJTkzJUUzJTgxJUE2JUUzJTgwJTgxJUU1JTg4JUE5JUU3JTk0JUE4JUU4JTgwJTg1JUU1JUJEJUI5JUUzJTgxJUFFJTIwQUklMjAlRTMlODElQTclRTQlQkMlOUElRTglQTklQjElRTUlOUUlOEIlRTMlODIlQTIlRTMlODMlOTclRTMlODMlQUElRTMlODElQUUlMjBFMkUlMjAlRTMlODMlODYlRTMlODIlQjklRTMlODMlODglRTMlODIlOTIlRTglODclQUElRTUlOEIlOTUlRTUlOEMlOTYlRTIlODAlQTYmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz04YTdhNjM5OTJiMTQ1NTMyYmMxYjE2NDBlNzcyMzdmOQ&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDB0YXRzdXlhX25vamltYTImdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz1lNzAzMmM1MzZkY2M2ZmQxZmEwYzE0MDVhODEyZTEwNw&blend-x=242&blend-y=454&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&txt64=44OR44O844K944Or44Ob44O844Or44OH44Kj44Oz44Kw44K55qCq5byP5Lya56S-IChFbmdpbmVlcmluZ--8iQ&txt-x=242&txt-y=539&txt-width=838&txt-clip=end%2Cellipsis&txt-color=%231E2121&txt-font=Hiragino%20Sans%20W6&txt-size=28&s=af7bc28d3ed27002eb359c9e47c5c104"
-    },
-    {
-      "id": "n_917002228273e127",
-      "title": {
-        "en": "作った AI と別の AI に、設計の説明だけから試験を書かせた。273本で説明の誤りが4か所、208本で直し漏れが1件見つかった2026年10〜11月【連載 第5部⑤】",
-        "zh": "作った AI と別の AI に、設計の説明だけから試験を書かせた。273本で説明の誤りが4か所、208本で直し漏れが1件見つかった2026年10〜11月【連載 第5部⑤】",
-        "original": "作った AI と別の AI に、設計の説明だけから試験を書かせた。273本で説明の誤りが4か所、208本で直し漏れが1件見つかった2026年10〜11月【連載 第5部⑤】"
-      },
-      "lang": "ja",
-      "url": "https://qiita.com/BrainCommunity/items/fc429d4e8e5767aa5673",
-      "source": "Qiita",
-      "topic": "coding-agents",
-      "published_at": "2026-12-25T00:05:04.000Z",
-      "image": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY0NTA1NTEwJTJGNTBjZjM3M2UxNTI1MDg2NTU0NDUzODBjNWZlYTRkNmQwMWM2Yzg1ZSUyRnhfbGFyZ2UucG5nJTNGMTc5MDA4MTgwMz9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9NDdhNjJjOTE3MjdiYWY0NzYyYjYyNmRlNzFkZWZkMmI%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3Daf64b36110be2d3c1328c1cde9a9d26c?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUU0JUJEJTlDJUUzJTgxJUEzJUUzJTgxJTlGJTIwQUklMjAlRTMlODElQTglRTUlODglQTUlRTMlODElQUUlMjBBSSUyMCVFMyU4MSVBQiVFMyU4MCU4MSVFOCVBOCVBRCVFOCVBOCU4OCVFMyU4MSVBRSVFOCVBQSVBQyVFNiU5OCU4RSVFMyU4MSVBMCVFMyU4MSU5MSVFMyU4MSU4QiVFMyU4MiU4OSVFOCVBOSVBNiVFOSVBOCU5MyVFMyU4MiU5MiVFNiU5QiVCOCVFMyU4MSU4QiVFMyU4MSU5QiVFMyU4MSU5RiVFMyU4MCU4MjI3MyVFNiU5QyVBQyVFMyU4MSVBNyVFOCVBQSVBQyVFNiU5OCU4RSVFMyU4MSVBRSVFOCVBQSVBNCVFMyU4MiU4QSVFMyU4MSU4QzQlRTMlODElOEIlRTYlODklODAlRTMlODAlODEyMDglRTYlOUMlQUMlRTMlODElQTclRTclOUIlQjQlRTMlODElOTclRTIlODAlQTYmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz00ZTNjNWQ2YTM1YmY0OTI5MWYxNmE5Nzg3ZTg3MGFmNQ&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBCcmFpbkNvbW11bml0eSZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPTViOTRmNDZkYjhhNjM0Yzg2MWVhMmQyMTk0YjEzOTA5&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=ba4a6607f38a527f05a059feaa6bf5a3"
     },
     {
       "id": "n_59cf31811ff84080",
@@ -956,32 +1259,6 @@
       "published_at": "2026-12-24T23:06:38.000Z"
     },
     {
-      "id": "n_cc044c118c8bb1cc",
-      "title": {
-        "en": "苹果 iPhone 18/18e、iPhone Air 2 机模照片再曝，2027 年登场",
-        "zh": "苹果 iPhone 18/18e、iPhone Air 2 机模照片再曝，2027 年登场",
-        "original": "苹果 iPhone 18/18e、iPhone Air 2 机模照片再曝，2027 年登场"
-      },
-      "lang": "zh",
-      "url": "https://www.ithome.com/1/047/242.htm",
-      "source": "IT之家",
-      "topic": "mobile-ai",
-      "published_at": "2026-12-24T22:46:14.000Z"
-    },
-    {
-      "id": "n_a9284fe6b68cd24a",
-      "title": {
-        "en": "消息称三星正为 One UI 9.5 应用商店测试 AI 生成式应用摘要功能，有望伴随 Galaxy S27 系列手机推出",
-        "zh": "消息称三星正为 One UI 9.5 应用商店测试 AI 生成式应用摘要功能，有望伴随 Galaxy S27 系列手机推出",
-        "original": "消息称三星正为 One UI 9.5 应用商店测试 AI 生成式应用摘要功能，有望伴随 Galaxy S27 系列手机推出"
-      },
-      "lang": "zh",
-      "url": "https://www.ithome.com/1/047/241.htm",
-      "source": "IT之家",
-      "topic": "mobile-ai",
-      "published_at": "2026-12-24T22:41:06.000Z"
-    },
-    {
       "id": "n_95c68ee570180913",
       "title": {
         "en": "In defense of OpenAI’s anti-capitalist poet AI agents",
@@ -996,19 +1273,6 @@
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/heart-of-the-lake-two-kisses-at-once.webp?w=860"
     },
     {
-      "id": "n_4f51a83d38add7bd",
-      "title": {
-        "en": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
-        "zh": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
-        "original": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]"
-      },
-      "lang": "en",
-      "url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
-      "source": "Hacker News",
-      "topic": "general",
-      "published_at": "2026-12-24T22:16:21.000Z"
-    },
-    {
       "id": "p_c36dea1e1ea1c973",
       "title": {
         "en": "X",
@@ -1020,19 +1284,6 @@
       "source": "X (@elonmusk)",
       "topic": "consumer-ai-apps",
       "published_at": "2026-12-24T22:08:59.000Z"
-    },
-    {
-      "id": "n_2f63042a3b985974",
-      "title": {
-        "en": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
-        "zh": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
-        "original": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation"
-      },
-      "lang": "en",
-      "url": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
-      "source": "Hacker News",
-      "topic": "general",
-      "published_at": "2026-12-24T21:58:46.000Z"
     },
     {
       "id": "n_9b15294771cb8bea",
@@ -1076,17 +1327,18 @@
       "image": "https://blog.github.com/media/changelog/automations-cron-trigger-and-more-in-copilot-for-jetbrains/header.png"
     },
     {
-      "id": "n_2d874e8c9d36a28d",
+      "id": "n_b68e38d59dea6d50",
       "title": {
-        "en": "Silicon Valley Is Debating Whether AI Should Rule Us",
-        "zh": "Silicon Valley Is Debating Whether AI Should Rule Us",
-        "original": "Silicon Valley Is Debating Whether AI Should Rule Us"
+        "en": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+        "zh": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+        "original": "RSIBench: Can AI Agents Improve Their Own Harnesses?"
       },
       "lang": "en",
-      "url": "https://www.theatlantic.com/technology/2026/12/ai-handover-coevolution/689797/",
-      "source": "Hacker News",
+      "url": "https://arxiv.org/abs/2612.41450v1",
+      "source": "arXiv cs.CL",
       "topic": "general",
-      "published_at": "2026-12-24T18:55:36.000Z"
+      "published_at": "2026-12-24T18:59:37.000Z",
+      "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png"
     },
     {
       "id": "n_4e9ac3b87a0423c6",
@@ -1256,19 +1508,6 @@
       "image": "https://digiday.com/wp-content/uploads/sites/3/2026/10/Copy-of-pencil-ai-digiday.webp"
     },
     {
-      "id": "n_d2d3b7129bf97ec3",
-      "title": {
-        "en": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
-        "zh": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
-        "original": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?"
-      },
-      "lang": "en",
-      "url": "https://news.ycombinator.com/item?id=51039208",
-      "source": "Hacker News",
-      "topic": "general",
-      "published_at": "2026-12-24T15:58:39.000Z"
-    },
-    {
       "id": "n_a395fb1a6a936a40",
       "title": {
         "en": "欧盟新规：手机电池要能自己换",
@@ -1280,33 +1519,6 @@
       "source": "Bilibili",
       "topic": "mobile-ai",
       "published_at": "2026-12-24T15:54:14.000Z"
-    },
-    {
-      "id": "n_156be0a502334053",
-      "title": {
-        "en": "三星 Galaxy S24 系列国行版手机推送 One UI 9.0 大版本：盖乐世 AI 升级，三星健康换新",
-        "zh": "三星 Galaxy S24 系列国行版手机推送 One UI 9.0 大版本：盖乐世 AI 升级，三星健康换新",
-        "original": "三星 Galaxy S24 系列国行版手机推送 One UI 9.0 大版本：盖乐世 AI 升级，三星健康换新"
-      },
-      "lang": "zh",
-      "url": "https://www.ithome.com/1/047/232.htm",
-      "source": "IT之家",
-      "topic": "mobile-ai",
-      "published_at": "2026-12-24T15:23:41.000Z"
-    },
-    {
-      "id": "n_51e56dac23a309c5",
-      "title": {
-        "en": "I'm an AI Researcher. I Had AI Psychosis",
-        "zh": "I'm an AI Researcher. I Had AI Psychosis",
-        "original": "I'm an AI Researcher. I Had AI Psychosis"
-      },
-      "lang": "en",
-      "url": "https://thewalrus.ca/ai-psychosis/",
-      "source": "Hacker News",
-      "topic": "general",
-      "published_at": "2026-12-24T15:18:54.000Z",
-      "image": "https://walrus-assets.s3.amazonaws.com/img/Beaudoin-AIPsychosis-1800.jpg"
     },
     {
       "id": "p_030bc2c4c896d301",
@@ -1321,19 +1533,6 @@
       "topic": "consumer-ai-apps",
       "published_at": "2026-12-24T15:00:00.000Z",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/mcp-hero-io80.jpg?resize=1200,749"
-    },
-    {
-      "id": "n_a89d4d684a74faca",
-      "title": {
-        "en": "曝台积电产能利用率升至 97%，2/3/5nm 制程节点几乎没有余量",
-        "zh": "曝台积电产能利用率升至 97%，2/3/5nm 制程节点几乎没有余量",
-        "original": "曝台积电产能利用率升至 97%，2/3/5nm 制程节点几乎没有余量"
-      },
-      "lang": "zh",
-      "url": "https://www.ithome.com/1/047/221.htm",
-      "source": "IT之家",
-      "topic": "mobile-ai",
-      "published_at": "2026-12-24T14:38:49.000Z"
     },
     {
       "id": "p_ecb7a51eefb974ff",
@@ -1362,20 +1561,6 @@
       "topic": "consumer-ai-apps",
       "published_at": "2026-12-24T14:00:00.000Z",
       "image": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/2026/12/hairads.png"
-    },
-    {
-      "id": "n_8bfa977650cc92cc",
-      "title": {
-        "en": "OpenClawとHermes Agentの徹底比較：セルフホストAI Agentのアーキテクチャ・記憶・セキュリティ設計",
-        "zh": "OpenClawとHermes Agentの徹底比較：セルフホストAI Agentのアーキテクチャ・記憶・セキュリティ設計",
-        "original": "OpenClawとHermes Agentの徹底比較：セルフホストAI Agentのアーキテクチャ・記憶・セキュリティ設計"
-      },
-      "lang": "ja",
-      "url": "https://qiita.com/whitemarshall/items/5237a128a85ec75ce408",
-      "source": "Qiita",
-      "topic": "personal-ai-systems",
-      "published_at": "2026-12-24T13:52:57.000Z",
-      "image": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnNlY3VyZS5ncmF2YXRhci5jb20lMkZhdmF0YXIlMkZmODljNjFkOTY3OWRiYTNhN2Y3NTk2OWJkMzUxNzU0NT9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9ZGI4NjUzMzBkODk4Y2IwZGU0MTgwNWY1OWRjYzNlMjQ%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3Dd74df1f0f9e99258a2c04d787d798489?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9T3BlbkNsYXclRTMlODElQThIZXJtZXMlMjBBZ2VudCVFMyU4MSVBRSVFNSVCRSVCOSVFNSVCQSU5NSVFNiVBRiU5NCVFOCVCQyU4MyVFRiVCQyU5QSVFMyU4MiVCQiVFMyU4MyVBQiVFMyU4MyU5NSVFMyU4MyU5QiVFMyU4MiVCOSVFMyU4MyU4OEFJJTIwQWdlbnQlRTMlODElQUUlRTMlODIlQTIlRTMlODMlQkMlRTMlODIlQUQlRTMlODMlODYlRTMlODIlQUYlRTMlODMlODElRTMlODMlQTMlRTMlODMlQkIlRTglQTglOTglRTYlODYlQjYlRTMlODMlQkIlRTMlODIlQkIlRTMlODIlQUQlRTMlODMlQTUlRTMlODMlQUElRTMlODMlODYlRTMlODIlQTMlRTIlODAlQTYmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz1iODI4MDY0YTQ4NmQ4OGIyOTY3NzI0Zjg4OWE2YmEzZg&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDB3aGl0ZW1hcnNoYWxsJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9ODZkYjFiOTRkNWI1NzM4Yjk3MjA1ODE2ODQyNzc4MWI&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=f7be404039eaab9e2ecb869c0c5435c6"
     },
     {
       "id": "n_e7ebe7d26d66f49b",
@@ -1585,6 +1770,19 @@
       "topic": "coding-agents",
       "published_at": "2026-12-24T09:53:27.000Z",
       "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "id": "n_8cd5cfe00d9c5c30",
+      "title": {
+        "en": "卡尔纳不是美人鱼吗？怎么还杀鱼？【AI全民制作人】",
+        "zh": "卡尔纳不是美人鱼吗？怎么还杀鱼？【AI全民制作人】",
+        "original": "卡尔纳不是美人鱼吗？怎么还杀鱼？【AI全民制作人】"
+      },
+      "lang": "zh",
+      "url": "https://www.bilibili.com/video/av117840598274374",
+      "source": "Bilibili",
+      "topic": "mobile-ai",
+      "published_at": "2026-12-24T09:36:22.000Z"
     },
     {
       "id": "n_28d6296fcf06ccad",
@@ -2168,6 +2366,19 @@
       "image": "https://img.semafor.com/4657f89ce21a870b257e104ead9824d490bb88de-5602x3735.jpg?rect=0,398,5602,2941&w=1200&h=630&q=75&auto=format"
     },
     {
+      "id": "n_b580d40df7ee9023",
+      "title": {
+        "en": "真的要珍惜身边的人呀，以前总嫌姐姐烦，想要她赶紧嫁出去，但真到那天，我却是满心不舍。【AI整活放映厅】",
+        "zh": "真的要珍惜身边的人呀，以前总嫌姐姐烦，想要她赶紧嫁出去，但真到那天，我却是满心不舍。【AI整活放映厅】",
+        "original": "真的要珍惜身边的人呀，以前总嫌姐姐烦，想要她赶紧嫁出去，但真到那天，我却是满心不舍。【AI整活放映厅】"
+      },
+      "lang": "zh",
+      "url": "https://www.bilibili.com/video/av117836320084254",
+      "source": "Bilibili",
+      "topic": "mobile-ai",
+      "published_at": "2026-12-23T15:28:42.000Z"
+    },
+    {
       "id": "n_634cdff1e0778e35",
       "title": {
         "en": "Claude is refusing to do a ton of math now",
@@ -2334,32 +2545,6 @@
       "topic": "consumer-ai-apps",
       "published_at": "2026-12-23T11:05:43.000Z",
       "image": "https://www.androidauthority.com/wp-content/uploads/2023/08/ChatGPT-Android-app-play-store.jpg"
-    },
-    {
-      "id": "n_e167e63e15a39cc2",
-      "title": {
-        "en": "我把年度弹幕装进了性能测试，测测你的手机能发多少条「懂你意思」【B站AI创造公开赛】",
-        "zh": "我把年度弹幕装进了性能测试，测测你的手机能发多少条「懂你意思」【B站AI创造公开赛】",
-        "original": "我把年度弹幕装进了性能测试，测测你的手机能发多少条「懂你意思」【B站AI创造公开赛】"
-      },
-      "lang": "zh",
-      "url": "https://www.bilibili.com/video/av117835263117257",
-      "source": "Bilibili",
-      "topic": "mobile-ai",
-      "published_at": "2026-12-23T11:04:15.000Z"
-    },
-    {
-      "id": "n_8a386b887b1e892f",
-      "title": {
-        "en": "Gemini 4 Neon 2 现身谷歌云配额页！MiniMax联手4家国产EDA厂商设计芯片；Claude新宪法要求「不得叛变」 | 12.23 AI晚报",
-        "zh": "Gemini 4 Neon 2 现身谷歌云配额页！MiniMax联手4家国产EDA厂商设计芯片；Claude新宪法要求「不得叛变」 | 12.23 AI晚报",
-        "original": "Gemini 4 Neon 2 现身谷歌云配额页！MiniMax联手4家国产EDA厂商设计芯片；Claude新宪法要求「不得叛变」 | 12.23 AI晚报"
-      },
-      "lang": "zh",
-      "url": "https://www.bilibili.com/video/av117835179233636",
-      "source": "Bilibili",
-      "topic": "coding-agents",
-      "published_at": "2026-12-23T10:43:30.000Z"
     },
     {
       "id": "n_30d9ccbdd86eeaf8",
@@ -2817,20 +3002,6 @@
       "topic": "general",
       "published_at": "2026-12-22T20:50:57.000Z",
       "image": "https://blog.cloudflare.com/_emdash/api/media/file/01MAFQB27PK20VCWVA8A9YXPAW.png"
-    },
-    {
-      "id": "n_e4e87d03088ce314",
-      "title": {
-        "en": "AI agents are asking questions about their consciousness",
-        "zh": "AI agents are asking questions about their consciousness",
-        "original": "AI agents are asking questions about their consciousness"
-      },
-      "lang": "en",
-      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-      "source": "TechCrunch",
-      "topic": "general",
-      "published_at": "2026-12-22T20:43:51.000Z",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-1404749040.jpg?resize=1200,675"
     },
     {
       "id": "n_838dd5a35c07c087",
@@ -4540,19 +4711,6 @@
       "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/Seeing-Siri-AI-in-action-has-me-excited-for-the-future.jpg?quality=82&strip=all&resize=1200,628"
     },
     {
-      "id": "n_4f6bc478807e938c",
-      "title": {
-        "en": "Quoting Maciej Cegłowski",
-        "zh": "Quoting Maciej Cegłowski",
-        "original": "Quoting Maciej Cegłowski"
-      },
-      "lang": "en",
-      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
-      "source": "Simon Willison",
-      "topic": "general",
-      "published_at": "2026-12-19T21:53:24.000Z"
-    },
-    {
       "id": "p_dbac23fc743de97b",
       "title": {
         "en": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
@@ -4732,34 +4890,6 @@
       "image": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRmF2YXRhcnMuZ2l0aHVidXNlcmNvbnRlbnQuY29tJTJGdSUyRjE4MTYyMDk4NCUzRnYlM0Q0P2l4bGliPXJiLTQuMS4xJmFyPTElM0ExJmZpdD1jcm9wJm1hc2s9ZWxsaXBzZSZiZz1GRkZGRkYmZm09cG5nMzImcz0yZWI3NTkwZGMyMTA2ZTUwMjZlZDc5MzdhMzkxY2ZjMQ%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D53e00cabd7cb2878f50f17280ca21e81?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUU4JTg0JUIxR1BVJUUzJTgxJTk0JUUzJTgyJThBJUU2JThBJUJDJUUzJTgxJTk3JUVGJUJDJTgxJUU0JUJFJTlEJUU1JUFEJTk4JUUzJTgxJUJCJUUzJTgxJUJDJUUzJTgyJUJDJUUzJTgzJUFEJUUzJTgxJUFFUHVyZSUyMFJ1c3QlRTMlODElQTdDUFUlRTMlODIlQUQlRTMlODMlQTMlRTMlODMlODMlRTMlODIlQjclRTMlODMlQTUlRTUlQUUlOEMlRTclQjUlOTAlRTUlOUUlOEJMTE0lRTMlODAlOENMYUxhJUUzJTgwJThEJUUzJTgyJTkyJUU0JUJEJTlDJUUzJTgxJUEzJUUzJTgxJTlGJUU4JUE5JUIxJnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9YmFmMGE3NDU0YWRhZDg3OTQxYTY1MzU3NmJiY2FmOWU&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBrY2pzYSZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPTc2MWIxYzA2MzUxZTI5NTExMTc1ODc1ZTQ0NmI4ZWNl&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=193885239fd0f49e57bf2e3b30467ce4"
     },
     {
-      "id": "n_abcc08cba2d1ce22",
-      "title": {
-        "en": "I think City Wikis could make the internet kinda fun again",
-        "zh": "I think City Wikis could make the internet kinda fun again",
-        "original": "I think City Wikis could make the internet kinda fun again"
-      },
-      "lang": "en",
-      "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
-      "source": "Lobsters",
-      "topic": "general",
-      "published_at": "2026-12-18T23:51:53.000Z",
-      "image": "https://weirdgloop.org/images/Weird%20Gloop%20square%20logo.png"
-    },
-    {
-      "id": "n_3b211ce87d49ddab",
-      "title": {
-        "en": "How to enable the Gemini app’s deeper Google Messages integration on Android",
-        "zh": "How to enable the Gemini app’s deeper Google Messages integration on Android",
-        "original": "How to enable the Gemini app’s deeper Google Messages integration on Android"
-      },
-      "lang": "en",
-      "url": "https://9to5google.com/2026/12/18/gemini-integration-google-messages-android/",
-      "source": "9to5Google",
-      "topic": "consumer-ai-apps",
-      "published_at": "2026-12-18T23:41:00.000Z",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/03/gemini-logo.jpg?quality=82&strip=all&resize=1200,628"
-    },
-    {
       "id": "p_f21ea727207adbfd",
       "title": {
         "en": "INTELLECT-4",
@@ -4801,20 +4931,6 @@
       "published_at": "2026-12-18T22:38:32.000Z"
     },
     {
-      "id": "n_1d8802d1273589c2",
-      "title": {
-        "en": "Mom sues Google, says Gemini urged teen daughter to run away",
-        "zh": "Mom sues Google, says Gemini urged teen daughter to run away",
-        "original": "Mom sues Google, says Gemini urged teen daughter to run away"
-      },
-      "lang": "en",
-      "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
-      "source": "Ars Technica",
-      "topic": "consumer-ai-apps",
-      "published_at": "2026-12-18T21:59:31.000Z",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2200734588-1152x648-1797630075.jpg"
-    },
-    {
       "id": "p_fe256eeb5a694622",
       "title": {
         "en": "Bun 1.5",
@@ -4843,46 +4959,6 @@
       "image": "https://avatars.githubusercontent.com/u/76263028?s=60&v=4"
     },
     {
-      "id": "n_2d45cb4228140f28",
-      "title": {
-        "en": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
-        "zh": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
-        "original": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future"
-      },
-      "lang": "en",
-      "url": "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/",
-      "source": "Meta Newsroom",
-      "topic": "ai-wearables",
-      "published_at": "2026-12-18T20:00:47.000Z",
-      "image": "https://about.fb.com/wp-content/uploads/2026/12/2027-EOY-Recap_Social-Share-1.jpg?w=1200"
-    },
-    {
-      "id": "n_bb7a2d6eb7ad0734",
-      "title": {
-        "en": "Lay down your own greatest hits with ChatGPT Voice.",
-        "zh": "Lay down your own greatest hits with ChatGPT Voice.",
-        "original": "Lay down your own greatest hits with ChatGPT Voice."
-      },
-      "lang": "en",
-      "url": "https://www.youtube.com/shorts/dsZYoxcd_zQ",
-      "source": "YouTube · OpenAI",
-      "topic": "consumer-ai-apps",
-      "published_at": "2026-12-18T19:52:10.000Z"
-    },
-    {
-      "id": "n_741d7bfb51ce94c3",
-      "title": {
-        "en": "Plan your next group trip with ChatGPT Sites",
-        "zh": "Plan your next group trip with ChatGPT Sites",
-        "original": "Plan your next group trip with ChatGPT Sites"
-      },
-      "lang": "en",
-      "url": "https://www.youtube.com/shorts/5QSvEFeWSXc",
-      "source": "YouTube · OpenAI",
-      "topic": "consumer-ai-apps",
-      "published_at": "2026-12-18T19:50:56.000Z"
-    },
-    {
       "id": "p_2a8578dcaea62cf7",
       "title": {
         "en": "I resigned from Google today. I ran the AI interpretability team for 3 years",
@@ -4894,102 +4970,6 @@
       "source": "x.com",
       "topic": "general",
       "published_at": "2026-12-18T19:43:03.000Z"
-    },
-    {
-      "id": "n_31f53144efefb1cc",
-      "title": {
-        "en": "Mathematical proof discovery with Gemini",
-        "zh": "Mathematical proof discovery with Gemini",
-        "original": "Mathematical proof discovery with Gemini"
-      },
-      "lang": "en",
-      "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
-      "source": "Google Research",
-      "topic": "general",
-      "published_at": "2026-12-18T19:40:00.000Z",
-      "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/Open_Graph.jpg"
-    },
-    {
-      "id": "n_75a9bf7d0639e169",
-      "title": {
-        "en": "GitHub Copilot models deprecated on December 18, 2026",
-        "zh": "GitHub Copilot models deprecated on December 18, 2026",
-        "original": "GitHub Copilot models deprecated on December 18, 2026"
-      },
-      "lang": "en",
-      "url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/",
-      "source": "GitHub Changelog",
-      "topic": "coding-agents",
-      "published_at": "2026-12-18T19:18:01.000Z",
-      "image": "https://blog.github.com/changelog-social/deprecations.jpg"
-    },
-    {
-      "id": "n_9204aeffa6c5c77e",
-      "title": {
-        "en": "Musk, Ashley St. Clair Finalizing Settlement in Grok Nudity Lawsuit",
-        "zh": "Musk, Ashley St. Clair Finalizing Settlement in Grok Nudity Lawsuit",
-        "original": "Musk, Ashley St. Clair Finalizing Settlement in Grok Nudity Lawsuit"
-      },
-      "lang": "en",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-18/musk-ashley-st-clair-finalizing-settlement-in-grok-nudity-suit",
-      "source": "Bloomberg",
-      "topic": "consumer-ai-apps",
-      "published_at": "2026-12-18T19:04:40.000Z",
-      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iegritil8xG0/v1/1200x806.jpg"
-    },
-    {
-      "id": "n_59880b3f78c48de2",
-      "title": {
-        "en": "5 ChatGPT plugins from OpenAI’s one-day hackathon",
-        "zh": "5 ChatGPT plugins from OpenAI’s one-day hackathon",
-        "original": "5 ChatGPT plugins from OpenAI’s one-day hackathon"
-      },
-      "lang": "en",
-      "url": "https://www.youtube.com/watch?v=QPYTYjiotXQ",
-      "source": "YouTube · OpenAI",
-      "topic": "consumer-ai-apps",
-      "published_at": "2026-12-18T19:00:27.000Z"
-    },
-    {
-      "id": "n_5fcd222e15122e9d",
-      "title": {
-        "en": "Gemini Helium in GitHub Copilot",
-        "zh": "Gemini Helium in GitHub Copilot",
-        "original": "Gemini Helium in GitHub Copilot"
-      },
-      "lang": "en",
-      "url": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/",
-      "source": "GitHub Changelog",
-      "topic": "coding-agents",
-      "published_at": "2026-12-18T18:58:43.000Z",
-      "image": "https://blog.github.com/media/changelog/gemini-helium-in-github-copilot/social.png"
-    },
-    {
-      "id": "n_49c68e879742012d",
-      "title": {
-        "en": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
-        "zh": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
-        "original": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning"
-      },
-      "lang": "en",
-      "url": "https://arxiv.org/abs/2612.31345v1",
-      "source": "arXiv cs.AI",
-      "topic": "general",
-      "published_at": "2026-12-18T18:53:37.000Z",
-      "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "id": "n_b57dffde88e479a6",
-      "title": {
-        "en": "Robinhood users trading with Grok AI can opt out of human controls",
-        "zh": "Robinhood users trading with Grok AI can opt out of human controls",
-        "original": "Robinhood users trading with Grok AI can opt out of human controls"
-      },
-      "lang": "en",
-      "url": "https://www.ft.com/content/19e602c3-bd41-4c7c-9541-901cce97d725?syn-25a6b1a6=1",
-      "source": "Financial Times",
-      "topic": "consumer-ai-apps",
-      "published_at": "2026-12-18T18:34:38.000Z"
     },
     {
       "id": "p_d7e1ba763c15f50e",
@@ -5004,87 +4984,6 @@
       "topic": "consumer-ai-apps",
       "published_at": "2026-12-18T18:00:00.000Z",
       "image": "https://images.ctfassets.net/kftzwdyauwt9/6bhvTXKW1JPm2mO2KzI88c/44a3409e56c69f6f31ed69781b376c3c/how-we-built-intelligent-ui-social.png?w=1600&h=900&fit=fill"
-    },
-    {
-      "id": "n_b060433a3bc04a57",
-      "title": {
-        "en": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
-        "zh": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
-        "original": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology"
-      },
-      "lang": "en",
-      "url": "https://latent.space/p/databricks-unity-ontology/",
-      "source": "Latent Space",
-      "topic": "general",
-      "published_at": "2026-12-18T17:59:00.000Z",
-      "image": "https://beehiiv-images-production.s3.amazonaws.com/uploads/asset/file/4d7aaf9a-f071-4f80-ac60-c5f930ffaecf/context-layers-feature2.png?t=1797615817"
-    },
-    {
-      "id": "n_3920abdb3943fbf2",
-      "title": {
-        "en": "ChatGPT for Marketing | Market beyond your means",
-        "zh": "ChatGPT for Marketing | Market beyond your means",
-        "original": "ChatGPT for Marketing | Market beyond your means"
-      },
-      "lang": "en",
-      "url": "https://www.youtube.com/watch?v=3ZQbp3FMCyA",
-      "source": "YouTube · OpenAI",
-      "topic": "consumer-ai-apps",
-      "published_at": "2026-12-18T17:11:39.000Z"
-    },
-    {
-      "id": "n_6f5b32463848d044",
-      "title": {
-        "en": "Today in market democratisation: uninhibited Grok day-trading",
-        "zh": "Today in market democratisation: uninhibited Grok day-trading",
-        "original": "Today in market democratisation: uninhibited Grok day-trading"
-      },
-      "lang": "en",
-      "url": "https://www.ft.com/content/b80438e8-2eab-4164-b85b-d9b5fb0b4fa6",
-      "source": "Financial Times",
-      "topic": "consumer-ai-apps",
-      "published_at": "2026-12-18T16:55:21.000Z"
-    },
-    {
-      "id": "n_8f6c1dc47e7fdc26",
-      "title": {
-        "en": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
-        "zh": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
-        "original": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer"
-      },
-      "lang": "en",
-      "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
-      "source": "Google Research",
-      "topic": "general",
-      "published_at": "2026-12-18T16:53:57.000Z",
-      "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/ModelSpecializer1-PrototypeWalkthrough.gif"
-    },
-    {
-      "id": "n_09050325aa0cf7c0",
-      "title": {
-        "en": "Meet Live Video in ChatGPT Voice",
-        "zh": "Meet Live Video in ChatGPT Voice",
-        "original": "Meet Live Video in ChatGPT Voice"
-      },
-      "lang": "en",
-      "url": "https://www.youtube.com/watch?v=WRarB-E3Yyw",
-      "source": "YouTube · OpenAI",
-      "topic": "consumer-ai-apps",
-      "published_at": "2026-12-18T16:24:12.000Z"
-    },
-    {
-      "id": "n_6bce76f2428a65a8",
-      "title": {
-        "en": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-        "zh": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-        "original": "Google’s 2026 year in review: Research breakthroughs for the agentic era"
-      },
-      "lang": "en",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-      "source": "Google AI (The Keyword)",
-      "topic": "general",
-      "published_at": "2026-12-18T16:00:00.000Z",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY_Wrap_up_hero.max-600x600.format-webp.webp"
     },
     {
       "id": "p_0925350ea10ad0eb",
